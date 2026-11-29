@@ -1,4 +1,4 @@
-﻿import { MetadataRoute } from "next"
+import { MetadataRoute } from "next"
 import { client } from "@/lib/sanity"
 import { STYLE_SLUGS } from "@/lib/styles"
 import { HUB_SLUGS } from "@/lib/hubs"
@@ -164,5 +164,3 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return filterWave1RedirectSources(entries)
 }
-
-

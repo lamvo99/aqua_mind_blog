@@ -1,4 +1,4 @@
-﻿import type { BudgetProfile, PriceCatalogItem } from "./types"
+import type { BudgetProfile, PriceCatalogItem } from "./types"
 
 const REVIEWED = "2026-11-29"
 
@@ -197,4 +197,3 @@ export function recommendedItemIds(profile: BudgetProfile, volumeL: number): str
   const heater = volumeL <= 15 ? "heater-50w" : volumeL <= 30 ? "heater-100w" : "heater-200w"
   return Array.from(new Set([...base, tank, heater, "stand"]))
 }
-

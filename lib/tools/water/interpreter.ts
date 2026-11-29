@@ -1,4 +1,4 @@
-﻿import { estimateUnIonizedAmmonia } from "./ammonia"
+import { estimateUnIonizedAmmonia } from "./ammonia"
 import { formatReading, fToC, nitrateNToNitrate, nitriteNToNitrite, round } from "./conversions"
 import { PROFILES, rangeLabel } from "./profiles"
 import type {
@@ -340,5 +340,3 @@ export function interpretWater(input: WaterInput): WaterSummary {
     interpretations,
   }
 }
-
-

@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next"
+import type { Metadata } from "next"
 import Link from "next/link"
 import { Ruler, Droplets, Wind, Syringe, Beaker, Waves, FlaskConical, Lightbulb, Fish, ListChecks, HeartCrack, LayoutDashboard, Stethoscope, Wallet, ArrowRight } from "lucide-react"
 import { toolsNav } from "@/lib/navigation"
@@ -79,4 +79,3 @@ export default function ToolsPage() {
     </div>
   )
 }
-

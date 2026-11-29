@@ -1,4 +1,4 @@
-﻿export interface NavItem {
+export interface NavItem {
   href: string
   label: string
   description?: string
@@ -64,5 +64,3 @@ export const problemCategories: string[] = [
   "fish",
   "equipment",
 ]
-
-

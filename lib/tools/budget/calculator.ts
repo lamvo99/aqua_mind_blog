@@ -1,4 +1,4 @@
-﻿import { CATALOG_BY_ID, PRICE_CATALOG } from "./price-catalog"
+import { CATALOG_BY_ID, PRICE_CATALOG } from "./price-catalog"
 import type { BudgetInput, BudgetLine, BudgetResult, PriceCatalogItem } from "./types"
 
 function bands(item: PriceCatalogItem, override?: number): { low: number; median: number; high: number } {
@@ -144,4 +144,3 @@ export function calculateBudget(input: BudgetInput): BudgetResult {
 export function formatUsd(value: number): string {
   return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value)
 }
-
