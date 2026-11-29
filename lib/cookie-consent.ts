@@ -45,7 +45,9 @@ export function useCookieConsent() {
   }, [])
 
   const acceptAll = useCallback(() => {
-    const prefs: ConsentPreferences = { necessary: true, analytics: true, advertising: true }
+    // No advertising scripts are loaded today, so the banner must not grant an
+    // advertising consent the site cannot honour or describe accurately.
+    const prefs: ConsentPreferences = { necessary: true, analytics: true, advertising: false }
     storeConsent(prefs)
     setConsent(prefs)
     setShowBanner(false)

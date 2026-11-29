@@ -2,8 +2,10 @@ import { describe, it, expect } from 'vitest'
 import { COMPARE_FIELDS, MAX_COMPARE } from '@/lib/compare'
 
 describe('compare config', () => {
-  it('covers all four database types', () => {
-    expect(Object.keys(COMPARE_FIELDS).sort()).toEqual(['coral', 'equipment', 'plant', 'species'].sort())
+  it('covers all five comparable database types', () => {
+    expect(Object.keys(COMPARE_FIELDS).sort()).toEqual(
+      ['coral', 'equipment', 'invertebrate', 'plant', 'species'].sort()
+    )
   })
 
   it('MAX_COMPARE is 3', () => {

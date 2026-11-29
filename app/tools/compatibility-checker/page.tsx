@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Suspense } from "react"
 import CalculatorLayout from "@/app/components/tools/CalculatorLayout"
 import FishCompatibilityChecker from "@/app/components/tools/FishCompatibilityChecker"
 import { UtilitySection } from "@/app/components/tools/utility/UtilityUi"
@@ -82,9 +81,7 @@ export default async function CompatibilityCheckerPage() {
         ],
       }}
     >
-      <Suspense fallback={<p className="text-sm text-gray-500 dark:text-slate-400">Loading species data…</p>}>
-        <FishCompatibilityChecker species={species} />
-      </Suspense>
+      <FishCompatibilityChecker species={species} />
 
       <UtilitySection title="How the compatibility screening works">
         <p>

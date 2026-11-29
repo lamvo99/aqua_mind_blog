@@ -21,10 +21,15 @@ describe("phase 9 — database UX & discovery", () => {
       expect(hrefs).toContain("/finder")
     })
 
-    it("each category has a count", async () => {
+    it("each category links to a real collection route", async () => {
       const { databaseCategories } = await import("@/lib/navigation")
+      expect(databaseCategories.length).toBeGreaterThan(0)
       for (const cat of databaseCategories) {
-        expect(cat.count).toBeGreaterThan(0)
+        expect(cat.href.startsWith("/")).toBe(true)
+        expect(cat.label.length).toBeGreaterThan(0)
+        // Counts are no longer hard-coded in navigation; they must come from
+        // the published database query so they cannot drift from the listing.
+        expect("count" in cat).toBe(false)
       }
     })
   })
@@ -119,7 +124,7 @@ describe("phase 9 — database UX & discovery", () => {
 
     it("all databaseNav hrefs are valid routes", async () => {
       const { databaseNav } = await import("@/lib/navigation")
-      const validPrefixes = ["/wiki", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/inspiration", "/finder"]
+      const validPrefixes = ["/wiki", "/hubs", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/collections", "/inspiration", "/finder"]
       for (const item of databaseNav) {
         const isValid = validPrefixes.some((p) => item.href.startsWith(p))
         expect(isValid).toBe(true)

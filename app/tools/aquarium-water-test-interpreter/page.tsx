@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import { Suspense } from "react"
 import CalculatorLayout from "@/app/components/tools/CalculatorLayout"
 import WaterTestInterpreter from "@/app/components/tools/WaterTestInterpreter"
 import { UtilitySection } from "@/app/components/tools/utility/UtilityUi"
@@ -55,9 +54,7 @@ export default async function WaterInterpreterPage() {
         ],
       }}
     >
-      <Suspense fallback={<p className="text-sm text-gray-500 dark:text-slate-400">Loading species context…</p>}>
-        <WaterTestInterpreter species={species} />
-      </Suspense>
+      <WaterTestInterpreter species={species} />
 
       <UtilitySection title="Why one “ideal range” is not enough">
         <p>

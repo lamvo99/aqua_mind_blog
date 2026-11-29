@@ -1,0 +1,451 @@
+{
+  "generatedAt": "2026-11-29T10:14:59.058Z",
+  "docs": [
+    {
+      "_id": "29185395-aafd-44b6-bb37-3f489d604a56",
+      "_type": "post",
+      "aliases": null,
+      "category": null,
+      "commonNames": null,
+      "description": null,
+      "excerpt": "Follow the Neocaridina shrimp reproduction cycle from sexual maturity and mating to egg development, hatching, juvenile growth, and the next generation.",
+      "localNames": null,
+      "name": null,
+      "scientificName": null,
+      "slug": "Slug neocaridina-shrimp-reproduction-cycle",
+      "title": "The Neocaridina Shrimp Reproduction Cycle: Every Stage Explained"
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9DFYK8",
+      "_type": "plant",
+      "aliases": [
+        "Hydrocharis laevigata"
+      ],
+      "category": null,
+      "commonNames": null,
+      "description": null,
+      "excerpt": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient吸收 and providing cover for fish fry and shy species.",
+      "localNames": null,
+      "name": "Frogbit",
+      "scientificName": "Limnobium laevigatum",
+      "slug": "limnobium-laevigatum",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9DFYtM",
+      "_type": "problem",
+      "aliases": null,
+      "category": "algae",
+      "commonNames": null,
+      "description": null,
+      "excerpt": "Small flatworm pests that multiply rapidly in aquariums. Harmless to adult fish but can attack shrimp fry and compete for food. Often a sign of overfeeding.",
+      "localNames": null,
+      "name": "Planaria Infestation",
+      "scientificName": null,
+      "slug": "planaria-infestation",
+      "title": "Planaria Infestation"
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A7KJKt",
+      "_type": "plant",
+      "aliases": [
+        "Salvinia",
+        "Salvinia cucullata"
+      ],
+      "category": null,
+      "commonNames": null,
+      "description": null,
+      "excerpt": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient吸收 in shrimp tanks. Does not reproduce as aggressively as duckweed.",
+      "localNames": null,
+      "name": "Salvinia",
+      "scientificName": "Salvinia cucullata",
+      "slug": "salvinia-cucullata",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTUr9",
+      "_type": "equipment",
+      "aliases": null,
+      "category": "CO₂ System",
+      "commonNames": null,
+      "description": null,
+      "excerpt": "Pressurized container feeding CO₂ through a regulator into the planted tank. The reliable heart of a high-tech setup.",
+      "localNames": null,
+      "name": "CO₂ Cylinder",
+      "scientificName": null,
+      "slug": "co-cylinder",
+      "title": null
+    }
+  ],
+  "pairs": [
+    {
+      "type": "species",
+      "a": "Hatchetfish",
+      "b": "Silver Hatchetfish",
+      "taxon": "Gasteropelecus sternicla",
+      "records": [
+        {
+          "_id": "1z8rQFHeojDMTUo2hXSV4m",
+          "aliases": [
+            "Hatchetfish",
+            "Gasteropelecus sternicla"
+          ],
+          "localNames": null,
+          "name": "Hatchetfish",
+          "scientificName": "Gasteropelecus sternicla",
+          "slug": "gasteropelecus-sternicla-hatchetfish",
+          "title": null
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTEQ3",
+          "aliases": [
+            "Silver Hatchetfish",
+            "Gasteropelecus sternicla"
+          ],
+          "localNames": null,
+          "name": "Silver Hatchetfish",
+          "scientificName": "Gasteropelecus sternicla",
+          "slug": "gasteropelecus-sternicla",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "species",
+      "a": "Molly",
+      "b": "Short-finned Molly",
+      "taxon": "Poecilia sphenops",
+      "records": [
+        {
+          "_id": "PZ8Kai1VvEL468NS2LLaqK",
+          "aliases": [
+            "Molly",
+            "Poecilia sphenops"
+          ],
+          "localNames": null,
+          "name": "Molly",
+          "scientificName": "Poecilia sphenops",
+          "slug": "poecilia-sphenops-molly",
+          "title": null
+        },
+        {
+          "_id": "species-poecilia-sphenops",
+          "aliases": [
+            "Short-finned Molly",
+            "Poecilia sphenops"
+          ],
+          "localNames": null,
+          "name": "Short-finned Molly",
+          "scientificName": "Poecilia sphenops",
+          "slug": "poecilia-sphenops",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "coral",
+      "a": "Candy Cane Coral",
+      "b": "Trumpet Coral",
+      "taxon": "Caulastrea furcata",
+      "records": [
+        {
+          "_id": "IlX7xILobrukz7d5Jng29O",
+          "aliases": [
+            "Caulastraea furcata"
+          ],
+          "localNames": null,
+          "name": "Trumpet Coral",
+          "scientificName": "Caulastrea furcata",
+          "slug": "caulastrea-furcata",
+          "title": null
+        },
+        {
+          "_id": "coral-candy-cane-coral",
+          "aliases": [
+            "Caulastraea furcata"
+          ],
+          "localNames": null,
+          "name": "Candy Cane Coral",
+          "scientificName": "Caulastrea furcata",
+          "slug": "candy-cane-coral",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "coral",
+      "a": "Cat's Paw Coral",
+      "b": "Stylophora Coral",
+      "taxon": "Stylophora pistillata",
+      "records": [
+        {
+          "_id": "IlX7xILobrukz7d5JnvhK2",
+          "aliases": [
+            "Stylophora Coral",
+            "Stylophora pistillata"
+          ],
+          "localNames": null,
+          "name": "Stylophora Coral",
+          "scientificName": "Stylophora pistillata",
+          "slug": "stylophora-pistillata",
+          "title": null
+        },
+        {
+          "_id": "sebdKYryWZgYP2rm3or0mk",
+          "aliases": [
+            "Cat's Paw Coral",
+            "Stylophora pistillata"
+          ],
+          "localNames": null,
+          "name": "Cat's Paw Coral",
+          "scientificName": "Stylophora pistillata",
+          "slug": "stylophora-pistillata-catspaw",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "coral",
+      "a": "Cauliflower Coral",
+      "b": "Pocillopora",
+      "taxon": "Pocillopora damicornis",
+      "records": [
+        {
+          "_id": "BruaGKYCGDRQjkiQDnlmlr",
+          "aliases": [
+            "Cauliflower Coral",
+            "Pocillopora damicornis"
+          ],
+          "localNames": null,
+          "name": "Cauliflower Coral",
+          "scientificName": "Pocillopora damicornis",
+          "slug": "cauliflower-coral",
+          "title": null
+        },
+        {
+          "_id": "PZ8Kai1VvEL468NS2LLdGW",
+          "aliases": [
+            "Pocillopora",
+            "Pocillopora damicornis"
+          ],
+          "localNames": null,
+          "name": "Pocillopora",
+          "scientificName": "Pocillopora damicornis",
+          "slug": "pocillopora",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "coral",
+      "a": "Favia Brain Coral",
+      "b": "Honeycomb Brain Coral",
+      "taxon": "Favia favus",
+      "records": [
+        {
+          "_id": "BruaGKYCGDRQjkiQDnlmrB",
+          "aliases": [
+            "Dipsastraea favus"
+          ],
+          "localNames": null,
+          "name": "Honeycomb Brain Coral",
+          "scientificName": "Favia favus",
+          "slug": "honeycomb-brain-coral",
+          "title": null
+        },
+        {
+          "_id": "IlX7xILobrukz7d5Jng2TG",
+          "aliases": [
+            "Dipsastraea favus"
+          ],
+          "localNames": null,
+          "name": "Favia Brain Coral",
+          "scientificName": "Favia favus",
+          "slug": "favia-favus",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "plant",
+      "a": "Red Rotala",
+      "b": "Rotala rotundifolia",
+      "taxon": "Rotala rotundifolia",
+      "records": [
+        {
+          "_id": "7kdig6Bk6SZq4GZkXcVaBK",
+          "aliases": [
+            "Red Rotala",
+            "Rotala rotundifolia"
+          ],
+          "localNames": null,
+          "name": "Red Rotala",
+          "scientificName": "Rotala rotundifolia",
+          "slug": "red-rotala",
+          "title": null
+        },
+        {
+          "_id": "plant-rotala-rotundifolia",
+          "aliases": [
+            "Rotala rotundifolia"
+          ],
+          "localNames": null,
+          "name": "Rotala rotundifolia",
+          "scientificName": "Rotala rotundifolia",
+          "slug": "rotala-rotundifolia",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "invertebrate",
+      "a": "Cherry Shrimp",
+      "b": "Red Cherry Shrimp",
+      "taxon": "Neocaridina davidi",
+      "records": [
+        {
+          "_id": "5oQB2MZ7gmZXjdwFqSs4kl",
+          "aliases": [
+            "Neocaridina",
+            "Cherry Shrimp",
+            "Red Cherry Shrimp"
+          ],
+          "localNames": null,
+          "name": "Cherry Shrimp (Red Trade Form)",
+          "scientificName": "Neocaridina davidi",
+          "slug": "neocaridina-davidi-cherry",
+          "title": null
+        },
+        {
+          "_id": "IlX7xILobrukz7d5JngE2Q",
+          "aliases": [
+            "Blue Diamond Shrimp"
+          ],
+          "localNames": null,
+          "name": "Blue Diamond Shrimp",
+          "scientificName": "Neocaridina davidi",
+          "slug": "neocaridina-blue-diamond",
+          "title": null
+        },
+        {
+          "_id": "J1Tx0fWCuGNPno99A6iAOg",
+          "aliases": [
+            "Golden Back Yellow Shrimp"
+          ],
+          "localNames": null,
+          "name": "Golden Back Yellow Shrimp",
+          "scientificName": "Neocaridina davidi",
+          "slug": "neocaridina-golden-back-yellow",
+          "title": null
+        },
+        {
+          "_id": "invertebrate-neocaridina-davidi",
+          "aliases": [
+            "Red Cherry Shrimp",
+            "RCS",
+            "Cherry Red Shrimp",
+            "Cherry Shrimp",
+            "Caridina davidi"
+          ],
+          "localNames": [
+            "Tôm Cherry"
+          ],
+          "name": "Red Cherry Shrimp",
+          "scientificName": "Neocaridina davidi",
+          "slug": "neocaridina-davidi",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "invertebrate",
+      "a": "Nerite Snail",
+      "b": "Zebra Nerite Snail",
+      "taxon": "Neritina natalensis",
+      "records": [
+        {
+          "_id": "5oQB2MZ7gmZXjdwFqSs8fJ",
+          "aliases": [
+            "Vittina natalensis",
+            "Zebra Nerite"
+          ],
+          "localNames": null,
+          "name": "Nerite Snail",
+          "scientificName": "Neritina natalensis",
+          "slug": "neritina-natalensis",
+          "title": null
+        },
+        {
+          "_id": "invertebrate-vittina-natalensis",
+          "aliases": [
+            "Neritina natalensis",
+            "Zebra Nerite"
+          ],
+          "localNames": null,
+          "name": "Zebra Nerite Snail",
+          "scientificName": "Vittina natalensis",
+          "slug": "vittina-natalensis",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "invertebrate",
+      "a": "Sulawesi Cardinal Shrimp",
+      "b": "Caridina omnipos",
+      "taxon": "Caridina dennerli",
+      "records": [
+        {
+          "_id": "J1Tx0fWCuGNPno99A7KIq7",
+          "aliases": [
+            "Cardinal Shrimp",
+            "Sulawesi Shrimp",
+            "White Sock Shrimp"
+          ],
+          "localNames": null,
+          "name": "Sulawesi Cardinal Shrimp",
+          "scientificName": "Caridina dennerli",
+          "slug": "caridina-dennerli",
+          "title": null
+        },
+        {
+          "_id": "sebdKYryWZgYP2rm3or1AM",
+          "aliases": [
+            "Sulawesi Red Cherry Shrimp"
+          ],
+          "localNames": null,
+          "name": "Sulawesi Red Cherry Shrimp",
+          "scientificName": "Caridina dennerli",
+          "slug": "caridina-dennerli-red-cherry",
+          "title": null
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "a": "Ich (White Spot Disease)",
+      "b": "White Spot Disease (Ich)",
+      "taxon": "Ichthyophthirius multifiliis",
+      "records": [
+        {
+          "_id": "J1Tx0fWCuGNPno99A7AE36",
+          "aliases": null,
+          "localNames": null,
+          "name": "Ich (White Spot Disease)",
+          "scientificName": null,
+          "slug": "ich-white-spot-disease",
+          "title": "Ich (White Spot Disease)"
+        },
+        {
+          "_id": "problem-white-spot-disease",
+          "aliases": null,
+          "localNames": null,
+          "name": null,
+          "scientificName": null,
+          "slug": "white-spot-disease",
+          "title": "White Spot Disease (Ich)"
+        }
+      ]
+    }
+  ]
+}

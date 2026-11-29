@@ -2,6 +2,7 @@
 
 import { useMemo, useState, useEffect, useRef, useCallback } from "react"
 import PostCard from "../components/PostCard"
+import Link from "next/link"
 import CategoryFilterModal from "../components/CategoryFilterModal"
 import Breadcrumb from "../components/Breadcrumb"
 import { Search, SlidersHorizontal, X } from "lucide-react"
@@ -318,6 +319,31 @@ export default function PostsPageClient({
                   {strings.posts.loadMore}
                 </button>
               </div>
+            )}
+            {totalPages > 1 && (
+              <nav aria-label="Article pagination" className="mt-8 flex flex-wrap justify-center gap-2">
+                {Array.from({ length: totalPages }, (_, index) => index + 1).map((pageNumber) => {
+                  const params = new URLSearchParams()
+                  if (activeGroup) params.set("group", activeGroup)
+                  if (chosenCategory) params.set("category", chosenCategory)
+                  if (pageNumber > 1) params.set("page", String(pageNumber))
+                  const query = params.toString()
+                  return (
+                    <Link
+                      key={pageNumber}
+                      href={query ? `/posts?${query}` : "/posts"}
+                      aria-current={pageNumber === currentPage ? "page" : undefined}
+                      className={`inline-flex h-10 min-w-10 items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${
+                        pageNumber === currentPage
+                          ? "gradient-bg text-white"
+                          : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
+                      }`}
+                    >
+                      {pageNumber}
+                    </Link>
+                  )
+                })}
+              </nav>
             )}
           </>
         ) : (

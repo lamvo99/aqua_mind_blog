@@ -31,7 +31,10 @@ describe('SPEC 10N — GROQ projection integration', () => {
   })
   it('compatibility-checker query dereferences the entry ref, not the entry object', () => {
     const src = read('app/tools/compatibility-checker/page.tsx')
-    expect(src).toContain('compatibleSpecies[defined(ref)].ref->slug.current')
+    // The compatibility suite projects only the fields the client needs and
+    // dereferences the entry ref explicitly rather than dereferencing the
+    // whole entry object.
+    expect(src).toContain('compatibleSpecies[]{ "slug": ref->slug.current')
     expect(src).not.toContain('compatibleSpecies[]->slug.current')
   })
 })

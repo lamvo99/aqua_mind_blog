@@ -60,7 +60,7 @@ export default async function DatabasePage() {
             : "Published entries across fish, invertebrates, plants, corals, equipment and problems — with care parameters, compatibility data and relationship links."}
         </p>
         <p className="mt-3 max-w-2xl text-sm text-gray-500 dark:text-slate-400">
-          Coverage and detail vary by record. Fields that have not been researched are shown as missing or unverified, not as suitability claims.
+          Coverage varies by record. When a field has not been verified, we show it as unavailable instead of implying that the animal or product is suitable.
         </p>
         {!counts && (
           <p className="mt-3 inline-flex items-center gap-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800 dark:bg-amber-950/30 dark:text-amber-300">

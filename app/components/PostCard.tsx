@@ -1,7 +1,7 @@
 import Link from "next/link"
 import SanityImage from "@/app/components/SanityImage"
 import { urlFor } from "@/lib/sanity"
-import { formatDateShort, estimateReadingTime } from "@/lib/utils"
+import { formatDateShort, estimateReadingTime, estimateReadingTimeFromText } from "@/lib/utils"
 import { Calendar, User, Clock } from "lucide-react"
 import strings from "@/lib/i18n/strings"
 
@@ -13,7 +13,7 @@ interface PostCardProps {
 
 export default function PostCard({ post, featured, priority }: PostCardProps) {
   const imageUrl = post.mainImage ? urlFor(post.mainImage).width(featured ? 800 : 600).height(featured ? 450 : 400).url() : null
-  const readingTime = estimateReadingTime(post.body)
+  const readingTime = estimateReadingTimeFromText(post.bodyText) ?? (Array.isArray(post.body) ? estimateReadingTime(post.body) : null)
 
   return (
     <Link
@@ -53,10 +53,12 @@ export default function PostCard({ post, featured, priority }: PostCardProps) {
               {cat.title}
             </span>
           ))}
-          <span className="flex items-center gap-1 text-xs text-gray-500 dark:text-slate-400 ml-auto">
-            <Clock className="w-3 h-3" />
-            {readingTime} {strings.posts.readingTime}
-          </span>
+          {readingTime !== null && (
+            <span className="flex items-center gap-1 text-xs text-gray-500 dark:text-slate-400 ml-auto">
+              <Clock className="w-3 h-3" />
+              {readingTime} {strings.posts.readingTime}
+            </span>
+          )}
         </div>
         <h3 className={`font-bold text-gray-900 dark:text-slate-100 mb-2 line-clamp-2 group-hover:text-aqua-600 dark:group-hover:text-aqua-400 transition-colors ${featured ? "text-2xl" : "text-lg"}`}>
           {post.title}

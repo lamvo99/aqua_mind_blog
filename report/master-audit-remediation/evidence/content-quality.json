@@ -1,0 +1,1163 @@
+{
+  "generatedAt": "2026-11-29T10:14:30.045Z",
+  "dataset": "production",
+  "projectId": "zeohjejw",
+  "summary": {
+    "records": 526,
+    "affectedRecords": 73,
+    "total": 83,
+    "blockers": 3,
+    "review": 80,
+    "info": 0
+  },
+  "byType": {
+    "coral": 20,
+    "equipment": 4,
+    "invertebrate": 8,
+    "plant": 23,
+    "post": 1,
+    "problem": 23,
+    "species": 4
+  },
+  "codes": [
+    {
+      "code": "scientific-name-syntax",
+      "severity": "review",
+      "count": 32
+    },
+    {
+      "code": "redundant-slug-prefix",
+      "severity": "review",
+      "count": 31
+    },
+    {
+      "code": "article-a-before-vowel",
+      "severity": "review",
+      "count": 8
+    },
+    {
+      "code": "coral-problem-labelled-algae",
+      "severity": "review",
+      "count": 4
+    },
+    {
+      "code": "pest-problem-labelled-algae",
+      "severity": "review",
+      "count": 3
+    },
+    {
+      "code": "cjk-in-english",
+      "severity": "blocker",
+      "count": 2
+    },
+    {
+      "code": "malformed-co2-slug",
+      "severity": "review",
+      "count": 1
+    },
+    {
+      "code": "invalid-slug",
+      "severity": "blocker",
+      "count": 1
+    },
+    {
+      "code": "missing-space-after-period",
+      "severity": "review",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "id": "1z8rQFHeojDMTUo2hX9Rpx",
+      "type": "coral",
+      "slug": "dendronephthya",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Dendronephthya sp."
+        }
+      ]
+    },
+    {
+      "id": "1z8rQFHeojDMTUo2hXSXVJ",
+      "type": "coral",
+      "slug": "sinularia-leather",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Sinularia sp."
+        }
+      ]
+    },
+    {
+      "id": "Gk33CfLE6ahVd3Ve601Vay",
+      "type": "coral",
+      "slug": "fungia-coral",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Fungia spp."
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CjDmS",
+      "type": "coral",
+      "slug": "briareum-asbestinum",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A e"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CttlY",
+      "type": "coral",
+      "slug": "palythoa-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Palythoa spp."
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9Ctty8",
+      "type": "coral",
+      "slug": "lobophyllia-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Lobophyllia spp."
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DJffc",
+      "type": "coral",
+      "slug": "dendrophyllia-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Dendrophyllia spp."
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5JnTgZ4",
+      "type": "coral",
+      "slug": "discosoma-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Discosoma spp."
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5Jnvipy",
+      "type": "coral",
+      "slug": "echinophyllia-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Echinophyllia spp."
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5Jo2rGw",
+      "type": "coral",
+      "slug": "rhodactis-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Rhodactis spp."
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6TtVz",
+      "type": "coral",
+      "slug": "xenia-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Xenia spp."
+        }
+      ]
+    },
+    {
+      "id": "bXkDxvOEdfzf4NR9Z3Reey",
+      "type": "coral",
+      "slug": "alveopora-coral",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Alveopora spp."
+        }
+      ]
+    },
+    {
+      "id": "coral-gorgonian",
+      "type": "coral",
+      "slug": "coral-gorgonian",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
+          "match": "coral-gorgonian"
+        }
+      ]
+    },
+    {
+      "id": "coral-lobophytum-leather",
+      "type": "coral",
+      "slug": "coral-lobophytum-leather",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
+          "match": "coral-lobophytum-leather"
+        },
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Lobophytum sp."
+        }
+      ]
+    },
+    {
+      "id": "coral-porites",
+      "type": "coral",
+      "slug": "coral-porites",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
+          "match": "coral-porites"
+        }
+      ]
+    },
+    {
+      "id": "coral-table-acropora",
+      "type": "coral",
+      "slug": "coral-table-acropora",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
+          "match": "coral-table-acropora"
+        }
+      ]
+    },
+    {
+      "id": "coral-toadstool-leather",
+      "type": "coral",
+      "slug": "toadstool-leather",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Sarcophyton spp."
+        }
+      ]
+    },
+    {
+      "id": "coral-turbinaria",
+      "type": "coral",
+      "slug": "coral-turbinaria",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
+          "match": "coral-turbinaria"
+        }
+      ]
+    },
+    {
+      "id": "coral-zoanthids",
+      "type": "coral",
+      "slug": "zoanthids",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Zoanthus spp."
+        }
+      ]
+    },
+    {
+      "id": "equip-co2-diffuser",
+      "type": "equipment",
+      "slug": "equip-co2-diffuser",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"equip-\"; the route already provides the collection.",
+          "match": "equip-co2-diffuser"
+        }
+      ]
+    },
+    {
+      "id": "equip-co2-drop-checker",
+      "type": "equipment",
+      "slug": "equip-co2-drop-checker",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"equip-\"; the route already provides the collection.",
+          "match": "equip-co2-drop-checker"
+        }
+      ]
+    },
+    {
+      "id": "equip-t5-fluorescent-light",
+      "type": "equipment",
+      "slug": "equip-t5-fluorescent-light",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"equip-\"; the route already provides the collection.",
+          "match": "equip-t5-fluorescent-light"
+        }
+      ]
+    },
+    {
+      "id": "ofTl1CTOUWuLwM28PxTUr9",
+      "type": "equipment",
+      "slug": "co-cylinder",
+      "issues": [
+        {
+          "code": "malformed-co2-slug",
+          "severity": "review",
+          "field": "slug",
+          "message": "CO₂ slug lost its subscript/number; prefer a stable ASCII form such as co2-cylinder.",
+          "match": "co-cylinder"
+        }
+      ]
+    },
+    {
+      "id": "1z8rQFHeojDMTUo2hXSXkw",
+      "type": "invertebrate",
+      "slug": "brittle-star",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Ophiocoma sp."
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DJhXM",
+      "type": "invertebrate",
+      "slug": "tylomelania-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Tylomelania spp."
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5JnfmDG",
+      "type": "invertebrate",
+      "slug": "nassarius-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Nassarius spp."
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5JnfmKU",
+      "type": "invertebrate",
+      "slug": "turbo-spp",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Turbo spp."
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6hj3X",
+      "type": "invertebrate",
+      "slug": "caridina-blue-tiger",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Caridina sp."
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6iAEQ",
+      "type": "invertebrate",
+      "slug": "caridina-snowball",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Caridina sp."
+        }
+      ]
+    },
+    {
+      "id": "PZ8Kai1VvEL468NS2LLeDy",
+      "type": "invertebrate",
+      "slug": "holothuria",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Holothuria sp."
+        }
+      ]
+    },
+    {
+      "id": "sebdKYryWZgYP2rm3or1pg",
+      "type": "invertebrate",
+      "slug": "cerith-snail",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Cerithium sp."
+        }
+      ]
+    },
+    {
+      "id": "1z8rQFHeojDMTUo2hXSWv7",
+      "type": "plant",
+      "slug": "alternanthera-reineckii-mini",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Alternanthera reineckii Mini"
+        }
+      ]
+    },
+    {
+      "id": "BruaGKYCGDRQjkiQDnlBjA",
+      "type": "plant",
+      "slug": "anubias-nana-petite",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Anubias barteri var. nana"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9Cj9qO",
+      "type": "plant",
+      "slug": "rotala-sp-hra",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Rotala sp. h'ra"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CuIEm",
+      "type": "plant",
+      "slug": "peacock-moss",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Taxiphyllum sp."
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CuYam",
+      "type": "plant",
+      "slug": "limnophila-aromatica",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A a"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYK8",
+      "type": "plant",
+      "slug": "limnobium-laevigatum",
+      "issues": [
+        {
+          "code": "cjk-in-english",
+          "severity": "blocker",
+          "field": "excerpt",
+          "message": "CJK characters appear in an English editorial field.",
+          "match": "吸"
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5JnfltO",
+      "type": "plant",
+      "slug": "vesicularia-ferriei",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A u"
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5Jng2hi",
+      "type": "plant",
+      "slug": "flame-moss",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Taxiphyllum sp."
+        },
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A u"
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79StY",
+      "type": "plant",
+      "slug": "ludwigia-super-red",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Ludwigia sp. Super Red"
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A7KJKt",
+      "type": "plant",
+      "slug": "salvinia-cucullata",
+      "issues": [
+        {
+          "code": "cjk-in-english",
+          "severity": "blocker",
+          "field": "excerpt",
+          "message": "CJK characters appear in an English editorial field.",
+          "match": "吸"
+        }
+      ]
+    },
+    {
+      "id": "plant-bolbitis-heudelotii",
+      "type": "plant",
+      "slug": "plant-bolbitis-heudelotii",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-bolbitis-heudelotii"
+        }
+      ]
+    },
+    {
+      "id": "plant-bucephalandra",
+      "type": "plant",
+      "slug": "bucephalandra",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Bucephalandra spp."
+        }
+      ]
+    },
+    {
+      "id": "plant-cryptocoryne-parva",
+      "type": "plant",
+      "slug": "plant-cryptocoryne-parva",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-cryptocoryne-parva"
+        }
+      ]
+    },
+    {
+      "id": "plant-java-fern-narrow-leaf",
+      "type": "plant",
+      "slug": "plant-java-fern-narrow-leaf",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-java-fern-narrow-leaf"
+        },
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Microsorum pteropus 'Narrow'"
+        }
+      ]
+    },
+    {
+      "id": "plant-java-fern-windelov",
+      "type": "plant",
+      "slug": "plant-java-fern-windelov",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-java-fern-windelov"
+        },
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Microsorum pteropus 'Windelov'"
+        }
+      ]
+    },
+    {
+      "id": "plant-pogostemon-helferi",
+      "type": "plant",
+      "slug": "plant-pogostemon-helferi",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-pogostemon-helferi"
+        },
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A u"
+        }
+      ]
+    },
+    {
+      "id": "plant-rotala-wallichii",
+      "type": "plant",
+      "slug": "plant-rotala-wallichii",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-rotala-wallichii"
+        }
+      ]
+    },
+    {
+      "id": "plant-thai-onion-plant",
+      "type": "plant",
+      "slug": "plant-thai-onion-plant",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-thai-onion-plant"
+        }
+      ]
+    },
+    {
+      "id": "sebdKYryWZgYP2rm3oqyay",
+      "type": "plant",
+      "slug": "scarlet-temple",
+      "issues": [
+        {
+          "code": "scientific-name-syntax",
+          "severity": "review",
+          "field": "scientificName",
+          "message": "Scientific name does not match 'Genus species' capitalisation.",
+          "match": "Alternanthera reineckii Rosanervig"
+        }
+      ]
+    },
+    {
+      "id": "29185395-aafd-44b6-bb37-3f489d604a56",
+      "type": "post",
+      "slug": "Slug neocaridina-shrimp-reproduction-cycle",
+      "issues": [
+        {
+          "code": "invalid-slug",
+          "severity": "blocker",
+          "field": "slug",
+          "message": "Slug must be lowercase ASCII words separated by single hyphens.",
+          "match": "Slug neocaridina-shrimp-reproduction-cycle"
+        }
+      ]
+    },
+    {
+      "id": "BruaGKYCGDRQjkiQDnlt7j",
+      "type": "problem",
+      "slug": "plant-nutrient-deficiency",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-nutrient-deficiency"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYtM",
+      "type": "problem",
+      "slug": "planaria-infestation",
+      "issues": [
+        {
+          "code": "pest-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Pest guide is labelled Algae; confirm and migrate to the pests category.",
+          "match": "Planaria Infestation"
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5Jo2qVy",
+      "type": "problem",
+      "slug": "fish-lice-argulus",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"fish-\"; the route already provides the collection.",
+          "match": "fish-lice-argulus"
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79Tvf",
+      "type": "problem",
+      "slug": "hydra-infestation",
+      "issues": [
+        {
+          "code": "pest-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Pest guide is labelled Algae; confirm and migrate to the pests category.",
+          "match": "Hydra Infestation"
+        }
+      ]
+    },
+    {
+      "id": "problem-aiptasia-infestation",
+      "type": "problem",
+      "slug": "problem-aiptasia-infestation",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-aiptasia-infestation"
+        },
+        {
+          "code": "pest-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Pest guide is labelled Algae; confirm and migrate to the pests category.",
+          "match": "Aiptasia Infestation"
+        }
+      ]
+    },
+    {
+      "id": "problem-brown-jelly-disease",
+      "type": "problem",
+      "slug": "problem-brown-jelly-disease",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-brown-jelly-disease"
+        },
+        {
+          "code": "coral-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Coral-health problem is labelled Algae; confirm and migrate to the coral-health category.",
+          "match": "Brown Jelly Disease"
+        }
+      ]
+    },
+    {
+      "id": "problem-coral-bleaching",
+      "type": "problem",
+      "slug": "problem-coral-bleaching",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-coral-bleaching"
+        },
+        {
+          "code": "coral-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Coral-health problem is labelled Algae; confirm and migrate to the coral-health category.",
+          "match": "Coral Bleaching"
+        }
+      ]
+    },
+    {
+      "id": "problem-fish-gasping-surface",
+      "type": "problem",
+      "slug": "fish-gasping-surface",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"fish-\"; the route already provides the collection.",
+          "match": "fish-gasping-surface"
+        }
+      ]
+    },
+    {
+      "id": "problem-fish-hiding",
+      "type": "problem",
+      "slug": "fish-hiding",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"fish-\"; the route already provides the collection.",
+          "match": "fish-hiding"
+        }
+      ]
+    },
+    {
+      "id": "problem-heater-stuck-off",
+      "type": "problem",
+      "slug": "problem-heater-stuck-off",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-heater-stuck-off"
+        }
+      ]
+    },
+    {
+      "id": "problem-heater-stuck-on",
+      "type": "problem",
+      "slug": "problem-heater-stuck-on",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-heater-stuck-on"
+        }
+      ]
+    },
+    {
+      "id": "problem-high-nitrate",
+      "type": "problem",
+      "slug": "problem-high-nitrate",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-high-nitrate"
+        }
+      ]
+    },
+    {
+      "id": "problem-high-nitrite",
+      "type": "problem",
+      "slug": "problem-high-nitrite",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-high-nitrite"
+        }
+      ]
+    },
+    {
+      "id": "problem-ph-crash",
+      "type": "problem",
+      "slug": "problem-ph-crash",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-ph-crash"
+        }
+      ]
+    },
+    {
+      "id": "problem-ph-drift",
+      "type": "problem",
+      "slug": "problem-ph-drift",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-ph-drift"
+        }
+      ]
+    },
+    {
+      "id": "problem-plant-leaves-melting",
+      "type": "problem",
+      "slug": "plant-leaves-melting",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
+          "match": "plant-leaves-melting"
+        }
+      ]
+    },
+    {
+      "id": "problem-rapid-tissue-necrosis-rtn",
+      "type": "problem",
+      "slug": "problem-rapid-tissue-necrosis-rtn",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-rapid-tissue-necrosis-rtn"
+        },
+        {
+          "code": "coral-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Coral-health problem is labelled Algae; confirm and migrate to the coral-health category.",
+          "match": "Rapid Tissue Necrosis (RTN)"
+        }
+      ]
+    },
+    {
+      "id": "problem-slow-tissue-necrosis-stn",
+      "type": "problem",
+      "slug": "problem-slow-tissue-necrosis-stn",
+      "issues": [
+        {
+          "code": "redundant-slug-prefix",
+          "severity": "review",
+          "field": "slug",
+          "message": "Slug repeats the collection prefix \"problem-\"; the route already provides the collection.",
+          "match": "problem-slow-tissue-necrosis-stn"
+        },
+        {
+          "code": "coral-problem-labelled-algae",
+          "severity": "review",
+          "field": "category",
+          "message": "Coral-health problem is labelled Algae; confirm and migrate to the coral-health category.",
+          "match": "Slow Tissue Necrosis (STN)"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CuXNI",
+      "type": "species",
+      "slug": "gnathonemus-petersii",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A u"
+        }
+      ]
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DXNau",
+      "type": "species",
+      "slug": "salarias-fasciatus",
+      "issues": [
+        {
+          "code": "missing-space-after-period",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "A lowercase word is followed by a period and a capital letter without a space.",
+          "match": "s.A"
+        }
+      ]
+    },
+    {
+      "id": "IlX7xILobrukz7d5JnTgRq",
+      "type": "species",
+      "slug": "sewellia-lineolata",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "A u"
+        }
+      ]
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6heVR",
+      "type": "species",
+      "slug": "pseudocheilinus-hexataenia",
+      "issues": [
+        {
+          "code": "article-a-before-vowel",
+          "severity": "review",
+          "field": "excerpt",
+          "message": "Possible grammar issue: \"a\" before a vowel sound.",
+          "match": "a o"
+        }
+      ]
+    }
+  ]
+}

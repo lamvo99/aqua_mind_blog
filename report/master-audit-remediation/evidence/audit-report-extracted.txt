@@ -1,0 +1,1223 @@
+=== PAGE 1 ===
+Báo cáo Audit aquamind.life
+ Nov 29, 2026  ·  @Võ Đăng Lâm
+Tóm tắt
+aquamind.life có nề n móng tố t h ơ n phầ n l ớ n blog cá c ả nh: Next.js + Sanity, 473 b ả n ghi d ữ
+liệ u, 15 công cụ và liên kế t nộ i bộ  gi ữ a bài viế t, loài, vấ n đề , công cụ. Điề u đang kìm traffic
+không ph ả i thiế u tính năng mà là bố n nhóm lỗ i kỹ  thuậ t: canonical/metadata không nhấ t
+quán, nộ i dung nháp và lỗ i sinh t ự  độ ng lọt ra production, d ữ  liệ u trùng lặ p và phân loại sai,
+và nhiề u trang chính ch ỉ  render phía client nên crawler thấ y trang gầ n nh ư  trố ng.
+M ườ i việ c nên làm tr ướ c, theo th ứ  t ự :
+# Việ c M ứ c độ Công
+s ứ c
+Tác độ ng chính
+1 Thố ng nhấ t canonical và og:url về
+https://www.aquamind.life  (5
+trang đang tr ỏ  non-www)
+Nghiêm
+trọng
+0,5
+ngày
+Hế t chia tín hiệ u xế p
+hạng gi ữ a 2 host
+2 G ỡ  khố i "Difficulty qualification —
+Draft context" và văn mẫ u "stored
+record" trên trang loài
+Nghiêm
+trọng
+2–3
+ngày
+Uy tín nộ i dung, tránh
+bị coi là nộ i dung sinh
+hàng loạt
+3 Thêm title/description/canonical cho
+/posts  và thay "Load More" bằ ng
+URL phân trang
+Nghiêm
+trọng
+1 ngày 33/42 bài cũ đ ượ c
+crawl qua listing
+4 S ử a "1 min read" trên mọi th ẻ  bài viế t Cao 1 gi ờ Tin cậ y UI
+5 S ử a lỗ i mã hoá ký t ự  trang /tools
+("COâ‚‚", "â€”")
+Cao 1 gi ờ Snippet trên Google
+hi ể n thị lỗ i
+6 Gộ p 11 cặ p b ả n ghi trùng và tạo
+redirect 301
+Cao 2 ngày Hế t ăn thịt t ừ  khoá lẫ n
+nhau
+7 Script ki ể m tra d ữ  liệ u: ký t ự  Trung
+Quố c, lỗ i chính t ả , tên khoa học
+Cao 1–2
+ngày
+Chặ n lỗ i m ớ i vào DB
+8 Render server cho /wiki , /finder ,
+Compatibility Checker
+Cao 3–4
+ngày
+Nộ i dung có trong
+HTML đ ể  index
+9 S ử a phân loại Problems (bệ nh san hô,
+sâu hại đang gắ n nhãn Algae) và lỗ i
+sắ p xế p ch ữ  th ườ ng
+Trung
+bình
+0,5
+ngày
+Điề u h ướ ng đúng
+Báo cáo Audit aquamind.life
+Page 1 of 27
+
+=== PAGE 2 ===
+Sau nhóm s ử a lỗ i, c ơ  hộ i tăng traffic l ớ n nhấ t là các trang sinh t ừ  d ữ  liệ u sẵ n có (bạn cùng
+b ể  c ủ a t ừ ng loài, trang theo kích th ướ c b ể , "best X for Y") và các bộ  công cụ chuyên biệ t
+cho reef, hồ  tôm, cá săn mồ i và hồ  Koi — chi tiế t ở  các mục sau.
+Phạm vi và ph ươ ng pháp
+Audit đọc HTML mà server tr ả  về  (đúng th ứ  Googlebot nhậ n ở  lầ n crawl đầ u) c ủ a 18 trang
+đại diệ n, ngày 29/11/2026: meta, canonical, Open Graph, nộ i dung hi ể n thị và d ữ  liệ u DB lộ
+ra trên listing/chi tiế t.
+Gi ớ i hạn cầ n biế t khi đọc báo cáo:
+Không chạy JavaScript, nên các công cụ client-side ch ỉ  thấ y trạng thái "Loading…";
+logic tính toán bên trong ch ư a đ ượ c ki ể m tra.
+Không đọc đ ượ c robots.txt , sitemap.xml  và JSON-LD (công cụ không cho m ở  URL
+t ự  d ự ng, không tr ả  th ẻ  script). Cầ n t ự  ki ể m bằ ng Google Search Console, Rich Results
+Test.
+Không có số  liệ u Lighthouse, CrUX hay GSC; các nhậ n định về  hiệ u năng là suy ra t ừ
+cấ u trúc trang.
+Mộ t l ượ t tìm th ử  tên miề n aquamind.life  trên công cụ tìm kiế m không tr ả  về  trang
+nào c ủ a site — tín hiệ u index yế u, nên đố i chiế u báo cáo Pages trong GSC.
+Các trang đã m ở :
+# Việ c M ứ c độ Công
+s ứ c
+Tác độ ng chính
+10 Chu ẩ n hoá enum (loại n ướ c,
+placement, ánh sáng → PAR)
+Trung
+bình
+2–3
+ngày
+Bộ  lọc gọn, d ữ  liệ u
+dùng đ ượ c cho công
+cụ m ớ i
+Nhóm Trang
+Chung Trang ch ủ, Articles, Database, Wiki
+Bài viế t The Nitrogen Cycle
+D ữ  liệ u Fish, Betta splendens, Plants, Corals, Zoanthids,
+Invertebrates, Equipment, Problems
+Công cụ Tools, Compatibility Checker, Setup Planner, Finder
+Khác Inspiration
+Báo cáo Audit aquamind.life
+Page 2 of 27
+
+=== PAGE 3 ===
+Hiện trạng
+Site chạy Next.js (dấ u hiệ u next/image , next-size-adjust ) v ớ i Sanity làm CMS ( ả nh t ừ
+cdn.sanity.io/images/zeohjejw/production ), mộ t tác gi ả  duy nhấ t và giao diệ n tiế ng
+Anh cho thị tr ườ ng quố c tế .
+Kho nội dung
+Ch ứ c năng đang có
+Điề u h ướ ng học tậ p: Start Here, Learning Paths, Knowledge Hubs (ví dụ
+/hubs/water-parameters ), Collections theo mục tiêu.
+Tra c ứ u: Database, Wiki search, /search , Finder quiz, Compare gi ữ a các b ả n ghi.
+Trang chi tiế t loài có liên kế t sang cây, độ ng vậ t không x ươ ng số ng, thiế t bị, vấ n đề , bài
+viế t liên quan.
+Bài viế t có mục lục, chia s ẻ  Facebook/X/Pinterest, nút Save, bình luậ n, khố i "Explore
+the database" và "Part of this learning path".
+Newsletter (3 form trên trang ch ủ ), cookie consent có mục Analytics và Advertising.
+Đi ể m mạnh nên gi ữ : mô hình d ữ  liệ u có quan hệ  gi ữ a các th ự c th ể , công cụ gi ả i thích gi ả
+định tính toán, và trang Compatibility Checker ghi rõ d ữ  liệ u thiế u thay vì coi là đạt.
+Loại Số  l ượ ng Ghi chú
+Fish 218 N ướ c ngọt, mặ n, l ợ ; có bộ  lọc 9 tiêu chí và nút
+Compare
+Problems 43 5 nhóm, có công cụ ch ẩ n đoán theo triệ u ch ứ ng
+Plants 62 Lọc theo vị trí, ánh sáng, CO₂, tố c độ  mọc
+Invertebrates 56 (listing hiệ n 55) Tôm, ố c, cua, sao bi ể n, h ả i quỳ
+Corals 48 Soft, LPS, SPS, NPS
+Equipment 46 (listing hiệ n 45) Loại thiế t bị chung, ch ư a có model s ả n ph ẩ m
+Bài viế t 42 12 category, hi ể n thị 9 bài và nút "Load More"
+Công cụ 15 Th ể  tích, thay n ướ c, CO₂, dosing, reef dosing, l ư u
+l ượ ng, pha muố i, đèn, mậ t độ , t ươ ng thích, đọc test
+n ướ c, chi phí, ch ẩ n đoán, calculator t ổ ng, setup
+planner
+Inspiration 10 b ể  mẫ u 8 trang style guide
+Báo cáo Audit aquamind.life
+Page 3 of 27
+
+=== PAGE 4 ===
+Vấn đề UI/UX
+Phầ n l ớ n lỗ i UI/UX đế n t ừ  d ữ  liệ u thiế u hoặ c enum thô hiệ n th ẳ ng lên giao diệ n, nên s ử a ở
+tầ ng component mộ t lầ n là hế t trên hàng trăm trang. 22 vấ n đề , xế p theo m ứ c độ :
+# Vị trí Vấ n đề M ứ c độ Cách s ử a
+1 Betta splendens Khố i "Difficulty
+qualification — Draft
+context — not approved…
+not a rewritten enum" hiệ n
+cho ng ườ i dùng
+Nghiêm
+trọng
+Ch ỉ  render field có
+editorialStatus ==
+"approved" ; xoá khố i
+này kh ỏ i template
+2 Trang chi tiế t loài Văn mẫ u lộ  cấ u trúc DB:
+"stored record", "The
+database lists", "Treat
+these as… not an
+independently verified
+tolerance limit"
+Nghiêm
+trọng
+Thay 8 đoạn văn mẫ u
+bằ ng block d ữ  liệ u có
+cấ u trúc (mục 6)
+3 Th ẻ  bài viế t (trang
+ch ủ , /posts )
+Mọi bài ghi "1 min read";
+trong bài thậ t ghi "8 min
+read"
+Cao Dùng chung mộ t hàm
+tính reading time
+(mục 5)
+4 Th ẻ  bài viế t Tên tác gi ả  lặ p "Xing
+Zhuang Xing Zhuang"
+Cao Avatar trang trí đặ t
+alt=""
+5 Th ẻ  liên kế t thiế u
+ả nh
+Ch ữ  cái placeholder lọt vào
+tên link: "A Aquarium Soil
+Substrate", "F Fin Rot", "R
+Refractometer"
+Cao Placeholder thêm
+aria-hidden="true"
+và đặ t ngoài text c ủ a
+link
+6 Invertebrates Babaulti Shrimp, Rabbit
+Snail ch ỉ  hiệ n " 🐠 " ở  tiêu
+đề  th ẻ
+Cao Bắ t buộ c field name
+khi publish; fallback
+hi ể n thị commonName
+7 Equipment Thiế t bị thiế u ả nh dùng
+icon cá 🐠
+Trung
+bình
+Icon fallback theo
+_type  (thiế t bị, cây,
+san hô, tôm)
+8 Header mọi trang Ch ữ  "Loading..." nằ m trong
+HTML server, gây giậ t
+layout khi hydrate
+Cao SSR trạng thái mặ c
+định hoặ c skeleton có
+kích th ướ c cố  định
+Báo cáo Audit aquamind.life
+Page 4 of 27
+
+=== PAGE 5 ===
+# Vị trí Vấ n đề M ứ c độ Cách s ử a
+9 Menu chính "Database" không ph ả i
+link, ch ỉ  m ở  bằ ng JS
+Trung
+bình
+<button aria-
+expanded>  cho
+dropdown, thêm link
+"All database" t ớ i
+/database
+10 Toàn site 4 lố i tìm kiế m chồ ng nhau:
+/search , /wiki , Finder,
+Database; 2 công cụ ch ẩ n
+đoán
+( /problems/diagnose ,
+/tools/diagnostic )
+Trung
+bình
+Mộ t ô search toàn cục
+(Ctrl/Cmd+K), mộ t
+công cụ ch ẩ n đoán,
+301 b ả n còn lại
+11 Listing Fish,
+Corals, Plants
+Enum thô ch ữ  th ườ ng:
+"brackish", "lps", "sps",
+"SOFT"; nhãn problem
+"fish", "water",
+"equipment"
+Trung
+bình
+B ả ng map value →
+label  dùng chung
+12 Bộ  lọc Difficulty Sắ p xế p theo alphabet:
+Advanced, Beginner,
+Expert, Intermediate
+Trung
+bình
+Sắ p theo rank  cấ p độ
+13 Bộ  lọc Aquarium
+Style, Placement
+Giá trị trùng: "Anemone /
+Clownfish" và
+"Anemone/Clownfish";
+Placement có 8 biế n th ể
+Trung
+bình
+Chu ẩ n hoá enum
+trong DB (mục 10)
+14 Corals, Plants Badge loại n ướ c thiế u ở
+kho ả ng n ử a số  th ẻ
+Thấ p Mặ c định theo
+collection: coral =
+saltwater, plant =
+freshwater
+15 Fish 218 th ẻ  render mộ t lầ n,
+không phân trang, filter
+không ghi vào URL nên
+không chia s ẻ  hay quay lại
+đ ượ c
+Cao Filter và trang ghi vào
+query string, phân
+trang 24–48 mục
+16 Compatibility
+Checker
+Lộ  tên biế n isPredator
+trong phầ n gi ả i thích
+Thấ p Viế t lại thành
+"predator flag" hoặ c
+b ỏ
+Báo cáo Audit aquamind.life
+Page 5 of 27
+
+=== PAGE 6 ===
+Thêm vài đi ể m nh ỏ : tiêu đề  "Find Your Perfect Match" c ủ a Finder dễ  hi ể u nhầ m, nên ghi rõ
+"Aquarium Stocking Finder"; cookie banner có mục Advertising nh ư ng site ch ư a thấ y
+qu ả ng cáo, nên ẩ n đế n khi có.
+Lỗi ch ứ c năng và kỹ thuật
+Lỗ i nặ ng nhấ t là canonical tr ỏ  sai host trên đúng các trang d ữ  liệ u có giá trị SEO cao; tiế p
+theo là metadata thiế u ở  /posts  và d ữ  liệ u trùng/sai trong DB.
+# Vị trí Vấ n đề M ứ c độ Cách s ử a
+17 Database Câu "Fields that have not
+been researched are
+shown as missing…" mang
+giọng nộ i bộ
+Thấ p Viế t lại microcopy cho
+ng ườ i dùng
+18 Trang ch ủ 3 form newsletter, H1 dính
+ch ữ  "AquaMind
+BlogDiscover…", slogan
+"every day" trong khi có 42
+bài
+Trung
+bình
+Mộ t form + lead
+magnet thậ t; tách H1
+và tagline
+19 Trang bài viế t Breadcrumb dùng ký t ự  "/"
+làm link Home; nút share
+không có tên truy cậ p
+Trung
+bình
+Ch ữ  "Home"; aria-
+label="Share on
+Facebook"
+20 Compatibility
+Checker
+Ch ỉ  nhậ p °C và cm Trung
+bình
+Công tắ c
+Metric/Imperial toàn
+site, l ư u localStorage
+21 Bài Nitrogen
+Cycle
+"Next steps" g ợ i ý CO₂
+Calculator, không liên quan
+Thấ p G ợ i ý công cụ theo
+tag bài viế t (mục 6)
+22 Mộ t số  trang
+(Fish, Corals,
+Invertebrates,
+Wiki)
+Logo logo.png  và footer
+h4 , khác các trang còn lại
+( logo-3d.png , h3 )
+Trung
+bình
+Dấ u hiệ u b ả n build cũ
+còn cache — xem lỗ i
+canonical ở  mục 5
+Báo cáo Audit aquamind.life
+Page 6 of 27
+
+=== PAGE 7 ===
+Metadata và rendering
+# Lỗ i Bằ ng ch ứ ng Nguyên nhân
+kh ả  dĩ
+Cách s ử a
+1 Canonical và og:url dùng
+https://aquamind.life
+(non-www)
+/species , /corals ,
+/invertebrates ,
+/wiki ,
+/corals/zoanthids ;
+các trang khác dùng
+www
+Trang ISR build
+t ừ  b ả n cũ v ớ i
+SITE_URL  cũ
+— chính các
+trang này cũng
+dùng logo cũ
+Mộ t hằ ng SITE_URL ,
+metadataBase  trong
+root layout, redeploy
+và revalidate toàn bộ
+2 /posts  không có title,
+description, canonical, OG
+trong <head> ; chuỗ i "All
+Articles | AquaMind Blog"
+nằ m trong body
+Articles Page là client
+component
+nên metadata
+không chạy
+Tách thành server
+component, export
+generateMetadata
+3 Reading time listing luôn 1
+phút
+Trang ch ủ , /posts Tính t ừ  excerpt
+hoặ c GROQ
+projection
+không lấ y body
+Tính trong GROQ
+hoặ c l ư u field
+readingTime  khi
+publish
+4 Mã hoá sai: "COâ‚‚", "â€”",
+"1â€³" trong body và meta
+description
+Tools File nguồ n l ư u
+sai encoding
+(UTF-8 bị đọc
+thành
+Windows-
+1252)
+L ư u lại UTF-8, thêm
+lint chặ n chuỗ i Ã , â€ ,
+â‚
+5 twitter:title/description r ơ i
+về  mặ c định "AquaMind" dù
+og:* đúng; "&amp;" bị
+escape hai lầ n
+/tools , /species ,
+/corals , /plants ,
+/inspiration
+Twitter
+metadata khai
+báo riêng,
+không kế  th ừ a
+Sinh twitter  t ừ  cùng
+object v ớ i openGraph
+6 Thiế u og:image ở  trang ch ủ ,
+/tools , listing; ả nh OG chi
+tiế t bị kéo t ừ  678×452,
+549×364 lên 1200×630
+Trang ch ủ , Zoanthids,
+Betta
+Ch ư a có OG
+mặ c định
+opengraph-
+image.tsx  sinh ả nh
+độ ng theo route
+7 Th ươ ng hiệ u lặ p: "Fish
+Species Database —
+AquaMind | AquaMind
+Blog"
+/species , /corals ,
+/wiki
+Title trang đã
+ch ứ a brand và
+template thêm
+lầ n n ữ a
+B ỏ  brand kh ỏ i title
+trang, gi ữ  template:
+"%s | AquaMind"
+8 meta keywords  giố ng hệ t
+trên mọi trang
+Tấ t c ả Mặ c định
+layout
+Xoá
+9 Body gầ n nh ư  trố ng khi
+crawl
+/wiki , /finder
+("Loading finder…"),
+Compatibility ("Loading
+species data…")
+Fetch d ữ  liệ u
+phía client
+Server lấ y d ữ  liệ u ban
+đầ u, client ch ỉ  x ử  lý
+t ươ ng tác
+Báo cáo Audit aquamind.life
+Page 7 of 27
+
+=== PAGE 8 ===
+S ử a lỗ i 1, 2, 5, 7 cùng lúc trong root layout:
+// app/layout.tsx
+export const SITE_URL = 'https://www.aquamind.life';
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: { default: 'AquaMind — Aquarium & Aquascaping Guides', template: '%s 
+| AquaMind' },
+  alternates: { canonical: './' },
+  openGraph: { siteName: 'AquaMind', locale: 'en_US', type: 'website' },
+  twitter: { card: 'summary_large_image' },
+};
+// Mỗi route: generateMetadata tr ả  { title, description, openGraph:{...}, 
+twitter:{...} }
+// v ớ i twitter.title/description lấy t ừ  cùng biến.
+Reading time tính ngay trong GROQ:
+*[_type == "post"]{ title, slug,
+  "readingTime": round(length(pt::text(body)) / 5 / 220) }
+D ữ  liệu
+11 cặ p b ả n ghi trùng, mỗ i cặ p hai URL cạnh tranh cùng t ừ  khoá và có thông số  mâu thuẫ n:
+# Lỗ i Bằ ng ch ứ ng Nguyên nhân
+kh ả  dĩ
+Cách s ử a
+10 Con số  lệ ch nhau Database ghi 56
+invertebrate và 46
+equipment, listing hiệ n
+55 và 45; Wiki ghi "140+
+fish" trong khi có 218
+Số  viế t c ứ ng
+hoặ c khác điề u
+kiệ n lọc
+Đế m bằ ng cùng mộ t
+GROQ v ớ i listing
+Collection B ả n ghi A B ả n ghi B Taxon chung
+Fish Hatchetfish Silver Hatchetfish Gasteropelecus
+sternicla
+Fish Molly Short-finned Molly Poecilia sphenops
+Corals Candy Cane Coral Trumpet Coral Caulastrea furcata
+Corals Cat's Paw Coral Stylophora Coral Stylophora pistillata
+Corals Cauliflower Coral Pocillopora Pocillopora
+damicornis
+Báo cáo Audit aquamind.life
+Page 8 of 27
+
+=== PAGE 9 ===
+Cách x ử  lý: gi ữ  b ả n đầ y đ ủ  h ơ n, chuy ể n tên còn lại thành commonNames[] , tạo document
+redirect  (from, to, 301) và đọc trong next.config  hoặ c middleware; thêm ràng buộ c
+duy nhấ t scientificName + variety  ở  b ướ c validate c ủ a Sanity.
+Các lỗ i nộ i dung trong DB cầ n script dò t ự  độ ng, không s ử a tay t ừ ng trang:
+Ký t ự  Trung Quố c trong mô t ả  tiế ng Anh: "nutrient 吸收 " ở  Frogbit và Salvinia.
+Tên tiế ng Việ t không dấ u chen trong mô t ả  tiế ng Anh: "Hai Tuong Long" (Arapaima),
+"Huyet Long/Kim Long" (Asian Arowana), "Ngan Long" (Silver Arowana) — nên
+chuy ể n sang field commonNames  theo ngôn ng ữ .
+Sai danh pháp hoặ c sai s ự  thậ t: "Pavona cactusis" (đúng là Pavona cactus); Duckweed
+đ ượ c gọi là "floating fern"; Stylophora đ ượ c gọi là "Acropora-family" (th ự c tế  thuộ c
+Pocilloporidae); "Bucktooth Parrot" gắ n v ớ i Cichlasoma festivum — cầ n ki ể m lại; tên
+khoa học viế t hoa sai ("Alternanthera Reineckii", "Rotala Macrandra").
+Lỗ i chính t ả : "lips.Active", "on a orange body", "A encrusting", "A aromatic", tiêu đề  bài
+"The 3 Critical Water Parameter".
+Mâu thuẫ n: Betta ghi temperament "Peaceful" nh ư ng "males fight"; Blue Devil
+Damselfish "ideal for cycling new marine tanks" trái v ớ i bài fishless cycling c ủ a chính
+site; Oscar, Koi, Tinfoil Barb, Sailfin Pleco ghi "Beginner" dù c ỡ  tr ưở ng thành 30 cm tr ở
+lên.
+Problems gắ n sai nhóm: Aiptasia, Brown Jelly Disease, Coral Bleaching, RTN, STN,
+Hydra, Planaria đề u mang nhãn Algae. "pH Crash", "pH Drift" bị đ ẩ y xuố ng cuố i vì sắ p
+xế p phân biệ t hoa th ườ ng.
+Slug không theo quy tắ c: lẫ n tên khoa học và tên th ườ ng; tiề n tố  th ừ a plant- ,
+coral- , equip- , problem- ; co-cylinder  (mấ t ký t ự  ₂).
+Script ki ể m tra chạy trong CI hoặ c Sanity webhook tr ướ c khi publish:
+Collection B ả n ghi A B ả n ghi B Taxon chung
+Corals Favia Brain Coral Honeycomb Brain Coral Favia favus
+Plants Red Rotala Rotala rotundifolia Rotala rotundifolia
+Invertebrates Cherry Shrimp Red Cherry Shrimp Neocaridina davidi
+Invertebrates Nerite Snail Zebra Nerite Snail Neritina / Vittina
+natalensis
+Invertebrates Sulawesi Cardinal
+Shrimp
+Caridina omnipos (Sulawesi
+Cardinal Shrimp)
+Caridina dennerli
+Problems Ich (White Spot
+Disease)
+White Spot Disease (Ich) Ichthyophthirius
+multifiliis
+Báo cáo Audit aquamind.life
+Page 9 of 27
+
+=== PAGE 10 ===
+const rules = [
+  { name: 'cjk', re: /[\u3400-\u9FFF]/ },
+  { name: 'mojibake', re: /Ã|â€|â‚/ },
+  { name: 'missing-space', re: /[a-z]\.[A-Z]/ },
+  { name: 'a-before-vowel', re: /\b[Aa] [aeiou]/ },
+];
+const sciName = /^[A-Z][a-z]+ (?:[a-z]+|sp\.|spp\.|cf\. [a-z]+)/;
+// + đối chiếu scientificName v ớ i GBIF API (api.gbif.org/v1/species/match)
+Logic g ợ i ý liên kết
+Khố i "Suitable/Compatible" đang ghép theo điề u kiệ n quá l ỏ ng. Ví dụ: Betta đ ượ c g ợ i ý
+CO₂ Cylinder, Air Pump, Duckweed, Red Rotala (cầ n đèn mạnh + CO₂), Vampire Crab (cầ n
+paludarium) và Blue Tiger Shrimp; Zoanthids đ ượ c g ợ i ý Internal Filter và Air Pump; bệ nh
+liên kế t v ớ i san hô là Old Tank Syndrome và High Ammonia thay vì bệ nh đặ c thù san hô.
+Quy tắ c ghép m ớ i nằ m ở  mục 6.
+Bình luận và form
+Form bình luậ n ch ỉ  cầ n tên, không thấ y chố ng spam. Cầ n validate phía server (zod), gi ớ i
+hạn tầ n suấ t theo IP, honeypot hoặ c Cloudflare Turnstile, và hàng đ ợ i duyệ t tr ướ c khi hi ể n
+thị.
+Nâng cấp ch ứ c năng hiện có
+Ư u tiên nâng cấ p ba th ứ  đã có l ượ ng d ữ  liệ u l ớ n: trang chi tiế t th ự c th ể , Compatibility
+Checker và logic g ợ i ý liên kế t — chúng phục vụ c ả  ng ườ i dùng lẫ n SEO.
+Trang chi tiết loài, cây, san hô, động vật không x ươ ng sống
+B ỏ  8 đoạn văn mẫ u (Overview, Adult Size, Behavior… Practical Verdict). Thay bằ ng
+block d ữ  liệ u: th ẻ  Quick facts, thanh kho ả ng thông số  (nhiệ t độ , pH, GH, KH, TDS vẽ
+trên thang chung đ ể  so nhanh), danh sách tankmates tính t ự  độ ng, danh sách "không
+nên nuôi chung" kèm lý do, chênh lệ ch đ ự c/cái, sinh s ả n, tu ổ i thọ.
+Thêm khố i nguồ n tham kh ả o, ngày duyệ t gầ n nhấ t và ng ườ i duyệ t ( reviewedBy ,
+reviewedAt , sources[] ) — tín hiệ u E-E-A-T mà không cầ n viế t thêm bài.
+Thêm gallery nhiề u ả nh (đ ự c, cái, juvenile, biế n th ể  màu), ả nh có alt sinh t ừ  d ữ  liệ u.
+Hi ể n thị c ả nh báo pháp lý và b ả o tồ n khi có d ữ  liệ u (CITES, cấ m nuôi theo n ướ c/bang)
+— quan trọng v ớ i cá săn mồ i.
+Trang ch ư a đ ủ  d ữ  liệ u (d ướ i ng ưỡ ng completenessScore ) đặ t noindex  cho đế n khi
+đ ủ .
+Báo cáo Audit aquamind.life
+Page 10 of 27
+
+=== PAGE 11 ===
+Compatibility Checker v2
+Kế t qu ả  ghi vào URL ( ?s=betta-splendens,paracheirodon-innesi&v=60 ) đ ể  chia s ẻ ,
+render server khi có tham số .
+Thêm tiêu chí: ăn mồ i theo c ỡ  miệ ng, cắ n vây v ớ i cá vây dài, tranh chấ p tầ ng n ướ c, an
+toàn v ớ i tôm/ố c, an toàn v ớ i san hô, ăn cây.
+Ba m ứ c kế t luậ n rõ ràng: Phù h ợ p / Cầ n điề u kiệ n / Không nên, mỗ i m ứ c liệ t kê lý do.
+// R ủ i ro bị ăn: con mồi nh ỏ  h ơ n ng ưỡ ng miệng c ủ a k ẻ  săn
+const atRisk = prey.adultSizeCm < predator.adultSizeCm * 
+(predator.mouthGapeRatio ?? 0.33);
+// Xung đột c ứ ng → 'no'; xung đột mềm → 'caution'
+const hard = curatedNo || waterTypeMismatch || noTempOverlap || atRisk;
+const soft = phOverlap < 0.3 || (a.finNipper && b.longFinned) || 
+aggressiveVsPeaceful || zoneCrowded;
+Fish Stocking Calculator
+Quy tắ c "1 inch/gallon" sai v ớ i cá thân dày và cá l ớ n. Thay bằ ng mô hình t ả i sinh học:
+// Mỗi cá th ể : t ả i ~ chiều dài^2 × hệ số ăn × hệ số hoạt động
+const load = (s) => s.adultSizeCm ** 2 * dietFactor[s.diet] * (s.activity ?? 
+1) * s.qty;
+const capacity = volumeL * 8 * filterFactor(turnoverPerHour) * (planted ? 1.1 
+: 1);
+const percent = sum(stock.map(load)) / capacity * 100;
+// C ả nh báo kèm theo: chiều dài b ể  < 4 × c ỡ  cá (cá b ơ i nhiều), nhóm < 
+minGroupSize,
+// nhiều cá có lãnh th ổ  cùng tầng đáy
+Hệ  số  8 , dietFactor , filterFactor  cầ n hiệ u ch ỉ nh v ớ i 20–30 b ể  mẫ u có thậ t và l ư u
+trong DB đ ể  s ử a không cầ n deploy.
+Logic g ợ i ý liên kết (Suitable plants, invertebrates, equipment, problems)
+G ợ i ý Quy tắ c m ớ i
+Cây cho cá Cùng loại n ướ c; kho ả ng nhiệ t độ  và pH chồ ng ≥
+70%; loại cây bị cá ăn ( plantEater ); cây cầ n CO₂
+cao ch ỉ  g ợ i ý cho style High-tech
+Độ ng vậ t không x ươ ng số ng Cùng loại n ướ c; không nằ m trong ng ưỡ ng miệ ng
+c ủ a cá; loại cầ n cạn (paludarium) ch ỉ  g ợ i ý khi style
+có paludarium
+Báo cáo Audit aquamind.life
+Page 11 of 27
+
+=== PAGE 12 ===
+Listing và bộ lọc
+Lọc, sắ p xế p, phân trang chạy trên server bằ ng searchParams  + GROQ có tham số ;
+hiệ n số  l ượ ng cạnh mỗ i giá trị lọc.
+URL có tham số  lọc dùng canonical về  trang gố c, tr ừ  các t ổ  h ợ p đ ượ c chọn làm landing
+page (mục 8).
+Khay Compare cố  định ở  cạnh d ướ i, gi ữ  l ự a chọn gi ữ a các trang.
+Tìm kiếm
+Gộ p /search , /wiki  và ô tìm trong menu thành mộ t hộ p tìm kiế m toàn cục (Ctrl/Cmd+K)
+chạy Meilisearch, Typesense hoặ c Algolia. Index c ả  tên th ườ ng, tên khoa học, tên th ươ ng
+mại, tên tiế ng Việ t; bậ t s ử a lỗ i gõ và t ừ  đồ ng nghĩa. Ghi lại truy vấ n không có kế t qu ả  đ ể
+biế t DB còn thiế u loài nào.
+Finder và Setup Planner
+Finder render server phầ n câu h ỏ i, kế t qu ả  có URL riêng, thêm câu h ỏ i loại n ướ c, nhiệ t
+độ  phòng (có heater hay không), ngân sách.
+Setup Planner hiệ n có 5 loại b ể ; thêm cá săn mồ i, hồ  Koi/ngoài tr ờ i, hồ  tôm Caridina,
+n ướ c l ợ , cá vàng/n ướ c lạnh, biotope/blackwater, FOWLR.
+Kế t qu ả  xuấ t danh sách mua sắ m liên kế t t ớ i model thiế t bị, t ả i PDF, g ử i email (kênh
+thu email chính).
+G ợ i ý Quy tắ c m ớ i
+Thiế t bị Theo nhu cầ u: heater khi tempMin > 22 ; cá ư a
+dòng yế u → sponge filter; CO₂ ch ỉ  khi có cây CO₂ ≥
+medium; san hô → skimmer, powerhead, reef LED,
+refractometer, không bao gi ờ  internal filter hay air
+pump
+Vấ n đề Theo hệ  (n ướ c ngọt, reef, hồ  ngoài tr ờ i, tôm) và
+nhóm sinh vậ t: san hô → Brown Jelly, RTN, STN,
+Bleaching; tôm → lộ t xác lỗ i
+Công cụ trong bài Map tag bài viế t → công cụ: nitrogen cycle  →
+Water Test Interpreter, Water Change; co2  → CO₂
+Estimator
+Báo cáo Audit aquamind.life
+Page 12 of 27
+
+=== PAGE 13 ===
+Water Test Interpreter và Problem Diagnostic
+Interpreter thêm hồ  s ơ  reef (Alk dKH, Ca, Mg, NO₃, PO₄), hồ  tôm (TDS, GH, KH), hồ  Koi
+(KH, % muố i); v ớ i tài kho ả n, l ư u lịch s ử  và vẽ  xu h ướ ng.
+Gộ p hai công cụ ch ẩ n đoán làm mộ t. Trọng số  triệ u ch ứ ng–bệ nh l ư u trong b ả ng DB
+thay vì trong code; lọc theo hệ ; gắ n c ờ  kh ẩ n cấ p (thiế u oxy, ammonia cao); c ả nh báo an
+toàn thuố c (đồ ng v ớ i tôm và san hô).
+Equipment, Inspiration, Newsletter, Save
+Equipment hiệ n ch ỉ  là loại thiế t bị chung. Thêm tầ ng model s ả n ph ẩ m (hãng, model,
+thông số , kho ả ng giá, link affiliate theo khu v ự c) — m ở  đ ườ ng doanh thu và trang
+"best filter for 60L".
+Inspiration có 10 b ể ; m ở  form g ử i b ể  c ủ a ng ườ i dùng có duyệ t, gắ n tag loài và thiế t bị,
+ghi rõ tác gi ả  ả nh.
+Newsletter: mộ t form, chọn ch ủ  đề  (thu ỷ  sinh, reef, tôm, cá săn mồ i, Koi), xác nhậ n hai
+b ướ c, lead magnet PDF thậ t.
+Save hiệ n có th ể  ch ỉ  l ư u trên trình duyệ t; nâng lên tài kho ả n đ ể  làm nề n cho My Tank
+(mục 7).
+Ch ứ c năng m ớ i theo phân khúc
+Mỗ i phân khúc nên có mộ t "bộ  công cụ" gồ m 2–4 công cụ chuyên biệ t, d ữ  liệ u riêng và mộ t
+nhóm trang sinh t ừ  d ữ  liệ u; làm reef và hồ  tôm tr ướ c vì DB đã có sẵ n 48 san hô, 56 độ ng vậ t
+không x ươ ng số ng và công cụ Reef Dosing, Salt Mixing.
+San hô / Reef
+Công cụ: Reef Dosing theo m ứ c tiêu thụ (nhậ p lịch s ử  Alk/Ca/Mg → ml/ngày cho t ừ ng
+s ả n ph ẩ m, đồ ng bộ  b ơ m định l ượ ng); nhậ p file ICP (Triton, ATI dạng CSV) và tô màu ch ỉ
+số  lệ ch; Coral Placement Planner theo PAR t ừ ng vùng b ể  và model đèn; b ả ng reef-safe
+cho cá và độ ng vậ t không x ươ ng số ng theo t ừ ng nhóm san hô; b ả ng ghép h ả i quỳ – cá
+hề ; bộ  chuy ể n đ ổ i độ  mặ n SG ↔  ppt ↔  độ  dẫ n có hiệ u ch ỉ nh nhiệ t độ ; hẹn gi ờ  quy trình
+dip và cách ly.
+D ữ  liệ u cầ n thêm: PAR min/max, d ả i Alk/Ca/Mg, ng ưỡ ng NO₃/PO₄, tố c độ  mọc, kho ả ng
+cách xúc tu quét (cm), độ c tố  (palytoxin), cách cắ t frag, biế n th ể  màu; b ả ng
+host_pair .
+Trang sinh ra: "Reef-safe fish for nano reef", "Corals for low light", "Clownfish host
+anemones", trang t ừ ng cặ p cá hề  – h ả i quỳ.
+Báo cáo Audit aquamind.life
+Page 13 of 27
+
+=== PAGE 14 ===
+Hồ tôm
+Công cụ: Remineralizer Calculator (n ướ c RO + khoáng GH/KH theo hãng → TDS, GH,
+KH mục tiêu theo nhóm tôm); ki ể m tra lai tạp (Neocaridina các màu lai v ớ i nhau,
+Caridina bee và tiger lai v ớ i nhau, Neocaridina không lai v ớ i Caridina); h ướ ng dẫ n phân
+hạng bằ ng hình (Neocaridina: Sakura, Fire Red, Painted; Crystal Red: C đế n SSS); ki ể m
+tra s ả n ph ẩ m an toàn cho tôm (có đồ ng hay không) cho phân nề n, phân n ướ c, thuố c;
+mô ph ỏ ng tăng đàn theo th ờ i gian.
+D ữ  liệ u cầ n thêm: shrimpGroup , hybridGroup , d ả i GH/KH/TDS, nhạy v ớ i đồ ng, có sinh
+s ả n trong n ướ c ngọt hay cầ n n ướ c l ợ ; b ả ng s ả n ph ẩ m có tr ườ ng copperContent .
+Trang sinh ra: "Can [tôm A] live with [tôm B]", "Shrimp-safe fertilizers", "Best shrimp
+for beginners", trang theo nhóm tôm.
+Cá săn mồi / monster fish
+Công cụ: d ự  báo tăng tr ưở ng (c ỡ  cá theo tháng → khi nào cầ n b ể  l ớ n h ơ n); Tank
+Planner theo c ỡ  tr ưở ng thành (chiề u dài và chiề u rộ ng b ể  đ ủ  cho cá quay đầ u); ki ể m
+tra ăn mồ i theo c ỡ  miệ ng; kế  hoạch th ứ c ăn chuy ể n t ừ  mồ i số ng sang viên, c ả nh báo cá
+mồ i có thiaminase; ướ c tính chi phí th ứ c ăn và điệ n mỗ i tháng; tra pháp lý theo quố c
+gia/bang.
+D ữ  liệ u cầ n thêm: growthRate , adultSizeMaxCm , mouthGapeRatio , jumper ,
+venomous , citesAppendix ; b ả ng legal_rule  (ví dụ: cá lóc – họ Channidae bị liệ t vào
+loài gây hại tại Mỹ , Asian Arowana thuộ c CITES Phụ lục I, piranha bị cấ m ở  mộ t số
+bang).
+Trang sinh ra: "Is [loài] legal in [n ướ c/bang]", "Tank size for [loài]", "Tankmates for
+Oscar/Arowana". DB đã có nhiề u loài phù h ợ p: Arowana, Snakehead, Gar, Bichir,
+Peacock Bass, Piranha.
+Hồ Koi / hồ ngoài tr ờ i
+Công cụ: tính th ể  tích hồ  hình dạng t ự  do; tính diệ n tích bạt lót; chọn b ơ m và lọc theo
+vòng tuầ n hoàn mỗ i gi ờ ; chọn công suấ t UV; tính liề u muố i theo % cho điề u trị; lịch cho
+ăn theo nhiệ t độ  n ướ c; lịch chăm hồ  theo mùa; mậ t độ  Koi theo th ể  tích.
+D ữ  liệ u cầ n thêm: b ả ng giố ng Koi (Kohaku, Sanke, Showa…), cá vàng nuôi hồ , cây hồ
+(súng, sen), bệ nh đặ c thù hồ  (KHV, SVC — là bệ nh ph ả i khai báo ở  mộ t số  n ướ c).
+Trang sinh ra: "Pond size for [số ] koi", trang t ừ ng giố ng Koi, "Pond plants for [vùng khí
+hậ u]".
+Báo cáo Audit aquamind.life
+Page 14 of 27
+
+=== PAGE 15 ===
+Thu ỷ  sinh / aquascape
+Công cụ: Aquascape Layout Planner 2D (kéo th ả  cây theo chiề u cao và vùng, tính
+l ượ ng nề n theo độ  dố c, khố i l ượ ng đá/lũa); tính số  khay cây tr ả i th ả m theo diệ n tích;
+Fertilizer Dosing theo ph ươ ng pháp EI/PPS cho t ừ ng hãng phân; CO₂ Planner (số
+bọt/phút → ppm ướ c tính, đọc drop checker); nhậ n diệ n thiế u chấ t qua ả nh lá; đi ể m r ủ i
+ro rêu hại theo gi ờ  chiế u sáng, CO₂ và phân.
+D ữ  liệ u cầ n thêm: nhiệ t độ /pH/GH cho cây, chiề u cao tố i đa, PAR, kh ả  năng trồ ng cạn
+(dry start), cách nhân giố ng, c ả nh báo loài xâm hại; b ả ng fertilizer_product  v ớ i
+thành phầ n.
+Trang sinh ra: "Carpet plants without CO₂", "Plants for [style]", trang t ừ ng style kèm
+danh sách cây t ự  độ ng.
+Cá c ả nh cộng đồng, cá vàng, Betta, Cichlid châu Phi, n ướ c l ợ , biotope
+Cá vàng/n ướ c lạnh: DB giố ng cá vàng (đã có 7 b ả n ghi Carassius auratus — tách thành
+variety ), bộ  lọc "không cầ n heater".
+Betta: d ữ  liệ u ki ể u đuôi và màu, công cụ ki ể m tra b ể  Betta (th ể  tích, heater, dòng
+ch ả y).
+Cichlid châu Phi: phân theo hồ  Malawi/Tanganyika/Victoria và mbuna/peacock; công
+cụ t ỉ  lệ  đ ự c:cái và mậ t độ ; công cụ pha muố i Rift Lake đ ể  nâng GH/KH.
+N ướ c l ợ : bộ  chuy ể n đ ổ i độ  mặ n, lịch chuy ể n n ướ c theo giai đoạn tu ổ i (Figure-8 Puffer,
+Mono, Scat), lịch cho ăn ố c cho puffer.
+Biotope/blackwater: Biotope Builder theo vùng (field region  đã có) ghép cá + cây +
+vậ t liệ u cùng nguồ n gố c.
+Tính năng chung cho mọi phân khúc
+My Tank: hồ  s ơ  b ể  (th ể  tích, loại, sinh vậ t, thông số ) → c ả nh báo cá nhân hoá khi thêm
+loài m ớ i.
+Nhậ t ký thông số  và thay n ướ c, nhắ c lịch b ả o trì qua email hoặ c push (PWA). Nế u làm
+ứ ng dụng di độ ng, có th ể  dùng chung API này cho app Flutter.
+Nhậ t ký b ể  công khai và h ỏ i đáp theo t ừ ng loài — nộ i dung do ng ườ i dùng tạo, có
+duyệ t, sinh trang m ớ i cho SEO.
+Nhậ n diệ n qua ả nh bằ ng mô hình thị giác: cá, cây, bệ nh, rêu hại → tr ả  về  b ả n ghi trong
+DB. Đây là tính năng kéo traffic mạnh nhấ t nh ư ng cầ n gi ớ i hạn l ượ t dùng và ghi rõ ch ỉ
+mang tính tham kh ả o.
+Báo cáo Audit aquamind.life
+Page 15 of 27
+
+=== PAGE 16 ===
+SEO kỹ thuật và tăng traffic
+Th ứ  t ự  đúng là: s ử a host/canonical và rendering tr ướ c, rồ i m ớ i m ở  rộ ng trang sinh t ừ  d ữ
+liệ u — m ở  rộ ng khi nề n còn lỗ i ch ỉ  nhân lỗ i lên. Mục này ch ỉ  gồ m việ c x ử  lý bằ ng code và d ữ
+liệ u, không gồ m viế t nộ i dung.
+1. Host, canonical, redirect
+Redirect 301 mộ t b ướ c t ừ  aquamind.life  và http://  về
+https://www.aquamind.life  ở  tầ ng hosting/edge.
+Mộ t hằ ng SITE_URL  cho canonical, og:url, sitemap, JSON-LD; quy ướ c không dấ u /
+cuố i URL.
+B ả ng redirect t ừ  Sanity (mục 5) cho các b ả n ghi gộ p, slug đ ổ i, category gộ p
+("Equipment" vào "Aquarium Equipment", "Maintenance" vào "Aquarium Care"), công
+cụ trùng.
+Test t ự  độ ng: mọi trang trong sitemap ph ả i có canonical bắ t đầ u bằ ng SITE_URL  và
+tr ả  200.
+2. Metadata theo mẫu
+OG image sinh độ ng bằ ng next/og  cho mọi loại trang: ả nh th ự c th ể , tên, tên khoa học và
+3 thông số  chính — tăng t ỉ  lệ  click khi chia s ẻ  lên Facebook, Pinterest, Reddit.
+Loại
+trang
+Mẫ u title Mẫ u description
+Loài cá {Tên} ({Tên khoa học}) Care: Tank Size,
+Tankmates & Water
+{Tên} cầ n tố i thi ể u {L} L, {nhiệ t độ }, pH
+{pH}; c ỡ  {cm} cm; {tính cách}.
+San hô {Tên} ({Tên khoa học}) Care: PAR, Flow
+& Placement
+{Loại} cầ n PAR {min–max}, dòng {flow},
+đặ t {placement}; độ  khó {cấ p}.
+Cây {Tên} Care: Light, CO₂ & Placement Dùng làm {vị trí}, ánh sáng {m ứ c}, CO₂
+{m ứ c}, mọc {tố c độ }.
+Vấ n đề {Tên}: Symptoms, Causes & Fixes Triệ u ch ứ ng chính, 3 nguyên nhân ph ổ
+biế n, việ c cầ n ki ể m tra tr ướ c.
+Công cụ {Tên} Calculator (Free) Tính {đầ u ra} t ừ  {đầ u vào}; gi ả i thích gi ả
+định.
+Báo cáo Audit aquamind.life
+Page 16 of 27
+
+=== PAGE 17 ===
+3. Structured data (JSON-LD)
+Không nên đầ u t ư  FAQ hay HowTo vì Google đã thu hẹp hoặ c b ỏ  các rich result này; nên
+ki ể m bằ ng Rich Results Test sau khi tri ể n khai.
+4. Sitemap, robots, IndexNow
+Chia sitemap theo loại, lastmod  lấ y t ừ  _updatedAt , ch ỉ  đ ư a b ả n ghi đã duyệ t và đ ủ  d ữ
+liệ u:
+Trang Schema Ghi chú
+Toàn site Organization , WebSite Logo, sameAs  t ớ i mạng xã hộ i
+Bài viế t BlogPosting  + Person  (tác
+gi ả  có trang riêng)
+datePublished , dateModified ,
+image
+Mọi trang có
+breadcrumb
+BreadcrumbList Breadcrumb hi ể n thị kh ớ p v ớ i
+JSON-LD
+Listing, collection,
+"best X"
+ItemList Th ứ  t ự  kh ớ p v ớ i th ứ  t ự  hi ể n thị
+Loài, cây, san hô Taxon  (schema.org) Không có rich result, giúp Google
+hi ể u th ự c th ể
+Công cụ WebApplication applicationCategory ,
+isAccessibleForFree
+Inspiration ImageObject  v ớ i creator ,
+license
+Đ ủ  điề u kiệ n nhãn giấ y phép ả nh
+trên Google Images
+Model thiế t bị (khi
+có)
+Product  + Offer Ch ỉ  khi có giá thậ t
+Báo cáo Audit aquamind.life
+Page 17 of 27
+
+=== PAGE 18 ===
+// app/sitemap.ts
+export async function generateSitemaps() {
+  return 
+['posts','species','plants','corals','invertebrates','equipment','problems','
+tools'].map((id) => ({ id }));
+}
+export default async function sitemap({ id }: { id: string }) {
+  const docs = await client.fetch(
+    `*[_type == $t && editorialStatus == "approved" && completenessScore >= 
+0.7]{ "slug": slug.current, _updatedAt }`,
+    { t: id });
+  return docs.map((d) => ({ url: `${SITE_URL}/${BASE[id]}/${d.slug}`, 
+lastModified: d._updatedAt }));
+}
+Thêm image sitemap cho ả nh loài và Inspiration. Webhook Sanity khi publish gọi
+revalidateTag  và g ử i IndexNow (Bing, Yandex) đ ể  index trong vài gi ờ :
+// app/api/revalidate/route.ts
+const { isValidSignature, body } = await parseBody(req, 
+process.env.SANITY_REVALIDATE_SECRET);
+if (!isValidSignature) return new Response('Invalid signature', { status: 401 
+});
+revalidateTag(body._type);
+revalidateTag(`${body._type}:${body.slug}`);
+await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 
+'Content-Type': 'application/json' },
+  body: JSON.stringify({ host: 'www.aquamind.life', key: 
+process.env.INDEXNOW_KEY, urlList: [url] }) });
+5. Rendering và phân trang
+Trang d ữ  liệ u và bài viế t: tĩnh + ISR theo tag, không đ ể  trang cũ tồ n tại vô th ờ i hạn nh ư
+hiệ n t ượ ng logo/canonical cũ.
+/wiki , /finder , Compatibility: phầ n gi ớ i thiệ u và kế t qu ả  mặ c định có trong HTML
+server.
+/posts : thay "Load More" bằ ng /posts?page=2  (hoặ c /posts/page/2 ) có link <a>
+thậ t; gi ữ  nút Load More nh ư  c ả i tiế n tiế n bộ  (progressive enhancement).
+Listing d ữ  liệ u: phân trang có URL; tham số  lọc dùng canonical về  trang gố c.
+Báo cáo Audit aquamind.life
+Page 18 of 27
+
+=== PAGE 19 ===
+6. Liên kết nội bộ t ự  động
+Script quét Portable Text c ủ a bài viế t, gắ n link t ớ i b ả n ghi khi gặ p tên loài/cây/thiế t bị
+lầ n đầ u (tên th ườ ng, tên khoa học, commonNames ), l ư u thành annotation đ ể  biên tậ p
+viên duyệ t.
+Breadcrumb trên mọi trang: Home › Database › Fish › Betta splendens.
+Hub ↔  trang con hai chiề u; khố i "tankmates" và "không nên nuôi chung" trên trang loài
+tạo mạng liên kế t dày gi ữ a 218 trang cá.
+Trang sitemap HTML cho toàn bộ  Database đ ể  không có trang mồ  côi.
+7. Trang sinh t ừ  d ữ  liệu (programmatic SEO)
+Ch ỉ  index khi trang có d ữ  liệ u riêng đ ủ  dày (ng ưỡ ng d ướ i đây), tránh bị coi là nộ i dung sinh
+hàng loạt.
+8. Hình ả nh và Core Web Vitals
+Alt sinh t ừ  d ữ  liệ u ("Male Betta splendens, halfmoon tail"); thêm tên file thân thiệ n vào
+URL ả nh Sanity; ư u tiên AVIF/WebP v ớ i sizes  đúng breakpoint thay vì ả nh hero 1920
+px cho mọi màn hình.
+Mẫ u URL Nguồ n d ữ  liệ u Số
+trang
+ướ c tính
+Điề u kiệ n index
+/species/{slug}/tankmates Compatibility
+engine
+~150 ≥ 8 tankmates phù
+h ợ p
+/tank-size/{n}-gallon , /tank-
+size/{n}-litre
+Kích th ướ c b ể
+chu ẩ n + DB
+~15 Luôn index; có kích
+th ướ c, khố i l ượ ng,
+công suấ t heater,
+l ư u l ượ ng lọc, g ợ i ý
+mậ t độ
+/best/{nhóm}-for-{điều kiện}
+(ví dụ best fish for 20 gallon, plants
+without CO₂)
+Truy vấ n DB, m ở
+rộ ng t ừ
+Collections
+60–100 ≥ 8 mục, có tiêu chí
+lọc hi ể n thị
+/compatibility/{a}-and-{b} Cặ p có ghi chú
+biên tậ p
+~200 Ch ỉ  cặ p curated =
+true
+/legal/{loài}-in-{khu v ự c} B ả ng legal_rule ~100 Có nguồ n luậ t kèm
+ngày cậ p nhậ t
+/biotope/{vùng} Field region ~10 ≥ 5 cá và ≥ 3 cây
+Báo cáo Audit aquamind.life
+Page 19 of 27
+
+=== PAGE 20 ===
+B ỏ  "Loading..." trong header đ ể  gi ả m CLS; danh sách 218 th ẻ  chuy ể n sang phân trang
+đ ể  gi ả m DOM và INP trên mobile.
+Analytics và script bên th ứ  ba ch ỉ  t ả i sau consent, chiế n l ượ c lazyOnload ; font qua
+next/font .
+9. Đa ngôn ng ữ
+DB đã có tên tiế ng Việ t (Huyế t Long, Kim Long, Ngân Long) nằ m lẫ n trong mô t ả . Nế u m ở
+b ả n tiế ng Việ t: routing /vi/ , hreflang  hai chiề u, slug dịch, field commonNames[]  theo
+ngôn ng ữ , sitemap riêng cho t ừ ng ngôn ng ữ . Trang d ữ  liệ u dịch r ẻ  vì phầ n l ớ n là số  liệ u và
+nhãn.
+10. Đo l ườ ng
+Google Search Console và Bing Webmaster Tools, g ử i sitemap index.
+GA4 v ớ i Consent Mode v2; s ự  kiệ n cho t ừ ng công cụ (chạy, chia s ẻ , l ư u kế t qu ả ) đ ể
+biế t công cụ nào đáng m ở  rộ ng.
+Đo Web Vitals thậ t bằ ng useReportWebVitals ; theo dõi 404 và tạo redirect định kỳ.
+11. Kéo backlink bằng kỹ thuật
+Widget nhúng (calculator, badge t ươ ng thích) có link ghi nguồ n về  AquaMind.
+Kế t qu ả  công cụ sinh ả nh chia s ẻ  (OG riêng cho URL kế t qu ả ) đ ể  ng ườ i dùng đăng lên
+forum và nhóm Facebook.
+API hoặ c t ả i d ữ  liệ u m ở  (CSV) cho mộ t phầ n DB, yêu cầ u ghi nguồ n — thu hút link t ừ
+forum, blog, d ự  án sinh viên.
+Hiệu năng, b ả o mật, accessibility, PWA
+Các đi ể m d ướ i đây suy ra t ừ  cấ u trúc HTML; cầ n đo lại bằ ng Lighthouse và PageSpeed
+Insights tr ướ c khi ư u tiên.
+Hiệu năng
+Compatibility Checker và Finder t ả i toàn bộ  d ữ  liệ u loài phía client. Thay bằ ng mộ t
+index gọn (id, tên, slug, 10 thông số  dùng đ ể  tính) phục vụ qua route có cache CDN và
+ETag; tra chi tiế t theo nhu cầ u.
+Listing 218 th ẻ  trong mộ t trang: phân trang server hoặ c ả o hoá danh sách.
+GROQ ch ỉ  lấ y field cầ n dùng; đọc công khai qua Sanity CDN ( useCdn: true ); cache
+theo tag.
+Báo cáo Audit aquamind.life
+Page 20 of 27
+
+=== PAGE 21 ===
+Ả nh hero bài viế t t ả i ở  1920 px q75: khai báo sizes , priority  ch ỉ  cho ả nh LCP, còn lại
+lazy.
+Phân tích bundle ( @next/bundle-analyzer ), tách component nặ ng c ủ a công cụ bằ ng
+dynamic() .
+B ả o mật
+API bình luậ n, newsletter: validate bằ ng zod, gi ớ i hạn tầ n suấ t (ví dụ Upstash
+Ratelimit), Turnstile, lọc HTML đầ u vào.
+Token ghi Sanity ch ỉ  ở  server, không bao gi ờ  có tiề n tố  NEXT_PUBLIC_ .
+Header b ả o mậ t trong next.config : Content-Security-Policy , Strict-
+Transport-Security , X-Content-Type-Options: nosniff , Referrer-Policy ,
+Permissions-Policy .
+Gi ữ  Next.js luôn ở  b ả n vá m ớ i (ví dụ lỗ  h ổ ng b ỏ  qua middleware CVE-2025-29927 năm
+2025).
+Newsletter xác nhậ n hai b ướ c; consent chặ n analytics và qu ả ng cáo cho đế n khi ng ườ i
+dùng đồ ng ý.
+Accessibility
+Placeholder ch ữ  cái và emoji ( 💧 , 🌊 , 🐠 ) bị trình đọc màn hình đọc thành ch ữ ; đặ t
+aria-hidden  và dùng nhãn ch ữ  "Freshwater".
+Nút share, nút Compare, nút Save cầ n aria-label  mô t ả  hành độ ng và đố i t ượ ng.
+Dropdown "Database" điề u khi ể n đ ượ c bằ ng bàn phím; bộ  lọc dùng fieldset/legend
+và input thậ t.
+Ki ể m t ươ ng ph ả n màu badge độ  khó và nút; trạng thái focus rõ ràng. Link "Skip to
+content" đã có — gi ữ .
+PWA
+manifest.webmanifest , icon, màu theme đ ể  cài lên màn hình chính.
+Service worker cache các trang công cụ đ ể  dùng offline cạnh b ể .
+Web Push cho nhắ c lịch thay n ướ c và test n ướ c khi có My Tank.
+Mô hình d ữ  liệu đề xuất
+Gi ữ  Sanity cho d ữ  liệ u biên tậ p (loài, bài viế t, quy tắ c), thêm mộ t Postgres (ví dụ
+Supabase) cho d ữ  liệ u ng ườ i dùng (b ể , nhậ t ký, nhắ c lịch) — hai loại d ữ  liệ u có nhịp ghi và
+quyề n truy cậ p khác nhau.
+Báo cáo Audit aquamind.life
+Page 21 of 27
+
+=== PAGE 22 ===
+Tr ườ ng chung cho mọi th ự c th ể  trong Sanity
+Tr ườ ng thêm theo collection
+Tr ườ ng Ki ể u Dùng cho
+editorialStatus draft | review |
+approved
+Chặ n nộ i dung nháp ra production (lỗ i
+Betta)
+reviewedBy ,
+reviewedAt
+ref author, datetime Hi ể n thị ng ườ i duyệ t, E-E-A-T
+sources[] {title, url,
+accessedAt}
+Khố i nguồ n tham kh ả o
+commonNames[] {lang, name,
+isPrimary}
+Tên phụ, tên tiế ng Việ t, search, gộ p b ả n
+ghi trùng
+completenessScore number 0–1, tính khi
+l ư u
+Ng ưỡ ng index, sitemap
+externalIds {gbif, fishbase,
+worms}
+Đố i chiế u danh pháp t ự  độ ng
+variety string Tách giố ng (cá vàng, Neocaridina) kh ỏ i
+loài
+Collection Tr ườ ng thêm Dùng cho
+Fish adultSizeMinCm , adultSizeMaxCm ,
+sizeBasis  (SL/TL), minTankLengthCm ,
+khMin/Max , tdsMin/Max ,
+salinityMin/Max , bioloadFactor ,
+activity , mouthGapeRatio ,
+growthRate , lifespanYears ,
+minGroupSize , finNipper ,
+longFinned , plantEater ,
+invertSafe , reefSafe
+(yes/caution/no), jumper , venomous ,
+breedingType , iucnStatus ,
+citesAppendix , priceTier
+Compatibility v2, Stocking,
+Predator suite, pháp lý
+Báo cáo Audit aquamind.life
+Page 22 of 27
+
+=== PAGE 23 ===
+Document m ớ i
+Collection Tr ườ ng thêm Dùng cho
+Corals parMin/Max , alkMin/Max , caMin/Max ,
+mgMin/Max , no3Max , po4Max ,
+growthRate , sweeperCm , toxic ,
+fragMethod , colorMorphs[] ,
+feeding
+Reef suite, Placement Planner
+Plants tempMin/Max , phMin/Max , ghMin/Max ,
+parMin/Max , heightMaxCm ,
+emersedPossible , propagation ,
+invasiveRestrictedIn[]
+G ợ i ý cây đúng, Layout Planner
+Invertebrates shrimpGroup , hybridGroup ,
+ghMin/Max , khMin/Max , tdsMin/Max ,
+copperSensitive ,
+breedsInFreshwater , needsLand ,
+grade
+Shrimp suite, g ợ i ý không x ươ ng
+số ng
+Problems category  (enum m ớ i), systems[] ,
+urgency , treatmentSafety
+{invertSafe, coralSafe, copper}
+Ch ẩ n đoán, c ả nh báo thuố c
+Document Tr ườ ng chính Quan hệ
+compatibilityPair a, b, verdict (ok/caution/no),
+reasons[], conditions, curated,
+sources[]
+ref 2 th ự c th ể ; nguồ n cho
+trang /compatibility/{a}-
+and-{b}
+hostPair anemone, clownfish,
+frequency (th ườ ng/hiế m)
+H ả i quỳ – cá hề
+legalRule taxon, country, region, status
+(banned/permit/allowed),
+sourceUrl, updatedAt
+ref loài; trang pháp lý
+product brand, model, category, specs
+(flowLph, watts,
+volumeMinL/MaxL…),
+priceRange,
+affiliateLinks[{store, region,
+url}], images
+ref loại equipment hiệ n có
+Báo cáo Audit aquamind.life
+Page 23 of 27
+
+=== PAGE 24 ===
+Chu ẩ n hoá enum
+Script gộ p b ả n ghi trùng (chạy mộ t lầ n bằ ng Sanity client):
+Document Tr ườ ng chính Quan hệ
+fertilizerProduct ,
+saltMix ,
+reefSupplement
+thành phầ n theo ppm/ml,
+copperContent
+Dosing, Remineralizer, Salt
+Mixing
+symptom  +
+problemSymptom
+symptom, problem, weight,
+system
+Trọng số  ch ẩ n đoán ngoài
+code
+koiVariety ,
+bettaVariety
+tên, đặ c đi ể m, ả nh Trang giố ng
+redirect from, to, statusCode Middleware đọc khi build
+toolPreset tool, inputs, slug Trang /tank-size/{n}  và
+preset công cụ
+Field Hiệ n tại Chu ẩ n m ớ i
+Loại n ướ c freshwater, brackish, saltwater (ch ữ
+th ườ ng)
+freshwater , brackish , marine
++ nhãn hi ể n thị
+Độ  khó Advanced, Beginner, Expert,
+Intermediate (sắ p alphabet)
+{value, rank} : beginner 1,
+intermediate 2, advanced 3,
+expert 4
+Aquarium
+style
+17 giá trị, có cặ p trùng "Anemone /
+Clownfish" và "Anemone/Clownfish",
+"Predator" và "Marine Predator"
+Mộ t danh sách dùng chung cho
+mọi collection; vùng n ướ c tách
+sang field loại n ướ c
+Placement
+san hô
+8 chuỗ i t ự  do ("Top-Middle", "Mid-Top
+rock", "Sand bed or low rock"…)
+Chọn nhiề u trong sand , low ,
+mid , high
+Ánh sáng Low, Low-Moderate, Moderate,
+Moderate-High, High, None
+Nhãn 3 m ứ c + parMin/parMax  số
+Nhóm
+problem
+5 nhóm, bệ nh san hô và sâu hại xế p
+vào Algae
+fish-health , coral-health ,
+invertebrate-health , algae ,
+pests , water-quality , plants ,
+equipment
+Báo cáo Audit aquamind.life
+Page 24 of 27
+
+=== PAGE 25 ===
+async function merge(keepId: string, keepSlug: string, dropId: string, 
+dropSlug: string, base: string) {
+  const drop = await client.getDocument(dropId);
+  await client.transaction()
+    .patch(keepId, (p) => p.setIfMissing({ commonNames: [] })
+      .append('commonNames', [{ _key: dropId, lang: 'en', name: drop.name 
+}]))
+    .create({ _type: 'redirect', from: `/${base}/${dropSlug}`, to: 
+`/${base}/${keepSlug}`, statusCode: 301 })
+    .delete(dropId)
+    .commit();
+  // Tr ướ c khi xoá: thay mọi reference t ớ i dropId bằng keepId (GROQ: *
+[references($dropId)])
+}
+D ữ  liệu ng ườ i dùng (Postgres)
+B ả ng Cộ t chính Quan hệ
+users id, email, display_name, unit_system
+(metric/imperial), locale
+—
+tanks id, user_id, name, type, volume_l,
+length_cm, width_cm, height_cm,
+started_at, is_public
+n–1 users
+tank_inhabitants id, tank_id, sanity_ref, qty, added_at,
+removed_at
+n–1 tanks; ref sang
+Sanity
+water_tests id, tank_id, measured_at, params
+(jsonb: ph, kh, gh, nh3, no2, no3, po4,
+alk, ca, mg, tds, salinity, temp)
+n–1 tanks
+maintenance_schedules id, tank_id, task, interval_days,
+next_due_at, channel (email/push)
+n–1 tanks
+maintenance_logs id, tank_id, task, done_at, note n–1 tanks
+journal_entries id, tank_id, body, photos[], created_at,
+status
+n–1 tanks; nhậ t ký
+công khai
+saved_items user_id, sanity_ref, created_at n–1 users
+comments id, target_ref, user_id, body, status
+(pending/approved/spam), ip_hash,
+created_at
+Hàng đ ợ i duyệ t
+Báo cáo Audit aquamind.life
+Page 25 of 27
+
+=== PAGE 26 ===
+Lộ trình tri ể n khai
+T ổ ng khố i l ượ ng kho ả ng 110 ngày công cho mộ t lậ p trình viên full-stack, chia 5 giai đoạn;
+giai đoạn 0 làm ngay trong tuầ n đầ u vì không phụ thuộ c gì và g ỡ  phầ n l ớ n r ủ i ro SEO hiệ n
+tại.
+B ả ng Cộ t chính Quan hệ
+subscribers email, segments text[], confirmed_at,
+source
+Newsletter phân
+nhóm
+tool_results id (uuid), tool, inputs jsonb, created_at URL kế t qu ả  chia s ẻ
+đ ượ c, OG riêng
+lộ  trình · 5 giai đoạn, 4 c ổ ng ki ể m tra
+Báo cáo Audit aquamind.life
+Page 26 of 27
+
+=== PAGE 27 ===
+Mỗ i c ổ ng là điề u kiệ n ki ể m bằ ng Search Console hoặ c analytics tr ướ c khi sang giai đoạn
+sau. Giai đoạn 3 và 4 có th ể  chạy song song t ừ ng bộ  công cụ nế u có thêm ng ườ i; con số
+ngày công là ướ c l ượ ng ban đầ u, nên điề u ch ỉ nh sau khi xem mã nguồ n.
+Báo cáo Audit aquamind.life
+Page 27 of 27

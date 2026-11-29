@@ -10,6 +10,7 @@ import { COMPARE_FIELDS, MAX_COMPARE } from "@/lib/compare"
 import DatabaseCard from "./DatabaseCard"
 import { trackDatabaseEvent } from "@/lib/analytics"
 import { parseListingQuery, type ListingQueryState } from "@/lib/listing-filters"
+import { filterValueLabel, sortFilterValues } from "@/lib/display-labels"
 
 const ENTITY_TYPE: Record<string, string> = {
   "/species": "species",
@@ -118,7 +119,7 @@ export default function DatabaseGrid({ items, hrefPrefix, filterGroups = [], ran
     }
     const result: Record<string, string[]> = {}
     for (const [key, set] of Object.entries(options)) {
-      result[key] = Array.from(set).sort()
+      result[key] = sortFilterValues(key, Array.from(set))
     }
     return result
   }, [items, filterGroups])
@@ -308,7 +309,7 @@ export default function DatabaseGrid({ items, hrefPrefix, filterGroups = [], ran
                           : "bg-gray-100 dark:bg-slate-700 text-gray-600 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600"
                       }`}
                     >
-                      {f}
+                      {filterValueLabel(group.key, f)}
                     </button>
                   ))}
                 </div>

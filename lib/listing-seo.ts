@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import { hasListingQuery, type ListingSearchParams } from './listing-filters'
+import { SITE_URL } from './site'
 
-export const SITE_URL = 'https://www.aquamind.life'
+export { SITE_URL }
 
 export function listingRobots(filtered: boolean): Metadata['robots'] {
   return filtered ? { index: false, follow: true } : { index: true, follow: true }

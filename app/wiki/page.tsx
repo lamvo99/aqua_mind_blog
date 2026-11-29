@@ -64,9 +64,16 @@ export default async function WikiPage() {
             difficulty, origin or group, then open any entry for full care parameters.
           </p>
         </div>
-      <Suspense fallback={<p className="text-sm text-gray-500 dark:text-slate-400">Loading wiki…</p>}>
-        <WikiHub items={items} />
-      </Suspense>
+        <Suspense
+          fallback={
+            <div
+              aria-hidden="true"
+              className="h-72 animate-pulse rounded-2xl border border-gray-200 bg-gray-100 dark:border-slate-700 dark:bg-slate-800"
+            />
+          }
+        >
+          <WikiHub items={items} />
+        </Suspense>
       </div>
     </>
   )

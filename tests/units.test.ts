@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { cmToIn, inToCm, litersToGallons, gallonsToLiters, toCm, toUnit, round } from '@/lib/calculators/units'
+import { cmToIn, inToCm, litersToGallons, gallonsToLiters, toCm, toUnit, round, celsiusToFahrenheit, fahrenheitToCelsius } from '@/lib/calculators/units'
 
 describe('units', () => {
   it('converts cm to inches', () => {
@@ -34,5 +34,13 @@ describe('units', () => {
     expect(round(12.345)).toBe(12.3)
     expect(round(0, 0)).toBe(0)
     expect(round(-1.5)).toBe(-1.5)
+  })
+
+  it('converts aquarium temperatures both ways', () => {
+    expect(celsiusToFahrenheit(0)).toBe(32)
+    expect(celsiusToFahrenheit(25)).toBe(77)
+    expect(fahrenheitToCelsius(32)).toBe(0)
+    expect(fahrenheitToCelsius(77)).toBe(25)
+    expect(fahrenheitToCelsius(celsiusToFahrenheit(26))).toBeCloseTo(26, 10)
   })
 })

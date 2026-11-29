@@ -8,6 +8,7 @@ import CookieConsentBanner from "./components/CookieConsentBanner"
 import CookieSettings from "./components/CookieSettings"
 import { JsonLd, websiteSchema, organizationSchema } from "@/lib/seo/jsonld"
 import { getDatabaseCounts } from "@/lib/database-counts"
+import { SITE_URL } from "@/lib/site"
 import strings from "@/lib/i18n/strings"
 import "./globals.css"
 
@@ -17,7 +18,7 @@ const inter = Inter({
   display: "optional",
 })
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.aquamind.life"
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || SITE_URL
 
 // Refresh database counts in the shared navigation without forcing every route dynamic.
 export const revalidate = 300
@@ -29,7 +30,6 @@ export const metadata: Metadata = {
     template: "%s | AquaMind Blog",
   },
   description: strings.site.description,
-  keywords: ["aquascaping", "aquarium", "fishkeeping", "aquatic plants", "aquarium guide", "planted tank"],
   openGraph: {
     title: strings.site.name,
     description: strings.site.description,

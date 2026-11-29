@@ -44,3 +44,11 @@ export function round(value: number, decimals = 1): number {
   const factor = Math.pow(10, decimals)
   return Math.round(value * factor) / factor
 }
+
+export function celsiusToFahrenheit(celsius: number): number {
+  return (celsius * 9) / 5 + 32
+}
+
+export function fahrenheitToCelsius(fahrenheit: number): number {
+  return ((fahrenheit - 32) * 5) / 9
+}

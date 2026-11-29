@@ -122,7 +122,7 @@ export default async function KnowledgeHubPage({ params }: Props) {
             Explore the database
           </h2>
           <p className="mb-4 text-sm text-gray-500 dark:text-slate-400">
-            Check the stored record or tool before acting on a general guide.
+            Check the full database entry or tool before acting on a general guide.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {hub.databaseLinks.map((link) => (

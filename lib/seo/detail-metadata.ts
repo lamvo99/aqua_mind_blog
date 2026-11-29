@@ -54,6 +54,15 @@ export function buildMetadataWithCanonical(
   const title = seoTitle || fallbackTitle
   const description = seoDescription || fallbackDescription
 
+  const image = item.mainImage
+    ? {
+        url: urlFor(item.mainImage as Parameters<typeof urlFor>[0]).width(1200).height(630).url(),
+        width: 1200,
+        height: 630,
+        alt: `${item.name} \u2014 ${options.imageAltSuffix}`,
+      }
+    : null
+
   return {
     title: seoTitle ? { absolute: seoTitle } : fallbackTitle,
     description,
@@ -61,21 +70,16 @@ export function buildMetadataWithCanonical(
     openGraph: {
       title,
       description,
+      siteName: "AquaMind Blog",
       type: "website",
       url: canonical,
-      images: item.mainImage
-        ? [{
-            url: urlFor(item.mainImage as Parameters<typeof urlFor>[0]).width(1200).height(630).url(),
-            width: 1200,
-            height: 630,
-            alt: `${item.name} \u2014 ${options.imageAltSuffix}`,
-          }]
-        : undefined,
+      images: image ? [image] : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: image ? [image.url] : undefined,
     },
   }
 }

@@ -12,6 +12,7 @@ export async function getAllPosts() {
       title,
       slug,
       excerpt,
+      "bodyText": pt::text(body),
       publishedAt,
       mainImage,
       author->{
@@ -38,6 +39,7 @@ export async function getPostBySlug(slug: string) {
       title,
       slug,
       excerpt,
+      "bodyText": pt::text(body),
       publishedAt,
       updatedAt,
       seo,
@@ -76,6 +78,7 @@ export async function getFeaturedPosts() {
       title,
       slug,
       excerpt,
+      "bodyText": pt::text(body),
       publishedAt,
       mainImage,
       author->{
@@ -100,6 +103,7 @@ export async function getPostsByCategory(slug: string) {
       title,
       slug,
       excerpt,
+      "bodyText": pt::text(body),
       publishedAt,
       mainImage,
       author->{
@@ -127,6 +131,7 @@ export async function getRelatedPosts(slug: string, categories: string[], limit 
       title,
       slug,
       excerpt,
+      "bodyText": pt::text(body),
       publishedAt,
       mainImage,
       author->{

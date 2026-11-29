@@ -93,7 +93,7 @@ describe('checkCompatibility', () => {
   })
 
   it('known compatible pair with no other issues → ok severity message', () => {
-    const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compatibleWith: ['a'] })
+    const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compatibleWith: [{ slug: 'a' }] })
     const r = checkCompatibility({ a: A, c }, [{ slug: 'a', count: 1 }, { slug: 'c', count: 1 }], 100)
     expect(r.pairIssues[0].issues.some((i) => i.severity === 'ok')).toBe(true)
   })

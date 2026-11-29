@@ -48,7 +48,7 @@ export default function NewsletterSection() {
   }
 
   return (
-    <div className="bg-gradient-to-br from-aqua-50 to-ocean-50 dark:from-aqua-950/30 dark:to-ocean-950/30 rounded-2xl p-8 border border-aqua-100 dark:border-aqua-900/50">
+    <div id="newsletter" className="bg-gradient-to-br from-aqua-50 to-ocean-50 dark:from-aqua-950/30 dark:to-ocean-950/30 rounded-2xl p-8 border border-aqua-100 dark:border-aqua-900/50">
       <div className="flex items-center gap-3 mb-3">
         <div className="w-10 h-10 rounded-xl gradient-bg flex items-center justify-center">
           <Mail className="w-5 h-5 text-white" />

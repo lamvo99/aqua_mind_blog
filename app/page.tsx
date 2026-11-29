@@ -43,10 +43,10 @@ export default async function Home() {
               <Sparkles className="w-4 h-4" />
               {strings.site.tagline}
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-slate-100 mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-slate-100 mb-3 leading-tight">
               {strings.home.heroTitle}
-              <span className="gradient-text block mt-1">{strings.home.heroTagline}</span>
             </h1>
+            <p className="gradient-text text-xl sm:text-2xl font-semibold mb-6">{strings.home.heroTagline}</p>
             <p className="text-lg sm:text-xl text-gray-500 dark:text-slate-400 mb-8 max-w-2xl mx-auto">
               {strings.home.heroDesc}
             </p>

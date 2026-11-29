@@ -2,9 +2,10 @@
 
 import Link from "next/link"
 import SanityImage from "@/app/components/SanityImage"
-import { Scale } from "lucide-react"
+import { Scale, Fish, Leaf, Shell, Waves, Wrench } from "lucide-react"
 import { urlFor } from "@/lib/sanity"
 import type { DatabaseItem } from "@/lib/database"
+import { categoryLabel, coralTypeLabel, difficultyLabel, waterTypeLabel } from "@/lib/display-labels"
 
 interface DatabaseCardProps {
   item: DatabaseItem
@@ -26,11 +27,16 @@ function getDifficultyColor(difficulty?: string) {
 }
 
 function getWaterTypeIcon(waterType?: string) {
-  switch (waterType) {
-    case "saltwater": return "🌊"
-    case "freshwater": return "💧"
-    case "brackish": return "🐟"
-    default: return ""
+  switch ((waterType || "").toLowerCase()) {
+    case "saltwater":
+    case "marine":
+      return "🌊"
+    case "freshwater":
+      return "💧"
+    case "brackish":
+      return "🌗"
+    default:
+      return ""
   }
 }
 
@@ -52,18 +58,30 @@ export default function DatabaseCard({ item, href, comparing = false, compareDis
               className="object-cover group-hover:scale-105 transition-transform duration-300"
             />
           ) : (
-            <div className="w-full h-full flex items-center justify-center text-4xl opacity-40">🐠</div>
+            <div className="w-full h-full flex items-center justify-center opacity-40" aria-hidden="true">
+              {(() => {
+                const props = { className: "w-12 h-12 text-aqua-500" }
+                switch (item._type) {
+                  case "plant": return <Leaf {...props} />
+                  case "coral": return <Waves {...props} />
+                  case "invertebrate": return <Shell {...props} />
+                  case "equipment": return <Wrench {...props} />
+                  default: return <Fish {...props} />
+                }
+              })()}
+            </div>
           )}
           {/* Badges overlay */}
           <div className="absolute top-2 left-2 flex flex-wrap gap-1">
             {difficulty && (
               <span className={`px-2 py-0.5 rounded-md text-[10px] font-semibold uppercase tracking-wide ${getDifficultyColor(difficulty)}`}>
-                {difficulty}
+                {difficultyLabel(difficulty)}
               </span>
             )}
             {waterType && (
               <span className="px-2 py-0.5 rounded-md bg-white/90 dark:bg-slate-900/90 text-gray-700 dark:text-slate-300 text-[10px] font-semibold">
-                {getWaterTypeIcon(waterType)} {waterType}
+                <span aria-hidden="true">{getWaterTypeIcon(waterType)}</span>{" "}
+                {waterTypeLabel(waterType)}
               </span>
             )}
           </div>
@@ -72,7 +90,7 @@ export default function DatabaseCard({ item, href, comparing = false, compareDis
           <div className="flex items-center gap-2 mb-1">
             {category && (
               <span className="px-2 py-0.5 rounded-md bg-aqua-50 dark:bg-aqua-950/50 text-aqua-700 dark:text-aqua-300 text-[10px] font-semibold uppercase tracking-wide">
-                {category}
+                {item._type === "coral" ? coralTypeLabel(category) : categoryLabel(category)}
               </span>
             )}
             {(item as any).brand && (

@@ -1,0 +1,186 @@
+.\Plan.md:3: > **Mục tiêu:** Sửa triệt để lỗi UX, tối ưu SEO/Core Web Vitals, và xây dựng các traffic-engine features cho AquaMind.
+   codes: 0x1ee5 0xea 0x1eed 0x1ec7 0x111 0x1ec3 0x1ed7 0x1ed1 0x1b0 0xe0 0xe2 0x1ef1 0xe1
+.\Plan.md:11: > **Giới hạn audit live:** Web tool đã được dùng để truy cập `https://aquamind.life/`, nhưng origin hiện không trả nội dung qua môi trường web (cache miss). Vì vậy không được giả vờ rằng đã quan sát trực tiếp từng pixel Desktop/Mobile. Các yêu cầu UX trong plan dưới đây lấy từ brief của Product Owner + trạng thái codebase trong `CurrentState.md`; trước khi code, OpenCode phải chạy browser/local production build và ghi nhận screenshot/measurements thực tế.
+   codes: 0x1edb 0x1ea1 0x111 0xe3 0x111 0x1b0 0x1ee3 0xf9 0x111 0x1ec3 0x1ead 0x1b0 0x1ec7 0xf4 0x1ea3 0x1ed9 0xf4 0x1b0 0x1edd 0xec 0x1ead 0xf4 0x111 0x1b0 0x1ee3 0x1ea3 0x1edd 0x1eb1 0x111 0xe3 0xe1 0x1ef1 0x1ebf 0x1eeb 0xe1 0xea 0x1ea7 0x1b0 0x1edb 0x111 0xe2 0x1ea5 0x1eeb 0x1ee7 0x1ea1 0xe1 0x1b0 0x1edb 0x1ea3 0x1ea1 0xe0 0x1ead 0x1ef1 0x1ebf
+.\Plan.md:119: - [ ] Có xác nhận component nào thực sự gây lỗi trước khi sửa.
+   codes: 0xf3 0xe1 0x1ead 0xe0 0x1ef1 0x1ef1 0xe2 0x1ed7 0x1b0 0x1edb 0x1eed
+.\Plan.md:132: `CurrentState.md` xác nhận Sanity hiện vẫn có khoảng 40 categories/40+ tags, chỉ khoảng 5 category có bài; UI đã gom thành 7 nhóm bằng mapping trong `lib/categories.ts`. Đây là technical debt và mapping có nguy cơ lệch slug. fileciteturn0file0L142-L147
+   codes: 0xe1 0x1ead 0x1ec7 0x1eab 0xf3 0x1ea3 0x1ec9 0x1ea3 0xf3 0xe0 0x111 0xe3 0xe0 0xf3 0x1eb1 0x110 0xe2 0xe0 0xe0 0xf3 0x1a1 0x1ec7 0xe200 0xe202 0xe202 0xe201
+.\Plan.md:358: - [ ] Reduced-motion mode không chạy animation gây khó chịu.
+   codes: 0xf4 0x1ea1 0xe2 0xf3 0x1ecb
+.\Plan.md:1340: > **OpenCode instruction:** Khi gặp mâu thuẫn giữa brief và codebase, ưu tiên `CurrentState.md` + code thực tế hiện tại. Không tạo file/component/route mới nếu chức năng tương đương đã tồn tại; hãy refactor/reuse. Nếu không thể verify một hành vi trên production do môi trường, ghi rõ `NOT VERIFIED` và verify bằng local production build trước khi kết luận.
+   codes: 0x1eb7 0xe2 0x1eab 0x1eef 0xe0 0x1b0 0xea 0x1ef1 0x1ebf 0x1ec7 0x1ea1 0xf4 0x1ea1 0x1edb 0x1ebf 0x1ee9 0x103 0x1b0 0x1a1 0x111 0x1b0 0x1a1 0x111 0xe3 0x1ed3 0x1ea1 0xe3 0x1ebf 0xf4 0x1ec3 0x1ed9 0xe0 0xea 0xf4 0x1b0 0x1edd 0xf5 0xe0 0x1eb1 0x1b0 0x1edb 0x1ebf 0x1ead
+.\README.md:3: > Blog chuyên sâu về thế giới thuỷ sinh — từ hồ cá cảnh, cây thuỷ sinh đến hệ sinh thái tự nhiên. Xây dựng với Next.js 14, TypeScript, Tailwind CSS và Sanity CMS.
+   codes: 0xea 0xe2 0x1ec1 0x1ebf 0x1edb 0x1ef7 0x2014 0x1eeb 0x1ed3 0xe1 0x1ea3 0xe2 0x1ef7 0x111 0x1ebf 0x1ec7 0xe1 0x1ef1 0xea 0xe2 0x1ef1 0x1edb 0xe0
+.\README.md:26: AquaMind Blog là nền tảng nội dung chuyên biệt cho cộng đồng thuỷ sinh Việt Nam và quốc tế. Mục tiêu xây dựng một hub kiến thức đầy đủ — từ người mới bắt đầu tới chuyên gia — bao gồm bài viết, hướng dẫn kỹ thuật, database loài cây/cá, diễn đàn trao đổi và công cụ hỗ trợ thiết kế hồ thuỷ sinh.
+   codes: 0xe0 0x1ec1 0x1ea3 0x1ed9 0xea 0x1ec7 0x1ed9 0x111 0x1ed3 0x1ef7 0x1ec7 0xe0 0x1ed1 0x1ebf 0x1ee5 0xea 0xe2 0x1ef1 0x1ed9 0x1ebf 0x1ee9 0x111 0x1ea7 0x111 0x1ee7 0x2014 0x1eeb 0x1b0 0x1edd 0x1edb 0x1eaf 0x111 0x1ea7 0x1edb 0xea 0x2014 0x1ed3 0xe0 0x1ebf 0x1b0 0x1edb 0x1eab 0x1ef9 0x1ead 0xe0 0xe2 0xe1 0x1ec5 0x111 0xe0 0x111 0x1ed5 0xe0 0xf4 0x1ee5 0x1ed7 0x1ee3 0x1ebf 0x1ebf 0x1ed3 0x1ef7
+.\README.md:36: - Phân loại bài viết theo **category** (Cây thuỷ sinh, Cá cảnh, Thiết bị, Kỹ thuật, Kinh nghiệm) và **tag** tự do
+   codes: 0xe2 0x1ea1 0xe0 0x1ebf 0xe2 0x1ef7 0xe1 0x1ea3 0x1ebf 0x1ecb 0x1ef9 0x1ead 0x1ec7 0xe0 0x1ef1
+.\README.md:42: - Pagination (phân trang) hoặc infinite scroll cho danh sách bài viết
+   codes: 0xe2 0x1eb7 0xe1 0xe0 0x1ebf
+.\README.md:47: - Navbar có mega-menu phân loại theo chủ đề thuỷ sinh
+   codes: 0xf3 0xe2 0x1ea1 0x1ee7 0x111 0x1ec1 0x1ef7
+.\README.md:65: - **Plant Database**: tra cứu cây thuỷ sinh theo tên khoa học / tên thường, độ khó, yêu cầu ánh sáng, CO₂, phân bón, nhiệt độ, pH
+   codes: 0x1ee9 0xe2 0x1ef7 0xea 0x1ecd 0xea 0x1b0 0x1edd 0x111 0x1ed9 0xf3 0xea 0x1ea7 0xe1 0xe1 0x2082 0xe2 0xf3 0x1ec7 0x111 0x1ed9
+.\README.md:67: - Bộ lọc nâng cao (faceted search): ánh sáng thấp/trung/cao, foreground/midground/background, slow/fast growing
+   codes: 0x1ed9 0x1ecd 0xe2 0xe1 0xe1 0x1ea5
+.\README.md:73: - **Fertilizer Dosing Guide**: hướng dẫn pha phân theo thể tích hồ
+   codes: 0x1b0 0x1edb 0x1eab 0xe2 0x1ec3 0xed 0x1ed3
+.\README.md:74: - **Aquascape Planner** (đơn giản): chọn bố cục, nhóm cây foreground/midground/background, xuất danh sách mua hàng
+   codes: 0x111 0x1a1 0x1ea3 0x1ecd 0x1ed1 0x1ee5 0xf3 0xe2 0x1ea5 0xe1 0xe0
+.\README.md:81: - **Newsletter subscription** (tích hợp Mailchimp / ConvertKit / Brevo) — gửi digest hàng tuần theo topic người dùng quan tâm
+   codes: 0xed 0x1ee3 0x2014 0x1eed 0xe0 0x1ea7 0x1b0 0x1edd 0xf9 0xe2
+.\README.md:92: ### 🏆 Nâng Cao (tối ưu SEO, retention và monetisation)
+   codes: 0x1f3c6 0xe2 0x1ed1 0x1b0 0xe0
+.\README.md:106: - **Incremental Static Regeneration (ISR)** cho bài viết — revalidate mỗi 60 giây
+   codes: 0xe0 0x1ebf 0x2014 0x1ed7 0xe2
+.\README.md:125: - Profile cá nhân: avatar, bio ngắn, danh sách hồ của mình
+   codes: 0xe1 0xe2 0x1eaf 0xe1 0x1ed3 0x1ee7 0xec
+.\README.md:133: - **Digital Products**: bán preset phân bón, template aquascape, ebook (tích hợp Stripe + Sanity)
+   codes: 0xe1 0xe2 0xf3 0xed 0x1ee3
+.\README.md:179: │   │   │   ├── page.tsx          # Danh sách cây thuỷ sinh
+   codes: 0x2502 0x2502 0x2502 0x251c 0x2500 0x2500 0xe1 0xe2 0x1ef7
+.\README.md:180: │   │   │   └── [slug]/page.tsx   # Chi tiết loài cây
+   codes: 0x2502 0x2502 0x2502 0x2514 0x2500 0x2500 0x1ebf 0xe0 0xe2
+.\README.md:301: **`plant.ts`** — Cây thuỷ sinh (database)
+   codes: 0x2014 0xe2 0x1ef7
+.\README.md:507: // Revalidate bài viết sau 60 giây hoặc khi Sanity publish
+   codes: 0xe0 0x1ebf 0xe2 0x1eb7
+.\README.md:583: "plants": "Cây Thuỷ Sinh",
+   codes: 0xe2 0x1ef7
+.\README.md:595: "placeholder": "Tìm kiếm cây, cá, kỹ thuật...",
+   codes: 0xec 0x1ebf 0xe2 0xe1 0x1ef9 0x1ead
+.\README.md:676: 4. Algolia Search nâng cao
+   codes: 0xe2
+.\README.md:808: // Database → Cây Thuỷ Sinh / Cá Cảnh / Tôm
+   codes: 0x2192 0xe2 0x1ef7 0xe1 0x1ea3 0xf4
+.\docs\AQUAMIND_WEB_03_INTERNAL_LINKING_ARCHITECTURE.md:1254: ## 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_04_DATABASE_ENTITY_SEO.md:1061: ## 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_05_TOOLS_SEO_ARCHITECTURE.md:863: ### 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_06_PROBLEMS_DIAGNOSIS_ARCHITECTURE.md:1335: ## 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_07_ANALYTICS_GROWTH_SYSTEM.md:814: → Xây dựng website.
+   codes: 0x2192 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_07_ANALYTICS_GROWTH_SYSTEM.md:979: Quản lý chủ đề        Xây dựng website
+   codes: 0x1ea3 0xfd 0x1ee7 0x111 0x1ec1 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_07_ANALYTICS_GROWTH_SYSTEM.md:1015: ### 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\docs\AQUAMIND_WEB_08_UX_PERFORMANCE_ANIMATION_AUDIT.md:1737: ## 🌐 Xây dựng website
+   codes: 0x1f310 0xe2 0x1ef1
+.\report\AQUA_BLOG_CURRENT_STATE.md:1658: - Vietnamese trade names verified: Huyết Long, Kim Long, Ngân Long, Thanh Long, Hải Tượng Long, Nẻ Nhật/Điện/Bút/Sọc, Tôm Cherry
+   codes: 0x1ebf 0xe2 0x1ea3 0x1b0 0x1ee3 0x1ebb 0x1ead 0x110 0x1ec7 0xfa 0x1ecd 0xf4
+.\report\AQUA_BLOG_CURRENT_STATE.md:1688: | Jardini Arowana | localNames | ["Kim Long"] | ["Cá rồng trân châu","Kim Long Úc"] | Vietnamese Wikipedia: S. jardinii = "Cá rồng trân châu" |
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0xda 0xe1 0x1ed3 0xe2 0xe2
+.\report\AQUA_BLOG_CURRENT_STATE.md:1689: | Jardini Arowana | aliases | ["Jardinii","Australian Arowana","Northern Spearfish"] | [..., "Gulf Saratoga","Pearl Arowana","Cá trân châu long"] | Verified alternative names |
+   codes: 0xe1 0xe2 0xe2
+.\report\AQUA_BLOG_CURRENT_STATE.md:1700: | Ngân Long | Silver Arowana | Osteoglossum bicirrhosum | Vietnamese sources | ✓ Verified |
+   codes: 0xe2 0x2713
+.\report\AQUA_BLOG_CURRENT_STATE.md:1708: | Cá rồng trân châu | Jardini Arowana | Scleropages jardinii | Vietnamese Wikipedia + Wikispecies | ✓ Verified |
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0x2713
+.\report\DATABASE_FRESHWATER_PREDATOR_AUDIT.md:9: - **Vietnamese terms:** Huyết Long (Red Arowana), Kim Long (Golden Arowana), Ngân Long (Silver Arowana), Thanh Long (Green Arowana)
+   codes: 0x1ebf 0xe2
+.\report\DATABASE_FRESHWATER_PREDATOR_AUDIT.md:96: | Ngân Long | Silver Arowana (Osteoglossum bicirrhosum) | Species | High |
+   codes: 0xe2
+.\report\DATABASE_PHASE_12_1_TAXONOMY_DATA_INTEGRITY_HOTFIX_CHECKPOINT.md:35: | Jardini Arowana | localNames | ["Kim Long"] | ["Cá rồng trân châu","Kim Long Úc"] | Vietnamese Wikipedia: S. jardinii = "Cá rồng trân châu" |
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0xda 0xe1 0x1ed3 0xe2 0xe2
+.\report\DATABASE_PHASE_12_1_TAXONOMY_DATA_INTEGRITY_HOTFIX_CHECKPOINT.md:36: | Jardini Arowana | aliases | 3 items | 6 items | Added Gulf Saratoga, Pearl Arowana, Cá trân châu long |
+   codes: 0xe1 0xe2 0xe2
+.\report\DATABASE_PHASE_12_1_TAXONOMY_DATA_INTEGRITY_HOTFIX_CHECKPOINT.md:49: | Ngân Long | Silver Arowana | Osteoglossum bicirrhosum | Vietnamese sources | ✓ Verified |
+   codes: 0xe2 0x2713
+.\report\DATABASE_PHASE_12_1_TAXONOMY_DATA_INTEGRITY_HOTFIX_CHECKPOINT.md:57: | Cá rồng trân châu | Jardini Arowana | Scleropages jardinii | Vietnamese Wikipedia + Wikispecies | ✓ Verified |
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0x2713
+.\report\DATABASE_PHASE_12_ALIAS_INVENTORY.json:6: { "id": "species-osteoglossum-bicirrhosum", "name": "Silver Arowana", "localNames": ["Ngân Long"], "aliases": ["Silver Dragon"], "group": "Arowana" },
+   codes: 0xe2
+.\report\DATABASE_PHASE_12_SEARCH_BENCHMARK.md:17: | 4 | Ngân Long | Silver Arowana | Silver Arowana | localName | ✓ |
+   codes: 0xe2 0x2713
+.\report\DATABASE_PHASE_12_TAXONOMY_MIGRATION_REPORT.md:32: - Silver Arowana: Ngân Long
+   codes: 0xe2
+.\report\DATABASE_PHASE_14_SEARCH_BENCHMARK.md:31: | 16 | Ngân Long | Silver Arowana | Silver Arowana | localName | top-match | ✓ |
+   codes: 0xe2 0x2713
+.\report\DATABASE_REAL_WORLD_EXPANSION_MANIFEST.md:11: | Species | Arowana (various) | Extremely high search demand in Asian markets; Huyết Long, Kim Long, Ngân Long, Thanh Long are all Arowana variants | Species/variant | P0 | Scientific: Osteoglossum, Scleropages | Create 2-3 species entities (Asian, Silver, Jardini) |
+   codes: 0x1ebf 0xe2
+.\report\DATABASE_SEARCH_DISCOVERY_GAP_REPORT.md:33: | ngân long | Silver Arowana | No results | Vietnamese trade name | Add localNames field or add to excerpt |
+   codes: 0xe2
+.\report\DATABASE_TAXONOMY_ALIASES_GLOBAL_SEARCH_PHASE_12_CHECKPOINT.md:82: - Ngân Long → Silver Arowana ✓
+   codes: 0xe2 0x2192 0x2713
+.\report\phase13-full-inventory.json:4880: "Ngân Long"
+   codes: 0xe2
+.\report\phase13-full-inventory.json:5558: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\report\phase13-full-inventory.json:5573: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\report\phase14-baseline-lock.json:5411: "Ngân Long"
+   codes: 0xe2
+.\report\phase14-baseline-lock.json:6089: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\report\phase14-baseline-lock.json:6104: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\report\phase14-search-benchmark.json:214: "query": "Ngân Long",
+   codes: 0xe2
+.\report\SPEC_00_1\raw\spec00_1_raw_dump.json:11336: "Ngân Long"
+   codes: 0xe2
+.\report\SPEC_00_1\raw\spec00_1_raw_dump.json:13125: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\report\SPEC_00_1\raw\spec00_1_raw_dump.json:13135: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\report\SPEC_01\raw\SPEC_01_RAW_DUMP.json:18303: "Ngân Long"
+   codes: 0xe2
+.\report\SPEC_01\raw\SPEC_01_RAW_DUMP.json:21228: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\report\SPEC_01\raw\SPEC_01_RAW_DUMP.json:21241: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\report\SPEC_09\SPEC_09_BASELINE_SNAPSHOT.json:18334: "Ngân Long"
+   codes: 0xe2
+.\report\SPEC_09\SPEC_09_BASELINE_SNAPSHOT.json:21259: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\report\SPEC_09\SPEC_09_BASELINE_SNAPSHOT.json:21272: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\reports\production-migration\PRE_MIGRATION_SNAPSHOT.json:20239: "Ngân Long"
+   codes: 0xe2
+.\reports\production-migration\PRE_MIGRATION_SNAPSHOT.json:23314: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\reports\production-migration\PRE_MIGRATION_SNAPSHOT.json:23473: "Cá rồng trân châu",
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\reports\production-migration\PRODUCTION_WRITE_MANIFEST.json:56326: "current_value": "[\"Jardinii\",\"Australian Arowana\",\"Northern Spearfish\",\"Gulf Saratoga\",\"Pearl Arowana\",\"Cá trân châu long\"]",
+   codes: 0xe1 0xe2 0xe2
+.\reports\production-migration\PRODUCTION_WRITE_MANIFEST.json:56327: "proposed_value": "[\"Jardinii\",\"Australian Arowana\",\"Northern Spearfish\",\"Gulf Saratoga\",\"Pearl Arowana\",\"Cá trân châu long\",\"Jardini Arowana\",\"Scleropages jardinii\"]",
+   codes: 0xe1 0xe2 0xe2
+.\reports\production-migration\PRODUCTION_WRITE_MANIFEST.json:56328: "final_value": "[\"Jardinii\",\"Australian Arowana\",\"Northern Spearfish\",\"Gulf Saratoga\",\"Pearl Arowana\",\"Cá trân châu long\",\"Jardini Arowana\",\"Scleropages jardinii\"]",
+   codes: 0xe1 0xe2 0xe2
+.\reports\production-migration\PRODUCTION_WRITE_MANIFEST.json:56341: "Cá trân châu long",
+   codes: 0xe1 0xe2 0xe2
+.\reports\production-migration\PRODUCTION_WRITE_MANIFEST.json:56351: "Cá trân châu long"
+   codes: 0xe1 0xe2 0xe2
+.\scripts\phase12-1-audit.js:17: 'Huyết Long', 'Kim Long', 'Ngân Long', 'Thanh Long', 'Hải Tượng Long',
+   codes: 0x1ebf 0xe2 0x1ea3 0x1b0 0x1ee3
+.\scripts\phase12-1-audit.js:19: 'Cá rồng trân châu', 'Kim Long Úc',
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0xda
+.\scripts\phase12-1-baseline.js:50: const vnTerms = ['Huyết Long', 'Kim Long', 'Ngân Long', 'Thanh Long', 'Hải Tượng Long'];
+   codes: 0x1ebf 0xe2 0x1ea3 0x1b0 0x1ee3
+.\scripts\phase12-1-benchmark.js:47: { q: 'Ngân Long', expected: 'Silver Arowana' },
+   codes: 0xe2
+.\scripts\phase12-1-benchmark.js:54: { q: 'Cá rồng trân châu', expected: 'Jardini Arowana' },
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\scripts\phase12-1-benchmark2.js:32: { q: 'Ngân Long', expected: ['Silver Arowana'] },
+   codes: 0xe2
+.\scripts\phase12-1-benchmark2.js:39: { q: 'Cá rồng trân châu', expected: ['Jardini Arowana'] },
+   codes: 0xe1 0x1ed3 0xe2 0xe2
+.\scripts\phase12-1-correct.js:24: localNames: ['Cá rồng trân châu', 'Kim Long Úc'],
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0xda
+.\scripts\phase12-1-correct.js:25: aliases: ['Jardinii', 'Australian Arowana', 'Northern Spearfish', 'Gulf Saratoga', 'Pearl Arowana', 'Cá trân châu long'],
+   codes: 0xe1 0xe2 0xe2
+.\scripts\phase12-1-correct.js:27: reason: 'Vietnamese Wikipedia + Wikispecies confirm Scleropages jardinii = "Cá rồng trân châu". "Kim Long Úc" (Australian Kim Long) is used in some Vietnamese sources but must include "Úc" to distinguish from Asian Kim Long.',
+   codes: 0xe1 0x1ed3 0xe2 0xe2 0xda 0xda
+.\scripts\phase12-1-correct.js:29: // SPEC-04: Silver Arowana — verify Ngân Long (correct, no change needed)
+   codes: 0x2014 0xe2
+.\scripts\phase12-1-correct.js:34: //   reason: 'Ngân Long correctly maps to Osteoglossum bicirrhosum. Verified.',
+   codes: 0xe2
+.\scripts\phase12-migrate-aliases.js:19: { id: 'species-osteoglossum-bicirrhosum', localNames: ['Ngân Long'], aliases: ['Silver Dragon'], group: 'Arowana' },
+   codes: 0xe2
+.\scripts\phase14-search-benchmark.js:101: { q: 'Ngân Long', expected: 'Silver Arowana', type: 'localName' },
+   codes: 0xe2
+.\tests\seo-routes.test.ts:122: ["decoded category with spaces", { category: "cây thuỷ sinh" }],
+   codes: 0xe2 0x1ef7

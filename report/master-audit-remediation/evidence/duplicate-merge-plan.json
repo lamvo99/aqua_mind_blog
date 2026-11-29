@@ -1,0 +1,228 @@
+{
+  "generatedAt": "2026-11-29T10:30:18.834Z",
+  "executed": false,
+  "plan": [
+    {
+      "type": "species",
+      "taxon": "Gasteropelecus sternicla",
+      "status": "planned",
+      "keep": {
+        "id": "1z8rQFHeojDMTUo2hXSV4m",
+        "name": "Hatchetfish",
+        "slug": "gasteropelecus-sternicla-hatchetfish"
+      },
+      "drop": {
+        "id": "ofTl1CTOUWuLwM28PxTEQ3",
+        "name": "Silver Hatchetfish",
+        "slug": "gasteropelecus-sternicla",
+        "references": 0
+      },
+      "redirect": "/species/gasteropelecus-sternicla -> gasteropelecus-sternicla-hatchetfish",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "species",
+      "taxon": "Poecilia sphenops",
+      "status": "planned",
+      "keep": {
+        "id": "PZ8Kai1VvEL468NS2LLaqK",
+        "name": "Molly",
+        "slug": "poecilia-sphenops-molly"
+      },
+      "drop": {
+        "id": "species-poecilia-sphenops",
+        "name": "Short-finned Molly",
+        "slug": "poecilia-sphenops",
+        "references": 0
+      },
+      "redirect": "/species/poecilia-sphenops -> poecilia-sphenops-molly",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "coral",
+      "taxon": "Caulastrea furcata",
+      "status": "planned",
+      "keep": {
+        "id": "IlX7xILobrukz7d5Jng29O",
+        "name": "Trumpet Coral",
+        "slug": "caulastrea-furcata"
+      },
+      "drop": {
+        "id": "coral-candy-cane-coral",
+        "name": "Candy Cane Coral",
+        "slug": "candy-cane-coral",
+        "references": 0
+      },
+      "redirect": "/corals/candy-cane-coral -> caulastrea-furcata",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "coral",
+      "taxon": "Stylophora pistillata",
+      "status": "planned",
+      "keep": {
+        "id": "IlX7xILobrukz7d5JnvhK2",
+        "name": "Stylophora Coral",
+        "slug": "stylophora-pistillata"
+      },
+      "drop": {
+        "id": "sebdKYryWZgYP2rm3or0mk",
+        "name": "Cat's Paw Coral",
+        "slug": "stylophora-pistillata-catspaw",
+        "references": 0
+      },
+      "redirect": "/corals/stylophora-pistillata-catspaw -> stylophora-pistillata",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "coral",
+      "taxon": "Pocillopora damicornis",
+      "status": "planned",
+      "keep": {
+        "id": "PZ8Kai1VvEL468NS2LLdGW",
+        "name": "Pocillopora",
+        "slug": "pocillopora"
+      },
+      "drop": {
+        "id": "BruaGKYCGDRQjkiQDnlmlr",
+        "name": "Cauliflower Coral",
+        "slug": "cauliflower-coral",
+        "references": 0
+      },
+      "redirect": "/corals/cauliflower-coral -> pocillopora",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "coral",
+      "taxon": "Favia favus",
+      "status": "planned",
+      "keep": {
+        "id": "IlX7xILobrukz7d5Jng2TG",
+        "name": "Favia Brain Coral",
+        "slug": "favia-favus"
+      },
+      "drop": {
+        "id": "BruaGKYCGDRQjkiQDnlmrB",
+        "name": "Honeycomb Brain Coral",
+        "slug": "honeycomb-brain-coral",
+        "references": 0
+      },
+      "redirect": "/corals/honeycomb-brain-coral -> favia-favus",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "plant",
+      "taxon": "Rotala rotundifolia",
+      "status": "planned",
+      "keep": {
+        "id": "plant-rotala-rotundifolia",
+        "name": "Rotala rotundifolia",
+        "slug": "rotala-rotundifolia"
+      },
+      "drop": {
+        "id": "7kdig6Bk6SZq4GZkXcVaBK",
+        "name": "Red Rotala",
+        "slug": "red-rotala",
+        "references": 32
+      },
+      "redirect": "/plants/red-rotala -> rotala-rotundifolia",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "invertebrate",
+      "taxon": "Neocaridina davidi",
+      "status": "planned",
+      "keep": {
+        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
+        "name": "Cherry Shrimp (Red Trade Form)",
+        "slug": "neocaridina-davidi-cherry"
+      },
+      "drop": {
+        "id": "IlX7xILobrukz7d5JngE2Q",
+        "name": "Blue Diamond Shrimp",
+        "slug": "neocaridina-blue-diamond",
+        "references": 13
+      },
+      "redirect": "/invertebrates/neocaridina-blue-diamond -> neocaridina-davidi-cherry",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "invertebrate",
+      "taxon": "Neocaridina davidi",
+      "status": "planned",
+      "keep": {
+        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
+        "name": "Cherry Shrimp (Red Trade Form)",
+        "slug": "neocaridina-davidi-cherry"
+      },
+      "drop": {
+        "id": "J1Tx0fWCuGNPno99A6iAOg",
+        "name": "Golden Back Yellow Shrimp",
+        "slug": "neocaridina-golden-back-yellow",
+        "references": 12
+      },
+      "redirect": "/invertebrates/neocaridina-golden-back-yellow -> neocaridina-davidi-cherry",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "invertebrate",
+      "taxon": "Neocaridina davidi",
+      "status": "planned",
+      "keep": {
+        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
+        "name": "Cherry Shrimp (Red Trade Form)",
+        "slug": "neocaridina-davidi-cherry"
+      },
+      "drop": {
+        "id": "invertebrate-neocaridina-davidi",
+        "name": "Red Cherry Shrimp",
+        "slug": "neocaridina-davidi",
+        "references": 37
+      },
+      "redirect": "/invertebrates/neocaridina-davidi -> neocaridina-davidi-cherry",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "invertebrate",
+      "taxon": "Neritina natalensis",
+      "status": "planned",
+      "keep": {
+        "id": "5oQB2MZ7gmZXjdwFqSs8fJ",
+        "name": "Nerite Snail",
+        "slug": "neritina-natalensis"
+      },
+      "drop": {
+        "id": "invertebrate-vittina-natalensis",
+        "name": "Zebra Nerite Snail",
+        "slug": "vittina-natalensis",
+        "references": 14
+      },
+      "redirect": "/invertebrates/vittina-natalensis -> neritina-natalensis",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "invertebrate",
+      "taxon": "Caridina dennerli",
+      "status": "planned",
+      "keep": {
+        "id": "J1Tx0fWCuGNPno99A7KIq7",
+        "name": "Sulawesi Cardinal Shrimp",
+        "slug": "caridina-dennerli"
+      },
+      "drop": {
+        "id": "sebdKYryWZgYP2rm3or1AM",
+        "name": "Sulawesi Red Cherry Shrimp",
+        "slug": "caridina-dennerli-red-cherry",
+        "references": 0
+      },
+      "redirect": "/invertebrates/caridina-dennerli-red-cherry -> caridina-dennerli",
+      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+    },
+    {
+      "type": "problem",
+      "taxon": "Ichthyophthirius multifiliis",
+      "status": "not-found",
+      "records": []
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Search, Menu, X, Sun, Moon, ChevronDown, Database, Calculator, Mail } from "lucide-react"
+import { Search, Menu, X, Sun, Moon, ChevronDown, Database, Compass, Mail } from "lucide-react"
 import { useState, useEffect, useRef } from "react"
 import { useTheme } from "@/lib/store"
 import SearchModal from "./SearchModal"
@@ -114,6 +114,15 @@ export default function Navbar({ databaseCounts }: { databaseCounts?: DatabaseCo
                           role="menu"
                           className="absolute left-0 top-full mt-2 w-64 bg-white dark:bg-slate-800 rounded-2xl shadow-2xl border border-gray-200 dark:border-slate-700 p-2"
                         >
+                          <Link
+                            href="/database"
+                            role="menuitem"
+                            onClick={() => setDbOpen(false)}
+                            className="flex items-center gap-2 px-3 py-2.5 mb-1 rounded-xl bg-aqua-50/70 dark:bg-aqua-950/40 text-sm font-semibold text-aqua-700 dark:text-aqua-300 hover:bg-aqua-50 dark:hover:bg-aqua-950/60 transition-colors"
+                          >
+                            <Compass className="w-4 h-4 shrink-0" />
+                            All database
+                          </Link>
                           {databaseNav.map((item) => (
                             <Link
                               key={item.href}

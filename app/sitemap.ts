@@ -5,8 +5,9 @@ import { HUB_SLUGS } from "@/lib/hubs"
 import { SETUP_COLLECTION_SLUGS } from "@/lib/collections"
 import { isValidSlugValue } from "@/lib/slug"
 import { filterWave1RedirectSources } from "@/lib/wave1-redirects"
+import { SITE_URL } from "@/lib/site"
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.aquamind.life"
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || SITE_URL
 
 export const revalidate = 3600
 
@@ -99,7 +100,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (!segment || !doc.slug) continue
     if (doc._type === "post" && !doc.publishedAt) continue
     // Skip slugs that cannot form a valid URL (e.g. the known legacy
-    // "Slug neocaridina-â€¦" record). Sanity data is not modified.
+    // "Slug neocaridina-…" record). Sanity data is not modified.
     if (doc._type === "post" && !isValidSlugValue(doc.slug)) continue
     const lastModified = doc._updatedAt || doc.publishedAt
     entries.push({

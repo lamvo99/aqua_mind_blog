@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react"
 import Link from "next/link"
 import { CheckCircle2, Fish, Info, Minus, Plus, RotateCcw, Search, TriangleAlert, X } from "lucide-react"
+import { celsiusToFahrenheit, cmToIn, fahrenheitToCelsius, gallonsToLiters, inToCm, litersToGallons, round, toCm } from "@/lib/calculators/units"
 import {
   checkTank,
   verdictLabel,
@@ -33,7 +34,7 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
   const [query, setQuery] = useState("")
   const [system, setSystem] = useState<AquariumSystem>("freshwater")
   const [volume, setVolume] = useState("")
-  const [unit, setUnit] = useState<"L" | "gal">("L")
+  const [unitSystem, setUnitSystem] = useState<"metric" | "imperial">("metric")
   const [length, setLength] = useState("")
   const [width, setWidth] = useState("")
   const [temperature, setTemperature] = useState("")
@@ -80,8 +81,23 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
     setError("")
   }
 
+  const switchUnits = (next: "metric" | "imperial") => {
+    if (next === unitSystem) return
+    const convert = (value: string, convertValue: (n: number) => number) =>
+      value === "" || !Number.isFinite(Number(value)) ? value : String(round(convertValue(Number(value))))
+
+    const toImperial = next === "imperial"
+    setVolume((value) => convert(value, toImperial ? litersToGallons : gallonsToLiters))
+    setLength((value) => convert(value, toImperial ? cmToIn : inToCm))
+    setWidth((value) => convert(value, toImperial ? cmToIn : inToCm))
+    setTemperature((value) =>
+      convert(value, toImperial ? celsiusToFahrenheit : fahrenheitToCelsius)
+    )
+    setUnitSystem(next)
+  }
+
   const calculate = () => {
-    const volumeL = unit === "L" ? Number(volume) : Number(volume) * 3.785
+    const volumeL = unitSystem === "metric" ? Number(volume) : gallonsToLiters(Number(volume))
     if (!Number.isFinite(volumeL) || volumeL <= 0) {
       setError("Enter a valid tank volume.")
       return
@@ -94,9 +110,14 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
     const context: TankContext = {
       system,
       volumeL,
-      lengthCm: length === "" ? null : Number(length),
-      widthCm: width === "" ? null : Number(width),
-      temperatureC: temperature === "" ? null : Number(temperature),
+      lengthCm: length === "" ? null : toCm(Number(length), unitSystem === "metric" ? "cm" : "in"),
+      widthCm: width === "" ? null : toCm(Number(width), unitSystem === "metric" ? "cm" : "in"),
+      temperatureC:
+        temperature === ""
+          ? null
+          : unitSystem === "metric"
+            ? Number(temperature)
+            : fahrenheitToCelsius(Number(temperature)),
       ph: ph === "" ? null : Number(ph),
       gh: gh === "" ? null : Number(gh),
     }
@@ -120,24 +141,24 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
           <div>
             <label htmlFor="compat-volume" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Tank volume</label>
             <div className="flex gap-2">
-              <input id="compat-volume" type="number" inputMode="decimal" value={volume} onChange={(e) => setVolume(e.target.value)} placeholder="e.g. 100" className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
-              <select aria-label="Volume unit" value={unit} onChange={(e) => setUnit(e.target.value as "L" | "gal")} className="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-2.5 text-sm">
-                <option value="L">L</option>
-                <option value="gal">US gal</option>
+              <input id="compat-volume" type="number" inputMode="decimal" value={volume} onChange={(e) => setVolume(e.target.value)} placeholder={unitSystem === "metric" ? "e.g. 100" : "e.g. 26"} className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
+              <select aria-label="Unit system" value={unitSystem} onChange={(e) => switchUnits(e.target.value as "metric" | "imperial")} className="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-2.5 text-sm">
+                <option value="metric">Metric (L · cm · °C)</option>
+                <option value="imperial">Imperial (US gal · in · °F)</option>
               </select>
             </div>
           </div>
           <div>
-            <label htmlFor="compat-length" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Tank length (cm, optional)</label>
-            <input id="compat-length" type="number" inputMode="decimal" value={length} onChange={(e) => setLength(e.target.value)} placeholder="e.g. 80" className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
+            <label htmlFor="compat-length" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Tank length ({unitSystem === "metric" ? "cm" : "in"}, optional)</label>
+            <input id="compat-length" type="number" inputMode="decimal" value={length} onChange={(e) => setLength(e.target.value)} placeholder={unitSystem === "metric" ? "e.g. 80" : "e.g. 31"} className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
           </div>
           <div>
-            <label htmlFor="compat-width" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Tank width (cm, optional)</label>
-            <input id="compat-width" type="number" inputMode="decimal" value={width} onChange={(e) => setWidth(e.target.value)} placeholder="e.g. 35" className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
+            <label htmlFor="compat-width" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Tank width ({unitSystem === "metric" ? "cm" : "in"}, optional)</label>
+            <input id="compat-width" type="number" inputMode="decimal" value={width} onChange={(e) => setWidth(e.target.value)} placeholder={unitSystem === "metric" ? "e.g. 35" : "e.g. 14"} className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
           </div>
           <div>
-            <label htmlFor="compat-temp" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Temperature (C, optional)</label>
-            <input id="compat-temp" type="number" inputMode="decimal" value={temperature} onChange={(e) => setTemperature(e.target.value)} placeholder="e.g. 25" className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
+            <label htmlFor="compat-temp" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">Temperature ({unitSystem === "metric" ? "°C" : "°F"}, optional)</label>
+            <input id="compat-temp" type="number" inputMode="decimal" value={temperature} onChange={(e) => setTemperature(e.target.value)} placeholder={unitSystem === "metric" ? "e.g. 25" : "e.g. 77"} className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" />
           </div>
           <div>
             <label htmlFor="compat-ph" className="block text-sm font-medium text-gray-700 dark:text-slate-300 mb-1.5">pH (optional)</label>
@@ -211,7 +232,7 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
                 return (
                   <details key={`${pair.speciesAId}-${pair.speciesBId}`} className="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3" open={pair.verdict === "not-recommended"}>
                     <summary className="cursor-pointer text-sm font-medium text-gray-900 dark:text-slate-100">
-                      {a?.name} + {b?.name} â€” {verdictLabel(pair.verdict)}
+                      {a?.name} + {b?.name} — {verdictLabel(pair.verdict)}
                     </summary>
                     <div className="mt-2 space-y-1.5">
                       {pair.factors.filter((f) => f.status !== "pass").map((factor) => <FactorRow key={factor.id} factor={factor} compact />)}

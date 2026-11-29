@@ -1,6 +1,7 @@
 import { getAllPosts } from '@/lib/posts'
+import { SITE_URL } from '@/lib/site'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.aquamind.life'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || SITE_URL
 
 export const revalidate = 3600
 

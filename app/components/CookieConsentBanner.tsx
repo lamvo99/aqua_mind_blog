@@ -133,11 +133,6 @@ function CustomizePanel({
       title: strings.cookie.categories.analytics,
       desc: strings.cookie.categories.analyticsDesc,
     },
-    {
-      key: 'advertising' as const,
-      title: strings.cookie.categories.advertising,
-      desc: strings.cookie.categories.advertisingDesc,
-    },
   ]
 
   return (

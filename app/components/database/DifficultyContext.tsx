@@ -25,6 +25,9 @@ export default function DifficultyContext({
   suitabilityConditions,
   reviewed = false,
 }: DifficultyContextProps) {
+  // Editorial context is only published when an editor has explicitly marked
+  // it reviewed. Unreviewed notes must never leak internal draft wording.
+  if (!reviewed) return null
   if (!context && !notRecommendedFor?.length) return null
   return (
     <section
@@ -33,16 +36,11 @@ export default function DifficultyContext({
     >
       <div className="flex flex-wrap items-center gap-2">
         <h3 id="difficulty-context-heading" className="text-sm font-semibold text-amber-950 dark:text-amber-100">
-          Difficulty qualification
+          Difficulty in context
         </h3>
         {contested && (
           <span className="rounded-full border border-amber-400 px-2 py-0.5 text-[11px] font-semibold text-amber-900 dark:border-amber-700 dark:text-amber-200">
-            Stored label contested
-          </span>
-        )}
-        {!reviewed && (
-          <span className="rounded-full border border-amber-300 px-2 py-0.5 text-[11px] font-medium text-amber-900 dark:border-amber-800 dark:text-amber-200">
-            Draft context — not approved
+            Sources disagree
           </span>
         )}
         {confidence && (
@@ -52,7 +50,7 @@ export default function DifficultyContext({
 
       {difficulty && (
         <p className="mt-2 text-xs text-amber-900 dark:text-amber-200">
-          Stored difficulty remains <strong>{difficulty}</strong>; this is a qualification, not a rewritten enum.
+          Care level: <strong>{difficulty}</strong>
         </p>
       )}
       {context && <p className="mt-1 text-sm leading-relaxed text-amber-950 dark:text-amber-100">{context}</p>}

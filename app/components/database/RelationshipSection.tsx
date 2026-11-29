@@ -5,6 +5,7 @@ import SanityImage from "@/app/components/SanityImage"
 import { urlFor } from "@/lib/sanity"
 import { ArrowRight } from "lucide-react"
 import { filterNavigableItems } from "@/lib/relationships"
+import { categoryLabel } from "@/lib/display-labels"
 
 interface RelationshipItem {
   _id: string
@@ -84,7 +85,7 @@ export default function RelationshipSection({
               )}
               {item.category && !((item.name || item.title || '').toLowerCase().includes(item.category.toLowerCase())) && (
                 <span className="text-[10px] font-medium px-1.5 py-0.5 rounded bg-aqua-100 dark:bg-aqua-900/50 text-aqua-700 dark:text-aqua-300 mt-0.5 inline-block">
-                  {item.category}
+                  {categoryLabel(item.category)}
                 </span>
               )}
             </div>

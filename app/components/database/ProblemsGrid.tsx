@@ -112,7 +112,7 @@ export default function ProblemsGrid({ problems }: ProblemsGridProps) {
                     : "bg-gray-100 dark:bg-slate-700 text-gray-600 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600"
                 }`}
               >
-                {problemCategoryIcon(cat)} {problemCategoryLabel(cat)}
+                <span aria-hidden="true">{problemCategoryIcon(cat)}</span> {problemCategoryLabel(cat)}
               </button>
             ))}
           </div>
@@ -148,7 +148,7 @@ export default function ProblemsGrid({ problems }: ProblemsGridProps) {
               </h3>
               {p.category && (
                 <span className="inline-block text-xs font-medium px-2 py-0.5 rounded-full bg-aqua-100 dark:bg-aqua-900/50 text-aqua-700 dark:text-aqua-300 mb-2">
-                  {problemCategoryIcon(p.category)} {problemCategoryLabel(p.category)}
+                  <span aria-hidden="true">{problemCategoryIcon(p.category)}</span> {problemCategoryLabel(p.category)}
                 </span>
               )}
               {p.excerpt && <p className="text-sm text-gray-500 dark:text-slate-400 line-clamp-2">{p.excerpt}</p>}

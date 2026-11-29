@@ -7,11 +7,11 @@ import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 
 export const metadata: Metadata = {
   title: "Aquarium Tools & Calculators",
-  description: "Free aquarium tools: setup planner, tank volume, water changes, COâ‚‚, dosing, pump flow, salt mixing, lighting and stocking calculators.",
+  description: "Free aquarium tools: setup planner, tank volume, water changes, CO₂, dosing, pump flow, salt mixing, lighting and stocking calculators.",
   alternates: { canonical: "https://www.aquamind.life/tools" },
   openGraph: {
     title: "Aquarium Tools & Calculators",
-    description: "Free aquarium tools: setup planner, tank volume, water changes, COâ‚‚, dosing, pump flow, salt mixing, lighting and stocking calculators.",
+    description: "Free aquarium tools: setup planner, tank volume, water changes, CO₂, dosing, pump flow, salt mixing, lighting and stocking calculators.",
     type: "website",
     locale: "en_US",
   },
@@ -50,7 +50,7 @@ export default function ToolsPage() {
       <div className="mb-10">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mb-3">Aquarium Tools</h1>
         <p className="text-lg text-gray-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Practical calculators to help you plan your aquarium â€” from tank volume to water changes and COâ‚‚.
+          Practical calculators to help you plan your aquarium — from tank volume to water changes and CO₂.
           Every tool explains its assumptions so you know exactly what the numbers mean.
         </p>
       </div>

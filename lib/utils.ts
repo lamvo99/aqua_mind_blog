@@ -54,3 +54,15 @@ export function estimateReadingTime(body: any[] | undefined) {
   const words = text.split(/\s+/).filter(Boolean).length
   return Math.max(1, Math.ceil(words / 200))
 }
+
+/**
+ * Reading time from plain body text (for example Sanity `pt::text(body)`).
+ * Returns null when the body is not available so listings can omit the label
+ * instead of showing a misleading "1 min read" placeholder.
+ */
+export function estimateReadingTimeFromText(text?: string | null) {
+  if (typeof text !== "string" || !text.trim()) return null
+  const words = text.trim().split(/\s+/).filter(Boolean).length
+  if (!words) return null
+  return Math.max(1, Math.ceil(words / 200))
+}

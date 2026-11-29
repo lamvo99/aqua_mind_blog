@@ -51,7 +51,6 @@ export default function CookieSettings() {
           {[
             { key: 'necessary' as const, title: strings.cookie.categories.necessary, desc: strings.cookie.categories.necessaryDesc, disabled: true },
             { key: 'analytics' as const, title: strings.cookie.categories.analytics, desc: strings.cookie.categories.analyticsDesc },
-            { key: 'advertising' as const, title: strings.cookie.categories.advertising, desc: strings.cookie.categories.advertisingDesc },
           ].map((cat) => (
             <label key={cat.key} className="flex items-start gap-3 p-3 rounded-xl bg-gray-50 dark:bg-slate-900/50 cursor-pointer">
               <input

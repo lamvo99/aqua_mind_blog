@@ -24,9 +24,9 @@ afterEach(() => {
 })
 
 describe('Footer accessibility', () => {
-  it('names the newsletter submit button and uses heading level 3 for footer sections', () => {
+  it('links to the single newsletter form and uses heading level 3 for footer sections', () => {
     render(<Footer />)
-    expect(screen.getByRole('button', { name: 'Subscribe' })).toBeTruthy()
+    expect(screen.getByRole('link', { name: 'Subscribe' }).getAttribute('href')).toBe('/#newsletter')
     expect(screen.getByRole('heading', { name: 'Learn', level: 3 })).toBeTruthy()
     expect(screen.getByRole('heading', { name: 'Explore', level: 3 })).toBeTruthy()
   })
