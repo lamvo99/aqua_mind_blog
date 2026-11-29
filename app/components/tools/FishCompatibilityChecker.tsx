@@ -52,7 +52,7 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
 
   const add = (s: CompatSpecies) => {
     if (selected.some((entry) => entry.species.slug === s.slug) || selected.length >= 8) return
-    setSelected([...selected, { species: s, count: 1 }])
+    setSelected([...selected, { species: s, count: s.schooling ? 6 : 1 }])
     setQuery("")
     setResult(null)
   }
@@ -211,7 +211,7 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
                 return (
                   <details key={`${pair.speciesAId}-${pair.speciesBId}`} className="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3" open={pair.verdict === "not-recommended"}>
                     <summary className="cursor-pointer text-sm font-medium text-gray-900 dark:text-slate-100">
-                      {a?.name} + {b?.name} — {verdictLabel(pair.verdict)}
+                      {a?.name} + {b?.name} â€” {verdictLabel(pair.verdict)}
                     </summary>
                     <div className="mt-2 space-y-1.5">
                       {pair.factors.filter((f) => f.status !== "pass").map((factor) => <FactorRow key={factor.id} factor={factor} compact />)}

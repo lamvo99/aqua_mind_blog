@@ -53,12 +53,14 @@ export default function WaterTestInterpreter({ species }: { species: SpeciesWate
 
   const calculate = () => {
     const readings: WaterReading[] = []
+    let invalid = false
     const add = (parameter: WaterReading["parameter"], key: string, unit: string, basis?: ReadingBasis) => {
       const raw = values[key]
       if (raw == null || raw.trim() === "") return
       const value = Number(raw)
       if (!Number.isFinite(value) || value < 0) {
         setError(`Enter a valid non-negative value for ${parameter}.`)
+        invalid = true
         return
       }
       readings.push({ parameter, value, unit, basis, method })
@@ -76,11 +78,11 @@ export default function WaterTestInterpreter({ species }: { species: SpeciesWate
     add("magnesium", "magnesium", "mg/L")
     add("phosphate", "phosphate", "mg/L")
     add("oxygen", "oxygen", "mg/L")
+    if (invalid) return
     if (readings.length === 0) {
       setError("Enter at least one water reading.")
       return
     }
-    if (error) return
     setResult(interpretWater({ system, stage, readings, species: speciesRanges }))
   }
 
