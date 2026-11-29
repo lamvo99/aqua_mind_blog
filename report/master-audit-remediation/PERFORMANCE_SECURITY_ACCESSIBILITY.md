@@ -9,11 +9,12 @@ Measured:
 - Representative tool pages: 110–117 kB First Load JS.
 - `/wiki`: 155 kB; `/posts`: 158 kB; `/species` listing: 158 kB.
 - No new dependency was added.
+- Lighthouse (desktop, local production build): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder` and `/tools/compatibility-checker`. See `evidence/lighthouse-summary.md` and the raw JSON files.
 
 Not measured:
 
-- Lighthouse / PageSpeed Insights, CrUX field data, INP/LCP on real devices. No PSI API key or authenticated Preview is available.
-- The build-size figures are from the Next.js build summary, not a lab performance score.
+- PageSpeed Insights field data, CrUX, and real-device INP/LCP. No PSI API key or authenticated Preview is available.
+- Mobile device emulation and slow-network runs.
 
 Existing protections retained:
 
@@ -22,12 +23,13 @@ Existing protections retained:
 - ISR/revalidate on listings and detail pages.
 - Lazy image loading below the fold.
 - Server pagination for posts and database listings.
+- `htmlLimitedBots: /.*/` forces metadata into `<head>` instead of streaming it after the shell.
 
 Remaining performance work:
 
 - Compatibility/Finder still receive a full species projection. A compact cached index is the next step if the payload grows.
 - The 218-card listing risk depends on the configured page size; verify on Preview.
-- Run Lighthouse mobile and desktop before release.
+- Run mobile Lighthouse and PSI before release.
 
 ## Security
 

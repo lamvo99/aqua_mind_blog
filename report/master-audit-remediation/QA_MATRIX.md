@@ -4,8 +4,8 @@
 
 | Gate | Command | Result |
 | --- | --- | --- |
-| Full test suite | `npx vitest run` | **856 passed / 856** (69 files) |
-| Baseline comparison | 794 tests, 789 pass / 5 stale failures | All 5 fixed; +62 new tests |
+| Full test suite | `npx vitest run` | **857 passed / 857** (69 files) |
+| Baseline comparison | 794 tests, 789 pass / 5 stale failures | All 5 fixed; +63 new tests |
 | Typecheck | `npx tsc --noEmit` | exit 0 |
 | Lint | `npx eslint` | exit 0 |
 | Production build | `npm run build` | exit 0 |
@@ -54,11 +54,12 @@ Evidence: `evidence/vitest-full.txt`, `evidence/build.txt`, `evidence/content-qu
 | 17 representative routes return 200 with H1/canonical | automated smoke |
 | No Loading placeholder in SSR HTML | automated smoke |
 | Redirect, 404, robots, sitemap | automated smoke |
+| Desktop Lighthouse on home/posts/wiki/finder/compat | pass — 100/100/100 |
 | Desktop/mobile visual QA on Preview | **blocked** — Preview SSO |
-| 320/360/390/768/1024/1440 overflow | **not run** — needs browser |
-| Keyboard-only dropdown/filters/forms | **not run** — needs browser |
+| 320/360/390/768/1024/1440 overflow | **not run** — needs device emulation |
+| Keyboard-only dropdown/filters/forms | **partially checked** — finder step 1→2, no console errors |
 | Screen-reader spot check | **not run** — needs browser/AT |
-| Lighthouse/PSI/CWV | **not run** — no PSI access/auth Preview |
+| Lighthouse/PSI/CWV | desktop lab pass; mobile/field not run |
 
 ## Release-gate status
 

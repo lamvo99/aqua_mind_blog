@@ -12,8 +12,14 @@ Verified in this pass:
 Not verified in this environment:
 
 - Actual Vercel Preview and authenticated visual QA (Preview is SSO-blocked).
-- Real-device touch targets, screen-reader output and Lighthouse/CrUX field data.
+- Real-device touch targets, screen-reader output and field CrUX data.
 - Pixel screenshots at 320/360/390/768/1024/1440. The layout changes are copy/component-level, but this still needs a browser pass before release.
+
+Verified in the in-app browser:
+
+- Lighthouse desktop: 100 accessibility / 100 best practices / 100 SEO on home, `/posts`, `/wiki`, `/finder` and the compatibility checker.
+- Finder interaction advanced from step 1 to step 2, with no console errors.
+- Home and finder screenshots render without visible layout breakage at the desktop viewport.
 
 ## Changes and expected effect
 

@@ -269,7 +269,7 @@ export default function PostsPageClient({
               onClick={() => selectGroup("")}
               className={`min-h-11 px-4 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
                 !activeGroup && !chosenCategory
-                  ? "bg-aqua-500 text-white shadow-sm"
+                  ? "bg-aqua-700 text-white shadow-sm"
                   : "bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:border-aqua-400 hover:text-aqua-600 dark:hover:text-aqua-400"
               }`}
             >
@@ -282,7 +282,7 @@ export default function PostsPageClient({
                 onClick={() => selectGroup(groupItem.id)}
                 className={`min-h-11 px-4 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
                   activeGroup === groupItem.id
-                    ? "bg-aqua-500 text-white shadow-sm"
+                    ? "bg-aqua-700 text-white shadow-sm"
                     : "bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:border-aqua-400 hover:text-aqua-600 dark:hover:text-aqua-400"
                 }`}
               >
@@ -306,6 +306,7 @@ export default function PostsPageClient({
         {paged.length > 0 ? (
           <>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <h2 className="sr-only">Article results</h2>
               {paged.map((post: any, index: number) => (
                 <PostCard key={post._id} post={post} priority={index < 3} />
               ))}
@@ -314,7 +315,7 @@ export default function PostsPageClient({
               <div className="mt-10 text-center">
                 <button
                   onClick={loadMore}
-                  className="inline-flex items-center gap-2 px-6 py-3 min-h-11 gradient-bg text-white font-medium rounded-xl hover:opacity-90 transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 min-h-11 bg-aqua-700 text-white font-medium rounded-xl hover:bg-aqua-800 transition-all"
                 >
                   {strings.posts.loadMore}
                 </button>
@@ -335,7 +336,7 @@ export default function PostsPageClient({
                       aria-current={pageNumber === currentPage ? "page" : undefined}
                       className={`inline-flex h-10 min-w-10 items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${
                         pageNumber === currentPage
-                          ? "gradient-bg text-white"
+                          ? "bg-aqua-700 text-white"
                           : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
                       }`}
                     >

@@ -213,7 +213,7 @@ export default function WikiHub({ items }: { items: WikiItem[] }) {
           onClick={() => setFilter({ type: "all" })}
           className={`min-h-11 px-4 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
             type === "all"
-              ? "bg-aqua-500 text-white shadow-sm"
+              ? "bg-aqua-700 text-white shadow-sm"
               : "bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:border-aqua-400"
           }`}
         >
@@ -226,7 +226,7 @@ export default function WikiHub({ items }: { items: WikiItem[] }) {
             onClick={() => setFilter({ type: t })}
             className={`min-h-11 px-4 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
               type === t
-                ? "bg-aqua-500 text-white shadow-sm"
+                ? "bg-aqua-700 text-white shadow-sm"
                 : "bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:border-aqua-400"
             }`}
           >
@@ -371,7 +371,7 @@ export default function WikiHub({ items }: { items: WikiItem[] }) {
             <Link
               key={link.href}
               href={link.href}
-              className="px-3 py-1.5 text-sm font-medium text-aqua-600 dark:text-aqua-400 bg-white dark:bg-slate-800 border border-aqua-200 dark:border-aqua-800 rounded-lg hover:border-aqua-400 dark:hover:border-aqua-600 transition-colors"
+              className="px-3 py-1.5 text-sm font-medium text-aqua-700 dark:text-aqua-300 bg-white dark:bg-slate-800 border border-aqua-200 dark:border-aqua-800 rounded-lg hover:border-aqua-600 dark:hover:border-aqua-500 transition-colors"
             >
               {link.label}
             </Link>

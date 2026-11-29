@@ -82,7 +82,7 @@ export default async function Home() {
               </div>
               <Link
                 href="/posts"
-                className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-aqua-600 dark:text-aqua-400 hover:text-aqua-700 dark:hover:text-aqua-300 transition-colors"
+                className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:text-aqua-800 dark:hover:text-aqua-200 transition-colors"
               >
                 {strings.home.viewAll} <ArrowRight className="w-3 h-3" />
               </Link>
@@ -190,7 +190,7 @@ export default async function Home() {
               </div>
               <Link
                 href="/posts"
-                className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-aqua-600 dark:text-aqua-400 hover:text-aqua-700 dark:hover:text-aqua-300 transition-colors"
+                className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:text-aqua-800 dark:hover:text-aqua-200 transition-colors"
               >
                 {strings.home.viewAll} <ArrowRight className="w-3 h-3" />
               </Link>

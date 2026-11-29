@@ -51,6 +51,12 @@ describe('master audit P0 — canonical host and metadata', () => {
       expect(headers).toContain('Strict-Transport-Security')
     })
   })
+
+  it('forces blocking metadata into <head> for every user agent', () => {
+    const nextConfig = require('../next.config.js')
+    expect(nextConfig.htmlLimitedBots).toBeInstanceOf(RegExp)
+    expect('anything'.match(nextConfig.htmlLimitedBots)).toBeTruthy()
+  })
 })
 
 describe('master audit P0 — crawlable rendering', () => {

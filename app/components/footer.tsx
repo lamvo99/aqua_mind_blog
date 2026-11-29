@@ -109,7 +109,6 @@ export default function Footer() {
               <Mail className="w-4 h-4" />
               {strings.newsletter.submit}
             </Link>
-            <p className="mt-3 text-xs text-slate-500">{strings.footer.yourEmail} · {strings.newsletter.pending}</p>
           </div>
         </div>
 

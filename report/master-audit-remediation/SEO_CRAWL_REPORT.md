@@ -42,6 +42,7 @@ Evidence: `evidence/local-smoke.txt`.
 - The Finder now server-renders the questions it asks, how results are ranked, and the compatibility follow-up link.
 - `/posts` keeps the Load More button but adds real `/posts?page=n` anchors for crawlers and JS-off users.
 - Paginated/filtered `/posts` URLs are `noindex, follow` to avoid cumulative duplicate indexing; the canonical remains `/posts`.
+- `htmlLimitedBots: /.*/` disables Next.js streaming metadata for every user agent, so title/description/canonical are emitted inside `<head>` on dynamic routes. Verified for `/posts` and `/species`; before the change their `<title>` appeared after `</head>`.
 
 ## Sitemap and robots
 

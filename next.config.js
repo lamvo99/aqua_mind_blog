@@ -11,6 +11,10 @@ function isActivatableWave1Group(group) {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Next 15 can stream metadata after the HTML shell for dynamic routes. That
+  // puts title/description in the body for crawlers and social scrapers that
+  // do not wait for streaming. Force blocking metadata for every user agent.
+  htmlLimitedBots: /.*/,
   // Allow tooling (E2E tests, CI) to build/serve into an isolated directory so the
   // normal `.next` build output is never replaced. Defaults to `.next`.
   distDir: process.env.NEXT_DIST_DIR || '.next',

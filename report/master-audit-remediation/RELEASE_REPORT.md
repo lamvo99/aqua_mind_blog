@@ -53,11 +53,12 @@ The local production build, full test suite, typecheck, lint and smoke checks ar
 
 | Gate | Result |
 | --- | --- |
-| `npx vitest run` | 856/856 passed |
+| `npx vitest run` | 857/857 passed |
 | `npx tsc --noEmit` | exit 0 |
 | `npx eslint` | exit 0 |
 | `npm run build` | exit 0 |
 | `node scripts/audit/local-smoke.mjs` | pass (17 routes, sitemap, robots, redirect, 404, headers) |
+| Lighthouse (desktop, local) | 100/100/100 on home, posts, wiki, finder and compatibility |
 | `npm run audit:content` | report only: 3 blockers, 80 review |
 | `npm run audit:duplicates` | dry-run: 12 planned, 0 executed |
 
