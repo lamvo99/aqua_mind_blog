@@ -153,5 +153,8 @@ describe('master audit P0 — content and UI correctness', () => {
     expect(footer).toContain('href="/#newsletter"')
     expect(footer).not.toContain('<form')
     expect(read('app/components/NewsletterSection.tsx')).toContain('id="newsletter"')
+    // The email field and submit button stack on narrow screens so the CTA
+    // cannot push the newsletter card wider than a 320 px viewport.
+    expect(read('app/components/NewsletterSection.tsx')).toContain('flex-col gap-2 sm:flex-row')
   })
 })

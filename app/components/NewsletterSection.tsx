@@ -70,7 +70,7 @@ export default function NewsletterSection() {
       {status === "error" && (
         <p className="mt-3 text-sm text-red-600 dark:text-red-400">{strings.newsletter.error}</p>
       )}
-      <form onSubmit={handleSubmit} className="flex gap-2 mt-4">
+      <form onSubmit={handleSubmit} className="mt-4 flex flex-col gap-2 sm:flex-row">
         <label htmlFor="newsletter-email" className="sr-only">{strings.newsletter.email}</label>
         <input
           id="newsletter-email"
@@ -79,12 +79,12 @@ export default function NewsletterSection() {
           onChange={(e) => setEmail(e.target.value)}
           placeholder={strings.newsletter.email}
           required
-          className="flex-1 px-4 py-2.5 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-xl text-sm text-gray-900 dark:text-slate-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-aqua-500/50"
+          className="w-full min-w-0 flex-1 px-4 py-2.5 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-xl text-sm text-gray-900 dark:text-slate-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-aqua-500/50"
         />
         <button
           type="submit"
           disabled={loading}
-          className="px-4 py-2.5 gradient-bg hover:opacity-90 text-white text-sm font-medium rounded-xl transition-all disabled:opacity-50 flex items-center gap-2"
+          className="flex w-full items-center justify-center gap-2 px-4 py-2.5 gradient-bg hover:opacity-90 text-white text-sm font-medium rounded-xl transition-all disabled:opacity-50 sm:w-auto"
         >
           {loading ? (
             <span className="inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
