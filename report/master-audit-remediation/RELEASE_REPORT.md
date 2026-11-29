@@ -13,7 +13,8 @@ The local production build, full test suite, typecheck, lint and smoke checks ar
 | Branch | `feat/master-audit-remediation-2026-11-29` |
 | Worktree | `tmp/master-audit-2026-11-29` |
 | Base | `8a33201` (`origin/main`) |
-| Release-candidate commit | `f4d0f1c` (`fix(audit): remediate master audit P0/P1 and add quality tooling`) |
+| Release-candidate code commit | `fbbcedc` (`fix(audit): move metadata into head and reach 100 Lighthouse accessibility`) |
+| Supporting commits | `f4d0f1c` remediation, `5735a83` blocker documentation |
 | Production commit (unchanged) | `8a33201` |
 | Production deployment (unchanged) | `8140717742` |
 
