@@ -23,6 +23,7 @@ Statuses: **fixed** (code/data changed in this branch), **already fixed** (verif
 | SEO-12 | Internal links should be automatic from article text | Not implemented; would require Sanity annotation writes and editorial approval | deferred | No content mutation in this pass |
 | SEO-13 | Programmatic landing pages (`/tank-size`, `/best`, `/compatibility/{a}-and-{b}`, `/legal`) | Not built; data thresholds and editorial sources are not in place for safe indexation | deferred | Avoid thin mass pages per task §8 |
 | SEO-14 | Split sitemap by collection + image sitemap | Current single sitemap is valid and under limits; splitting is optional | deferred | No crawl defect observed |
+| SEO-15 | Title/description streamed after `</head>` on dynamic `/posts` and `/species` | Next 15 streaming metadata placed tags after the shell. `htmlLimitedBots: /.*/` now forces blocking metadata; verified title index < `</head>` on both routes | fixed | `next.config.js`; local smoke/Lighthouse |
 
 ## P0/P1 — UI/UX (22 audit items)
 
@@ -50,6 +51,7 @@ Statuses: **fixed** (code/data changed in this branch), **already fixed** (verif
 | UX-20 | Compatibility accepts only °C/cm | Added Metric/Imperial switch for volume, length, width and temperature, with value conversion and explicit unit labels | fixed | `FishCompatibilityChecker.tsx`, `lib/calculators/units.ts`; unit tests |
 | UX-21 | Nitrogen Cycle “Next steps” suggests CO₂ calculator | Article relationships are already tag/topic mapped | already fixed | `lib/article-relationships.ts`, `tests/article-relationships.test.ts` |
 | UX-22 | Old `logo.png` / footer `h4` vs `logo-3d.png` / `h3` | Navbar and footer both use `logo-3d.png`; footer headings are `h3` | already fixed | `navbar.tsx`, `footer.tsx`, footer component test |
+| UX-23 | Low-contrast link/chip/tab text | Lighthouse found four contrast failures; fixed with aqua-700/slate changes and removal of the footer pending text. Desktop home/posts/wiki/finder/compat now score 100 accessibility. | fixed | `evidence/lighthouse-summary.md` |
 
 ## P0/P1 — data quality
 
