@@ -1,4 +1,4 @@
-import { MetadataRoute } from "next"
+﻿import { MetadataRoute } from "next"
 import { client } from "@/lib/sanity"
 import { STYLE_SLUGS } from "@/lib/styles"
 import { HUB_SLUGS } from "@/lib/hubs"
@@ -34,6 +34,8 @@ const LIST_PATHS = [
   { path: "/tools/lighting", priority: 0.6, frequency: "monthly" },
   { path: "/tools/stocking", priority: 0.6, frequency: "monthly" },
   { path: "/tools/compatibility-checker", priority: 0.6, frequency: "monthly" },
+    { path: "/tools/aquarium-water-test-interpreter", priority: 0.6, frequency: "monthly" },
+    { path: "/tools/aquarium-setup-cost-calculator", priority: 0.6, frequency: "monthly" },
   { path: "/tools/aquarium-calculator", priority: 0.6, frequency: "monthly" },
   { path: "/tools/diagnostic", priority: 0.6, frequency: "monthly" },
   { path: "/setup-planner", priority: 0.7, frequency: "monthly" },
@@ -97,7 +99,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (!segment || !doc.slug) continue
     if (doc._type === "post" && !doc.publishedAt) continue
     // Skip slugs that cannot form a valid URL (e.g. the known legacy
-    // "Slug neocaridina-…" record). Sanity data is not modified.
+    // "Slug neocaridina-â€¦" record). Sanity data is not modified.
     if (doc._type === "post" && !isValidSlugValue(doc.slug)) continue
     const lastModified = doc._updatedAt || doc.publishedAt
     entries.push({
@@ -162,3 +164,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return filterWave1RedirectSources(entries)
 }
+
+

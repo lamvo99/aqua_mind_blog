@@ -1,17 +1,17 @@
-import type { Metadata } from "next"
+﻿import type { Metadata } from "next"
 import Link from "next/link"
-import { Ruler, Droplets, Wind, Syringe, Beaker, Waves, FlaskConical, Lightbulb, Fish, ListChecks, HeartCrack, LayoutDashboard, Stethoscope, ArrowRight } from "lucide-react"
+import { Ruler, Droplets, Wind, Syringe, Beaker, Waves, FlaskConical, Lightbulb, Fish, ListChecks, HeartCrack, LayoutDashboard, Stethoscope, Wallet, ArrowRight } from "lucide-react"
 import { toolsNav } from "@/lib/navigation"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 
 export const metadata: Metadata = {
   title: "Aquarium Tools & Calculators",
-  description: "Free aquarium tools: setup planner, tank volume, water changes, CO₂, dosing, pump flow, salt mixing, lighting and stocking calculators.",
+  description: "Free aquarium tools: setup planner, tank volume, water changes, COâ‚‚, dosing, pump flow, salt mixing, lighting and stocking calculators.",
   alternates: { canonical: "https://www.aquamind.life/tools" },
   openGraph: {
     title: "Aquarium Tools & Calculators",
-    description: "Free aquarium tools: setup planner, tank volume, water changes, CO₂, dosing, pump flow, salt mixing, lighting and stocking calculators.",
+    description: "Free aquarium tools: setup planner, tank volume, water changes, COâ‚‚, dosing, pump flow, salt mixing, lighting and stocking calculators.",
     type: "website",
     locale: "en_US",
   },
@@ -31,6 +31,8 @@ const icons: Record<string, React.ReactNode> = {
   "/tools/compatibility-checker": <HeartCrack className="w-6 h-6" />,
   "/tools/aquarium-calculator": <LayoutDashboard className="w-6 h-6" />,
   "/tools/diagnostic": <Stethoscope className="w-6 h-6" />,
+  "/tools/aquarium-water-test-interpreter": <Droplets className="w-6 h-6" />,
+  "/tools/aquarium-setup-cost-calculator": <Wallet className="w-6 h-6" />,
 }
 
 export default function ToolsPage() {
@@ -48,7 +50,7 @@ export default function ToolsPage() {
       <div className="mb-10">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mb-3">Aquarium Tools</h1>
         <p className="text-lg text-gray-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Practical calculators to help you plan your aquarium — from tank volume to water changes and CO₂.
+          Practical calculators to help you plan your aquarium â€” from tank volume to water changes and COâ‚‚.
           Every tool explains its assumptions so you know exactly what the numbers mean.
         </p>
       </div>
@@ -77,3 +79,4 @@ export default function ToolsPage() {
     </div>
   )
 }
+

@@ -1,4 +1,4 @@
-export interface NavItem {
+﻿export interface NavItem {
   href: string
   label: string
   description?: string
@@ -22,7 +22,7 @@ export const databaseNav: NavItem[] = [
   { href: "/species", label: "Fish", description: "Freshwater & marine species with care parameters" },
   { href: "/invertebrates", label: "Invertebrates", description: "Shrimp, snails, crabs & reef invertebrates" },
   { href: "/plants", label: "Plants", description: "Aquatic plants by growth form & light" },
-  { href: "/corals", label: "Corals", description: "Reef corals — soft, LPS, SPS & NPS" },
+  { href: "/corals", label: "Corals", description: "Reef corals â€” soft, LPS, SPS & NPS" },
   { href: "/equipment", label: "Equipment", description: "Filters, lights, pumps & more" },
   { href: "/problems", label: "Problems", description: "Common issues with symptoms and checks" },
   { href: "/collections", label: "Collections", description: "Goal-based starting points for common setups" },
@@ -41,17 +41,19 @@ export const databaseCategories = [
 
 export const toolsNav: NavItem[] = [
   { href: "/setup-planner", label: "Setup Planner", description: "Personalized first-tank plan in minutes" },
-  { href: "/tools/aquarium-calculator", label: "Aquarium Calculator", description: "Volume, substrate, stocking, water, CO₂ & light on one screen" },
+  { href: "/tools/aquarium-calculator", label: "Aquarium Calculator", description: "Volume, substrate, stocking, water, COâ‚‚ & light on one screen" },
   { href: "/tools/aquarium-volume", label: "Aquarium Volume", description: "Calculate tank water volume" },
   { href: "/tools/water-change", label: "Water Change", description: "Plan water changes & parameter impact" },
-  { href: "/tools/co2", label: "CO₂ Estimator", description: "Estimate dissolved CO₂ from KH/pH" },
+  { href: "/tools/co2", label: "COâ‚‚ Estimator", description: "Estimate dissolved COâ‚‚ from KH/pH" },
   { href: "/tools/dosing", label: "Dosing", description: "Measure liquid fertilizers & medications" },
   { href: "/tools/reef-dosing", label: "Reef Dosing", description: "Calcium, alkalinity & magnesium doses by brand" },
   { href: "/tools/pump-flow", label: "Pump & Filter Flow", description: "Pick the right flow rate for your tank" },
   { href: "/tools/salt-mixing", label: "Salt Mixing", description: "Batch marine salt for reef water changes" },
   { href: "/tools/lighting", label: "Lighting", description: "Estimate LED watts for planted tanks" },
-  { href: "/tools/stocking", label: "Fish Stocking", description: "Check capacity with the 1″/gallon rule" },
-  { href: "/tools/compatibility-checker", label: "Compatibility Checker", description: "Check species compatibility & stocking together" },
+  { href: "/tools/stocking", label: "Fish Stocking", description: "Check capacity with the 1â€³/gallon rule" },
+  { href: "/tools/compatibility-checker", label: "Compatibility Checker", description: "Compare species care data, tank footprint and curated conflicts" },
+  { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter", description: "Interpret readings by system, species and units" },
+  { href: "/tools/aquarium-setup-cost-calculator", label: "Setup Cost Planner", description: "Estimate setup and running costs with editable US prices" },
   { href: "/tools/diagnostic", label: "Problem Diagnostic", description: "Pick symptoms and get ranked likely causes" },
 ]
 
@@ -62,3 +64,5 @@ export const problemCategories: string[] = [
   "fish",
   "equipment",
 ]
+
+
