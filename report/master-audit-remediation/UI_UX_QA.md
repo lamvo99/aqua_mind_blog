@@ -11,15 +11,21 @@ Verified in this pass:
 
 Not verified in this environment:
 
-- Actual Vercel Preview and authenticated visual QA (Preview is SSO-blocked).
-- Real-device touch targets, screen-reader output and field CrUX data.
-- Pixel screenshots at 320/360/390/768/1024/1440. The layout changes are copy/component-level, but this still needs a browser pass before release.
+- Real-device touch targets, screen-reader output and field CrUX data. Mobile widths were checked via same-origin iframe emulation, not a physical device.
+- Interactive result states of every calculator were not individually Lighthouse-audited.
+
+Verified on the Vercel Preview:
+
+- Preview `8148071356` accessed with the automation bypass; 17 routes return 200 without SSO.
+- No console errors and no horizontal overflow on the checked routes.
 
 Verified in the in-app browser:
 
-- Lighthouse desktop: 100 accessibility / 100 best practices / 100 SEO on home, `/posts`, `/wiki`, `/finder` and the compatibility checker.
+- Lighthouse desktop: 100 accessibility / 100 best practices / 100 SEO on local home, `/posts`, `/wiki`, `/finder` and the compatibility checker.
+- Preview Lighthouse: 100/100/100 on home and finder.
+- Preview routes `/`, `/posts`, `/wiki`, `/finder`, `/tools/compatibility-checker`: no console errors.
+- Horizontal overflow: none at 320/390/768/1440 on five key routes, and none at 320 on 18 additional routes.
 - Finder interaction advanced from step 1 to step 2, with no console errors.
-- Home and finder screenshots render without visible layout breakage at the desktop viewport.
 
 ## Changes and expected effect
 

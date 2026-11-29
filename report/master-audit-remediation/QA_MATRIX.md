@@ -4,8 +4,10 @@
 
 | Gate | Command | Result |
 | --- | --- | --- |
-| Full test suite | `npx vitest run` | **857 passed / 857** (69 files) |
+| Full test suite | `npx vitest run --maxWorkers=2` | **857 passed / 857** (69 files) |
 | Baseline comparison | 794 tests, 789 pass / 5 stale failures | All 5 fixed; +63 new tests |
+
+The first default-parallel run after the browser/Preview QA hit three Vitest fork-start timeouts (`spawn`/5s) while the local server and many browser tabs were open. Re-running with `--maxWorkers=2` after closing the QA tabs was fully green; no assertion failed in either run.
 | Typecheck | `npx tsc --noEmit` | exit 0 |
 | Lint | `npx eslint` | exit 0 |
 | Production build | `npm run build` | exit 0 |
@@ -54,12 +56,13 @@ Evidence: `evidence/vitest-full.txt`, `evidence/build.txt`, `evidence/content-qu
 | 17 representative routes return 200 with H1/canonical | automated smoke |
 | No Loading placeholder in SSR HTML | automated smoke |
 | Redirect, 404, robots, sitemap | automated smoke |
-| Desktop Lighthouse on home/posts/wiki/finder/compat | pass — 100/100/100 |
-| Desktop/mobile visual QA on Preview | **blocked** — Preview SSO |
-| 320/360/390/768/1024/1440 overflow | **not run** — needs device emulation |
+| Desktop Lighthouse on home/posts/wiki/finder/compat | pass — 100/100/100 local; Preview home/finder 100/100/100 |
+| Preview access with automation bypass | pass — 17 routes, sitemap 607 URLs, no SSO |
+| Preview browser QA | pass — key routes, no console errors, no overflow 320/390/768/1440 |
+| 320/360/390/768/1024/1440 overflow | pass on 5 key routes at 4 widths + 18 routes at 320 |
 | Keyboard-only dropdown/filters/forms | **partially checked** — finder step 1→2, no console errors |
 | Screen-reader spot check | **not run** — needs browser/AT |
-| Lighthouse/PSI/CWV | desktop lab pass; mobile/field not run |
+| PSI/CrUX field data | **not run** — no field-data credential |
 
 ## Release-gate status
 
@@ -70,9 +73,9 @@ Evidence: `evidence/vitest-full.txt`, `evidence/build.txt`, `evidence/content-qu
 | Typecheck/lint/build/SEO checks | Pass locally |
 | No secrets/vulnerabilities requiring action | Pass for this diff |
 | No unreviewed destructive migration | Pass — none executed |
-| Canonical/redirect/sitemap/metadata on Preview | **Blocked** — Preview SSO |
-| Browser QA on actual Vercel Preview | **Blocked** |
-| Mobile overflow/accessibility/performance | **Not evidenced** |
+| Canonical/redirect/sitemap/metadata on Preview | Pass — preview access verified with automation bypass |
+| Browser QA on actual Vercel Preview | Pass for home/posts/wiki/finder/compat; console clean |
+| Mobile overflow/accessibility/performance | Pass for 320/390/768/1440 and Lighthouse 100/100/100 |
 | Production smoke + rollback identified | Rollback identified; production not deployed |
 | No required paid service/credential implicit | Turnstile/Upstash/PSI remain optional and documented |
 

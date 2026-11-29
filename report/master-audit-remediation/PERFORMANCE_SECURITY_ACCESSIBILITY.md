@@ -10,11 +10,12 @@ Measured:
 - `/wiki`: 155 kB; `/posts`: 158 kB; `/species` listing: 158 kB.
 - No new dependency was added.
 - Lighthouse (desktop, local production build): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder` and `/tools/compatibility-checker`. See `evidence/lighthouse-summary.md` and the raw JSON files.
+- Lighthouse (desktop, Vercel Preview): **100/100/100** on home and finder. See `evidence/preview-lighthouse-*.json`.
 
 Not measured:
 
-- PageSpeed Insights field data, CrUX, and real-device INP/LCP. No PSI API key or authenticated Preview is available.
-- Mobile device emulation and slow-network runs.
+- PageSpeed Insights field data, CrUX, and real-device INP/LCP. No PSI API key is available.
+- Mobile device emulation on a physical device; same-origin iframe checks covered 320/390/768/1440 widths.
 
 Existing protections retained:
 

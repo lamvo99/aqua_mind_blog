@@ -2,9 +2,9 @@
 
 ## Status
 
-**Release candidate prepared; production NOT deployed.**
+**Release candidate prepared and Preview-verified; production NOT deployed.**
 
-The local production build, full test suite, typecheck, lint and smoke checks are green. Production deployment is blocked by the task’s mandatory Preview gate: the Vercel Preview deployment is SSO-protected and no authenticated Preview session or bypass token exists in this environment. Production therefore remains on `8a33201`.
+The local production build, full test suite, typecheck, lint, local smoke, Preview access, Preview browser QA, Lighthouse and mobile-overflow checks are green. Production remains on `8a33201` because the live-data P0s below are still not approved for a Sanity write.
 
 ## Branch and commit
 
@@ -13,8 +13,9 @@ The local production build, full test suite, typecheck, lint and smoke checks ar
 | Branch | `feat/master-audit-remediation-2026-11-29` |
 | Worktree | `tmp/master-audit-2026-11-29` |
 | Base | `8a33201` (`origin/main`) |
-| Release-candidate code commit | `fbbcedc` (`fix(audit): move metadata into head and reach 100 Lighthouse accessibility`) |
-| Supporting commits | `f4d0f1c` remediation, `5735a83` blocker documentation |
+| Release-candidate code commit | `89a0ac4` (`fix(ui): stack newsletter form on narrow screens`) |
+| Supporting commits | `f4d0f1c`, `fbbcedc`, `fb22f08` |
+| Preview deployment | `8148071356` — `https://aqua-mind-blog-dci7mh9sm-xing-zhuang-s-projects.vercel.app` |
 | Production commit (unchanged) | `8a33201` |
 | Production deployment (unchanged) | `8140717742` |
 
@@ -59,15 +60,18 @@ The local production build, full test suite, typecheck, lint and smoke checks ar
 | `npx eslint` | exit 0 |
 | `npm run build` | exit 0 |
 | `node scripts/audit/local-smoke.mjs` | pass (17 routes, sitemap, robots, redirect, 404, headers) |
+| Preview access (`preview-access.mjs`) | pass — 17 routes, sitemap 607 URLs, no SSO |
+| Preview browser QA | pass — no console errors, no overflow at 320/390/768/1440 on key routes |
 | Lighthouse (desktop, local) | 100/100/100 on home, posts, wiki, finder and compatibility |
+| Lighthouse (desktop, Preview) | 100/100/100 on home and finder |
 | `npm run audit:content` | report only: 3 blockers, 80 review |
 | `npm run audit:duplicates` | dry-run: 12 planned, 0 executed |
 
 ## Release blockers
 
-1. **Preview QA is inaccessible** — `https://<preview>` redirects to Vercel SSO. The task requires actual Preview browser QA, canonical/redirect/sitemap checks on Preview, and mobile/accessibility evidence before production. None can be produced without access.
-2. **Live data P0s remain** — two CJK excerpts and one malformed post slug are confirmed. Duplicate merges and taxonomy corrections are planned but not executed. These need editorial approval and a dataset export.
-3. **No Lighthouse/PSI/CWV or real-device accessibility evidence** — no PSI credential/Preview access in this environment.
+1. **Live data P0s remain** — two CJK excerpts and one malformed post slug are confirmed. Duplicate merges and taxonomy corrections are planned but not executed. These need editorial approval and a dataset export.
+2. **Field performance / real-device accessibility** — Preview Lighthouse is green, but PSI/CrUX field data, screen-reader spot checks and real-device INP are still not measured.
+3. **No production deploy approval for this branch** — the task allows production only after every gate, including the data P0s, is green.
 
 ## Rollback
 
@@ -77,7 +81,6 @@ The local production build, full test suite, typecheck, lint and smoke checks ar
 
 ## Required next actions
 
-1. Provide an authenticated Preview QA method (Vercel team access, protection bypass token, or an approved temporary protection disable).
-2. Approve and schedule the live data write: CJK fixes, post slug + 301, then duplicate merges in a single backed-up window.
-3. Run Lighthouse mobile/desktop, keyboard/screen-reader and 320–1440 overflow checks on Preview.
-4. If all gates pass, deploy this branch with the established Vercel process and run the production smoke checklist.
+1. Approve and schedule the live data write: CJK fixes, post slug + 301, then duplicate merges in a single backed-up window.
+2. Run the screen-reader and real-device spot checks; optionally add PSI field data.
+3. If the data write and remaining checks pass, deploy this branch with the established Vercel process and run the production smoke checklist.

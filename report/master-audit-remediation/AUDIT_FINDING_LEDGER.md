@@ -98,8 +98,9 @@ Statuses: **fixed** (code/data changed in this branch), **already fixed** (verif
 | EXP-7 | PWA/offline tools | manifest/service worker already present (pre-existing) | already present; offline stale-data warnings should be reviewed |
 | EXP-8 | Analytics events/consent mode | Deferred; no analytics provider/consent mode change was made | Avoid vendor/consent changes without approval |
 
-## Release blockers recorded at hand-off
+## Release status at hand-off
 
-1. **Preview QA gate** — Vercel Preview requires SSO; no authenticated session/bypass token is available. Production must not be deployed under the task’s release gates until Preview is accessible.
-2. **Live Sanity data fixes** — duplicate merges, CJK removal, category migration and slug/redirect changes are planned and evidenced but not executed. They are live-data mutations and need editorial approval plus a fresh export.
-3. **New vertical suites** — reef/shrimp/predator/pond require verified data fields, sources and formula review; implementing them without that data would violate the task’s no-fabrication rule.
+1. **Preview QA gate — resolved.** Preview deployment `8148071356` was accessed with the Vercel automation bypass. 17 routes return 200 without SSO, Preview Lighthouse is 100/100/100 on home and finder, and mobile overflow checks pass at 320/390/768/1440. See `evidence/preview-qa.md`.
+2. **Live Sanity data fixes — open.** Duplicate merges, CJK removal, category migration and slug/redirect changes are planned and evidenced but not executed. They are live-data mutations and need editorial approval plus a fresh export.
+3. **New vertical suites — deferred.** Reef/shrimp/predator/pond require verified data fields, sources and formula review; implementing them without that data would violate the task's no-fabrication rule.
+4. **Production deploy — not performed.** Production remains on `8a33201`. The data P0s above still block a release under the task's gates.

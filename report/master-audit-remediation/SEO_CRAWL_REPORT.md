@@ -51,6 +51,19 @@ Evidence: `evidence/local-smoke.txt`.
 - `lastModified` uses record `_updatedAt` where available.
 - No preview/staging host or draft URL observed.
 
+## Preview crawl
+
+Preview deployment `8148071356` was accessed with the Vercel automation bypass
+(`x-vercel-protection-bypass`, secret kept in `.env.local` only).
+
+- 17 representative routes returned `200` without an SSO redirect.
+- Titles and canonicals match the local build; `/finder` is `Aquarium Stocking Finder`.
+- Sitemap: 607 unique URLs, all on `https://www.aquamind.life`.
+- `robots.txt` reachable.
+- No protection setting was changed; the preview was not made public.
+
+Evidence: `evidence/preview-access.txt`, `evidence/preview-qa.md`.
+
 ## Not verified
 
 - Google Search Console / Bing index coverage, because no GSC/Bing credentials or export are available in this environment.
