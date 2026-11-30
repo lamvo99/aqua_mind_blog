@@ -51,7 +51,7 @@ const KEEP_SLUG = {
   "coral:Pocillopora damicornis": "pocillopora",
   "coral:Favia favus": "favia-favus",
   "plant:Rotala rotundifolia": "rotala-rotundifolia",
-  "invertebrate:Neocaridina davidi": "neocaridina-davidi-cherry",
+  "invertebrate:Neocaridina davidi": "neocaridina-davidi",
   "invertebrate:Neritina natalensis": "neritina-natalensis",
   "invertebrate:Caridina dennerli": "caridina-dennerli",
   "problem:Ich (White Spot Disease)": "ich-white-spot-disease",

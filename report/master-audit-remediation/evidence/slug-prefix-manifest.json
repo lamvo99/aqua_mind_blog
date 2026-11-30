@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-11-30T05:10:11.747Z",
+  "head": "executed",
+  "plan": [
+    {
+      "id": "coral-gorgonian",
+      "type": "coral",
+      "slug": "coral-gorgonian",
+      "target": "gorgonian",
+      "status": "planned"
+    },
+    {
+      "id": "coral-lobophytum-leather",
+      "type": "coral",
+      "slug": "coral-lobophytum-leather",
+      "target": "lobophytum-leather",
+      "status": "planned"
+    },
+    {
+      "id": "coral-porites",
+      "type": "coral",
+      "slug": "coral-porites",
+      "target": "porites",
+      "status": "planned"
+    },
+    {
+      "id": "coral-table-acropora",
+      "type": "coral",
+      "slug": "coral-table-acropora",
+      "target": "table-acropora",
+      "status": "planned"
+    },
+    {
+      "id": "coral-turbinaria",
+      "type": "coral",
+      "slug": "coral-turbinaria",
+      "target": "turbinaria",
+      "status": "planned"
+    },
+    {
+      "id": "equip-co2-diffuser",
+      "type": "equipment",
+      "slug": "equip-co2-diffuser",
+      "target": "co2-diffuser",
+      "status": "planned"
+    },
+    {
+      "id": "equip-co2-drop-checker",
+      "type": "equipment",
+      "slug": "equip-co2-drop-checker",
+      "target": "co2-drop-checker",
+      "status": "planned"
+    },
+    {
+      "id": "equip-t5-fluorescent-light",
+      "type": "equipment",
+      "slug": "equip-t5-fluorescent-light",
+      "target": "t5-fluorescent-light",
+      "status": "planned"
+    },
+    {
+      "id": "plant-bolbitis-heudelotii",
+      "type": "plant",
+      "slug": "plant-bolbitis-heudelotii",
+      "target": "bolbitis-heudelotii",
+      "status": "planned"
+    },
+    {
+      "id": "plant-cryptocoryne-parva",
+      "type": "plant",
+      "slug": "plant-cryptocoryne-parva",
+      "target": "cryptocoryne-parva",
+      "status": "planned"
+    },
+    {
+      "id": "plant-java-fern-narrow-leaf",
+      "type": "plant",
+      "slug": "plant-java-fern-narrow-leaf",
+      "target": "java-fern-narrow-leaf",
+      "status": "planned"
+    },
+    {
+      "id": "plant-java-fern-windelov",
+      "type": "plant",
+      "slug": "plant-java-fern-windelov",
+      "target": "java-fern-windelov",
+      "status": "planned"
+    },
+    {
+      "id": "plant-pogostemon-helferi",
+      "type": "plant",
+      "slug": "plant-pogostemon-helferi",
+      "target": "pogostemon-helferi",
+      "status": "planned"
+    },
+    {
+      "id": "plant-rotala-wallichii",
+      "type": "plant",
+      "slug": "plant-rotala-wallichii",
+      "target": "rotala-wallichii",
+      "status": "planned"
+    },
+    {
+      "id": "plant-thai-onion-plant",
+      "type": "plant",
+      "slug": "plant-thai-onion-plant",
+      "target": "thai-onion-plant",
+      "status": "planned"
+    },
+    {
+      "id": "problem-aiptasia-infestation",
+      "type": "problem",
+      "slug": "problem-aiptasia-infestation",
+      "target": "aiptasia-infestation",
+      "status": "planned"
+    },
+    {
+      "id": "problem-brown-jelly-disease",
+      "type": "problem",
+      "slug": "problem-brown-jelly-disease",
+      "target": "brown-jelly-disease",
+      "status": "planned"
+    },
+    {
+      "id": "problem-coral-bleaching",
+      "type": "problem",
+      "slug": "problem-coral-bleaching",
+      "target": "coral-bleaching",
+      "status": "planned"
+    },
+    {
+      "id": "problem-heater-stuck-off",
+      "type": "problem",
+      "slug": "problem-heater-stuck-off",
+      "target": "heater-stuck-off",
+      "status": "planned"
+    },
+    {
+      "id": "problem-heater-stuck-on",
+      "type": "problem",
+      "slug": "problem-heater-stuck-on",
+      "target": "heater-stuck-on",
+      "status": "planned"
+    },
+    {
+      "id": "problem-high-nitrate",
+      "type": "problem",
+      "slug": "problem-high-nitrate",
+      "target": "high-nitrate",
+      "status": "planned"
+    },
+    {
+      "id": "problem-high-nitrite",
+      "type": "problem",
+      "slug": "problem-high-nitrite",
+      "target": "high-nitrite",
+      "status": "planned"
+    },
+    {
+      "id": "problem-ph-crash",
+      "type": "problem",
+      "slug": "problem-ph-crash",
+      "target": "ph-crash",
+      "status": "planned"
+    },
+    {
+      "id": "problem-ph-drift",
+      "type": "problem",
+      "slug": "problem-ph-drift",
+      "target": "ph-drift",
+      "status": "planned"
+    },
+    {
+      "id": "problem-rapid-tissue-necrosis-rtn",
+      "type": "problem",
+      "slug": "problem-rapid-tissue-necrosis-rtn",
+      "target": "rapid-tissue-necrosis-rtn",
+      "status": "planned"
+    },
+    {
+      "id": "problem-slow-tissue-necrosis-stn",
+      "type": "problem",
+      "slug": "problem-slow-tissue-necrosis-stn",
+      "target": "slow-tissue-necrosis-stn",
+      "status": "planned"
+    }
+  ]
+}

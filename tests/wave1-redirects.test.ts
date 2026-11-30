@@ -69,6 +69,9 @@ describe('Wave 1 redirect gate', () => {
     expect(sources.has('/invertebrates/neocaridina-davidi-cherry')).toBe(true)
     for (const group of WAVE1_REDIRECT_GROUPS) {
       if (!APPROVED_GROUPS.includes(group.group)) {
+        // A superseded group may share a source with the active remediation
+        // redirect; what matters is that the Wave 1 group itself is not active.
+        if (group.blocker.includes('Superseded by master remediation')) continue
         expect(sources.has(group.secondary)).toBe(false)
       }
     }

@@ -92,6 +92,18 @@ function assertBackup() {
   return { path: backupPath, bytes: size }
 }
 
+/**
+ * Sanity's patch.set object treats keys as field names. Convert a dotted
+ * `slug.current` key into a full slug object so the mutation cannot create a
+ * literal "slug.current" field.
+ */
+async function normalizeSet(id, set) {
+  if (!("slug.current" in set)) return set
+  const doc = await client.getDocument(id)
+  const { ["slug.current"]: current, ...rest } = set
+  return { ...rest, slug: { ...(doc?.slug || {}), current } }
+}
+
 const patches = []
 const redirects = []
 const warnings = []
@@ -254,7 +266,8 @@ try {
   console.log(`Backup verified: ${backup.bytes} bytes`)
 
   for (const patch of patches) {
-    await client.patch(patch.id).set(patch.set).commit({ visibility: "sync" })
+    const set = await normalizeSet(patch.id, patch.set)
+    await client.patch(patch.id).set(set).commit({ visibility: "sync" })
   }
 
   for (const merge of mergeOps) {

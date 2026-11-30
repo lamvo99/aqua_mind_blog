@@ -91,6 +91,8 @@ describe('content quality — slugs', () => {
 
   it('flags redundant collection prefixes and malformed CO2 slugs for review', () => {
     expect(auditSlug('plant-java-fern')[0]).toMatchObject({ code: 'redundant-slug-prefix', severity: 'review' })
+    expect(auditSlug('problem-high-nitrate', 'slug', 'problem')[0].code).toBe('redundant-slug-prefix')
+    expect(auditSlug('fish-gasping-surface', 'slug', 'problem')).toEqual([])
     expect(auditSlug('co-cylinder')[0].code).toBe('malformed-co2-slug')
   })
 })

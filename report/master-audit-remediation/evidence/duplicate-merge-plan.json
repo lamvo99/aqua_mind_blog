@@ -1,141 +1,236 @@
 {
-  "generatedAt": "2026-11-30T02:47:05.842Z",
+  "generatedAt": "2026-11-30T05:20:22.102Z",
   "executed": false,
   "plan": [
     {
       "type": "species",
       "taxon": "Gasteropelecus sternicla",
-      "status": "planned",
-      "keep": {
-        "id": "ofTl1CTOUWuLwM28PxTEQ3",
-        "name": "Silver Hatchetfish",
-        "slug": "gasteropelecus-sternicla"
-      },
-      "drop": {
-        "id": "1z8rQFHeojDMTUo2hXSV4m",
-        "name": "Hatchetfish",
-        "slug": "gasteropelecus-sternicla-hatchetfish",
-        "references": 0
-      },
-      "redirect": "/species/gasteropelecus-sternicla-hatchetfish -> gasteropelecus-sternicla",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Hatchetfish",
+        "Silver Hatchetfish"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTEQ3",
+          "_type": "species",
+          "aliases": [
+            "Silver Hatchetfish",
+            "Gasteropelecus sternicla",
+            "Hatchetfish"
+          ],
+          "excerpt": "Care profile for Silver Hatchetfish (Gasteropelecus sternicla): 6.5 cm adult size, 24–28°C, pH 6–7.5, intermediate difficulty.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-1b823b9282e6d8dbf795cbeb9e662fd05dadc7c7-1400x1000-webp",
+              "_type": "reference"
+            }
+          },
+          "name": "Silver Hatchetfish",
+          "scientificName": "Gasteropelecus sternicla",
+          "slug": "gasteropelecus-sternicla",
+          "title": null
+        }
+      ]
     },
     {
       "type": "species",
       "taxon": "Poecilia sphenops",
-      "status": "planned",
-      "keep": {
-        "id": "PZ8Kai1VvEL468NS2LLaqK",
-        "name": "Molly",
-        "slug": "poecilia-sphenops-molly"
-      },
-      "drop": {
-        "id": "species-poecilia-sphenops",
-        "name": "Short-finned Molly",
-        "slug": "poecilia-sphenops",
-        "references": 0
-      },
-      "redirect": "/species/poecilia-sphenops -> poecilia-sphenops-molly",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Molly",
+        "Short-finned Molly"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "species-poecilia-sphenops",
+          "_type": "species",
+          "aliases": [
+            "Short-finned Molly",
+            "Poecilia sphenops",
+            "Molly"
+          ],
+          "excerpt": "A versatile livebearer that tolerates hard, even brackish water. Males reach 8 cm while females can grow to 12 cm.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-10bceb0c244412b004da238d28ade29c7f87a8af-559x357-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Short-finned Molly",
+          "scientificName": "Poecilia sphenops",
+          "slug": "poecilia-sphenops",
+          "title": null
+        }
+      ]
     },
     {
       "type": "coral",
       "taxon": "Caulastrea furcata",
-      "status": "planned",
-      "keep": {
-        "id": "IlX7xILobrukz7d5Jng29O",
-        "name": "Trumpet Coral",
-        "slug": "caulastrea-furcata"
-      },
-      "drop": {
-        "id": "coral-candy-cane-coral",
-        "name": "Candy Cane Coral",
-        "slug": "candy-cane-coral",
-        "references": 0
-      },
-      "redirect": "/corals/candy-cane-coral -> caulastrea-furcata",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Candy Cane Coral",
+        "Trumpet Coral"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "IlX7xILobrukz7d5Jng29O",
+          "_type": "coral",
+          "aliases": [
+            "Caulastraea furcata",
+            "Candy Cane Coral"
+          ],
+          "excerpt": "An LPS coral with trumpet-shaped polyps that extend feeding tentacles at night. Hardy and tolerant, making it suitable for beginners. Available in green, brown, and purple morphs.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-1092eec2b5dce437076bb7ba7cbfc198856a25bb-683x449-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Trumpet Coral",
+          "scientificName": "Caulastrea furcata",
+          "slug": "caulastrea-furcata",
+          "title": null
+        }
+      ]
     },
     {
       "type": "coral",
       "taxon": "Stylophora pistillata",
-      "status": "planned",
-      "keep": {
-        "id": "IlX7xILobrukz7d5JnvhK2",
-        "name": "Stylophora Coral",
-        "slug": "stylophora-pistillata"
-      },
-      "drop": {
-        "id": "sebdKYryWZgYP2rm3or0mk",
-        "name": "Cat's Paw Coral",
-        "slug": "stylophora-pistillata-catspaw",
-        "references": 0
-      },
-      "redirect": "/corals/stylophora-pistillata-catspaw -> stylophora-pistillata",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Cat's Paw Coral",
+        "Stylophora Coral"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "IlX7xILobrukz7d5JnvhK2",
+          "_type": "coral",
+          "aliases": [
+            "Stylophora Coral",
+            "Stylophora pistillata",
+            "Cat's Paw Coral"
+          ],
+          "excerpt": "A branching SPS coral with a distinctive fuzzy appearance from extended polyps. Hardy for an SPS coral, making it a good first Acropora-family species. Available in pink, purple, and brown.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-c1d412992f74fd401113bdb9245dc8dcdc722863-596x335-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Stylophora Coral",
+          "scientificName": "Stylophora pistillata",
+          "slug": "stylophora-pistillata",
+          "title": null
+        }
+      ]
     },
     {
       "type": "coral",
       "taxon": "Pocillopora damicornis",
-      "status": "planned",
-      "keep": {
-        "id": "PZ8Kai1VvEL468NS2LLdGW",
-        "name": "Pocillopora",
-        "slug": "pocillopora"
-      },
-      "drop": {
-        "id": "BruaGKYCGDRQjkiQDnlmlr",
-        "name": "Cauliflower Coral",
-        "slug": "cauliflower-coral",
-        "references": 0
-      },
-      "redirect": "/corals/cauliflower-coral -> pocillopora",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Cauliflower Coral",
+        "Pocillopora"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "PZ8Kai1VvEL468NS2LLdGW",
+          "_type": "coral",
+          "aliases": [
+            "Pocillopora",
+            "Pocillopora damicornis",
+            "Cauliflower Coral"
+          ],
+          "excerpt": "A branching SPS coral also known as Cauliflower Coral. Relatively hardy for an SPS. Good for beginner SPS keepers.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-09165655aac15c8867460a8610b0795eda6d7eb4-447x447-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Pocillopora",
+          "scientificName": "Pocillopora damicornis",
+          "slug": "pocillopora",
+          "title": null
+        }
+      ]
     },
     {
       "type": "coral",
       "taxon": "Favia favus",
-      "status": "planned",
-      "keep": {
-        "id": "IlX7xILobrukz7d5Jng2TG",
-        "name": "Favia Brain Coral",
-        "slug": "favia-favus"
-      },
-      "drop": {
-        "id": "BruaGKYCGDRQjkiQDnlmrB",
-        "name": "Honeycomb Brain Coral",
-        "slug": "honeycomb-brain-coral",
-        "references": 0
-      },
-      "redirect": "/corals/honeycomb-brain-coral -> favia-favus",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Favia Brain Coral",
+        "Honeycomb Brain Coral"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "IlX7xILobrukz7d5Jng2TG",
+          "_type": "coral",
+          "aliases": [
+            "Dipsastraea favus",
+            "Honeycomb Brain Coral"
+          ],
+          "excerpt": "A classic brain coral with a distinctive honeycomb pattern. Hardy LPS coral available in green, red, and purple. Night-feeding tentacles extend to capture food.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-76036346f52aa15b6f234fa6b085a2b5114bc260-1200x1200-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Favia Brain Coral",
+          "scientificName": "Favia favus",
+          "slug": "favia-favus",
+          "title": null
+        }
+      ]
     },
     {
       "type": "plant",
       "taxon": "Rotala rotundifolia",
-      "status": "planned",
-      "keep": {
-        "id": "plant-rotala-rotundifolia",
-        "name": "Rotala rotundifolia",
-        "slug": "rotala-rotundifolia"
-      },
-      "drop": {
-        "id": "7kdig6Bk6SZq4GZkXcVaBK",
-        "name": "Red Rotala",
-        "slug": "red-rotala",
-        "references": 32
-      },
-      "redirect": "/plants/red-rotala -> rotala-rotundifolia",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Red Rotala",
+        "Rotala rotundifolia"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "plant-rotala-rotundifolia",
+          "_type": "plant",
+          "aliases": [
+            "Rotala rotundifolia",
+            "Red Rotala"
+          ],
+          "excerpt": "Care profile for Rotala rotundifolia: medium-high light, medium CO₂, intermediate difficulty.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-e030cda2abb655e00ccdf31ac455e670bf1f5958-447x447-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Rotala rotundifolia",
+          "scientificName": "Rotala rotundifolia",
+          "slug": "rotala-rotundifolia",
+          "title": null
+        }
+      ]
     },
     {
       "type": "invertebrate",
       "taxon": "Neocaridina davidi",
       "status": "variety-keep",
       "keep": {
-        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
-        "name": "Cherry Shrimp (Red Trade Form)",
-        "slug": "neocaridina-davidi-cherry"
+        "id": "invertebrate-neocaridina-davidi",
+        "name": "Red Cherry Shrimp",
+        "slug": "neocaridina-davidi"
       },
       "drop": {
         "id": "IlX7xILobrukz7d5JngE2Q",
@@ -149,9 +244,9 @@
       "taxon": "Neocaridina davidi",
       "status": "variety-keep",
       "keep": {
-        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
-        "name": "Cherry Shrimp (Red Trade Form)",
-        "slug": "neocaridina-davidi-cherry"
+        "id": "invertebrate-neocaridina-davidi",
+        "name": "Red Cherry Shrimp",
+        "slug": "neocaridina-davidi"
       },
       "drop": {
         "id": "J1Tx0fWCuGNPno99A6iAOg",
@@ -162,75 +257,94 @@
     },
     {
       "type": "invertebrate",
-      "taxon": "Neocaridina davidi",
-      "status": "planned",
-      "keep": {
-        "id": "5oQB2MZ7gmZXjdwFqSs4kl",
-        "name": "Cherry Shrimp (Red Trade Form)",
-        "slug": "neocaridina-davidi-cherry"
-      },
-      "drop": {
-        "id": "invertebrate-neocaridina-davidi",
-        "name": "Red Cherry Shrimp",
-        "slug": "neocaridina-davidi",
-        "references": 37
-      },
-      "redirect": "/invertebrates/neocaridina-davidi -> neocaridina-davidi-cherry",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
-    },
-    {
-      "type": "invertebrate",
       "taxon": "Neritina natalensis",
-      "status": "planned",
-      "keep": {
-        "id": "5oQB2MZ7gmZXjdwFqSs8fJ",
-        "name": "Nerite Snail",
-        "slug": "neritina-natalensis"
-      },
-      "drop": {
-        "id": "invertebrate-vittina-natalensis",
-        "name": "Zebra Nerite Snail",
-        "slug": "vittina-natalensis",
-        "references": 14
-      },
-      "redirect": "/invertebrates/vittina-natalensis -> neritina-natalensis",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Nerite Snail",
+        "Zebra Nerite Snail"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "invertebrate-vittina-natalensis",
+          "_type": "invertebrate",
+          "aliases": [
+            "Neritina natalensis",
+            "Zebra Nerite",
+            "Vittina natalensis",
+            "Zebra Nerite Snail",
+            "Nerite Snail"
+          ],
+          "excerpt": "A striped, hard-working algae grazer that never overpopulates: its eggs are laid all over the glass but only hatch in brackish water, so they simply stay put. Prefers harder water (GH 6-20 dGH) with calcium for a healthy shell; watch for escapes, as it can climb out of open tanks.",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-34ac26138d9be42fcd2cb0e083509897851df578-447x447-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Zebra Nerite Snail",
+          "scientificName": "Vittina natalensis",
+          "slug": "vittina-natalensis",
+          "title": null
+        }
+      ]
     },
     {
       "type": "invertebrate",
       "taxon": "Caridina dennerli",
-      "status": "planned",
-      "keep": {
-        "id": "J1Tx0fWCuGNPno99A7KIq7",
-        "name": "Sulawesi Cardinal Shrimp",
-        "slug": "caridina-dennerli"
-      },
-      "drop": {
-        "id": "sebdKYryWZgYP2rm3or1AM",
-        "name": "Sulawesi Red Cherry Shrimp",
-        "slug": "caridina-dennerli-red-cherry",
-        "references": 0
-      },
-      "redirect": "/invertebrates/caridina-dennerli-red-cherry -> caridina-dennerli",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Sulawesi Cardinal Shrimp",
+        "Caridina omnipos"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "J1Tx0fWCuGNPno99A7KIq7",
+          "_type": "invertebrate",
+          "aliases": [
+            "Cardinal Shrimp",
+            "Sulawesi Shrimp",
+            "White Sock Shrimp",
+            "Sulawesi Red Cherry Shrimp"
+          ],
+          "excerpt": "A stunning red and white striped shrimp from the ancient lakes of Sulawesi, Indonesia. Unlike most Caridina, it thrives in warm, alkaline water (pH 7.5-8.5, 26-30°C).",
+          "mainImage": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-267e6afa17b92a987b4c5020b1dca367008e25f3-1200x900-jpg",
+              "_type": "reference"
+            }
+          },
+          "name": "Sulawesi Cardinal Shrimp",
+          "scientificName": "Caridina dennerli",
+          "slug": "caridina-dennerli",
+          "title": null
+        }
+      ]
     },
     {
       "type": "problem",
       "taxon": null,
-      "status": "planned",
-      "keep": {
-        "id": "J1Tx0fWCuGNPno99A7AE36",
-        "name": "Ich (White Spot Disease)",
-        "slug": "ich-white-spot-disease"
-      },
-      "drop": {
-        "id": "problem-white-spot-disease",
-        "name": "White Spot Disease (Ich)",
-        "slug": "white-spot-disease",
-        "references": 60
-      },
-      "redirect": "/problems/white-spot-disease -> ich-white-spot-disease",
-      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
+      "names": [
+        "Ich (White Spot Disease)",
+        "White Spot Disease (Ich)"
+      ],
+      "status": "single-record",
+      "records": [
+        {
+          "_id": "J1Tx0fWCuGNPno99A7AE36",
+          "_type": "problem",
+          "aliases": [
+            "White Spot Disease (Ich)"
+          ],
+          "excerpt": "The most common fish disease — caused by Ichthyophthirius multifiliis, appearing as small white spots like salt grains. Highly contagious but treatable with temperature increase and medication.",
+          "mainImage": null,
+          "name": "Ich (White Spot Disease)",
+          "scientificName": null,
+          "slug": "ich-white-spot-disease",
+          "title": "Ich (White Spot Disease)"
+        }
+      ]
     }
   ]
 }

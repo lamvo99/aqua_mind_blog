@@ -1,4 +1,5 @@
 const wave1 = require('./lib/wave1-redirects.json')
+const remediationRedirects = require('./lib/remediation-redirects.json')
 
 function isActivatableWave1Group(group) {
   return (
@@ -67,6 +68,8 @@ const nextConfig = {
         destination: '/corals/acan-lord',
         permanent: true,
       },
+      // Audited remediation: merged duplicates and de-prefixed slugs.
+      ...remediationRedirects,
       // Wave 1 redirects are data-driven. W1-09 and W1-10 are activated after
       // content migration/link updates; the remaining groups stay disabled until
       // their specialist/editorial gates are cleared.

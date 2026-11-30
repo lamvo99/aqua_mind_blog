@@ -69,6 +69,29 @@ describe('master audit P0 — canonical host and metadata', () => {
     })
   })
 
+  it('ships single-hop remediation redirects for merged and de-prefixed slugs', () => {
+    const nextConfig = require('../next.config.js')
+    return nextConfig.redirects().then((redirects: any[]) => {
+      const remediation = redirects.filter(
+        (redirect) => redirect.statusCode === 301 && !redirect.permanent
+      )
+      expect(remediation.length).toBeGreaterThanOrEqual(38)
+      const sources = new Set(redirects.map((redirect) => redirect.source))
+      expect(sources.size).toBe(redirects.length)
+      for (const redirect of remediation) {
+        expect(sources.has(redirect.destination), `${redirect.destination} must not be a redirect source`).toBe(false)
+        expect(redirect.destination).not.toBe(redirect.source)
+      }
+      expect(remediation.some((redirect) => redirect.source === '/equipment/co-cylinder')).toBe(true)
+    })
+  })
+
+  it('handles the malformed post slug in middleware because Next cannot match its space in a static redirect', () => {
+    const middleware = read('middleware.ts')
+    expect(middleware).toContain('/posts/Slug neocaridina-shrimp-reproduction-cycle')
+    expect(middleware).toContain('/posts/neocaridina-shrimp-reproduction-cycle')
+  })
+
   it('does not present the one-inch-per-gallon rule as capacity', () => {
     const page = read('app/tools/stocking/page.tsx')
     const calculator = read('lib/calculators/stocking.ts')

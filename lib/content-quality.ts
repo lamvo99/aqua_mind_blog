@@ -47,6 +47,15 @@ export const REDUNDANT_SLUG_PREFIXES = [
   "invertebrate-",
 ] as const
 
+const PREFIXES_BY_TYPE: Record<string, string[]> = {
+  coral: ["coral-"],
+  plant: ["plant-"],
+  equipment: ["equip-", "equipment-"],
+  problem: ["problem-"],
+  species: ["fish-"],
+  invertebrate: ["invert-", "invertebrate-"],
+}
+
 /** Text-level encoding and prose checks. */
 export function scanEditorialText(text: string | null | undefined, field = "text"): QualityIssue[] {
   if (typeof text !== "string" || !text.trim()) return []
@@ -116,7 +125,9 @@ export function auditScientificName(value: string | null | undefined, field = "s
     } else {
       const withoutQualifier = rest.replace(/^(?:cf\.|sp\.|spp\.)\s+/, "")
       const epithet = withoutQualifier.split(/\s+/)[0] || ""
-      valid = /^[a-z][a-zA-Z'’-]*$/.test(epithet)
+      valid =
+        /^[a-z][a-zA-Z'’-]*$/.test(epithet) ||
+        /^'[^']+'$/.test(withoutQualifier.trim())
     }
   }
 
@@ -134,7 +145,11 @@ export function auditScientificName(value: string | null | undefined, field = "s
 }
 
 /** Slug syntax, redundant collection prefixes and known malformed values. */
-export function auditSlug(value: string | null | undefined, field = "slug"): QualityIssue[] {
+export function auditSlug(
+  value: string | null | undefined,
+  field = "slug",
+  entityType?: string
+): QualityIssue[] {
   if (typeof value !== "string" || !value.trim()) {
     return [
       {
@@ -158,7 +173,8 @@ export function auditSlug(value: string | null | undefined, field = "slug"): Qua
     })
   }
 
-  const prefix = REDUNDANT_SLUG_PREFIXES.find((candidate) => slug.startsWith(candidate))
+  const candidates = (entityType && PREFIXES_BY_TYPE[entityType]) || REDUNDANT_SLUG_PREFIXES
+  const prefix = candidates.find((candidate) => slug.startsWith(candidate))
   if (prefix) {
     issues.push({
       code: "redundant-slug-prefix",
@@ -255,7 +271,7 @@ export function auditDisplayName(record: QualityRecord): QualityIssue[] {
 export function auditRecord(record: QualityRecord): QualityIssue[] {
   const issues: QualityIssue[] = [
     ...auditDisplayName(record),
-    ...auditSlug(record.slug),
+    ...auditSlug(record.slug, "slug", record._type),
     ...auditScientificName(record.scientificName),
     ...auditProblemCategory(record.title || record.name, record.category),
   ]

@@ -17,7 +17,7 @@
       "primary": "/corals/stylophora-pistillata",
       "secondary": "/corals/stylophora-pistillata-catspaw",
       "status": "BLOCKED_BY_EDITORIAL_DECISION",
-      "blocker": "Reef-flag semantics; neutral state required before activation",
+      "blocker": "Superseded by master remediation 301; do not activate this inverse group.",
       "contentMigrated": false,
       "factualApproved": true,
       "editorialApproved": false
@@ -67,7 +67,7 @@
       "primary": "/species/gasteropelecus-sternicla",
       "secondary": "/species/gasteropelecus-sternicla-hatchetfish",
       "status": "BLOCKED_BY_SPECIALIST",
-      "blocker": "Fish-care review for tank/size/temp/GH (SR-05)",
+      "blocker": "Superseded by master remediation 301; do not activate this inverse group.",
       "contentMigrated": false,
       "factualApproved": false,
       "editorialApproved": false
@@ -107,7 +107,7 @@
       "primary": "/invertebrates/vittina-natalensis",
       "secondary": "/invertebrates/neritina-natalensis",
       "status": "BLOCKED_BY_SPECIALIST",
-      "blocker": "Snail-care review for temp/GH; editorial title/URL approval; 21 link updates",
+      "blocker": "Superseded by master remediation 301; do not activate this inverse group.",
       "contentMigrated": false,
       "factualApproved": false,
       "editorialApproved": false

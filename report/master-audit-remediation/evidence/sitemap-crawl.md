@@ -1,7 +1,7 @@
 # Sitemap crawl
 
-Base: https://aqua-mind-blog-py489vqqm-xing-zhuang-s-projects.vercel.app
-URLs: 606
-Passed: 606
+Base: http://localhost:3001
+URLs: 597
+Passed: 597
 Failed: 0
 

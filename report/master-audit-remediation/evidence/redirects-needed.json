@@ -11,6 +11,31 @@
       "statusCode": 301
     },
     {
+      "source": "/corals/coral-gorgonian",
+      "destination": "/corals/gorgonian",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-lobophytum-leather",
+      "destination": "/corals/lobophytum-leather",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-porites",
+      "destination": "/corals/porites",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-table-acropora",
+      "destination": "/corals/table-acropora",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-turbinaria",
+      "destination": "/corals/turbinaria",
+      "statusCode": 301
+    },
+    {
       "source": "/corals/honeycomb-brain-coral",
       "destination": "/corals/favia-favus",
       "statusCode": 301
@@ -21,8 +46,23 @@
       "statusCode": 301
     },
     {
-      "source": "/equipments/co-cylinder",
-      "destination": "/equipments/co2-cylinder",
+      "source": "/equipment/co-cylinder",
+      "destination": "/equipment/co2-cylinder",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-co2-diffuser",
+      "destination": "/equipment/co2-diffuser",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-co2-drop-checker",
+      "destination": "/equipment/co2-drop-checker",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-t5-fluorescent-light",
+      "destination": "/equipment/t5-fluorescent-light",
       "statusCode": 301
     },
     {
@@ -31,13 +71,43 @@
       "statusCode": 301
     },
     {
-      "source": "/invertebrates/neocaridina-davidi",
-      "destination": "/invertebrates/neocaridina-davidi-cherry",
+      "source": "/invertebrates/neritina-natalensis",
+      "destination": "/invertebrates/vittina-natalensis",
       "statusCode": 301
     },
     {
-      "source": "/invertebrates/vittina-natalensis",
-      "destination": "/invertebrates/neritina-natalensis",
+      "source": "/plants/plant-bolbitis-heudelotii",
+      "destination": "/plants/bolbitis-heudelotii",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-cryptocoryne-parva",
+      "destination": "/plants/cryptocoryne-parva",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-java-fern-narrow-leaf",
+      "destination": "/plants/java-fern-narrow-leaf",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-java-fern-windelov",
+      "destination": "/plants/java-fern-windelov",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-pogostemon-helferi",
+      "destination": "/plants/pogostemon-helferi",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-rotala-wallichii",
+      "destination": "/plants/rotala-wallichii",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-thai-onion-plant",
+      "destination": "/plants/thai-onion-plant",
       "statusCode": 301
     },
     {
@@ -51,6 +121,61 @@
       "statusCode": 301
     },
     {
+      "source": "/problems/problem-aiptasia-infestation",
+      "destination": "/problems/aiptasia-infestation",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-brown-jelly-disease",
+      "destination": "/problems/brown-jelly-disease",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-coral-bleaching",
+      "destination": "/problems/coral-bleaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-heater-stuck-off",
+      "destination": "/problems/heater-stuck-off",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-heater-stuck-on",
+      "destination": "/problems/heater-stuck-on",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-high-nitrate",
+      "destination": "/problems/high-nitrate",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-high-nitrite",
+      "destination": "/problems/high-nitrite",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-ph-crash",
+      "destination": "/problems/ph-crash",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-ph-drift",
+      "destination": "/problems/ph-drift",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-rapid-tissue-necrosis-rtn",
+      "destination": "/problems/rapid-tissue-necrosis-rtn",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-slow-tissue-necrosis-stn",
+      "destination": "/problems/slow-tissue-necrosis-stn",
+      "statusCode": 301
+    },
+    {
       "source": "/problems/white-spot-disease",
       "destination": "/problems/ich-white-spot-disease",
       "statusCode": 301
@@ -61,8 +186,8 @@
       "statusCode": 301
     },
     {
-      "source": "/species/poecilia-sphenops",
-      "destination": "/species/poecilia-sphenops-molly",
+      "source": "/species/poecilia-sphenops-molly",
+      "destination": "/species/poecilia-sphenops",
       "statusCode": 301
     }
   ]
