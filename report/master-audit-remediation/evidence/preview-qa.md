@@ -1,10 +1,10 @@
 # Preview QA — protected deployment access
 
-Date: 2026-11-29  
-Branch: `feat/master-audit-remediation-2026-11-29`  
-Preview commit: `89a0ac4` (`fix(ui): stack newsletter form on narrow screens`)  
-Preview deployment: `8148071356`  
-Preview URL: `https://aqua-mind-blog-dci7mh9sm-xing-zhuang-s-projects.vercel.app`
+Date: 2026-11-30
+Branch: `feat/master-audit-remediation-2026-11-29`
+Preview commit: `45f544a`
+Preview deployment: `8156715589`
+Preview URL: `https://aqua-mind-blog-py489vqqm-xing-zhuang-s-projects.vercel.app`
 
 ## Access method
 
@@ -16,37 +16,51 @@ Vercel Deployment Protection is enabled. Access was verified with the project's
 - Browser checks set the bypass cookie once via the documented query parameter, then use the clean preview URL.
 - No Vercel protection setting was changed and the preview was not made public.
 
-## HTTP access result
+## HTTP access
 
 `node scripts/audit/preview-access.mjs` → **PREVIEW ACCESS PASS**
 
 - 17 routes returned `200` with no SSO redirect.
 - Canonicals resolve to `https://www.aquamind.life`.
-- Sitemap: 607 URLs, all on the www host.
-- `robots.txt` reachable.
-- `/finder` title is `Aquarium Stocking Finder` (confirms the new branch build, not the old deployment).
+- Sitemap: **606** unique www URLs.
+- `/finder` title is `Aquarium Stocking Finder`.
+- `/tools/stocking` is `Aquarium Stocking Review`.
 
-Evidence: `preview-access.txt`.
+## Full crawl
+
+`node scripts/audit/crawl-sitemap.mjs` against Preview:
+
+- **606/606 URLs passed**
+- status 200
+- canonical matches the sitemap URL
+- title + description present
+- no accidental `noindex`
 
 ## Browser QA
 
 | Check | Result |
 | --- | --- |
-| Preview loaded in browser with bypass cookie | pass |
-| `/`, `/posts`, `/wiki`, `/finder`, `/tools/compatibility-checker` | pass |
-| Console errors | 0 on all checked routes |
+| `/`, `/posts`, `/wiki`, `/finder` | pass |
+| `/tools/compatibility-checker` | pass |
+| `/tools/aquarium-water-test-interpreter` | pass |
+| `/tools/stocking` | pass |
+| Console errors | 0 on all seven routes |
 | Lighthouse accessibility | 100 |
 | Lighthouse best practices | 100 |
 | Lighthouse SEO | 100 |
 | Failures reported by Lighthouse | none |
-| Horizontal overflow, 5 key routes at 320/390/768/1440 | none |
-| Horizontal overflow, 18 additional routes at 320 | none |
+| Overflow at 320/390/768/1440 | none on seven routes |
+| Finder interaction | step 1 → 2, no errors |
+| Stocking interaction | 24 cm total, 0 review/0 unknown, no errors |
 
-Raw preview Lighthouse: `preview-lighthouse-home.json`, `preview-lighthouse-finder.json`.
+Raw preview Lighthouse: `preview-lighthouse-home.json`, `preview-lighthouse-finder.json`, `preview-lighthouse-stocking.json`.
+
+Screenshots: `evidence/screenshots/` (desktop home/stocking; 320/390 home, stocking, compatibility).
 
 ## Remaining QA gaps
 
 - Real-device / screen-reader spot checks.
-- PageSpeed Insights field data (no PSI credential).
-- The interactive result states of the compatibility checker and water interpreter were not separately Lighthouse-audited.
-- Data P0 fixes (CJK text, malformed post slug, duplicate merges) are still not applied, so the content itself is unchanged.
+- PSI field data (no credential).
+- 200% zoom and reduced-motion checks.
+- Interactive result states of every calculator were not individually Lighthouse-audited.
+- Data remediation is not executed, so the three content blockers and duplicate records remain live.

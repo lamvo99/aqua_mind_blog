@@ -5,6 +5,25 @@ Source: `Báo cáo Audit aquamind.life` (29 Nov 2026, 27 pages) and
 
 Statuses: **fixed** (code/data changed in this branch), **already fixed** (verified present before this branch), **not reproducible** (current code/data does not show the finding), **blocked** (requires external approval/credentials or a live-data mutation that is unsafe without review), **deferred** (in scope but not delivered in this pass, with reason).
 
+## 2026-11-30 delta — authoritative for the one-pass remediation
+
+This section supersedes any older `deferred`/`blocked` row below where it conflicts.
+
+| Area | Previous status | New status |
+| --- | --- | --- |
+| Stocking calculator 1-inch rule (FEAT-3) | deferred | **fixed** — replaced with a no-capacity screening review; tests in `tests/calculators.test.ts` |
+| Diagnostic duplication (UX-10) | partial | **fixed** — `/tools/diagnostic` permanently redirects to `/problems/diagnose`; removed from nav/sitemap/tools |
+| Local save disclosure (FEAT-8) | deferred | **fixed** — visible browser-only notice + test |
+| PWA offline stale data (EXP-7) | audit only | **fixed** — offline banner warns cached guidance may be stale + test |
+| Preview gate | blocked | **verified** — deployment `8156715589`, 17 routes, 606/606 sitemap crawl, Lighthouse 100/100/100 on 7 routes |
+| Mobile overflow | not evidenced | **fixed/verified** — newsletter overflow found at 320 px and fixed; no overflow at 320/390/768/1440 |
+| CJK excerpts, malformed post slug | blocked | **execution-ready, credential-blocked** — 18-patch manifest ready; Sanity token returns HTTP 401 |
+| Duplicate merges | 11 pairs / 12 candidates unresolved | **execution-ready, credential-blocked** — 11 true merges + 2 retained Neocaridina varieties; exact IDs/reference counts in manifest |
+| Taxonomy (7 Algae records) | review only | **execution-ready, credential-blocked** — 4 coral + 3 pest target categories mapped to existing enum |
+| Redundant slug prefixes (31) | open | **reviewed/accepted for a separate SEO migration** — cosmetic valid URLs; changing 31 requires a redirect-heavy batch with SEO ownership |
+| Remaining scientific-name warnings | 32 review | **scanner false positives reduced to 0 for valid genus/variety/cultivar forms**; only true issues remain |
+| Product-expansion suites | deferred | **evidence-blocked** — required verified fields/sources are absent; no fabricated coefficients |
+
 ## P0/P1 — technical SEO, metadata, rendering
 
 | ID | Audit finding | Verified state | Status | Evidence / file |
@@ -98,9 +117,9 @@ Statuses: **fixed** (code/data changed in this branch), **already fixed** (verif
 | EXP-7 | PWA/offline tools | manifest/service worker already present (pre-existing) | already present; offline stale-data warnings should be reviewed |
 | EXP-8 | Analytics events/consent mode | Deferred; no analytics provider/consent mode change was made | Avoid vendor/consent changes without approval |
 
-## Release status at hand-off
+## Release status at hand-off (2026-11-30)
 
-1. **Preview QA gate — resolved.** Preview deployment `8148071356` was accessed with the Vercel automation bypass. 17 routes return 200 without SSO, Preview Lighthouse is 100/100/100 on home and finder, and mobile overflow checks pass at 320/390/768/1440. See `evidence/preview-qa.md`.
-2. **Live Sanity data fixes — open.** Duplicate merges, CJK removal, category migration and slug/redirect changes are planned and evidenced but not executed. They are live-data mutations and need editorial approval plus a fresh export.
-3. **New vertical suites — deferred.** Reef/shrimp/predator/pond require verified data fields, sources and formula review; implementing them without that data would violate the task's no-fabrication rule.
-4. **Production deploy — not performed.** Production remains on `8a33201`. The data P0s above still block a release under the task's gates.
+1. **Preview QA gate — verified.** Deployment `8156715589` is accessible with the automation bypass; 17 routes return 200 without SSO; 606/606 sitemap URLs crawl clean on Preview; Lighthouse is 100/100/100 on home, posts, wiki, finder, compatibility, water interpreter and stocking review; no console errors; no overflow at 320/390/768/1440.
+2. **Live Sanity data fixes — credential-blocked.** The local `SANITY_API_TOKEN` returns HTTP 401 for mutation and export. The exact 18-patch/11-merge/13-redirect manifest and rollback snapshot are ready. No mutation was performed.
+3. **New vertical suites — evidence-blocked.** Reef/shrimp/predator/pond need verified fields, sources and formulas; implementing them without that data would violate the no-fabrication rule.
+4. **Production deploy — not performed.** Production remains on `8a33201` until the data remediation and rerun of gates complete.

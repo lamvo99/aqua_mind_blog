@@ -1,8 +1,8 @@
 # Baseline — master audit remediation
 
-Date: 2026-11-29  
-Branch: `feat/master-audit-remediation-2026-11-29`  
-Worktree: `tmp/master-audit-2026-11-29`  
+Date: 2026-11-29
+Branch: `feat/master-audit-remediation-2026-11-29`
+Worktree: `tmp/master-audit-2026-11-29`
 Starting commit: `8a33201` (`origin/main`, utility suite release)
 
 ## Production state at start

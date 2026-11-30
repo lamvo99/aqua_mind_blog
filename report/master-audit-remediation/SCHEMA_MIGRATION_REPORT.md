@@ -2,47 +2,63 @@
 
 ## Result
 
-**No Sanity schema change and no production migration was performed in this branch.**
+**No Sanity schema change and no production data mutation was performed.** The local `SANITY_API_TOKEN` is invalid for both mutation and export (HTTP 401), so the prepared data migration could not execute.
 
-The task permits schema extensions, but every field must be consumed by a real feature and migrated safely. The remediation in this pass is code-only: metadata, rendering, labels, units, rate limiting, audit tooling and UI copy. None of it requires a schema change.
+## Fields reused
 
-## Fields already present and reused
+The code and prepared migration use existing fields only:
 
-The detail and utility work relies on existing fields, including:
+- `slug.current`
+- `excerpt`, `description`
+- `scientificName`, `aliases`
+- `category`
+- `compatibleSpecies`, `compatiblePlants`, `compatibleInvertebrates`, `predatorPrey`, `relatedProblems`, etc.
+- `post.slug`
 
-- Species: `waterType`, `sizeCm`, `tankSizeMinL`, `minTankLengthCm`, `minTankWidthCm`, `tempMinC/MaxC`, `phMin/Max`, `ghMin/Max`, `temperament`, `waterZone`, `schooling`, `diet`, `isPredator`, `compatibleSpecies`, `incompatibleSpecies`, `predatorPrey`.
-- Corals/plants/invertebrates/equipment: the care fields already projected by `lib/database.ts` and `lib/compare.ts`.
-- Problems: `category`, `symptoms`, `excerpt`.
-- Posts: `body`, `publishedAt`, `author`, `categories`, `tags`.
-- Social/meta: `seo.metaTitle`, `seo.metaDescription`, `mainImage`.
+No new schema type or field was required for the stocking review, diagnostic consolidation, save disclosure or offline notice.
 
-## Proposed migrations (not executed)
+## Prepared (not executed) data migration
 
-| Migration | Why it is needed | Risk | Prerequisite |
-| --- | --- | --- | --- |
-| `commonNames[] {lang,name,isPrimary}` backfill | Merge duplicate display names without deleting valid local names | Low–medium | Duplicate approval + dataset export |
-| Canonical enums (`waterType: marine`, difficulty rank, placement multi-select, problem taxonomy) | Remove duplicate/raw values from filters and cards | Medium | Per-collection mapping review and dry-run counts |
-| `completenessScore` / `editorialStatus` | Gate thin pages and unpublished editorial context | Medium | Editorial workflow decision |
-| `reviewedBy`, `reviewedAt`, `sources[]` | Show real E-E-A-T signals only when a reviewer/source exists | Medium | Named reviewer and source records |
-| Shrimp/reef/predator/pond fields | Unlock new vertical tools | High | Verified sources, formulas, product composition |
-| `redirect {from,to,statusCode}` | Data-driven 301s for merged records/slug changes | Medium | Reference migration + crawl verification |
+`scripts/audit/remediate-data.mjs` will, once a valid token exists:
 
-## Why no migration was run
+1. Patch 6 prose/encoding fields.
+2. Patch 3 scientific-name cultivar formats.
+3. Repair 2 slugs (`post`, `co-cylinder`).
+4. Correct 7 problem categories using the existing `coral`/`pest` enum values.
+5. Merge 11 duplicates:
+   - rewrite every `{_ref: dropId}` to `{_ref: keepId}` in all referencing documents;
+   - append the dropped display name to the keep record's `aliases`;
+   - delete only after references are rewritten;
+   - add one 301 per drop.
+6. Verify post-write fields, deleted IDs and zero remaining references.
 
-1. The duplicate merges are live, destructive changes (delete + reference rewrite) and need explicit editorial approval and a fresh export.
-2. The two CJK blockers and malformed post slug are unambiguous, but patching production Sanity changes live pages before a deployment; the safe sequence is approval → export → patch → redirect → verify.
-3. Adding the proposed fields without a consuming feature would create dead schema, which the task explicitly forbids.
+The exact manifest is in `evidence/data-remediation-manifest.json` and the redirect list in `evidence/redirects-needed.json`.
+
+## Taxonomy model
+
+`lib/problem-taxonomy.ts` already supports `coral` and `pest` alongside `fish`, `algae`, `water_quality`, `equipment`, `plant`, `invertebrate` and `other`. No enum widening was needed. The seven audited records can move to existing values:
+
+- Coral health: Coral Bleaching, Brown Jelly Disease, RTN, STN → `coral`.
+- Pests: Aiptasia, Hydra, Planaria → `pest`.
+
+Legacy aliases (`water` → `water_quality`, `plants` → `plant`) remain supported.
 
 ## Backward compatibility
 
-All code changes are additive:
+- Display-label helpers accept unknown values and fall back to title case.
+- The stocking review keeps `validateStockingInput` and native inputs; the old numeric capacity API was removed only where it was used in this repo.
+- The diagnostic redirect is permanent and preserves the legacy route as an entry point.
+- No schema migration means no document-shape backward-compatibility risk.
 
-- `lib/site.ts` re-exports the existing canonical constant through `lib/listing-seo.ts`; no consumer break.
-- Display-label helpers accept `null`/unknown values and fall back to readable title case.
-- Reading time falls back to hiding the label, never to a fabricated number.
-- Comment sanitisation and rate limiting preserve the existing request/response contract.
-- The compatibility checker keeps its URL parameters and adds a unit-system selector with value conversion.
+## Required for execution
+
+1. A valid Sanity Editor/Deploy token.
+2. A fresh authenticated dataset export larger than 1 MB.
+3. A quiet editorial window.
+4. Then run the command in `RELEASE_REPORT.md`, add the 13 redirects and re-run the data/scanner/crawl gates.
 
 ## Rollback
 
-This branch can be reverted as a whole. No production data changed, so there is no data rollback to perform for this pass.
+- Code: revert `45f544a`.
+- Data: restore from the full export plus the public/affected snapshots listed in `DATA_QUALITY_REPORT.md`.
+- Redirects: remove the 13 prepared entries.

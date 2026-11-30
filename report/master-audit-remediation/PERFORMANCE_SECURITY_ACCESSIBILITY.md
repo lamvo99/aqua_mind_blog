@@ -9,81 +9,79 @@ Measured:
 - Representative tool pages: 110–117 kB First Load JS.
 - `/wiki`: 155 kB; `/posts`: 158 kB; `/species` listing: 158 kB.
 - No new dependency was added.
-- Lighthouse (desktop, local production build): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder` and `/tools/compatibility-checker`. See `evidence/lighthouse-summary.md` and the raw JSON files.
-- Lighthouse (desktop, Vercel Preview): **100/100/100** on home and finder. See `evidence/preview-lighthouse-*.json`.
+- Lighthouse (desktop): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder`, compatibility, water interpreter and stocking review — local and Preview.
+- Full sitemap crawl: 606/606 local, 606/606 Preview.
 
 Not measured:
 
-- PageSpeed Insights field data, CrUX, and real-device INP/LCP. No PSI API key is available.
-- Mobile device emulation on a physical device; same-origin iframe checks covered 320/390/768/1440 widths.
+- PageSpeed Insights field data, CrUX, real-device INP/LCP. No PSI API key is available.
+- Mobile physical-device runs; widths 320/390/768/1440 were checked via same-origin iframe emulation.
+- Slow-network throttling.
 
-Existing protections retained:
+Existing protections:
 
 - `next/font` with `display: optional`.
-- Sanity CDN images and the existing image loader.
-- ISR/revalidate on listings and detail pages.
-- Lazy image loading below the fold.
-- Server pagination for posts and database listings.
-- `htmlLimitedBots: /.*/` forces metadata into `<head>` instead of streaming it after the shell.
+- Sanity CDN images and image loader.
+- ISR/revalidate on listings/detail pages.
+- Lazy loading below the fold.
+- Server pagination for posts/database.
+- `htmlLimitedBots: /.*/` forces metadata into `<head>`.
 
-Remaining performance work:
+Remaining work:
 
-- Compatibility/Finder still receive a full species projection. A compact cached index is the next step if the payload grows.
-- The 218-card listing risk depends on the configured page size; verify on Preview.
-- Run mobile Lighthouse and PSI before release.
+- Compatibility/Finder still receive a full species projection; a compact cached index is the next payload optimisation.
+- Verify the 218-card listing page size on Preview.
+- Run mobile Lighthouse/PSI before claiming field performance.
 
 ## Security
 
-Added:
+Added/verified:
 
 - `X-Content-Type-Options: nosniff`.
 - `Referrer-Policy: strict-origin-when-cross-origin`.
-- `Permissions-Policy` disabling camera, microphone, geolocation, payment and USB.
-- `Strict-Transport-Security` with a two-year max-age, includeSubDomains and preload.
-- Comment endpoint: control-character sanitisation plus per-IP+post fixed-window rate limit (8 requests / 10 minutes), returning `429` with `Retry-After`.
-- Honeypot and pending moderation retained.
-
-Deliberately not added:
-
-- A strict Content-Security-Policy. The app uses inline styles, Next.js runtime scripts and Sanity Studio; a correct nonce/hash policy needs a dedicated test pass. Shipping a broken CSP would be worse than the current baseline.
-- Turnstile/Upstash/Zod dependency. No provider or credential was added. The existing manual validation covers type, length and post existence.
-
-Verified:
-
+- `Permissions-Policy` disabling camera, microphone, geolocation, payment, USB.
+- HSTS with two-year max-age, includeSubDomains, preload.
+- Comment endpoint: control-character sanitisation, per-IP+post fixed-window rate limit, `429` + `Retry-After`; honeypot and moderation retained.
 - Sanity write token remains server-only; no `NEXT_PUBLIC_` write token.
-- No secret is printed in reports or committed.
-- `npm run lint` and `npx tsc --noEmit` pass.
+- The local Sanity token is invalid for mutation/export (HTTP 401); it is not printed or committed.
+
+Not added:
+
+- Strict CSP; the app uses inline styles, Next runtime scripts and Sanity Studio. A nonce/hash policy needs a dedicated validated pass.
+- Turnstile/Upstash/Zod dependency; no provider/credential was configured.
+
+Secret handling:
+
+- `.env.local` is ignored (`.gitignore` line `.env*`).
+- No secret appears in reports, logs, commits or screenshots.
+- If a previously exposed token exists in shell history, rotate it; this report does not reproduce the value.
 
 ## Accessibility
 
-Fixed in this pass:
+Fixed/verified:
 
 - Decorative water-type and problem-category emoji are `aria-hidden`.
-- Database dropdown exposes `aria-expanded`/`aria-haspopup` and closes on Escape.
+- Database dropdown exposes `aria-expanded`/`aria-haspopup`; Escape closes.
 - “All database” is a real link.
-- Footer newsletter is a named link, not a duplicate unlabeled form.
-- Difficulty context no longer exposes draft/moderation wording.
-- Compatibility unit selector has an explicit `aria-label`; labels state the active unit.
+- Footer newsletter is a named link; one form per page.
+- Difficulty context hides unreviewed draft wording.
+- Compatibility unit selector has an explicit label; labels state the active unit.
+- Stocking review uses native inputs, explicit units, text+icon statuses and an assumptions list.
 - Reading time is text, not icon-only.
-
-Retained from before:
-
-- Skip link.
-- Breadcrumb Home link with accessible name.
-- Share buttons with “Share on …” names.
-- Compare/save buttons with pressed state.
-- Focus-visible styles.
+- Contrast failures found by Lighthouse were fixed (aqua-700 links/chips/tabs; removed low-contrast footer text).
+- Heading order on `/posts` fixed.
+- Offline warning is `role="status"` and `aria-live="polite"`.
 
 Still needed:
 
-- Screen-reader spot check on cards, filters and tool results.
+- Screen-reader spot check on cards, filters, modal/tool results.
 - 200% zoom and reduced-motion pass.
-- Contrast check on the amber difficulty badge and dark-mode labels.
-- Touch-target check at 320 px.
+- Touch-target measurement on a physical device.
 
 ## Privacy
 
-- Cookie banner no longer offers an advertising category while no advertising scripts exist.
-- Analytics/ads remain consent-gated by the existing consent store.
-- Comment rate limiting stores only an in-memory key derived from IP + post slug; no comment body is logged.
+- No advertising consent is offered while no ad scripts exist.
+- Analytics/ads remain consent-gated.
+- Comment rate limiting keeps only an in-memory IP+post key; no body is logged.
 - No water readings, budgets or species selections are sent to analytics by the new code.
+- Likes/saves are explicitly disclosed as local browser storage.

@@ -1,0 +1,9 @@
+﻿# Sanity write/export access check
+
+Date: 2026-11-30T11:11:12.5261914+07:00
+Token value: hidden
+
+mutate no-op: HTTP 401
+STATUS: WRITE ACCESS DENIED (no mutation performed)
+dataset export: HTTP 401
+STATUS: EXPORT ACCESS DENIED

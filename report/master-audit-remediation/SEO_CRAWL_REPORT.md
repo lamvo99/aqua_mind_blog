@@ -1,77 +1,71 @@
 # SEO and crawl report
 
-Environment: local production build, `next start -p 3001`, 2026-11-29.  
-Evidence: `evidence/local-smoke.txt`.
+Environment: local production build and Vercel Preview, 2026-11-30.
 
 ## Result
 
-`node scripts/audit/local-smoke.mjs` passed after the final build (see `evidence/local-smoke.txt`).
-
 | Check | Result |
 | --- | --- |
-| Representative routes return 200 | 17/17 |
-| Every checked route has an H1 | 17/17 |
-| Every checked canonical starts with `https://www.aquamind.life` | 17/17 |
-| No `Loading finder/species/wiki` placeholder in HTML | 17/17 |
-| `X-Content-Type-Options: nosniff` present | 17/17 |
-| Home has `og:image` and `twitter:card` | pass |
-| Home has no `meta keywords` | pass |
-| Home H1 is not concatenated with the tagline | pass |
-| `/tools/setup-planner` redirects once to `/setup-planner` | 308 |
-| Unknown route returns 404 | pass |
-| Sitemap returns 200 and 599 unique URLs | pass |
-| Sitemap URLs all use the www host | pass |
-| Sitemap excludes the redirect source | pass |
-| Robots points at the www sitemap and disallows `/studio` | pass |
+| Local smoke (`local-smoke.mjs`) | pass |
+| Preview access (`preview-access.mjs`) | pass, 17 routes, no SSO |
+| Local full sitemap crawl | **606/606 passed** |
+| Preview full sitemap crawl | **606/606 passed** |
+| Sitemap URL count | 606 unique URLs |
+| Canonical host | `https://www.aquamind.life` on every crawled URL |
+| Title + description on every sitemap URL | pass |
+| Accidental noindex in sitemap | none |
+| `/tools/setup-planner` redirect | 308 → `/setup-planner` |
+| `/tools/diagnostic` redirect | 308 → `/problems/diagnose` |
+| Unknown route | 404 |
+| Robots | www sitemap, disallows `/studio` |
 
-## Canonical host
+Evidence: `evidence/local-smoke.txt`, `evidence/preview-access.txt`, `evidence/sitemap-crawl.json`, `evidence/sitemap-crawl.md`.
 
-`lib/site.ts` is the single source of the public origin. `app/layout.tsx`, `app/sitemap.ts`, `app/robots.ts`, `app/feed.xml`, `app/llms.txt` and `lib/listing-seo.ts` consume it. A source test fails if a non-www `https://aquamind.life` literal reappears in `app/` or `lib/`.
+## Sitemap count reconciliation
 
-## Metadata
+The count has changed across builds and data snapshots:
 
-- Root template: `%s | AquaMind Blog`, brand once.
-- Detail fallback title: `{Name} — {profile label}` without the brand, so the template adds it once.
-- Detail Twitter and Open Graph values derive from the same variables and image.
-- Default 1200×630 social image added at `app/opengraph-image.tsx`.
+- **599** — earlier local build before the final tool-route and document-set changes.
+- **607** — earlier Preview build with an extra published document set and `/tools/diagnostic` still present.
+- **606** — current local and Preview build after removing `/tools/diagnostic` from the sitemap.
+
+The count is generated from published documents plus static routes; it is not hard-coded. The current authoritative number for this release candidate is **606**, verified by a full crawl of both local and Preview.
+
+## Canonical host and metadata
+
+- `lib/site.ts` is the single public-origin constant; layout, sitemap, robots, feed, llms.txt and listing helpers consume it.
+- Root title template adds the brand once; detail fallbacks do not duplicate it.
+- Default 1200×630 OG image at `app/opengraph-image.tsx`; detail pages use their record image when present.
+- `htmlLimitedBots: /.*/` forces blocking metadata into `<head>` for every user agent; verified on `/posts` and `/species`.
 - No sitewide `meta keywords`.
 
-## Rendering
+## Rendering and pagination
 
-- `/wiki`, `/finder` and the utility pages await their Sanity data server-side.
-- The Finder now server-renders the questions it asks, how results are ranked, and the compatibility follow-up link.
-- `/posts` keeps the Load More button but adds real `/posts?page=n` anchors for crawlers and JS-off users.
-- Paginated/filtered `/posts` URLs are `noindex, follow` to avoid cumulative duplicate indexing; the canonical remains `/posts`.
-- `htmlLimitedBots: /.*/` disables Next.js streaming metadata for every user agent, so title/description/canonical are emitted inside `<head>` on dynamic routes. Verified for `/posts` and `/species`; before the change their `<title>` appeared after `</head>`.
+- `/wiki`, `/finder`, compatibility, water interpreter and stocking review render meaningful server HTML.
+- `/posts` exposes crawlable `/posts?page=n` anchors and keeps Load More as progressive enhancement.
+- Filtered/paginated posts stay `noindex, follow` with a canonical to `/posts`.
 
-## Sitemap and robots
+## Redirects
 
-- 599 unique URLs in the local build.
-- Published records only; Wave 1 redirect sources filtered.
-- `lastModified` uses record `_updatedAt` where available.
-- No preview/staging host or draft URL observed.
+- `/tools/setup-planner` → `/setup-planner`
+- `/tools/diagnostic` → `/problems/diagnose`
+- Existing Wave 1 and legacy redirects remain single-hop and are excluded from the sitemap.
 
-## Preview crawl
+The 13 data-remediation redirects are prepared in `evidence/redirects-needed.json` but are **not active** because the corresponding Sanity slug/duplicate changes have not executed.
 
-Preview deployment `8148071356` was accessed with the Vercel automation bypass
-(`x-vercel-protection-bypass`, secret kept in `.env.local` only).
+## Structured data
 
-- 17 representative routes returned `200` without an SSO redirect.
-- Titles and canonicals match the local build; `/finder` is `Aquarium Stocking Finder`.
-- Sitemap: 607 unique URLs, all on `https://www.aquamind.life`.
-- `robots.txt` reachable.
-- No protection setting was changed; the preview was not made public.
-
-Evidence: `evidence/preview-access.txt`, `evidence/preview-qa.md`.
+- Organization/WebSite, BlogPosting, BreadcrumbList, ItemList, WebApplication and ImageObject remain in place and unit-tested.
+- No Product/Offer schema is emitted for records without real current price/offer data.
 
 ## Not verified
 
-- Google Search Console / Bing index coverage, because no GSC/Bing credentials or export are available in this environment.
-- Actual Vercel Preview crawl, because Preview is SSO-blocked.
-- Rich Results Test / schema validator on live URLs; JSON-LD is present and unit-tested but not validated against the live rich-results endpoint.
+- Google Search Console / Bing index coverage; no credentials or export in this environment.
+- Rich Results Test against live URLs.
+- Field CrUX/PSI data.
 
-## Risks
+## Residual risks
 
-1. The post slug `Slug neocaridina-shrimp-reproduction-cycle` is invalid and needs a 301 when corrected.
-2. Duplicate records still compete for the same queries until the approved merge runs.
-3. The sitemap is a single file; splitting by collection is optional at the current 599-URL scale.
+1. The three live data blockers and 11 duplicate pairs still affect content until the approved migration runs.
+2. The 13 prepared redirects must go live at the same time as the slug/duplicate migration, never before.
+3. The 31 redundant slug prefixes remain a separate redirect-heavy SEO migration.
