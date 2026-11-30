@@ -1,7 +1,7 @@
 {
-  "commit": "1eb296162a583b40019491cc966812b9e5a41b05",
-  "deploymentId": "8158550346",
-  "deploymentUrl": "https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app",
+  "commit": "9b4e7b72c733ce68c0cb9b63379fd3af441233bf",
+  "deploymentId": "8160756493",
+  "deploymentUrl": "https://aqua-mind-blog-2ad3aqagj-xing-zhuang-s-projects.vercel.app",
   "alias": "https://www.aquamind.life",
   "environment": "Production",
   "state": "success",
@@ -14,5 +14,8 @@
     "dataRoutes": "pass",
     "lighthouse": "100/100/100 on home, plant detail, stocking, compatibility",
     "consoleErrors": 0
-  }
+  },
+  "codeCommit": "1eb296162a583b40019491cc966812b9e5a41b05",
+  "codeDeploymentId": "8158550346",
+  "codeDeploymentUrl": "https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app"
 }

@@ -5,8 +5,8 @@ Branch: `feat/master-audit-remediation-2026-11-29`
 Commit: `1eb2961`
 Preview deployment: `8158389581`
 Preview URL: `https://aqua-mind-blog-gfao96k3h-xing-zhuang-s-projects.vercel.app`
-Production deployment: `8158550346`
-Production URL: `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app`
+Production deployment: `8160756493`
+Production URL: `https://aqua-mind-blog-2ad3aqagj-xing-zhuang-s-projects.vercel.app`
 Production alias: `https://www.aquamind.life`
 
 ## Access method

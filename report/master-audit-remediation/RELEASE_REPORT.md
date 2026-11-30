@@ -13,8 +13,8 @@ Live data remediation executed successfully, all gates passed, and production wa
 | Branch | `feat/master-audit-remediation-2026-11-29` |
 | Merge | fast-forward `main` `8a33201..1eb2961` |
 | Code commit | `1eb2961` |
-| Production deployment ID | `8158550346` |
-| Production deployment URL | `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app` |
+| Production deployment ID | `8160756493` |
+| Production deployment URL | `https://aqua-mind-blog-2ad3aqagj-xing-zhuang-s-projects.vercel.app` |
 | Production alias | `https://www.aquamind.life` |
 | Previous production | `8a33201` / `8140717742` |
 | Preview deployment | `8158389581` — `https://aqua-mind-blog-gfao96k3h-xing-zhuang-s-projects.vercel.app` |

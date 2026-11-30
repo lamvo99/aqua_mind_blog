@@ -4,8 +4,8 @@
 **Status:** **DEPLOYED TO PRODUCTION AND VERIFIED**
 **Branch:** `feat/master-audit-remediation-2026-11-29` → fast-forwarded to `main`
 **Code commit:** `1eb2961`
-**Production deployment:** `8158550346`
-**Production URL:** `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app`
+**Production deployment:** `8160756493` (final docs commit `9b4e7b7`; code deployment `8158550346`)
+**Production URL:** `https://aqua-mind-blog-2ad3aqagj-xing-zhuang-s-projects.vercel.app`
 **Production alias:** `https://www.aquamind.life`
 
 ## 1. Completion statement
@@ -133,8 +133,8 @@ Removed redundant collection prefixes and verified every target:
 | Item | Value |
 | --- | --- |
 | Commit | `1eb2961` |
-| Production deployment ID | `8158550346` |
-| Production deployment URL | `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app` |
+| Production deployment ID | `8160756493` |
+| Production deployment URL | `https://aqua-mind-blog-2ad3aqagj-xing-zhuang-s-projects.vercel.app` |
 | Production alias | `https://www.aquamind.life` |
 | Previous production | `8a33201` / `8140717742` |
 

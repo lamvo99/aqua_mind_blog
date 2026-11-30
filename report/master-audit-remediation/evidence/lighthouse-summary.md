@@ -1,7 +1,7 @@
 # Lighthouse summary
 
 Date: 2026-11-30
-Builds: local production, Vercel Preview `8158389581`, production `8158550346`
+Builds: local production, Vercel Preview `8158389581`, production `8160756493`
 Tool: OpenCode in-app browser Lighthouse (desktop viewport, no device emulation)
 
 | Route | Accessibility | Best Practices | SEO | Failures |
