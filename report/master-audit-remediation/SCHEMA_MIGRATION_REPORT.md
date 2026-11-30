@@ -2,63 +2,35 @@
 
 ## Result
 
-**No Sanity schema change and no production data mutation was performed.** The local `SANITY_API_TOKEN` is invalid for both mutation and export (HTTP 401), so the prepared data migration could not execute.
+**No Sanity schema change was required or made.** The live data remediation used existing fields and existing enum values, executed successfully, and was verified.
 
-## Fields reused
+## Data changes executed
 
-The code and prepared migration use existing fields only:
+- 18 field patches: 6 prose/encoding, 3 scientific-name formats, 2 slugs, 7 taxonomy categories.
+- 11 duplicate merges: references rewritten before delete; 3 canonical decisions corrected to the species record.
+- 26 slug prefixes removed with redirects.
+- Final scanner: 0 blockers, 0 warnings; duplicate planner: 0 merges.
 
-- `slug.current`
-- `excerpt`, `description`
-- `scientificName`, `aliases`
-- `category`
-- `compatibleSpecies`, `compatiblePlants`, `compatibleInvertebrates`, `predatorPrey`, `relatedProblems`, etc.
-- `post.slug`
-
-No new schema type or field was required for the stocking review, diagnostic consolidation, save disclosure or offline notice.
-
-## Prepared (not executed) data migration
-
-`scripts/audit/remediate-data.mjs` will, once a valid token exists:
-
-1. Patch 6 prose/encoding fields.
-2. Patch 3 scientific-name cultivar formats.
-3. Repair 2 slugs (`post`, `co-cylinder`).
-4. Correct 7 problem categories using the existing `coral`/`pest` enum values.
-5. Merge 11 duplicates:
-   - rewrite every `{_ref: dropId}` to `{_ref: keepId}` in all referencing documents;
-   - append the dropped display name to the keep record's `aliases`;
-   - delete only after references are rewritten;
-   - add one 301 per drop.
-6. Verify post-write fields, deleted IDs and zero remaining references.
-
-The exact manifest is in `evidence/data-remediation-manifest.json` and the redirect list in `evidence/redirects-needed.json`.
+Exact IDs and before/after values: `evidence/executed-changes-summary.json`, `evidence/data-remediation-manifest.json`, `evidence/canonical-correction.json`, `evidence/slug-prefix-manifest.json`.
 
 ## Taxonomy model
 
-`lib/problem-taxonomy.ts` already supports `coral` and `pest` alongside `fish`, `algae`, `water_quality`, `equipment`, `plant`, `invertebrate` and `other`. No enum widening was needed. The seven audited records can move to existing values:
+`lib/problem-taxonomy.ts` already supports `coral` and `pest` alongside `fish`, `algae`, `water_quality`, `equipment`, `plant`, `invertebrate` and `other`. The seven records moved to existing values:
 
-- Coral health: Coral Bleaching, Brown Jelly Disease, RTN, STN → `coral`.
+- Coral health: Coral Bleaching, Brown Jelly, RTN, STN → `coral`.
 - Pests: Aiptasia, Hydra, Planaria → `pest`.
 
 Legacy aliases (`water` → `water_quality`, `plants` → `plant`) remain supported.
 
 ## Backward compatibility
 
-- Display-label helpers accept unknown values and fall back to title case.
-- The stocking review keeps `validateStockingInput` and native inputs; the old numeric capacity API was removed only where it was used in this repo.
-- The diagnostic redirect is permanent and preserves the legacy route as an entry point.
-- No schema migration means no document-shape backward-compatibility risk.
-
-## Required for execution
-
-1. A valid Sanity Editor/Deploy token.
-2. A fresh authenticated dataset export larger than 1 MB.
-3. A quiet editorial window.
-4. Then run the command in `RELEASE_REPORT.md`, add the 13 redirects and re-run the data/scanner/crawl gates.
+- Slug changes preserve document `_id` and all references; only `slug.current` changed.
+- Duplicate merges append dropped display names to `aliases`, so search/display continuity is retained.
+- Redirects preserve old URLs.
+- No document shape changed; no schema migration or Studio deploy was needed.
 
 ## Rollback
 
-- Code: revert `45f544a`.
-- Data: restore from the full export plus the public/affected snapshots listed in `DATA_QUALITY_REPORT.md`.
-- Redirects: remove the 13 prepared entries.
+- Full export: `F:\AquaMind\backups\aquamind-production-full-20261130-115639.ndjson`
+- SHA-256: `385db785e6ccacc2f1e4be95b81a2791c93cdecc70e9a5bbcc55363a57ff2103`
+- Restore through the Sanity import workflow, then remove the remediation redirects and middleware if reverting the code as well.

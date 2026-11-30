@@ -55,39 +55,6 @@ Gaps still open (data-dependent, not fabricated):
 
 Reef, shrimp and pond contexts are present or partly present in the utility thresholds. The local/Preview Lighthouse and console checks pass. Remaining work is source-by-source validation of each profile, not a second interpreter.
 
-## Recommendation logic
-
-- Article → tool links are mapped by tags/topic (`lib/article-relationships.ts`) and tested.
-- Utility tools explain assumptions and missing data.
-- Legacy relationship blocks still show broad matches. A shared deterministic recommendation module is the next structural improvement.
-
-## Diagnostic consolidation
-
-`/tools/diagnostic` duplicated the diagnosis entry point. It now permanently redirects to `/problems/diagnose` and is removed from navigation, the sitemap and the tool grid. The symptom-ranking data remains available to SOS where used.
-
-## Save / PWA / offline
-
-- Likes and saves are local-only. The article control now states: “Likes and saves stay in this browser only — they are not an account or cloud sync.”
-- The service worker caches tool shells. A new `OfflineNotice` appears only when the browser reports offline and warns that cached guidance may be stale; it tells the reader to reconnect before acting on urgent water-quality, medication or safety guidance.
-
-## Newsletter and comments
-
-- One visible newsletter form per page; the footer links to it.
-- Pending/confirm double-opt-in flow retained.
-- Comment endpoint retains server validation, honeypot, moderation and per-IP+post rate limiting.
-- No fake Turnstile/provider was added.
-
-## New vertical suites
-
-The audit proposes reef, shrimp, predator and pond suites. They remain deferred because the required verified fields are not all present:
-
-- Reef: PAR, Alk/Ca/Mg, NO₃/PO₄, growth, sweeper distance, toxicity, frag method, host pairs.
-- Shrimp: shrimp/hybrid group, GH/KH/TDS, copper sensitivity, freshwater breeding, grade.
-- Predator: growth rate, adult size basis, mouth gape, jumper/venomous, CITES/legal rules with dated sources.
-- Pond: koi varieties, pond disease/legal status, liner/turnover/UV data.
-
-Implementing these with guessed coefficients or unsourced legal claims would breach the data-integrity rules. No Aquascaping Planner or My Tank scope was introduced.
-
 ## Recommendation
 
-Code/UI release is ready. The next blocking action is the approved live-data write, which needs a valid Sanity Editor/Deploy token for export + mutation. After that, add the prepared redirects and re-run the data/scanner/crawl gates.
+All supportable code/tool remediations are deployed. The live data cleanup and redirects are also deployed and verified. Remaining expansion work is blocked only by missing verified domain data, not by code or release readiness.

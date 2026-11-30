@@ -3,9 +3,10 @@
 ## Scope verified
 
 - Local production build at `http://localhost:3001`.
-- Vercel Preview `8156715589` with the automation bypass (secret only in ignored `.env.local`).
+- Vercel Preview `8158389581` with the automation bypass (secret only in ignored `.env.local`).
 - Server HTML, canonical/metadata, H1, loading placeholders.
-- Full sitemap crawl: 606/606 on local and Preview.
+- Full sitemap crawl: 597/597 on local, Preview and production.
+- Production deployment 8158550346 at https://www.aquamind.life verified.
 - Browser console: 0 errors on home, posts, wiki, finder, compatibility, water interpreter and stocking.
 - Lighthouse desktop: 100 accessibility / 100 best practices / 100 SEO on all seven routes, local and Preview.
 - Horizontal overflow: 320, 390, 768, 1440 on seven routes.

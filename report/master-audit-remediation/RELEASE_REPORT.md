@@ -2,88 +2,59 @@
 
 ## Status
 
-**Release candidate is code-complete for the supportable scope and Preview-verified. Production NOT deployed.**
+**DEPLOYED TO PRODUCTION AND VERIFIED.**
 
-The remaining blocker is the live Sanity write/export credential: the local `SANITY_API_TOKEN` returns HTTP 401 for both mutation and dataset export. No production data was changed.
+Live data remediation executed successfully, all gates passed, and production was deployed through the established `main` fast-forward workflow.
 
-## Branch and commits
+## Deployment
 
 | Item | Value |
 | --- | --- |
 | Branch | `feat/master-audit-remediation-2026-11-29` |
-| Worktree | `tmp/master-audit-2026-11-29` |
-| Base | `8a33201` (`origin/main`) |
-| Code commit | `45f544a` (`feat(audit): replace inch rule, consolidate diagnosis, add data remediation tooling`) |
-| Preview deployment | `8156715589` |
-| Preview URL | `https://aqua-mind-blog-py489vqqm-xing-zhuang-s-projects.vercel.app` |
-| Production commit (unchanged) | `8a33201` |
-| Production deployment (unchanged) | `8140717742` |
+| Merge | fast-forward `main` `8a33201..1eb2961` |
+| Code commit | `1eb2961` |
+| Production deployment ID | `8158550346` |
+| Production deployment URL | `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app` |
+| Production alias | `https://www.aquamind.life` |
+| Previous production | `8a33201` / `8140717742` |
+| Preview deployment | `8158389581` — `https://aqua-mind-blog-gfao96k3h-xing-zhuang-s-projects.vercel.app` |
 
-## What changed in this pass
+## Data remediation
 
-### Tools / features
-
-- Replaced the legacy 1-inch-per-gallon stocking calculator with a transparent screening review: no capacity number, no overstocked verdict, explicit unknown states, adult-size/footprint/group/filtration checks and assumptions.
-- Updated the aggregate Aquarium Calculator to show the same screening review instead of “stocking capacity”.
-- Consolidated `/tools/diagnostic` into `/problems/diagnose` with a permanent redirect; removed it from nav, sitemap, tool grid and related links.
-- Added a browser-only save/like disclosure.
-- Added an offline notice warning that cached guidance may be stale.
-- Kept one newsletter form per page with a footer CTA.
-- Removed the dead legacy `CompatibilityChecker` component that still carried the 1″/gallon hint.
-
-### Data tooling
-
-- Added `lib/migrations/remediation.ts` + 9 tests.
-- Added `scripts/audit/remediate-data.mjs` with dry-run/execute, backup requirement, token verification, reference rewriting, delete-after-migrate and post-write verification.
-- Refreshed the duplicate planner: 11 true merges + 2 retained Neocaridina varieties.
-- Refreshed the scanner: 531 records, 3 blockers, 55 review warnings.
-- Captured a public snapshot outside Git: 1,286 docs, SHA-256 `cd27be9e731e9ccee4650561ec5643536a141410d88dc6eae80d0e1c90186056`.
-
-### Reports
-
-- Updated ledger, data quality, features, QA, SEO, UI/UX, performance and schema reports.
-- Added `MASTER_REMEDIATION_FINAL_REPORT.md`.
+- Full backup: `F:\AquaMind\backups\aquamind-production-full-20261130-115639.ndjson` (6,276,975 bytes, SHA-256 `385db785e6ccacc2f1e4be95b81a2791c93cdecc70e9a5bbcc55363a57ff2103`).
+- 18 field patches executed and verified.
+- 11 duplicate pairs merged; references rewritten before deletion; 3 canonical decisions corrected to the richer/referenced species records.
+- 26 redundant slug prefixes removed.
+- 38 static redirects + 1 middleware redirect + 1 Wave 1 redirect active.
+- Final scanner: **0 blockers, 0 warnings**.
+- Final duplicate planner: **0 merges**, 2 Neocaridina varieties retained.
 
 ## Verification
 
 | Gate | Result |
 | --- | --- |
-| `npx vitest run --pool=threads --maxWorkers=2` | 877/877 passed (72 files) |
+| `npx vitest run --pool=forks --maxWorkers=1 --testTimeout=20000` | 879/879 passed |
 | `npx tsc --noEmit` | exit 0 |
 | `npx eslint` | exit 0 |
 | `npm run build` | exit 0 |
-| Local smoke | pass; 606 sitemap URLs |
-| Local sitemap crawl | 606/606 passed |
-| Preview access smoke | 17 routes pass without SSO |
-| Preview sitemap crawl | 606/606 passed |
-| Preview Lighthouse | 100/100/100 on home, posts, wiki, finder, compatibility, water interpreter, stocking |
-| Preview browser console | 0 errors on checked routes |
-| Mobile overflow | none at 320/390/768/1440 on 7 routes |
-| Screenshots | desktop + 320/390 in `evidence/screenshots/` |
+| Data verification | pass |
+| Redirect verification | 37/37 static + middleware pass |
+| Local sitemap crawl | 597/597 |
+| Preview sitemap crawl | 597/597 |
+| Production sitemap crawl | 597/597 |
+| Production access smoke | 17/17 |
+| Production data routes | pass |
+| Lighthouse production | 100/100/100 on home, plant detail, stocking, compatibility |
+| Console errors | 0 on checked routes |
 
-## Release blocker
-
-**Sanity write/export credential is invalid.**
-
-- `POST /data/mutate/production` with `{ "mutations": [] }` → HTTP 401.
-- `GET /data/export/production` → HTTP 401.
-- Evidence: `evidence/data-write-access-check.txt`.
-- No mutation was attempted or performed. No secret was printed or committed.
-
-This blocks the 18 field patches, 11 duplicate merges, 7 taxonomy corrections and the full dataset export required before mutation.
-
-## Exact next command once a valid token is supplied
-
-```bash
-SANITY_API_TOKEN=<valid-editor-token> \
-node --no-warnings --experimental-strip-types scripts/audit/remediate-data.mjs \
-  --execute --backup <fresh-full-dataset-export>
-```
-
-Then add `evidence/redirects-needed.json` to `next.config.js`, re-run scanner/planner/crawl, deploy production and run the production smoke checklist.
+Evidence: `evidence/vitest-full.txt`, `evidence/sitemap-crawl.*`, `evidence/production-access.txt`, `evidence/production-crawl.txt`, `evidence/redirect-verification.json`, `evidence/data-route-check.json`, `evidence/production-lighthouse-*.json`, `evidence/full-export.txt`.
 
 ## Rollback
 
-- Code rollback: revert `45f544a`; production is already on `8a33201`.
-- Data rollback: none needed yet. If the migration executes, restore from the full export and the public/affected snapshots.
-- Redirect rollback: remove the 13 entries from `next.config.js`.
+- Application: revert `1eb2961`, redeploy `8a33201`.
+- Data: restore the full export above through the Sanity import workflow.
+- Redirects: remove `lib/remediation-redirects.json` spread and `middleware.ts`.
+
+## Residual items
+
+Product-expansion suites and a few species-specific editorial judgements remain evidence-blocked; no fabricated data was added. See `MASTER_REMEDIATION_FINAL_REPORT.md` §12.

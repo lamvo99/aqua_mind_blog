@@ -1,120 +1,111 @@
 # Data quality report
 
-Read-only audit of `zeohjejw/production`, refreshed 2026-11-30.
+Production dataset `zeohjejw/production`, remediated 2026-11-30. All mutations were executed with a fresh full export and post-write verification.
 
-Commands:
+## Final scanner result
 
-```bash
-node --no-warnings --experimental-strip-types scripts/audit/content-quality.mjs
-node scripts/audit/inspect-data.mjs
-node scripts/audit/duplicate-plan.mjs
-node --no-warnings --experimental-strip-types scripts/audit/remediate-data.mjs
-```
+Command: `node --no-warnings --experimental-strip-types scripts/audit/content-quality.mjs`
 
-Evidence:
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Records scanned | 531 | 520 |
+| Affected records | 50 | **0** |
+| Hard blockers | 3 | **0** |
+| Review warnings | 55 | **0** |
+| Duplicate merges | 11 planned | **0 planned / 0 remaining** |
 
-- `evidence/content-quality.json` / `.md`
-- `evidence/data-inspection.json`
-- `evidence/duplicate-merge-plan.json` / `.md`
-- `evidence/affected-records-before.json`
-- `evidence/data-remediation-manifest.json`
-- `evidence/redirects-needed.json`
-- `evidence/data-write-access-check.txt`
-- `evidence/public-snapshot.txt`
+Evidence: `evidence/content-quality.json`, `evidence/content-quality.md`, `evidence/duplicate-merge-plan.json`.
 
-## Snapshot
+## Backup
 
-| Metric | Value |
-| --- | ---: |
-| Public records scanned | 531 |
-| Affected records | 50 |
-| Hard blockers | 3 |
-| Review warnings | 55 |
-| Public documents in snapshot | 1,286 |
+- Path: `F:\AquaMind\backups\aquamind-production-full-20261130-115639.ndjson`
+- Bytes: 6,276,975
+- SHA-256: `385db785e6ccacc2f1e4be95b81a2791c93cdecc70e9a5bbcc55363a57ff2103`
+- Documents: 1,305 (includes drafts)
+- Verified: file exists, first line parses as JSON, export checksum recorded.
 
-The scanner now avoids false positives for valid genus-level names (`Palythoa spp.`), varieties (`Anubias barteri var. nana`) and cultivars (`Microsorum pteropus 'Narrow'`), and no longer flags “a unique/user” as an article error. That is why review warnings dropped from the earlier 80 to 55.
+A public read-only snapshot also exists at `F:\AquaMind\backups\aquamind-public-snapshot-20261130-111034.ndjson` (1,286 docs).
 
-## Confirmed blockers
+## Executed changes
 
-| Record | Field | Issue |
+### 1. Field patches (18)
+
+| Record | Change |
+| --- | --- |
+| `limnobium-laevigatum` | CJK `nutrient吸收` → `nutrient uptake` |
+| `salvinia-cucullata` | CJK `nutrient吸收` → `nutrient uptake` |
+| `briareum-asbestinum` | `A encrusting` → `An encrusting` |
+| `limnophila-aromatica` | `A aromatic` → `An aromatic` |
+| `pseudocheilinus-hexataenia` | `on a orange body` → `on an orange body` |
+| `salarias-fasciatus` | `lips.Active` → `lips. Active` |
+| `alternanthera-reineckii-mini` | `Alternanthera reineckii Mini` → `… 'Mini'` |
+| `ludwigia-super-red` | `Ludwigia sp. Super Red` → `… 'Super Red'` |
+| `scarlet-temple` | `Alternanthera reineckii Rosanervig` → `… 'Rosanervig'` |
+| post `Slug neocaridina-shrimp-reproduction-cycle` | → `neocaridina-shrimp-reproduction-cycle` |
+| `co-cylinder` | → `co2-cylinder` |
+| 7 problem records | Algae → `coral` (4) / `pest` (3) |
+
+### 2. Duplicate merges (11 + 3 canonical corrections)
+
+All 11 audited pairs were merged. References were rewritten before deletion and verified to be zero.
+
+| Type | Final canonical | Deleted |
 | --- | --- | --- |
-| `limnobium-laevigatum` (Frogbit) | excerpt | CJK characters where “nutrient uptake” belongs |
-| `salvinia-cucullata` (Salvinia) | excerpt | CJK characters where “nutrient uptake” belongs |
-| post `Slug neocaridina-shrimp-reproduction-cycle` | slug | Invalid slug with a space and capitals |
+| species | Silver Hatchetfish (`gasteropelecus-sternicla`) | Hatchetfish |
+| species | Short-finned Molly (`poecilia-sphenops`) | Molly (`poecilia-sphenops-molly`) |
+| coral | Trumpet Coral (`caulastrea-furcata`) | Candy Cane Coral |
+| coral | Stylophora Coral (`stylophora-pistillata`) | Cat’s Paw Coral |
+| coral | Pocillopora (`pocillopora`) | Cauliflower Coral |
+| coral | Favia Brain Coral (`favia-favus`) | Honeycomb Brain Coral |
+| plant | Rotala rotundifolia (`rotala-rotundifolia`) | Red Rotala |
+| invertebrate | Red Cherry Shrimp (`neocaridina-davidi`) | Cherry Shrimp trade-form record |
+| invertebrate | Zebra Nerite Snail (`vittina-natalensis`) | Nerite Snail (`neritina-natalensis`) |
+| invertebrate | Sulawesi Cardinal Shrimp (`caridina-dennerli`) | Sulawesi Red Cherry Shrimp |
+| problem | Ich (White Spot Disease) (`ich-white-spot-disease`) | White Spot Disease (Ich) |
 
-## Prepared remediation manifest
+Three canonical decisions were corrected after the first merge pass because the initial planner preferred a trade-form/synonym record over the more complete, more referenced species record:
 
-The dry-run planner produced **18 field patches, 11 duplicate merges and 13 redirects** with zero warnings.
+- `invertebrate-neocaridina-davidi` restored; `5oQB2MZ7gmZXjdwFqSs4kl` deleted; 37 refs rewritten.
+- `invertebrate-vittina-natalensis` restored; `5oQB2MZ7gmZXjdwFqSs8fJ` deleted; 29 refs rewritten.
+- `species-poecilia-sphenops` restored; `PZ8Kai1VvEL468NS2LLaqK` deleted; 0 refs.
 
-### Field patches
+Aliases from both records were retained on the canonical record.
 
-- 6 mechanical prose fixes: the two CJK excerpts, “A encrusting”, “A aromatic”, “a orange body”, `lips.Active`.
-- 3 scientific-name formatting fixes: `'Mini'`, `'Super Red'`, `'Rosanervig'`.
-- 2 slug repairs: malformed post slug and `co-cylinder` → `co2-cylinder`.
-- 7 taxonomy corrections: 4 coral-health records to `coral`, 3 pest records to `pest`.
+Neocaridina `blue-diamond` and `golden-back-yellow` were retained as distinct colour/trade varieties.
 
-### Duplicate merges
+### 3. Slug prefix cleanup (26)
 
-All 11 taxonomic pairs are confirmed, with exact IDs and reference counts:
+Removed redundant `coral-`, `plant-`, `equip-`, `problem-` prefixes and verified every target slug. Examples:
 
-| Type | Keep | Drop | References |
-| --- | --- | --- | ---: |
-| species | Silver Hatchetfish (`gasteropelecus-sternicla`) | Hatchetfish (`gasteropelecus-sternicla-hatchetfish`) | 0 |
-| species | Molly (`poecilia-sphenops-molly`) | Short-finned Molly (`poecilia-sphenops`) | 0 |
-| coral | Trumpet Coral (`caulastrea-furcata`) | Candy Cane Coral (`candy-cane-coral`) | 0 |
-| coral | Stylophora Coral (`stylophora-pistillata`) | Cat’s Paw Coral (`stylophora-pistillata-catspaw`) | 0 |
-| coral | Pocillopora (`pocillopora`) | Cauliflower Coral (`cauliflower-coral`) | 0 |
-| coral | Favia Brain Coral (`favia-favus`) | Honeycomb Brain Coral (`honeycomb-brain-coral`) | 0 |
-| plant | Rotala rotundifolia (`rotala-rotundifolia`) | Red Rotala (`red-rotala`) | 32 |
-| invertebrate | Cherry Shrimp (`neocaridina-davidi-cherry`) | Red Cherry Shrimp (`neocaridina-davidi`) | 37 |
-| invertebrate | Nerite Snail (`neritina-natalensis`) | Zebra Nerite Snail (`vittina-natalensis`) | 14 |
-| invertebrate | Sulawesi Cardinal Shrimp (`caridina-dennerli`) | Sulawesi Red Cherry Shrimp (`caridina-dennerli-red-cherry`) | 0 |
-| problem | Ich (White Spot Disease) (`ich-white-spot-disease`) | White Spot Disease (Ich) (`white-spot-disease`) | 60 |
+- `coral-gorgonian` → `gorgonian`
+- `equip-co2-diffuser` → `co2-diffuser`
+- `plant-java-fern-windelov` → `java-fern-windelov`
+- `problem-coral-bleaching` → `coral-bleaching`
 
-`neocaridina-blue-diamond` and `neocaridina-golden-back-yellow` are retained as distinct colour/trade forms. They are **not** merge candidates.
+Evidence: `evidence/slug-prefix-manifest.json`, `evidence/slug-prefix-execution.txt`.
 
-This resolves the earlier “11 pairs vs 12 candidates” discrepancy: there are 11 taxonomic pairs, 11 true merges, and 2 retained Neocaridina varieties (13 candidate records total). The Ich pair was missing from the earlier planner because it matched by title, not `scientificName`.
+## Redirects
 
-## Execution blocker
+38 static remediation redirects are active in `lib/remediation-redirects.json` (merged duplicates + de-prefixed slugs + `co-cylinder`). The malformed post slug is handled by `middleware.ts` because Next cannot match a literal space in a static redirect. Wave 1 adds the `neocaridina-davidi-cherry → neocaridina-davidi` redirect.
 
-The local `SANITY_API_TOKEN` cannot authenticate mutations or dataset export:
+- Static redirect verification: **37/37 pass** (encoded post URL checked separately by middleware).
+- Post middleware redirect: **pass**.
+- No chains or loops; superseded Wave 1 groups are marked and cannot activate.
 
-- `POST /data/mutate/production` with `{ "mutations": [] }` → **HTTP 401**
-- `GET /data/export/production` → **HTTP 401**
+## Verification
 
-See `evidence/data-write-access-check.txt`. No mutation was attempted or performed. The token value is not printed or committed.
+- `scripts/audit/verify-remediation.mjs` → **DATA VERIFICATION PASS**
+- Scanner → **0 blockers, 0 warnings**
+- Duplicate planner → **0 merges**
+- All 18 patches re-fetched and matched.
+- All deleted IDs absent; zero references remain.
+- All redirect targets return 200 with the expected content.
+- Full sitemap crawl: 597/597 local and Preview.
 
-A read-only public snapshot was still captured outside Git:
+Evidence: `evidence/data-verification.json`, `evidence/data-route-check.json`, `evidence/redirect-verification.json`.
 
-- Path: `F:\AquaMind\backups\aquamind-public-snapshot-20261130-111034.ndjson`
-- Documents: 1,286
-- Bytes: 6,106,052
-- SHA-256: `cd27be9e731e9ccee4650561ec5643536a141410d88dc6eae80d0e1c90186056`
-- Limitation: this is a public-document logical snapshot, not the authenticated full dataset export (drafts/assets are not included).
+## Remaining editorial notes
 
-A full affected-record snapshot also exists outside Git: `F:\AquaMind\backups\aquamind-affected-before-1796008674515.json`.
-
-## Required execution command once a valid token exists
-
-```bash
-SANITY_API_TOKEN=<valid-editor-token> \
-node --no-warnings --experimental-strip-types scripts/audit/remediate-data.mjs \
-  --execute --backup <fresh-full-dataset-export>
-```
-
-The script refuses to execute without a backup file larger than 1 MB and a verified write token, rewrites references before deleting duplicates, and verifies post-write IDs/fields/reference counts.
-
-After execution:
-
-1. Add the 13 redirects from `evidence/redirects-needed.json` to `next.config.js`.
-2. Re-run the scanner until hard blockers = 0 and justified warnings = 0.
-3. Re-run the duplicate planner; expected true merges = 0.
-4. Crawl old and new URLs for one-hop 301s and 200 canonical targets.
-5. Re-run sitemap/product tests and Preview QA.
-
-## Review warnings intentionally not rewritten
-
-- `redundant-slug-prefix` (31): existing indexed URLs. Rewriting 31 slugs is a separate, redirect-heavy migration; the route already namespaces the collection. These are cosmetic, not broken URLs. A batch slug migration should be planned with SEO ownership, not bundled into a content fix.
-- Biological contradictions (Betta, Blue Devil, Oscar/Koi difficulty): require species-by-species source review. The audit’s examples are recorded; no blanket changes were applied.
-- Remaining `article-a-before-vowel` matches are valid “a unique” phrases.
-- Vietnamese trade names should move to `localNames` per record; this requires an editorial pass and is not a mechanical replacement.
+- 31 redundant-slug warnings are resolved (26 true prefixes; 5 semantic `fish-`/`plant-` problem slugs were correctly not treated as redundant).
+- Biological contradictions and Vietnamese trade-name placement remain editorial review items; no unverified blanket rewrite was applied.
+- The full export remains outside Git for rollback.

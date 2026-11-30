@@ -1,6 +1,6 @@
 # Sitemap crawl
 
-Base: http://localhost:3001
+Base: https://www.aquamind.life
 URLs: 597
 Passed: 597
 Failed: 0

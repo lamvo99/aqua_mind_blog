@@ -1,0 +1,682 @@
+{
+  "generatedAt": "2026-11-30T05:02:48.819Z",
+  "target": "zeohjejw/production",
+  "patches": [
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYK8",
+      "slug": "limnobium-laevigatum",
+      "reason": "text:excerpt",
+      "before": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient吸收 and providing cover for fish fry and shy species.",
+      "after": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient uptake and providing cover for fish fry and shy species."
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A7KJKt",
+      "slug": "salvinia-cucullata",
+      "reason": "text:excerpt",
+      "before": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient吸收 in shrimp tanks. Does not reproduce as aggressively as duckweed.",
+      "after": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient uptake in shrimp tanks. Does not reproduce as aggressively as duckweed."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CjDmS",
+      "slug": "briareum-asbestinum",
+      "reason": "text:excerpt",
+      "before": "A encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed.",
+      "after": "An encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CuYam",
+      "slug": "limnophila-aromatica",
+      "reason": "text:excerpt",
+      "before": "A aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes.",
+      "after": "An aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes."
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6heVR",
+      "slug": "pseudocheilinus-hexataenia",
+      "reason": "text:excerpt",
+      "before": "A small, active marine fish with six vibrant purple-pink horizontal lines on a orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails.",
+      "after": "A small, active marine fish with six vibrant purple-pink horizontal lines on an orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DXNau",
+      "slug": "salarias-fasciatus",
+      "reason": "text:excerpt",
+      "before": "The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips.Active and entertaining personality.",
+      "after": "The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips. Active and entertaining personality."
+    },
+    {
+      "id": "1z8rQFHeojDMTUo2hXSWv7",
+      "slug": "alternanthera-reineckii-mini",
+      "reason": "scientific-name",
+      "before": "Alternanthera reineckii Mini",
+      "after": "Alternanthera reineckii 'Mini'"
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79StY",
+      "slug": "ludwigia-super-red",
+      "reason": "scientific-name",
+      "before": "Ludwigia sp. Super Red",
+      "after": "Ludwigia sp. 'Super Red'"
+    },
+    {
+      "id": "sebdKYryWZgYP2rm3oqyay",
+      "slug": "scarlet-temple",
+      "reason": "scientific-name",
+      "before": "Alternanthera reineckii Rosanervig",
+      "after": "Alternanthera reineckii 'Rosanervig'"
+    },
+    {
+      "id": "29185395-aafd-44b6-bb37-3f489d604a56",
+      "slug": "Slug neocaridina-shrimp-reproduction-cycle",
+      "reason": "slug",
+      "before": "Slug neocaridina-shrimp-reproduction-cycle",
+      "after": "neocaridina-shrimp-reproduction-cycle"
+    },
+    {
+      "id": "ofTl1CTOUWuLwM28PxTUr9",
+      "slug": "co-cylinder",
+      "reason": "slug",
+      "before": "co-cylinder",
+      "after": "co2-cylinder"
+    },
+    {
+      "id": "problem-coral-bleaching",
+      "slug": "problem-coral-bleaching",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-brown-jelly-disease",
+      "slug": "problem-brown-jelly-disease",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-rapid-tissue-necrosis-rtn",
+      "slug": "problem-rapid-tissue-necrosis-rtn",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-slow-tissue-necrosis-stn",
+      "slug": "problem-slow-tissue-necrosis-stn",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-aiptasia-infestation",
+      "slug": "problem-aiptasia-infestation",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "pest"
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79Tvf",
+      "slug": "hydra-infestation",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "pest"
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYtM",
+      "slug": "planaria-infestation",
+      "reason": "taxonomy",
+      "before": "algae",
+      "after": "pest"
+    }
+  ],
+  "merges": [
+    {
+      "type": "species",
+      "keepId": "ofTl1CTOUWuLwM28PxTEQ3",
+      "keepSlug": "gasteropelecus-sternicla",
+      "dropId": "1z8rQFHeojDMTUo2hXSV4m",
+      "dropSlug": "gasteropelecus-sternicla-hatchetfish",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "species",
+      "keepId": "PZ8Kai1VvEL468NS2LLaqK",
+      "keepSlug": "poecilia-sphenops-molly",
+      "dropId": "species-poecilia-sphenops",
+      "dropSlug": "poecilia-sphenops",
+      "referencesRewritten": 0,
+      "correctedKeep": {
+        "type": "species",
+        "restoredId": "species-poecilia-sphenops",
+        "restoredSlug": "poecilia-sphenops",
+        "deletedId": "PZ8Kai1VvEL468NS2LLaqK",
+        "deletedSlug": "poecilia-sphenops-molly",
+        "referencesRewritten": 0,
+        "aliases": [
+          "Short-finned Molly",
+          "Poecilia sphenops",
+          "Molly"
+        ]
+      }
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5Jng29O",
+      "keepSlug": "caulastrea-furcata",
+      "dropId": "coral-candy-cane-coral",
+      "dropSlug": "candy-cane-coral",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5JnvhK2",
+      "keepSlug": "stylophora-pistillata",
+      "dropId": "sebdKYryWZgYP2rm3or0mk",
+      "dropSlug": "stylophora-pistillata-catspaw",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "coral",
+      "keepId": "PZ8Kai1VvEL468NS2LLdGW",
+      "keepSlug": "pocillopora",
+      "dropId": "BruaGKYCGDRQjkiQDnlmlr",
+      "dropSlug": "cauliflower-coral",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5Jng2TG",
+      "keepSlug": "favia-favus",
+      "dropId": "BruaGKYCGDRQjkiQDnlmrB",
+      "dropSlug": "honeycomb-brain-coral",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "plant",
+      "keepId": "plant-rotala-rotundifolia",
+      "keepSlug": "rotala-rotundifolia",
+      "dropId": "7kdig6Bk6SZq4GZkXcVaBK",
+      "dropSlug": "red-rotala",
+      "referencesRewritten": 32,
+      "correctedKeep": null
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "keepSlug": "neocaridina-davidi-cherry",
+      "dropId": "invertebrate-neocaridina-davidi",
+      "dropSlug": "neocaridina-davidi",
+      "referencesRewritten": 37,
+      "correctedKeep": null
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "5oQB2MZ7gmZXjdwFqSs8fJ",
+      "keepSlug": "neritina-natalensis",
+      "dropId": "invertebrate-vittina-natalensis",
+      "dropSlug": "vittina-natalensis",
+      "referencesRewritten": 14,
+      "correctedKeep": {
+        "type": "invertebrate",
+        "restoredId": "invertebrate-vittina-natalensis",
+        "restoredSlug": "vittina-natalensis",
+        "deletedId": "5oQB2MZ7gmZXjdwFqSs8fJ",
+        "deletedSlug": "neritina-natalensis",
+        "referencesRewritten": 29,
+        "aliases": [
+          "Neritina natalensis",
+          "Zebra Nerite",
+          "Vittina natalensis",
+          "Zebra Nerite Snail",
+          "Nerite Snail"
+        ]
+      }
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "J1Tx0fWCuGNPno99A7KIq7",
+      "keepSlug": "caridina-dennerli",
+      "dropId": "sebdKYryWZgYP2rm3or1AM",
+      "dropSlug": "caridina-dennerli-red-cherry",
+      "referencesRewritten": 0,
+      "correctedKeep": null
+    },
+    {
+      "type": "problem",
+      "keepId": "J1Tx0fWCuGNPno99A7AE36",
+      "keepSlug": "ich-white-spot-disease",
+      "dropId": "problem-white-spot-disease",
+      "dropSlug": "white-spot-disease",
+      "referencesRewritten": 60,
+      "correctedKeep": null
+    }
+  ],
+  "canonicalCorrections": [
+    {
+      "type": "invertebrate",
+      "restoredId": "invertebrate-neocaridina-davidi",
+      "restoredSlug": "neocaridina-davidi",
+      "deletedId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "deletedSlug": "neocaridina-davidi-cherry",
+      "referencesRewritten": 37,
+      "aliases": [
+        "Red Cherry Shrimp",
+        "RCS",
+        "Cherry Red Shrimp",
+        "Cherry Shrimp",
+        "Caridina davidi",
+        "Neocaridina",
+        "Cherry Shrimp (Red Trade Form)"
+      ]
+    },
+    {
+      "type": "invertebrate",
+      "restoredId": "invertebrate-vittina-natalensis",
+      "restoredSlug": "vittina-natalensis",
+      "deletedId": "5oQB2MZ7gmZXjdwFqSs8fJ",
+      "deletedSlug": "neritina-natalensis",
+      "referencesRewritten": 29,
+      "aliases": [
+        "Neritina natalensis",
+        "Zebra Nerite",
+        "Vittina natalensis",
+        "Zebra Nerite Snail",
+        "Nerite Snail"
+      ]
+    },
+    {
+      "type": "species",
+      "restoredId": "species-poecilia-sphenops",
+      "restoredSlug": "poecilia-sphenops",
+      "deletedId": "PZ8Kai1VvEL468NS2LLaqK",
+      "deletedSlug": "poecilia-sphenops-molly",
+      "referencesRewritten": 0,
+      "aliases": [
+        "Short-finned Molly",
+        "Poecilia sphenops",
+        "Molly"
+      ]
+    }
+  ],
+  "slugRenames": [
+    {
+      "id": "coral-gorgonian",
+      "type": "coral",
+      "slug": "coral-gorgonian",
+      "target": "gorgonian",
+      "status": "planned"
+    },
+    {
+      "id": "coral-lobophytum-leather",
+      "type": "coral",
+      "slug": "coral-lobophytum-leather",
+      "target": "lobophytum-leather",
+      "status": "planned"
+    },
+    {
+      "id": "coral-porites",
+      "type": "coral",
+      "slug": "coral-porites",
+      "target": "porites",
+      "status": "planned"
+    },
+    {
+      "id": "coral-table-acropora",
+      "type": "coral",
+      "slug": "coral-table-acropora",
+      "target": "table-acropora",
+      "status": "planned"
+    },
+    {
+      "id": "coral-turbinaria",
+      "type": "coral",
+      "slug": "coral-turbinaria",
+      "target": "turbinaria",
+      "status": "planned"
+    },
+    {
+      "id": "equip-co2-diffuser",
+      "type": "equipment",
+      "slug": "equip-co2-diffuser",
+      "target": "co2-diffuser",
+      "status": "planned"
+    },
+    {
+      "id": "equip-co2-drop-checker",
+      "type": "equipment",
+      "slug": "equip-co2-drop-checker",
+      "target": "co2-drop-checker",
+      "status": "planned"
+    },
+    {
+      "id": "equip-t5-fluorescent-light",
+      "type": "equipment",
+      "slug": "equip-t5-fluorescent-light",
+      "target": "t5-fluorescent-light",
+      "status": "planned"
+    },
+    {
+      "id": "plant-bolbitis-heudelotii",
+      "type": "plant",
+      "slug": "plant-bolbitis-heudelotii",
+      "target": "bolbitis-heudelotii",
+      "status": "planned"
+    },
+    {
+      "id": "plant-cryptocoryne-parva",
+      "type": "plant",
+      "slug": "plant-cryptocoryne-parva",
+      "target": "cryptocoryne-parva",
+      "status": "planned"
+    },
+    {
+      "id": "plant-java-fern-narrow-leaf",
+      "type": "plant",
+      "slug": "plant-java-fern-narrow-leaf",
+      "target": "java-fern-narrow-leaf",
+      "status": "planned"
+    },
+    {
+      "id": "plant-java-fern-windelov",
+      "type": "plant",
+      "slug": "plant-java-fern-windelov",
+      "target": "java-fern-windelov",
+      "status": "planned"
+    },
+    {
+      "id": "plant-pogostemon-helferi",
+      "type": "plant",
+      "slug": "plant-pogostemon-helferi",
+      "target": "pogostemon-helferi",
+      "status": "planned"
+    },
+    {
+      "id": "plant-rotala-wallichii",
+      "type": "plant",
+      "slug": "plant-rotala-wallichii",
+      "target": "rotala-wallichii",
+      "status": "planned"
+    },
+    {
+      "id": "plant-thai-onion-plant",
+      "type": "plant",
+      "slug": "plant-thai-onion-plant",
+      "target": "thai-onion-plant",
+      "status": "planned"
+    },
+    {
+      "id": "problem-aiptasia-infestation",
+      "type": "problem",
+      "slug": "problem-aiptasia-infestation",
+      "target": "aiptasia-infestation",
+      "status": "planned"
+    },
+    {
+      "id": "problem-brown-jelly-disease",
+      "type": "problem",
+      "slug": "problem-brown-jelly-disease",
+      "target": "brown-jelly-disease",
+      "status": "planned"
+    },
+    {
+      "id": "problem-coral-bleaching",
+      "type": "problem",
+      "slug": "problem-coral-bleaching",
+      "target": "coral-bleaching",
+      "status": "planned"
+    },
+    {
+      "id": "problem-heater-stuck-off",
+      "type": "problem",
+      "slug": "problem-heater-stuck-off",
+      "target": "heater-stuck-off",
+      "status": "planned"
+    },
+    {
+      "id": "problem-heater-stuck-on",
+      "type": "problem",
+      "slug": "problem-heater-stuck-on",
+      "target": "heater-stuck-on",
+      "status": "planned"
+    },
+    {
+      "id": "problem-high-nitrate",
+      "type": "problem",
+      "slug": "problem-high-nitrate",
+      "target": "high-nitrate",
+      "status": "planned"
+    },
+    {
+      "id": "problem-high-nitrite",
+      "type": "problem",
+      "slug": "problem-high-nitrite",
+      "target": "high-nitrite",
+      "status": "planned"
+    },
+    {
+      "id": "problem-ph-crash",
+      "type": "problem",
+      "slug": "problem-ph-crash",
+      "target": "ph-crash",
+      "status": "planned"
+    },
+    {
+      "id": "problem-ph-drift",
+      "type": "problem",
+      "slug": "problem-ph-drift",
+      "target": "ph-drift",
+      "status": "planned"
+    },
+    {
+      "id": "problem-rapid-tissue-necrosis-rtn",
+      "type": "problem",
+      "slug": "problem-rapid-tissue-necrosis-rtn",
+      "target": "rapid-tissue-necrosis-rtn",
+      "status": "planned"
+    },
+    {
+      "id": "problem-slow-tissue-necrosis-stn",
+      "type": "problem",
+      "slug": "problem-slow-tissue-necrosis-stn",
+      "target": "slow-tissue-necrosis-stn",
+      "status": "planned"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/corals/candy-cane-coral",
+      "destination": "/corals/caulastrea-furcata",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/cauliflower-coral",
+      "destination": "/corals/pocillopora",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-gorgonian",
+      "destination": "/corals/gorgonian",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-lobophytum-leather",
+      "destination": "/corals/lobophytum-leather",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-porites",
+      "destination": "/corals/porites",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-table-acropora",
+      "destination": "/corals/table-acropora",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/coral-turbinaria",
+      "destination": "/corals/turbinaria",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/honeycomb-brain-coral",
+      "destination": "/corals/favia-favus",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/stylophora-pistillata-catspaw",
+      "destination": "/corals/stylophora-pistillata",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/co-cylinder",
+      "destination": "/equipment/co2-cylinder",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-co2-diffuser",
+      "destination": "/equipment/co2-diffuser",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-co2-drop-checker",
+      "destination": "/equipment/co2-drop-checker",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment/equip-t5-fluorescent-light",
+      "destination": "/equipment/t5-fluorescent-light",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/caridina-dennerli-red-cherry",
+      "destination": "/invertebrates/caridina-dennerli",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/neritina-natalensis",
+      "destination": "/invertebrates/vittina-natalensis",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-bolbitis-heudelotii",
+      "destination": "/plants/bolbitis-heudelotii",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-cryptocoryne-parva",
+      "destination": "/plants/cryptocoryne-parva",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-java-fern-narrow-leaf",
+      "destination": "/plants/java-fern-narrow-leaf",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-java-fern-windelov",
+      "destination": "/plants/java-fern-windelov",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-pogostemon-helferi",
+      "destination": "/plants/pogostemon-helferi",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-rotala-wallichii",
+      "destination": "/plants/rotala-wallichii",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/plant-thai-onion-plant",
+      "destination": "/plants/thai-onion-plant",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/red-rotala",
+      "destination": "/plants/rotala-rotundifolia",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-aiptasia-infestation",
+      "destination": "/problems/aiptasia-infestation",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-brown-jelly-disease",
+      "destination": "/problems/brown-jelly-disease",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-coral-bleaching",
+      "destination": "/problems/coral-bleaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-heater-stuck-off",
+      "destination": "/problems/heater-stuck-off",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-heater-stuck-on",
+      "destination": "/problems/heater-stuck-on",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-high-nitrate",
+      "destination": "/problems/high-nitrate",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-high-nitrite",
+      "destination": "/problems/high-nitrite",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-ph-crash",
+      "destination": "/problems/ph-crash",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-ph-drift",
+      "destination": "/problems/ph-drift",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-rapid-tissue-necrosis-rtn",
+      "destination": "/problems/rapid-tissue-necrosis-rtn",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/problem-slow-tissue-necrosis-stn",
+      "destination": "/problems/slow-tissue-necrosis-stn",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/white-spot-disease",
+      "destination": "/problems/ich-white-spot-disease",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/gasteropelecus-sternicla-hatchetfish",
+      "destination": "/species/gasteropelecus-sternicla",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/poecilia-sphenops-molly",
+      "destination": "/species/poecilia-sphenops",
+      "statusCode": 301
+    }
+  ],
+  "middlewareRedirect": {
+    "source": "/posts/Slug neocaridina-shrimp-reproduction-cycle",
+    "destination": "/posts/neocaridina-shrimp-reproduction-cycle",
+    "statusCode": 301
+  }
+}

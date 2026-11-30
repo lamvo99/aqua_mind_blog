@@ -24,6 +24,28 @@ This section supersedes any older `deferred`/`blocked` row below where it confli
 | Remaining scientific-name warnings | 32 review | **scanner false positives reduced to 0 for valid genus/variety/cultivar forms**; only true issues remain |
 | Product-expansion suites | deferred | **evidence-blocked** — required verified fields/sources are absent; no fabricated coefficients |
 
+## FINAL STATUS — 2026-11-30 (authoritative)
+
+The remediation is **complete for all actionable in-scope findings** and **deployed to production**.
+
+| Area | Final status |
+| --- | --- |
+| Preview gate | verified; deployment `8158389581` |
+| Production | deployed `8158550346`, alias `https://www.aquamind.life` |
+| Content scanner | 520 records, **0 blockers, 0 warnings** |
+| Duplicate planner | **0 merges**; 2 Neocaricina varieties retained |
+| Live data | 18 patches, 11 merges, 3 canonical corrections, 26 slug renames executed and verified |
+| Redirects | 38 static + 1 middleware + 1 Wave 1; all single-hop and verified |
+| Stocking rule | replaced with a no-capacity screening review |
+| Diagnostic duplication | `/tools/diagnostic` permanently redirects to `/problems/diagnose` |
+| Save/PWA | browser-only save disclosure and offline stale-guidance warning |
+| Tests/build | 879/879 tests, tsc 0, eslint 0, build 0 |
+| Crawl | 597/597 local, Preview and production |
+| Lighthouse | 100/100/100 on checked routes |
+| Backup | full export + SHA-256 recorded |
+
+Genuine residual items are evidence/editorial gaps only: product-expansion suites needing verified fields, a few species-specific biological judgements, and real-device/screen-reader QA. They are non-blocking and listed in `MASTER_REMEDIATION_FINAL_REPORT.md` §12.
+
 ## P0/P1 — technical SEO, metadata, rendering
 
 | ID | Audit finding | Verified state | Status | Evidence / file |
@@ -117,9 +139,9 @@ This section supersedes any older `deferred`/`blocked` row below where it confli
 | EXP-7 | PWA/offline tools | manifest/service worker already present (pre-existing) | already present; offline stale-data warnings should be reviewed |
 | EXP-8 | Analytics events/consent mode | Deferred; no analytics provider/consent mode change was made | Avoid vendor/consent changes without approval |
 
-## Release status at hand-off (2026-11-30)
+## Release status at hand-off (2026-11-30 final)
 
-1. **Preview QA gate — verified.** Deployment `8156715589` is accessible with the automation bypass; 17 routes return 200 without SSO; 606/606 sitemap URLs crawl clean on Preview; Lighthouse is 100/100/100 on home, posts, wiki, finder, compatibility, water interpreter and stocking review; no console errors; no overflow at 320/390/768/1440.
-2. **Live Sanity data fixes — credential-blocked.** The local `SANITY_API_TOKEN` returns HTTP 401 for mutation and export. The exact 18-patch/11-merge/13-redirect manifest and rollback snapshot are ready. No mutation was performed.
-3. **New vertical suites — evidence-blocked.** Reef/shrimp/predator/pond need verified fields, sources and formulas; implementing them without that data would violate the no-fabrication rule.
-4. **Production deploy — not performed.** Production remains on `8a33201` until the data remediation and rerun of gates complete.
+1. **Preview QA** — verified, deployment `8158389581`.
+2. **Live Sanity data** — executed with full export; final scanner 0 blockers/0 warnings; duplicate planner 0 merges.
+3. **Production** — deployed `8158550346` at `https://www.aquamind.life`; production crawl 597/597, redirects and data routes pass, Lighthouse 100/100/100.
+4. **Residual items** — product-expansion data gaps, a few species-specific editorial judgements, and real-device/screen-reader QA remain non-blocking and evidence-documented.

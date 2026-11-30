@@ -9,8 +9,8 @@ Measured:
 - Representative tool pages: 110–117 kB First Load JS.
 - `/wiki`: 155 kB; `/posts`: 158 kB; `/species` listing: 158 kB.
 - No new dependency was added.
-- Lighthouse (desktop): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder`, compatibility, water interpreter and stocking review — local and Preview.
-- Full sitemap crawl: 606/606 local, 606/606 Preview.
+- Lighthouse (desktop): **100 accessibility / 100 best practices / 100 SEO** on `/`, `/posts`, `/wiki`, `/finder`, compatibility, water interpreter and stocking review — local, Preview and production.
+- Full sitemap crawl: 597/597 local, Preview and production.
 
 Not measured:
 

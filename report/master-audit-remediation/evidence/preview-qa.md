@@ -1,66 +1,73 @@
-# Preview QA — protected deployment access
+# Preview and production QA
 
 Date: 2026-11-30
 Branch: `feat/master-audit-remediation-2026-11-29`
-Preview commit: `45f544a`
-Preview deployment: `8156715589`
-Preview URL: `https://aqua-mind-blog-py489vqqm-xing-zhuang-s-projects.vercel.app`
+Commit: `1eb2961`
+Preview deployment: `8158389581`
+Preview URL: `https://aqua-mind-blog-gfao96k3h-xing-zhuang-s-projects.vercel.app`
+Production deployment: `8158550346`
+Production URL: `https://aqua-mind-blog-ml11wvolq-xing-zhuang-s-projects.vercel.app`
+Production alias: `https://www.aquamind.life`
 
 ## Access method
 
-Vercel Deployment Protection is enabled. Access was verified with the project's
-**Protection Bypass for Automation** secret, stored only in `.env.local` as
+Vercel Deployment Protection is enabled. Preview access used the project's
+Protection Bypass for Automation secret, stored only in `.env.local` as
 `VERCEL_AUTOMATION_BYPASS_SECRET` (gitignored, never committed or printed).
 
-- HTTP checks send `x-vercel-protection-bypass: <secret>`.
+- HTTP checks send `x-vercel-protection-bypass`.
 - Browser checks set the bypass cookie once via the documented query parameter, then use the clean preview URL.
-- No Vercel protection setting was changed and the preview was not made public.
+- No protection setting was changed and the preview was not made public.
+- Production is public and needs no bypass.
 
-## HTTP access
+## Preview HTTP
 
-`node scripts/audit/preview-access.mjs` → **PREVIEW ACCESS PASS**
+- 17 routes returned 200 without SSO.
+- Sitemap: 597 unique www URLs.
+- `/finder` = Aquarium Stocking Finder; `/tools/stocking` = Aquarium Stocking Review.
 
-- 17 routes returned `200` with no SSO redirect.
-- Canonicals resolve to `https://www.aquamind.life`.
-- Sitemap: **606** unique www URLs.
-- `/finder` title is `Aquarium Stocking Finder`.
-- `/tools/stocking` is `Aquarium Stocking Review`.
+## Preview crawl
 
-## Full crawl
+- 597/597 URLs passed: status 200, matching canonical, title, description, no accidental noindex.
 
-`node scripts/audit/crawl-sitemap.mjs` against Preview:
-
-- **606/606 URLs passed**
-- status 200
-- canonical matches the sitemap URL
-- title + description present
-- no accidental `noindex`
-
-## Browser QA
+## Browser QA (Preview)
 
 | Check | Result |
 | --- | --- |
-| `/`, `/posts`, `/wiki`, `/finder` | pass |
-| `/tools/compatibility-checker` | pass |
-| `/tools/aquarium-water-test-interpreter` | pass |
-| `/tools/stocking` | pass |
-| Console errors | 0 on all seven routes |
-| Lighthouse accessibility | 100 |
-| Lighthouse best practices | 100 |
-| Lighthouse SEO | 100 |
-| Failures reported by Lighthouse | none |
-| Overflow at 320/390/768/1440 | none on seven routes |
-| Finder interaction | step 1 → 2, no errors |
-| Stocking interaction | 24 cm total, 0 review/0 unknown, no errors |
+| Home, posts, wiki, finder | pass |
+| Compatibility, water interpreter, stocking | pass |
+| Console errors | 0 |
+| Lighthouse accessibility/best practices/SEO | 100/100/100 |
+| Overflow 320/390/768/1440 | none |
+| Finder interaction | pass |
+| Stocking interaction | pass |
 
-Raw preview Lighthouse: `preview-lighthouse-home.json`, `preview-lighthouse-finder.json`, `preview-lighthouse-stocking.json`.
+## Production verification
 
-Screenshots: `evidence/screenshots/` (desktop home/stocking; 320/390 home, stocking, compatibility).
+| Check | Result |
+| --- | --- |
+| 17-route access smoke | pass |
+| Sitemap | 597 unique www URLs |
+| Full crawl | 597/597 |
+| Old slug redirects | 301 single-hop |
+| New slug pages | 200 with expected content |
+| Data routes | pass |
+| Lighthouse home/plant/stocking/compatibility | 100/100/100 |
+| Console errors | 0 |
+
+## Data remediation verification
+
+- Scanner: 0 blockers, 0 warnings.
+- Duplicate planner: 0 merges.
+- Data verification: pass.
+- Redirect verification: 37/37 static + middleware.
+- Production data route check: pass.
+
+Raw evidence: `preview-lighthouse-*.json`, `production-lighthouse-*.json`, `preview-access.txt`, `production-access.txt`, `sitemap-crawl.*`, `production-crawl.txt`, `redirect-verification.json`, `data-route-check.json`, `data-verification.json`.
 
 ## Remaining QA gaps
 
-- Real-device / screen-reader spot checks.
-- PSI field data (no credential).
-- 200% zoom and reduced-motion checks.
+- Real-device touch and screen-reader speech checks.
+- PSI/CrUX field data.
+- 200% zoom and reduced-motion spot checks.
 - Interactive result states of every calculator were not individually Lighthouse-audited.
-- Data remediation is not executed, so the three content blockers and duplicate records remain live.
