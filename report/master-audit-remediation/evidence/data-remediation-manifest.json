@@ -1,0 +1,1335 @@
+{
+  "generatedAt": "2026-11-30T03:23:21.670Z",
+  "target": "zeohjejw/production",
+  "execute": false,
+  "patches": [
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYK8",
+      "slug": "limnobium-laevigatum",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient uptake and providing cover for fish fry and shy species."
+      },
+      "before": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient吸收 and providing cover for fish fry and shy species.",
+      "after": "A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient uptake and providing cover for fish fry and shy species."
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A7KJKt",
+      "slug": "salvinia-cucullata",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient uptake in shrimp tanks. Does not reproduce as aggressively as duckweed."
+      },
+      "before": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient吸收 in shrimp tanks. Does not reproduce as aggressively as duckweed.",
+      "after": "A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient uptake in shrimp tanks. Does not reproduce as aggressively as duckweed."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CjDmS",
+      "slug": "briareum-asbestinum",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "An encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed."
+      },
+      "before": "A encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed.",
+      "after": "An encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9CuYam",
+      "slug": "limnophila-aromatica",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "An aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes."
+      },
+      "before": "A aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes.",
+      "after": "An aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes."
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A6heVR",
+      "slug": "pseudocheilinus-hexataenia",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "A small, active marine fish with six vibrant purple-pink horizontal lines on an orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails."
+      },
+      "before": "A small, active marine fish with six vibrant purple-pink horizontal lines on a orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails.",
+      "after": "A small, active marine fish with six vibrant purple-pink horizontal lines on an orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails."
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DXNau",
+      "slug": "salarias-fasciatus",
+      "reason": "text:excerpt",
+      "set": {
+        "excerpt": "The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips. Active and entertaining personality."
+      },
+      "before": "The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips.Active and entertaining personality.",
+      "after": "The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips. Active and entertaining personality."
+    },
+    {
+      "id": "1z8rQFHeojDMTUo2hXSWv7",
+      "slug": "alternanthera-reineckii-mini",
+      "reason": "scientific-name",
+      "set": {
+        "scientificName": "Alternanthera reineckii 'Mini'"
+      },
+      "before": "Alternanthera reineckii Mini",
+      "after": "Alternanthera reineckii 'Mini'"
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79StY",
+      "slug": "ludwigia-super-red",
+      "reason": "scientific-name",
+      "set": {
+        "scientificName": "Ludwigia sp. 'Super Red'"
+      },
+      "before": "Ludwigia sp. Super Red",
+      "after": "Ludwigia sp. 'Super Red'"
+    },
+    {
+      "id": "sebdKYryWZgYP2rm3oqyay",
+      "slug": "scarlet-temple",
+      "reason": "scientific-name",
+      "set": {
+        "scientificName": "Alternanthera reineckii 'Rosanervig'"
+      },
+      "before": "Alternanthera reineckii Rosanervig",
+      "after": "Alternanthera reineckii 'Rosanervig'"
+    },
+    {
+      "id": "29185395-aafd-44b6-bb37-3f489d604a56",
+      "slug": "Slug neocaridina-shrimp-reproduction-cycle",
+      "reason": "slug",
+      "set": {
+        "slug.current": "neocaridina-shrimp-reproduction-cycle"
+      },
+      "before": "Slug neocaridina-shrimp-reproduction-cycle",
+      "after": "neocaridina-shrimp-reproduction-cycle"
+    },
+    {
+      "id": "ofTl1CTOUWuLwM28PxTUr9",
+      "slug": "co-cylinder",
+      "reason": "slug",
+      "set": {
+        "slug.current": "co2-cylinder"
+      },
+      "before": "co-cylinder",
+      "after": "co2-cylinder"
+    },
+    {
+      "id": "problem-coral-bleaching",
+      "slug": "problem-coral-bleaching",
+      "reason": "taxonomy",
+      "set": {
+        "category": "coral"
+      },
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-brown-jelly-disease",
+      "slug": "problem-brown-jelly-disease",
+      "reason": "taxonomy",
+      "set": {
+        "category": "coral"
+      },
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-rapid-tissue-necrosis-rtn",
+      "slug": "problem-rapid-tissue-necrosis-rtn",
+      "reason": "taxonomy",
+      "set": {
+        "category": "coral"
+      },
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-slow-tissue-necrosis-stn",
+      "slug": "problem-slow-tissue-necrosis-stn",
+      "reason": "taxonomy",
+      "set": {
+        "category": "coral"
+      },
+      "before": "algae",
+      "after": "coral"
+    },
+    {
+      "id": "problem-aiptasia-infestation",
+      "slug": "problem-aiptasia-infestation",
+      "reason": "taxonomy",
+      "set": {
+        "category": "pest"
+      },
+      "before": "algae",
+      "after": "pest"
+    },
+    {
+      "id": "J1Tx0fWCuGNPno99A79Tvf",
+      "slug": "hydra-infestation",
+      "reason": "taxonomy",
+      "set": {
+        "category": "pest"
+      },
+      "before": "algae",
+      "after": "pest"
+    },
+    {
+      "id": "I9bI8W8ZWcEwyIzM9DFYtM",
+      "slug": "planaria-infestation",
+      "reason": "taxonomy",
+      "set": {
+        "category": "pest"
+      },
+      "before": "algae",
+      "after": "pest"
+    }
+  ],
+  "merges": [
+    {
+      "type": "species",
+      "keepId": "ofTl1CTOUWuLwM28PxTEQ3",
+      "keepSlug": "gasteropelecus-sternicla",
+      "dropId": "1z8rQFHeojDMTUo2hXSV4m",
+      "dropSlug": "gasteropelecus-sternicla-hatchetfish",
+      "dropName": "Hatchetfish",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Silver Hatchetfish",
+        "Gasteropelecus sternicla",
+        "Hatchetfish"
+      ],
+      "redirect": {
+        "source": "/species/gasteropelecus-sternicla-hatchetfish",
+        "destination": "/species/gasteropelecus-sternicla",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "species",
+      "keepId": "PZ8Kai1VvEL468NS2LLaqK",
+      "keepSlug": "poecilia-sphenops-molly",
+      "dropId": "species-poecilia-sphenops",
+      "dropSlug": "poecilia-sphenops",
+      "dropName": "Short-finned Molly",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Molly",
+        "Poecilia sphenops",
+        "Short-finned Molly"
+      ],
+      "redirect": {
+        "source": "/species/poecilia-sphenops",
+        "destination": "/species/poecilia-sphenops-molly",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5Jng29O",
+      "keepSlug": "caulastrea-furcata",
+      "dropId": "coral-candy-cane-coral",
+      "dropSlug": "candy-cane-coral",
+      "dropName": "Candy Cane Coral",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Caulastraea furcata",
+        "Candy Cane Coral"
+      ],
+      "redirect": {
+        "source": "/corals/candy-cane-coral",
+        "destination": "/corals/caulastrea-furcata",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5JnvhK2",
+      "keepSlug": "stylophora-pistillata",
+      "dropId": "sebdKYryWZgYP2rm3or0mk",
+      "dropSlug": "stylophora-pistillata-catspaw",
+      "dropName": "Cat's Paw Coral",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Stylophora Coral",
+        "Stylophora pistillata",
+        "Cat's Paw Coral"
+      ],
+      "redirect": {
+        "source": "/corals/stylophora-pistillata-catspaw",
+        "destination": "/corals/stylophora-pistillata",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "coral",
+      "keepId": "PZ8Kai1VvEL468NS2LLdGW",
+      "keepSlug": "pocillopora",
+      "dropId": "BruaGKYCGDRQjkiQDnlmlr",
+      "dropSlug": "cauliflower-coral",
+      "dropName": "Cauliflower Coral",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Pocillopora",
+        "Pocillopora damicornis",
+        "Cauliflower Coral"
+      ],
+      "redirect": {
+        "source": "/corals/cauliflower-coral",
+        "destination": "/corals/pocillopora",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "coral",
+      "keepId": "IlX7xILobrukz7d5Jng2TG",
+      "keepSlug": "favia-favus",
+      "dropId": "BruaGKYCGDRQjkiQDnlmrB",
+      "dropSlug": "honeycomb-brain-coral",
+      "dropName": "Honeycomb Brain Coral",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Dipsastraea favus",
+        "Honeycomb Brain Coral"
+      ],
+      "redirect": {
+        "source": "/corals/honeycomb-brain-coral",
+        "destination": "/corals/favia-favus",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "plant",
+      "keepId": "plant-rotala-rotundifolia",
+      "keepSlug": "rotala-rotundifolia",
+      "dropId": "7kdig6Bk6SZq4GZkXcVaBK",
+      "dropSlug": "red-rotala",
+      "dropName": "Red Rotala",
+      "referencingDocs": 32,
+      "referenceFields": [
+        {
+          "id": "5oQB2MZ7gmZXjdwFqSs3qH",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "7kdig6Bk6SZq4GZkXcVXjK",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Ciih6",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Cj9MC",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Cj9WG",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuWy8",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DFXpw",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JnfjuY",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6UR1F",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6hsP7",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79QpK",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79fDm",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCJT",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCP9",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCRz",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCUp",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTEYZ",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "sebdKYryWZgYP2rm3noGak",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-andinoacara-pulcher",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-aphyosemion-australe",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-aplocheilus-lineatus",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-betta-splendens",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-corydoras-panda",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-danio-margaritatus",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-hyphessobrycon-eques",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-hyphessobrycon-herbertaxelrodi",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-melanotaenia-boesemani",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-nematobrycon-palmeri",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-paracheirodon-innesi",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-trichogaster-lalius",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-trichopsis-pumila",
+          "fields": [
+            "compatiblePlants"
+          ]
+        },
+        {
+          "id": "species-trigonostigma-espei",
+          "fields": [
+            "compatiblePlants"
+          ]
+        }
+      ],
+      "keepAliasesAfter": [
+        "Rotala rotundifolia",
+        "Red Rotala"
+      ],
+      "redirect": {
+        "source": "/plants/red-rotala",
+        "destination": "/plants/rotala-rotundifolia",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "keepSlug": "neocaridina-davidi-cherry",
+      "dropId": "invertebrate-neocaridina-davidi",
+      "dropSlug": "neocaridina-davidi",
+      "dropName": "Red Cherry Shrimp",
+      "referencingDocs": 37,
+      "referenceFields": [
+        {
+          "id": "7kdig6Bk6SZq4GZkXcVXjK",
+          "fields": [
+            "predatorPrey"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Ci1Vw",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuG2u",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuWy8",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DJbye",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DJePc",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JnfjuY",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5Jng1HC",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JngE2Q",
+          "fields": [
+            "parentSpecies"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6hq84",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6i7Sb",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6iAOg",
+          "fields": [
+            "parentSpecies"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79QpK",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79RMf",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCJT",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCP9",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCXf",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTESt",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTEVj",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "sebdKYryWZgYP2rm3noHTq",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-aphyosemion-australe",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-botia-striata",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-corydoras-aeneus",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-corydoras-panda",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-corydoras-trilineatus",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-hyphessobrycon-pulchripinnis",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-melanotaenia-boesemani",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-otocinclus-affinis",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-pangio-kuhlii",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-paracheirodon-innesi",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-pethia-padamya",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-poecilia-reticulata",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-poecilia-sphenops",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-poecilia-wingei",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-trichopodus-leerii",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-trichopsis-pumila",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-xiphophorus-maculatus",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        }
+      ],
+      "keepAliasesAfter": [
+        "Neocaridina",
+        "Cherry Shrimp",
+        "Red Cherry Shrimp"
+      ],
+      "redirect": {
+        "source": "/invertebrates/neocaridina-davidi",
+        "destination": "/invertebrates/neocaridina-davidi-cherry",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "5oQB2MZ7gmZXjdwFqSs8fJ",
+      "keepSlug": "neritina-natalensis",
+      "dropId": "invertebrate-vittina-natalensis",
+      "dropSlug": "vittina-natalensis",
+      "dropName": "Zebra Nerite Snail",
+      "referencingDocs": 14,
+      "referenceFields": [
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Cj9MC",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DJbjY",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JnTgRq",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5Jng1HC",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79RmJ",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A7ACJO",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCXf",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-betta-splendens",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-celestichthys-erythromicron",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-corydoras-panda",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-melanotaenia-boesemani",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-nematobrycon-palmeri",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-paracheirodon-axelrodi",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        },
+        {
+          "id": "species-phenacogrammus-interruptus",
+          "fields": [
+            "compatibleInvertebrates"
+          ]
+        }
+      ],
+      "keepAliasesAfter": [
+        "Vittina natalensis",
+        "Zebra Nerite",
+        "Zebra Nerite Snail"
+      ],
+      "redirect": {
+        "source": "/invertebrates/vittina-natalensis",
+        "destination": "/invertebrates/neritina-natalensis",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "invertebrate",
+      "keepId": "J1Tx0fWCuGNPno99A7KIq7",
+      "keepSlug": "caridina-dennerli",
+      "dropId": "sebdKYryWZgYP2rm3or1AM",
+      "dropSlug": "caridina-dennerli-red-cherry",
+      "dropName": "Sulawesi Red Cherry Shrimp",
+      "referencingDocs": 0,
+      "referenceFields": [],
+      "keepAliasesAfter": [
+        "Cardinal Shrimp",
+        "Sulawesi Shrimp",
+        "White Sock Shrimp",
+        "Sulawesi Red Cherry Shrimp"
+      ],
+      "redirect": {
+        "source": "/invertebrates/caridina-dennerli-red-cherry",
+        "destination": "/invertebrates/caridina-dennerli",
+        "statusCode": 301
+      }
+    },
+    {
+      "type": "problem",
+      "keepId": "J1Tx0fWCuGNPno99A7AE36",
+      "keepSlug": "ich-white-spot-disease",
+      "dropId": "problem-white-spot-disease",
+      "dropSlug": "white-spot-disease",
+      "dropName": "White Spot Disease (Ich)",
+      "referencingDocs": 60,
+      "referenceFields": [
+        {
+          "id": "5oQB2MZ7gmZXjdwFqSs8fJ",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "7kdig6Bk6SZq4GZkXcVXjK",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9Ciih6",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuEcq",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuIo0",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9CuWy8",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DJbjY",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DJePc",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DXNJI",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "I9bI8W8ZWcEwyIzM9DXOqu",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JnfjuY",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5JnfmDG",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5Jng1HC",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "IlX7xILobrukz7d5Jo2V6E",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6UR1F",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6hj3X",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6hqNS",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6hsP7",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A6i7Ae",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79RMf",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A79evp",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A7ACJO",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "J1Tx0fWCuGNPno99A7KH8y",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-anentome-helena",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-atyopsis-moluccensis",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-limnopilos-naiyanetri",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-lysmata-amboinensis",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-lysmata-wurdemanni",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-melanoides-tuberculata",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-pomacea-bridgesii",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "invertebrate-vittina-natalensis",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCJT",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCMJ",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCUp",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCXf",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCaV",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTCdL",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTEQ3",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "ofTl1CTOUWuLwM28PxTEeF",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "sebdKYryWZgYP2rm3noHja",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-andinoacara-pulcher",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-aplocheilus-lineatus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-celestichthys-erythromicron",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-chromobotia-macracanthus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-corydoras-aeneus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-corydoras-trilineatus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-danio-rerio",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-hyphessobrycon-eques",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-hyphessobrycon-megalopterus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-hypostomus-plecostomus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-labidochromis-caeruleus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-melanotaenia-boesemani",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-otocinclus-affinis",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-paracheirodon-innesi",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-pelvicachromis-pulcher",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-pethia-padamya",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-phenacogrammus-interruptus",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-poecilia-wingei",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-pterophyllum-scalare",
+          "fields": [
+            "relatedProblems"
+          ]
+        },
+        {
+          "id": "species-trigonostigma-espei",
+          "fields": [
+            "relatedProblems"
+          ]
+        }
+      ],
+      "keepAliasesAfter": [
+        "White Spot Disease (Ich)"
+      ],
+      "redirect": {
+        "source": "/problems/white-spot-disease",
+        "destination": "/problems/ich-white-spot-disease",
+        "statusCode": 301
+      }
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/posts/Slug neocaridina-shrimp-reproduction-cycle",
+      "destination": "/posts/neocaridina-shrimp-reproduction-cycle",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipments/co-cylinder",
+      "destination": "/equipments/co2-cylinder",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/gasteropelecus-sternicla-hatchetfish",
+      "destination": "/species/gasteropelecus-sternicla",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/poecilia-sphenops",
+      "destination": "/species/poecilia-sphenops-molly",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/candy-cane-coral",
+      "destination": "/corals/caulastrea-furcata",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/stylophora-pistillata-catspaw",
+      "destination": "/corals/stylophora-pistillata",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/cauliflower-coral",
+      "destination": "/corals/pocillopora",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/honeycomb-brain-coral",
+      "destination": "/corals/favia-favus",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/red-rotala",
+      "destination": "/plants/rotala-rotundifolia",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/neocaridina-davidi",
+      "destination": "/invertebrates/neocaridina-davidi-cherry",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/vittina-natalensis",
+      "destination": "/invertebrates/neritina-natalensis",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/caridina-dennerli-red-cherry",
+      "destination": "/invertebrates/caridina-dennerli",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/white-spot-disease",
+      "destination": "/problems/ich-white-spot-disease",
+      "statusCode": 301
+    }
+  ],
+  "warnings": []
+}

@@ -23,7 +23,7 @@ Free aquarium & aquascaping guides, interactive tools and a verified database of
 
 ## Tools
 - Compatibility Checker: ${siteUrl}/tools/compatibility-checker
-- Fish Stocking Calculator: ${siteUrl}/tools/stocking
+- Stocking Review: ${siteUrl}/tools/stocking
 - Aquarium Volume Calculator: ${siteUrl}/tools/aquarium-volume
 - Water Change Calculator: ${siteUrl}/tools/water-change
 - CO2 Estimator: ${siteUrl}/tools/co2

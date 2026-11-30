@@ -14,7 +14,7 @@ import {
   type AquariumInput,
   type LightingMode,
 } from "@/lib/calculators/aquarium"
-import { calculateStocking, validateStockingInput, type StockingLevel } from "@/lib/calculators/stocking"
+import { screenStocking, validateStockingInput } from "@/lib/calculators/stocking"
 import { calculateWaterChange, validateWaterChangeInput } from "@/lib/calculators/waterChange"
 import { calculateCo2, validateCo2Input } from "@/lib/calculators/co2"
 import { calculateLighting, validateLightingInput, type LightLevel } from "@/lib/calculators/lighting"
@@ -48,7 +48,6 @@ export default function AquariumPlanner() {
   const [substrate, setSubstrate] = useState({ depth: searchParams.get("s") || "", bagSize: "10" })
   const [lightMode, setLightMode] = useState<LightingMode>("medium")
   const [stock, setStock] = useState({ fishCount: "", adultCm: "" })
-  const [stockLevel, setStockLevel] = useState<StockingLevel>("standard")
   const [water, setWater] = useState({ changePercent: "25", currentNitrate: "", sourceNitrate: "" })
   const [co2, setCo2] = useState({ kh: "", ph: "" })
   const [light, setLight] = useState({ level: "medium" as LightLevel, ledWattage: "" })
@@ -78,12 +77,12 @@ export default function AquariumPlanner() {
 
   const stockingInput = {
     volumeL,
-    level: stockLevel,
     fishCount: toNum(stock.fishCount),
     adultCm: toNum(stock.adultCm),
+    tankLengthCm: toNum(dims.length),
   }
   const stockingErrors = aquariumValid ? validateStockingInput(stockingInput) : {}
-  const stocking = useMemo(() => calculateStocking(stockingInput), [stockingInput])
+  const stocking = useMemo(() => screenStocking(stockingInput), [stockingInput])
 
   const waterInput = {
     tankVolumeLiters: volumeL,
@@ -179,17 +178,6 @@ export default function AquariumPlanner() {
 
         <section className={section} aria-label="Livestock">
           <h2 className={sectionTitle}>2 · Livestock</h2>
-          <SegmentedControl
-            label="Stocking density"
-            name="stock-level"
-            value={stockLevel}
-            onChange={setStockLevel}
-            options={[
-              { value: "light", label: "Light" },
-              { value: "standard", label: "Standard" },
-              { value: "heavy", label: "Heavy" },
-            ]}
-          />
           <div className="grid grid-cols-2 gap-3">
             <NumberField id="pl-fish" label="Fish count" value={stock.fishCount} placeholder="12"
               error={stockingErrors.fishCount}
@@ -267,31 +255,32 @@ export default function AquariumPlanner() {
             </div>
 
             <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5">
-              <h2 className="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3">Stocking capacity</h2>
+              <h2 className="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3">Stocking review</h2>
               <div className="space-y-2">
-                <ResultRow label="Capacity" value={`${stocking.capacityCm} cm (${stocking.capacityInches}″)`} />
-                {stocking.totalCm !== null && (
-                  <ResultRow label="Your fish (adult)" value={`${stocking.totalCm} cm`} strong />
+                {stocking.totalAdultLengthCm !== null ? (
+                  <ResultRow label="Total adult length" value={`${stocking.totalAdultLengthCm} cm`} strong />
+                ) : (
+                  <p className="text-sm text-gray-500 dark:text-slate-400">
+                    Add fish count and adult size to screen the plan.
+                  </p>
                 )}
-                {stocking.utilizationPercent !== null && (
-                  <ResultRow label="Utilization" value={`${stocking.utilizationPercent}%`} strong />
-                )}
+                <ResultRow label="Review checks" value={String(stocking.reviewCount)} />
+                <ResultRow label="Unknown data" value={String(stocking.unknownCount)} />
               </div>
-              {stocking.status && (
-                <p className={`mt-3 text-sm font-medium ${
-                  stocking.status === "overstocked"
-                    ? "text-red-600 dark:text-red-400"
-                    : stocking.status === "at-capacity"
-                    ? "text-amber-600 dark:text-amber-400"
-                    : "text-emerald-600 dark:text-emerald-400"
-                }`}>
-                  {stocking.status === "overstocked"
-                    ? "Overstocked — reduce fish or upgrade the tank."
-                    : stocking.status === "at-capacity"
-                    ? "Near capacity — add fish with care."
-                    : "Lightly stocked — room to add fish."}
-                </p>
-              )}
+              <ul className="mt-3 space-y-1.5 border-t border-gray-100 dark:border-slate-700 pt-3">
+                {stocking.checks.slice(0, 3).map((check) => (
+                  <li key={check.id} className="text-xs text-gray-600 dark:text-slate-300">
+                    <span className="font-medium">{check.label}:</span> {check.detail}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3 text-xs text-gray-500 dark:text-slate-400">
+                This is a screening checklist, not a fish-count guarantee.{" "}
+                <a href="/tools/stocking" className="text-aqua-700 underline dark:text-aqua-400">
+                  Run the full stocking review
+                </a>
+                .
+              </p>
             </div>
 
             <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5">

@@ -51,7 +51,6 @@ describe('TOOL_LEARN_LINKS', () => {
       '/tools/dosing',
       '/tools/reef-dosing',
       '/tools/compatibility-checker',
-      '/tools/diagnostic',
     ]
     for (const route of routes) {
       expect(TOOL_LEARN_LINKS[route], route).toBeDefined()
@@ -69,9 +68,7 @@ describe('TOOL_LEARN_LINKS', () => {
     }
   })
 
-  it('does not repeat the diagnostic page intro link in the fallback module', () => {
-    const hrefs = TOOL_LEARN_LINKS['/tools/diagnostic'].map((link) => link.href)
-    expect(hrefs).not.toContain('/problems/diagnose')
-    expect(hrefs).toContain('/problems')
+  it('does not keep a learn-link entry for the consolidated diagnostic route', () => {
+    expect(TOOL_LEARN_LINKS['/tools/diagnostic']).toBeUndefined()
   })
 })

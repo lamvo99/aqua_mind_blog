@@ -39,7 +39,6 @@ describe('sitemap', () => {
       '/database',
       '/tools',
       '/tools/aquarium-calculator',
-      '/tools/diagnostic',
       '/tools/compatibility-checker',
       '/tools/reef-dosing',
       '/problems/diagnose',

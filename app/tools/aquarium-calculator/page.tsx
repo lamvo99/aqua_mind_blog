@@ -34,7 +34,7 @@ export default function AquariumCalculatorPage() {
         { href: "/tools/lighting", label: "Lighting" },
         { href: "/tools/pump-flow", label: "Filter flow" },
         { href: "/tools/compatibility-checker", label: "Compatibility" },
-        { href: "/tools/diagnostic", label: "Problem Diagnostic" },
+        { href: "/problems/diagnose", label: "Aquarium SOS" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/aquarium-calculator"]}
       howTo={{

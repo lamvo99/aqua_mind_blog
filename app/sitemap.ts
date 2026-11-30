@@ -38,7 +38,6 @@ const LIST_PATHS = [
     { path: "/tools/aquarium-water-test-interpreter", priority: 0.6, frequency: "monthly" },
     { path: "/tools/aquarium-setup-cost-calculator", priority: 0.6, frequency: "monthly" },
   { path: "/tools/aquarium-calculator", priority: 0.6, frequency: "monthly" },
-  { path: "/tools/diagnostic", priority: 0.6, frequency: "monthly" },
   { path: "/setup-planner", priority: 0.7, frequency: "monthly" },
   { path: "/learn", priority: 0.6, frequency: "weekly" },
   { path: "/collections", priority: 0.6, frequency: "weekly" },

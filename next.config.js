@@ -53,6 +53,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/tools/diagnostic',
+        destination: '/problems/diagnose',
+        permanent: true,
+      },
+      {
         source: '/plants/java-moss',
         destination: '/plants/taxiphyllum-barbieri',
         permanent: true,

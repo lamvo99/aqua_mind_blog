@@ -3,7 +3,7 @@
  * Read-only duplicate merge planner.
  *
  * Produces keep/drop candidates, reference counts and a proposed redirect for
- * the 11 pairs named in the audit. It never deletes, patches or creates a
+ * the duplicate pairs named in the audit. It never deletes, patches or creates a
  * Sanity document; execution requires editorial approval, a fresh export and
  * the reference-migration transaction in the release runbook.
  */
@@ -30,17 +30,17 @@ const client = createClient({
 })
 
 const PAIRS = [
-  ["species", "Gasteropelecus sternicla"],
-  ["species", "Poecilia sphenops"],
-  ["coral", "Caulastrea furcata"],
-  ["coral", "Stylophora pistillata"],
-  ["coral", "Pocillopora damicornis"],
-  ["coral", "Favia favus"],
-  ["plant", "Rotala rotundifolia"],
-  ["invertebrate", "Neocaridina davidi"],
-  ["invertebrate", "Neritina natalensis"],
-  ["invertebrate", "Caridina dennerli"],
-  ["problem", "Ichthyophthirius multifiliis"],
+  { type: "species", taxon: "Gasteropelecus sternicla", names: ["Hatchetfish", "Silver Hatchetfish"] },
+  { type: "species", taxon: "Poecilia sphenops", names: ["Molly", "Short-finned Molly"] },
+  { type: "coral", taxon: "Caulastrea furcata", names: ["Candy Cane Coral", "Trumpet Coral"] },
+  { type: "coral", taxon: "Stylophora pistillata", names: ["Cat's Paw Coral", "Stylophora Coral"] },
+  { type: "coral", taxon: "Pocillopora damicornis", names: ["Cauliflower Coral", "Pocillopora"] },
+  { type: "coral", taxon: "Favia favus", names: ["Favia Brain Coral", "Honeycomb Brain Coral"] },
+  { type: "plant", taxon: "Rotala rotundifolia", names: ["Red Rotala", "Rotala rotundifolia"] },
+  { type: "invertebrate", taxon: "Neocaridina davidi", names: ["Cherry Shrimp", "Red Cherry Shrimp"] },
+  { type: "invertebrate", taxon: "Neritina natalensis", names: ["Nerite Snail", "Zebra Nerite Snail"] },
+  { type: "invertebrate", taxon: "Caridina dennerli", names: ["Sulawesi Cardinal Shrimp", "Caridina omnipos"] },
+  { type: "problem", taxon: null, names: ["Ich (White Spot Disease)", "White Spot Disease (Ich)"] },
 ]
 
 const KEEP_SLUG = {
@@ -54,7 +54,7 @@ const KEEP_SLUG = {
   "invertebrate:Neocaridina davidi": "neocaridina-davidi-cherry",
   "invertebrate:Neritina natalensis": "neritina-natalensis",
   "invertebrate:Caridina dennerli": "caridina-dennerli",
-  "problem:Ichthyophthirius multifiliis": "ich-white-spot-disease",
+  "problem:Ich (White Spot Disease)": "ich-white-spot-disease",
 }
 
 // Distinct colour/trade forms of one species must stay as varieties; only the
@@ -68,24 +68,28 @@ function score(doc) {
   if (!PREFIXES.some((prefix) => (doc.slug || "").startsWith(prefix))) value += 5
   if (doc.mainImage) value += 3
   if ((doc.excerpt || "").length > 80) value += 2
-  if ((doc.name || "").length > (doc.aliases?.[0] || "").length) value += 1
+  if ((doc.name || doc.title || "").length > (doc.aliases?.[0] || "").length) value += 1
   return value
 }
 
 const plan = []
-for (const [type, taxon] of PAIRS) {
+for (const { type, taxon, names } of PAIRS) {
   const docs = await client.fetch(
-    `*[_type == $type && (scientificName == $taxon || $taxon in coalesce(aliases, []))] {
-      _id, _type, name, "slug": slug.current, scientificName, aliases,
+    `*[_type == $type && (
+      name in $names || title in $names ||
+      ($taxon != null && scientificName == $taxon) ||
+      ($taxon != null && $taxon in coalesce(aliases, []))
+    )] {
+      _id, _type, name, title, "slug": slug.current, scientificName, aliases,
       mainImage, excerpt
     }`,
-    { type, taxon }
+    { type, names, taxon }
   )
   if (docs.length < 2) {
-    plan.push({ type, taxon, status: docs.length ? "single-record" : "not-found", records: docs })
+    plan.push({ type, taxon, names, status: docs.length ? "single-record" : "not-found", records: docs })
     continue
   }
-  const preferred = KEEP_SLUG[`${type}:${taxon}`]
+  const preferred = KEEP_SLUG[`${type}:${taxon || names[0]}`]
   const ranked = [...docs].sort((a, b) => {
     if (a.slug === preferred) return -1
     if (b.slug === preferred) return 1
@@ -99,8 +103,8 @@ for (const [type, taxon] of PAIRS) {
         type,
         taxon,
         status: "variety-keep",
-        keep: { id: keep._id, name: keep.name, slug: keep.slug },
-        drop: { id: drop._id, name: drop.name, slug: drop.slug },
+        keep: { id: keep._id, name: keep.name || keep.title, slug: keep.slug },
+        drop: { id: drop._id, name: drop.name || drop.title, slug: drop.slug },
         action: "Distinct colour/trade form; keep as a variety and add variety/commonNames metadata instead of merging.",
       })
       continue
@@ -110,10 +114,11 @@ for (const [type, taxon] of PAIRS) {
       type,
       taxon,
       status: "planned",
-      keep: { id: keep._id, name: keep.name, slug: keep.slug },
-      drop: { id: drop._id, name: drop.name, slug: drop.slug, references },
+      keep: { id: keep._id, name: keep.name || keep.title, slug: keep.slug },
+      drop: { id: drop._id, name: drop.name || drop.title, slug: drop.slug, references },
       redirect: `/${type === "species" ? "species" : type === "invertebrate" ? "invertebrates" : type === "problem" ? "problems" : `${type}s`}/${drop.slug} -> ${keep.slug}`,
-      action: "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect.",
+      action:
+        "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect.",
     })
   }
 }
@@ -129,7 +134,7 @@ const lines = [
   "# Duplicate merge dry-run plan",
   "",
   `Generated: ${new Date().toISOString()}`,
-  "**Status: NOT EXECUTED.** Read-only plan. Execution needs editorial approval, a fresh dataset export and reference migration.",
+  "**Status: NOT EXECUTED.** Read-only plan. Execution needs a valid write/export token, a fresh dataset export and reference migration.",
   "",
   "| Type | Taxon | Keep | Drop | Drop references | Redirect |",
   "| --- | --- | --- | --- | ---: | --- |",
@@ -137,7 +142,7 @@ const lines = [
     .filter((entry) => entry.status === "planned")
     .map(
       (entry) =>
-        `| ${entry.type} | ${entry.taxon} | ${entry.keep.name} (\`${entry.keep.slug}\`) | ${entry.drop.name} (\`${entry.drop.slug}\`) | ${entry.drop.references} | \`${entry.redirect}\` |`
+        `| ${entry.type} | ${entry.taxon || "—"} | ${entry.keep.name} (\`${entry.keep.slug}\`) | ${entry.drop.name} (\`${entry.drop.slug}\`) | ${entry.drop.references} | \`${entry.redirect}\` |`
     ),
   "",
 ]

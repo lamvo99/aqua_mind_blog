@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { calculateVolume, validateVolumeInput, isValidVolumeInput } from '@/lib/calculators/volume'
-import { calculateStocking, validateStockingInput, INCHES_PER_GALLON } from '@/lib/calculators/stocking'
+import { screenStocking, validateStockingInput } from '@/lib/calculators/stocking'
 import { calculateCo2, validateCo2Input } from '@/lib/calculators/co2'
 import { calculateDose, validateDosingInput, ML_PER_TSP, ML_PER_TBSP } from '@/lib/calculators/dosing'
 import { calculateLighting, validateLightingInput, TARGET_LUMENS_PER_L } from '@/lib/calculators/lighting'
@@ -49,37 +49,75 @@ describe('volume calculator', () => {
   })
 })
 
-describe('stocking calculator', () => {
-  it('standard rule: 100 L ≈ 26.4 gal → 26.4 in capacity', () => {
-    const r = calculateStocking({ volumeL: 100, level: 'standard', fishCount: null, adultCm: null })
-    expect(r.capacityInches).toBeCloseTo(26.4, 1)
-    expect(r.capacityCm).toBeCloseTo(67.1, 1)
+describe('stocking screening (no one-inch rule)', () => {
+  const base = { volumeL: 100, fishCount: 6, adultCm: 4 }
+
+  it('returns insufficient data instead of a fake capacity when core data is missing', () => {
+    const r = screenStocking({ volumeL: 100, fishCount: null, adultCm: null })
+    expect(r.totalAdultLengthCm).toBeNull()
+    expect(r.litersPerFish).toBeNull()
+    expect(r.status).toBe('insufficient-data')
+    expect(r.checks.some((check) => check.id === 'core-data' && check.status === 'unknown')).toBe(true)
   })
 
-  it('level multipliers map correctly', () => {
-    expect(INCHES_PER_GALLON.light).toBe(0.5)
-    expect(INCHES_PER_GALLON.heavy).toBe(1.5)
+  it('reports total adult length and litres per fish as information, not a capacity', () => {
+    const r = screenStocking(base)
+    expect(r.totalAdultLengthCm).toBe(24)
+    expect(r.litersPerFish).toBeCloseTo(16.7, 1)
+    expect(r).not.toHaveProperty('capacityCm')
+    expect(r).not.toHaveProperty('utilizationPercent')
   })
 
-  it('status: lightly-stocked below 60%, at-capacity ≥60%, overstocked >100%', () => {
-    const base = { level: 'standard' as const, adultCm: 5 }
-    expect(calculateStocking({ volumeL: 100, ...base, fishCount: 5 }).status).toBe('lightly-stocked')
-    expect(calculateStocking({ volumeL: 100, ...base, fishCount: 10 }).status).toBe('at-capacity')
-    expect(calculateStocking({ volumeL: 100, ...base, fishCount: 20 }).status).toBe('overstocked')
+  it('flags a large adult for review', () => {
+    const r = screenStocking({ ...base, adultCm: 20 })
+    expect(r.checks.find((check) => check.id === 'adult-size')?.status).toBe('review')
+    expect(r.status).toBe('review')
   })
 
-  it('null fishCount/adultCm → no status, null totals', () => {
-    const r = calculateStocking({ volumeL: 100, level: 'standard', fishCount: null, adultCm: null })
-    expect(r.totalCm).toBeNull()
-    expect(r.utilizationPercent).toBeNull()
-    expect(r.status).toBeNull()
+  it('flags a tank shorter than about four adult body lengths', () => {
+    const review = screenStocking({ ...base, adultCm: 10, tankLengthCm: 30 })
+    expect(review.checks.find((check) => check.id === 'footprint')?.status).toBe('review')
+    const pass = screenStocking({ ...base, adultCm: 10, tankLengthCm: 50 })
+    expect(pass.checks.find((check) => check.id === 'footprint')?.status).toBe('pass')
   })
 
-  it('validation: volume required, count ≤ 500, size within bounds', () => {
-    expect(validateStockingInput({ volumeL: null, level: 'standard', fishCount: 1, adultCm: 5 }).volumeL).toBeDefined()
-    expect(validateStockingInput({ volumeL: 100, level: 'standard', fishCount: 501, adultCm: 5 }).fishCount).toBeDefined()
-    expect(validateStockingInput({ volumeL: 100, level: 'standard', fishCount: 1, adultCm: 201 }).adultCm).toBeDefined()
-    expect(Object.keys(validateStockingInput({ volumeL: 100, level: 'standard', fishCount: 10, adultCm: 5 }))).toHaveLength(0)
+  it('treats missing tank length as unknown, not as a pass', () => {
+    const r = screenStocking(base)
+    expect(r.checks.find((check) => check.id === 'footprint')?.status).toBe('unknown')
+  })
+
+  it('flags a schooling group below six and passes six or more', () => {
+    const low = screenStocking({ ...base, schooling: true, groupSize: 4 })
+    expect(low.checks.find((check) => check.id === 'group-size')?.status).toBe('review')
+    const ok = screenStocking({ ...base, schooling: true, groupSize: 6 })
+    expect(ok.checks.find((check) => check.id === 'group-size')?.status).toBe('pass')
+  })
+
+  it('flags low filter turnover as a review warning', () => {
+    const r = screenStocking({ ...base, filtrationTurnover: 2 })
+    expect(r.checks.find((check) => check.id === 'filtration')?.status).toBe('review')
+  })
+
+  it('returns no-red-flags when every supplied check passes', () => {
+    const r = screenStocking({ ...base, tankLengthCm: 80, schooling: true, groupSize: 6, filtrationTurnover: 5 })
+    expect(r.status).toBe('no-red-flags')
+    expect(r.reviewCount).toBe(0)
+    expect(r.unknownCount).toBe(0)
+  })
+
+  it('always states the screening limitations', () => {
+    const r = screenStocking(base)
+    expect(r.assumptions.join(' ')).toMatch(/not a fish-count guarantee/i)
+  })
+
+  it('validation: volume required, bounds on count, size, length, group and turnover', () => {
+    expect(validateStockingInput({ volumeL: null, fishCount: 1, adultCm: 5 }).volumeL).toBeDefined()
+    expect(validateStockingInput({ volumeL: 100, fishCount: 501, adultCm: 5 }).fishCount).toBeDefined()
+    expect(validateStockingInput({ volumeL: 100, fishCount: 1, adultCm: 201 }).adultCm).toBeDefined()
+    expect(validateStockingInput({ volumeL: 100, fishCount: 1, adultCm: 5, tankLengthCm: 2 }).tankLengthCm).toBeDefined()
+    expect(validateStockingInput({ volumeL: 100, fishCount: 1, adultCm: 5, groupSize: 0 }).groupSize).toBeDefined()
+    expect(validateStockingInput({ volumeL: 100, fishCount: 1, adultCm: 5, filtrationTurnover: 99 }).filtrationTurnover).toBeDefined()
+    expect(Object.keys(validateStockingInput({ volumeL: 100, fishCount: 10, adultCm: 5 }))).toHaveLength(0)
   })
 })
 

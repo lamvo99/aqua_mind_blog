@@ -1,0 +1,69 @@
+{
+  "redirects": [
+    {
+      "source": "/corals/candy-cane-coral",
+      "destination": "/corals/caulastrea-furcata",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/cauliflower-coral",
+      "destination": "/corals/pocillopora",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/honeycomb-brain-coral",
+      "destination": "/corals/favia-favus",
+      "statusCode": 301
+    },
+    {
+      "source": "/corals/stylophora-pistillata-catspaw",
+      "destination": "/corals/stylophora-pistillata",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipments/co-cylinder",
+      "destination": "/equipments/co2-cylinder",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/caridina-dennerli-red-cherry",
+      "destination": "/invertebrates/caridina-dennerli",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/neocaridina-davidi",
+      "destination": "/invertebrates/neocaridina-davidi-cherry",
+      "statusCode": 301
+    },
+    {
+      "source": "/invertebrates/vittina-natalensis",
+      "destination": "/invertebrates/neritina-natalensis",
+      "statusCode": 301
+    },
+    {
+      "source": "/plants/red-rotala",
+      "destination": "/plants/rotala-rotundifolia",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/Slug neocaridina-shrimp-reproduction-cycle",
+      "destination": "/posts/neocaridina-shrimp-reproduction-cycle",
+      "statusCode": 301
+    },
+    {
+      "source": "/problems/white-spot-disease",
+      "destination": "/problems/ich-white-spot-disease",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/gasteropelecus-sternicla-hatchetfish",
+      "destination": "/species/gasteropelecus-sternicla",
+      "statusCode": 301
+    },
+    {
+      "source": "/species/poecilia-sphenops",
+      "destination": "/species/poecilia-sphenops-molly",
+      "statusCode": 301
+    }
+  ]
+}

@@ -57,6 +57,25 @@ describe('master audit P0 — canonical host and metadata', () => {
     expect(nextConfig.htmlLimitedBots).toBeInstanceOf(RegExp)
     expect('anything'.match(nextConfig.htmlLimitedBots)).toBeTruthy()
   })
+
+  it('consolidates the legacy diagnostic route with a permanent redirect', () => {
+    const nextConfig = require('../next.config.js')
+    return nextConfig.redirects().then((redirects: any[]) => {
+      const diagnostic = redirects.find((redirect) => redirect.source === '/tools/diagnostic')
+      expect(diagnostic).toMatchObject({
+        destination: '/problems/diagnose',
+        permanent: true,
+      })
+    })
+  })
+
+  it('does not present the one-inch-per-gallon rule as capacity', () => {
+    const page = read('app/tools/stocking/page.tsx')
+    const calculator = read('lib/calculators/stocking.ts')
+    expect(page).not.toMatch(/1 inch .* per (US )?gallon/i)
+    expect(calculator).not.toContain('INCHES_PER_GALLON')
+    expect(calculator).toContain('not a fish-count guarantee')
+  })
 })
 
 describe('master audit P0 — crawlable rendering', () => {

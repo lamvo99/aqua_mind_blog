@@ -26,7 +26,6 @@ import type {
 export const STATIC_TOOL_ROUTES = [
   '/tools/aquarium-calculator',
   '/tools/compatibility-checker',
-  '/tools/diagnostic',
 ] as const
 
 export const ARTICLE_RELATIONSHIP_LIMITS = {

@@ -126,7 +126,4 @@ export const TOOL_LEARN_LINKS: Record<string, { href: string; label: string }[]>
     { href: "/species", label: "Species database" },
     { href: "/corals", label: "Coral database" },
   ],
-  "/tools/diagnostic": [
-    { href: "/problems", label: "Problem guides" },
-  ],
 }

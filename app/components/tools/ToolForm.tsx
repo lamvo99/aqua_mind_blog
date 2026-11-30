@@ -83,7 +83,7 @@ export function NumberField({
   )
 }
 
-export function ActionButtons({ onCalculate, onReset }: { onCalculate: () => void; onReset: () => void }) {
+export function ActionButtons({ onCalculate, onReset, calculateLabel = "Calculate" }: { onCalculate: () => void; onReset: () => void; calculateLabel?: string }) {
   return (
     <div className="flex gap-2 mt-6">
       <button
@@ -91,7 +91,7 @@ export function ActionButtons({ onCalculate, onReset }: { onCalculate: () => voi
         onClick={onCalculate}
         className="flex-1 px-5 py-3 gradient-bg text-white text-sm font-semibold rounded-xl hover:opacity-90 transition-all"
       >
-        Calculate
+        {calculateLabel}
       </button>
       <button
         type="button"

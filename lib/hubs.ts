@@ -153,7 +153,6 @@ const HUB_DEFINITIONS: HubDefinition[] = [
       { href: '/problems', label: 'Problem database', description: 'Symptoms, checks and what not to do.' },
       { href: '/problems/diagnose', label: 'Symptom diagnosis', description: 'Rank likely causes from the symptoms you can see.' },
       { href: '/problems/fish-gasping-surface', label: 'Fish gasping at the surface', description: 'An oxygen and water-quality check.' },
-      { href: '/tools/diagnostic', label: 'Diagnostic tool', description: 'The legacy symptom tool, retained for existing links.' },
     ],
     collections: [],
     nextStep: {

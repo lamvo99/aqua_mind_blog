@@ -1,33 +1,42 @@
 "use client"
 
 import { useState } from "react"
+import { AlertTriangle, CheckCircle2, HelpCircle } from "lucide-react"
 import {
-  calculateStocking,
+  screenStocking,
   validateStockingInput,
   type StockingInput,
-  type StockingLevel,
 } from "@/lib/calculators/stocking"
-import { ActionButtons, NumberField, ResultPanel, ResultRow, SegmentedControl } from "./ToolForm"
+import { ActionButtons, NumberField, ResultPanel, ResultRow } from "./ToolForm"
 
 const initialInput: StockingInput = {
   volumeL: null,
-  level: "standard",
   fishCount: null,
   adultCm: null,
+  tankLengthCm: null,
+  groupSize: null,
+  schooling: false,
+  filtrationTurnover: null,
 }
 
-const levelOptions: { value: StockingLevel; label: string }[] = [
-  { value: "light", label: "Light (0.5″/gal)" },
-  { value: "standard", label: "Standard (1″/gal)" },
-  { value: "heavy", label: "Heavy (1.5″/gal)" },
-]
+const statusStyles = {
+  pass: "text-emerald-700 dark:text-emerald-300",
+  review: "text-amber-700 dark:text-amber-300",
+  unknown: "text-gray-500 dark:text-slate-400",
+}
+
+function StatusIcon({ status }: { status: "pass" | "review" | "unknown" }) {
+  if (status === "pass") return <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-500" aria-hidden="true" />
+  if (status === "review") return <AlertTriangle className="w-4 h-4 shrink-0 text-amber-500" aria-hidden="true" />
+  return <HelpCircle className="w-4 h-4 shrink-0 text-gray-400" aria-hidden="true" />
+}
 
 export default function StockingCalculator() {
   const [input, setInput] = useState<StockingInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
-  const [result, setResult] = useState<ReturnType<typeof calculateStocking> | null>(null)
+  const [result, setResult] = useState<ReturnType<typeof screenStocking> | null>(null)
 
-  const setNum = (field: "volumeL" | "fishCount" | "adultCm", value: string) => {
+  const setNum = (field: "volumeL" | "fishCount" | "adultCm" | "tankLengthCm" | "groupSize" | "filtrationTurnover", value: string) => {
     const parsed = value === "" ? null : Number(value)
     setInput((prev) => ({ ...prev, [field]: parsed }))
     setResult(null)
@@ -37,7 +46,7 @@ export default function StockingCalculator() {
     const errs = validateStockingInput(input)
     setErrors(errs)
     if (Object.keys(errs).length === 0) {
-      setResult(calculateStocking(input))
+      setResult(screenStocking(input))
     } else {
       setResult(null)
     }
@@ -49,17 +58,17 @@ export default function StockingCalculator() {
     setResult(null)
   }
 
-  const statusBadge =
-    result?.status === "overstocked"
-      ? { text: "Overstocked", classes: "bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-300" }
-      : result?.status === "at-capacity"
-        ? { text: "At capacity", classes: "bg-amber-100 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300" }
-        : result?.status === "lightly-stocked"
-          ? { text: "Lightly stocked", classes: "bg-emerald-100 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300" }
+  const statusText =
+    result?.status === "review"
+      ? "Review the flagged checks before buying"
+      : result?.status === "insufficient-data"
+        ? "Some data is unknown"
+        : result?.status === "no-red-flags"
+          ? "No red flags in the entered data"
           : null
 
   return (
-    <div className="grid lg:grid-cols-[1fr_320px] gap-6">
+    <div className="grid lg:grid-cols-[1fr_360px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
         <NumberField
           id="stock-volume"
@@ -69,22 +78,10 @@ export default function StockingCalculator() {
           onChange={(v) => setNum("volumeL", v)}
           error={errors.volumeL}
         />
-        <div className="mt-4">
-          <SegmentedControl
-            name="level"
-            label="Stocking rule"
-            options={levelOptions}
-            value={input.level}
-            onChange={(v) => {
-              setInput((prev) => ({ ...prev, level: v }))
-              setResult(null)
-            }}
-          />
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
           <NumberField
             id="stock-count"
-            label="Number of fish (optional)"
+            label="Number of fish"
             placeholder="8"
             value={input.fishCount ?? ""}
             onChange={(v) => setNum("fishCount", v)}
@@ -98,32 +95,82 @@ export default function StockingCalculator() {
             onChange={(v) => setNum("adultCm", v)}
             error={errors.adultCm}
           />
+          <NumberField
+            id="stock-length"
+            label="Tank length (cm, optional)"
+            placeholder="80"
+            value={input.tankLengthCm ?? ""}
+            onChange={(v) => setNum("tankLengthCm", v)}
+            error={errors.tankLengthCm}
+          />
+          <NumberField
+            id="stock-turnover"
+            label="Filter turnover (×/h, optional)"
+            placeholder="5"
+            value={input.filtrationTurnover ?? ""}
+            onChange={(v) => setNum("filtrationTurnover", v)}
+            error={errors.filtrationTurnover}
+          />
+          <NumberField
+            id="stock-group"
+            label="Planned group size (optional)"
+            placeholder="6"
+            value={input.groupSize ?? ""}
+            onChange={(v) => setNum("groupSize", v)}
+            error={errors.groupSize}
+          />
+          <label className="flex items-start gap-2 self-end pb-2 text-sm text-gray-700 dark:text-slate-300">
+            <input
+              type="checkbox"
+              checked={Boolean(input.schooling)}
+              onChange={(event) => {
+                setInput((prev) => ({ ...prev, schooling: event.target.checked }))
+                setResult(null)
+              }}
+              className="mt-0.5 h-4 w-4 rounded border-gray-300 text-aqua-600 focus:ring-aqua-500"
+            />
+            Schooling species
+          </label>
         </div>
-        <ActionButtons onCalculate={handleCalculate} onReset={reset} />
+        <ActionButtons onCalculate={handleCalculate} onReset={reset} calculateLabel="Screen stocking" />
       </div>
 
-      <ResultPanel emptyText="Enter your tank volume and stocking rule, then press Calculate.">
+      <ResultPanel emptyText="Enter the tank and fish data, then screen the plan. This is not a fish-count guarantee.">
         {result && (
           <div className="space-y-3">
-            <div className="text-center">
-              <div className="text-4xl font-bold gradient-text">{result.capacityCm} cm</div>
-              <div className="text-sm text-gray-500 dark:text-slate-400 mt-1">
-                total adult fish length for {input.volumeL} L
+            <div>
+              <div className="text-sm font-semibold text-gray-900 dark:text-slate-100">{statusText}</div>
+              <div className="mt-1 text-xs text-gray-500 dark:text-slate-400">
+                {result.reviewCount} review · {result.unknownCount} unknown
               </div>
-              {result.utilizationPercent !== null && statusBadge && (
-                <span className={`inline-block mt-3 px-3 py-1 rounded-lg text-xs font-semibold ${statusBadge.classes}`}>
-                  {statusBadge.text} — {result.utilizationPercent}% of capacity
-                </span>
-              )}
             </div>
-            <div className="border-t border-aqua-200 dark:border-aqua-800/50 pt-3 text-xs text-gray-600 dark:text-slate-300 space-y-1">
-              <ResultRow label="Capacity (inches)" value={`${result.capacityInches} in`} />
-              {result.totalCm !== null && (
-                <>
-                  <ResultRow label="Your fish total" value={`${result.totalCm} cm`} />
-                  <ResultRow label="Utilization" value={`${result.utilizationPercent}%`} />
-                </>
-              )}
+
+            {result.totalAdultLengthCm !== null && (
+              <div className="border-t border-aqua-200 dark:border-aqua-800/50 pt-3 text-xs text-gray-600 dark:text-slate-300 space-y-1">
+                <ResultRow label="Total adult length" value={`${result.totalAdultLengthCm} cm`} strong />
+                {result.litersPerFish !== null && <ResultRow label="Litres per fish" value={`${result.litersPerFish} L`} />}
+              </div>
+            )}
+
+            <ul className="space-y-2 border-t border-aqua-200 dark:border-aqua-800/50 pt-3">
+              {result.checks.map((check) => (
+                <li key={check.id} className="flex items-start gap-2">
+                  <StatusIcon status={check.status} />
+                  <div>
+                    <div className={`text-xs font-semibold ${statusStyles[check.status]}`}>{check.label}</div>
+                    <div className="text-xs leading-relaxed text-gray-600 dark:text-slate-300">{check.detail}</div>
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            <div className="border-t border-aqua-200 dark:border-aqua-800/50 pt-3">
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-gray-500 dark:text-slate-400">Assumptions</div>
+              <ul className="mt-1 list-disc space-y-1 pl-4 text-[11px] text-gray-500 dark:text-slate-400">
+                {result.assumptions.map((assumption) => (
+                  <li key={assumption}>{assumption}</li>
+                ))}
+              </ul>
             </div>
           </div>
         )}

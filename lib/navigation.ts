@@ -50,11 +50,10 @@ export const toolsNav: NavItem[] = [
   { href: "/tools/pump-flow", label: "Pump & Filter Flow", description: "Pick the right flow rate for your tank" },
   { href: "/tools/salt-mixing", label: "Salt Mixing", description: "Batch marine salt for reef water changes" },
   { href: "/tools/lighting", label: "Lighting", description: "Estimate LED watts for planted tanks" },
-  { href: "/tools/stocking", label: "Fish Stocking", description: "Check capacity with the 1″/gallon rule" },
+  { href: "/tools/stocking", label: "Stocking Review", description: "Screen adult size, footprint, groups and filtration" },
   { href: "/tools/compatibility-checker", label: "Compatibility Checker", description: "Compare species care data, tank footprint and curated conflicts" },
   { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter", description: "Interpret readings by system, species and units" },
   { href: "/tools/aquarium-setup-cost-calculator", label: "Setup Cost Planner", description: "Estimate setup and running costs with editable US prices" },
-  { href: "/tools/diagnostic", label: "Problem Diagnostic", description: "Pick symptoms and get ranked likely causes" },
 ]
 
 export const problemCategories: string[] = [

@@ -1,50 +1,175 @@
 import { validateDimension } from "./types"
-import { litersToGallons, round } from "./units"
+import { round } from "./units"
 
-export type StockingLevel = "light" | "standard" | "heavy"
+/**
+ * Stocking screening — deliberately not a capacity calculator.
+ *
+ * The legacy "1 inch per gallon" rule ignores adult body shape, activity,
+ * footprint, group size, filtration and territory. We cannot calibrate a
+ * bioload coefficient from the data in this repository, so this module returns
+ * transparent checks and unknowns instead of a precise fish capacity.
+ */
 
 export interface StockingInput {
   volumeL: number | null
-  level: StockingLevel
   fishCount: number | null
   adultCm: number | null
+  tankLengthCm?: number | null
+  groupSize?: number | null
+  schooling?: boolean
+  filtrationTurnover?: number | null
+}
+
+export type StockingCheckStatus = "pass" | "review" | "unknown"
+
+export interface StockingCheck {
+  id: string
+  label: string
+  status: StockingCheckStatus
+  detail: string
 }
 
 export interface StockingResult {
-  capacityInches: number
-  capacityCm: number
-  totalCm: number | null
-  utilizationPercent: number | null
-  status: "lightly-stocked" | "at-capacity" | "overstocked" | null
+  totalAdultLengthCm: number | null
+  litersPerFish: number | null
+  checks: StockingCheck[]
+  reviewCount: number
+  unknownCount: number
+  status: "insufficient-data" | "review" | "no-red-flags"
+  assumptions: string[]
 }
 
-export const INCHES_PER_GALLON: Record<StockingLevel, number> = {
-  light: 0.5,
-  standard: 1,
-  heavy: 1.5,
-}
+const LARGE_ADULT_CM = 15
+const LENGTH_MULTIPLE = 4
+const MIN_SCHOOL_SIZE = 6
+const MIN_TURNOVER = 4
 
-const CM_PER_INCH = 2.54
+export function screenStocking(input: StockingInput): StockingResult {
+  const checks: StockingCheck[] = []
+  const { volumeL, fishCount, adultCm } = input
+  const hasCoreData = volumeL !== null && fishCount !== null && adultCm !== null && fishCount > 0
 
-export function calculateStocking(input: StockingInput): StockingResult {
-  const volume = input.volumeL ?? 0
-  const gallons = litersToGallons(volume)
-  const capacityInches = gallons * INCHES_PER_GALLON[input.level]
-  const capacityCm = capacityInches * CM_PER_INCH
+  const totalAdultLengthCm = hasCoreData ? round(fishCount * adultCm) : null
+  const litersPerFish = hasCoreData ? round(volumeL / fishCount) : null
 
-  let totalCm: number | null = null
-  let utilizationPercent: number | null = null
-  let status: StockingResult["status"] = null
-
-  if (input.fishCount !== null && input.adultCm !== null && input.fishCount > 0) {
-    totalCm = round(input.fishCount * input.adultCm)
-    utilizationPercent = Math.round((totalCm / capacityCm) * 100)
-    if (utilizationPercent > 100) status = "overstocked"
-    else if (utilizationPercent >= 60) status = "at-capacity"
-    else status = "lightly-stocked"
+  if (!hasCoreData) {
+    checks.push({
+      id: "core-data",
+      label: "Fish count and adult size",
+      status: "unknown",
+      detail: "Enter the number of fish and their average adult size to screen the plan.",
+    })
   }
 
-  return { capacityInches: round(capacityInches), capacityCm: round(capacityCm), totalCm, utilizationPercent, status }
+  if (adultCm !== null) {
+    checks.push(
+      adultCm >= LARGE_ADULT_CM
+        ? {
+            id: "adult-size",
+            label: "Adult size",
+            status: "review",
+            detail: `${round(adultCm)} cm is a large adult. Verify the species' minimum tank size and footprint; large fish are often sold as juveniles.`,
+          }
+        : {
+            id: "adult-size",
+            label: "Adult size",
+            status: "pass",
+            detail: `${round(adultCm)} cm adult size is entered. Confirm it is the adult size, not the purchase size.`,
+          }
+    )
+  }
+
+  if (adultCm === null) {
+    checks.push({
+      id: "footprint",
+      label: "Swimming footprint",
+      status: "unknown",
+      detail: "Add the adult size and tank length to screen swimming space.",
+    })
+  } else if (input.tankLengthCm === null || input.tankLengthCm === undefined) {
+    checks.push({
+      id: "footprint",
+      label: "Swimming footprint",
+      status: "unknown",
+      detail: "Tank length is missing. Active swimmers are often screened against roughly four times their adult body length; verify the species profile.",
+    })
+  } else if (input.tankLengthCm < adultCm * LENGTH_MULTIPLE) {
+    checks.push({
+      id: "footprint",
+      label: "Swimming footprint",
+      status: "review",
+      detail: `Tank length is below about ${LENGTH_MULTIPLE}× adult body length. This is a conservative heuristic for active swimmers, not a universal rule.`,
+    })
+  } else {
+    checks.push({
+      id: "footprint",
+      label: "Swimming footprint",
+      status: "pass",
+      detail: `Tank length is at least about ${LENGTH_MULTIPLE}× adult body length for this screening.`,
+    })
+  }
+
+  if (input.schooling) {
+    if (input.groupSize === null || input.groupSize === undefined) {
+      checks.push({
+        id: "group-size",
+        label: "Group size",
+        status: "unknown",
+        detail: `This species is marked as schooling. Enter the planned group size; many schooling fish need at least ${MIN_SCHOOL_SIZE}.`,
+      })
+    } else if (input.groupSize < MIN_SCHOOL_SIZE) {
+      checks.push({
+        id: "group-size",
+        label: "Group size",
+        status: "review",
+        detail: `A group of ${input.groupSize} is below the common minimum of ${MIN_SCHOOL_SIZE} for schooling species. Verify the species profile.`,
+      })
+    } else {
+      checks.push({
+        id: "group-size",
+        label: "Group size",
+        status: "pass",
+        detail: `A group of ${input.groupSize} meets the common ${MIN_SCHOOL_SIZE}-fish schooling minimum.`,
+      })
+    }
+  }
+
+  if (input.filtrationTurnover !== null && input.filtrationTurnover !== undefined) {
+    checks.push(
+      input.filtrationTurnover < MIN_TURNOVER
+        ? {
+            id: "filtration",
+            label: "Filtration turnover",
+            status: "review",
+            detail: `Turnover below ${MIN_TURNOVER}× tank volume per hour is a general warning sign. Verify the filter rating at the real head height and the species' flow needs.`,
+          }
+        : {
+            id: "filtration",
+            label: "Filtration turnover",
+            status: "pass",
+            detail: `Turnover is at least ${MIN_TURNOVER}× tank volume per hour. Confirm the manufacturer rating at your actual head height.`,
+          }
+    )
+  }
+
+  const reviewCount = checks.filter((check) => check.status === "review").length
+  const unknownCount = checks.filter((check) => check.status === "unknown").length
+  const status: StockingResult["status"] =
+    reviewCount > 0 ? "review" : unknownCount > 0 ? "insufficient-data" : "no-red-flags"
+
+  return {
+    totalAdultLengthCm,
+    litersPerFish,
+    checks,
+    reviewCount,
+    unknownCount,
+    status,
+    assumptions: [
+      "Screening aid only — not a fish-count guarantee or a bioload model.",
+      "Verify each species' adult size, minimum tank size/footprint, activity, group size, temperament and flow needs.",
+      "Filtration, surface agitation, planting and maintenance change the real carrying capacity.",
+    ],
+  }
 }
 
 export function validateStockingInput(input: StockingInput): Record<string, string> {
@@ -58,6 +183,18 @@ export function validateStockingInput(input: StockingInput): Record<string, stri
   if (input.adultCm !== null && input.adultCm !== undefined) {
     const aErr = validateDimension(input.adultCm, "Adult size", { min: 0.5, max: 200 })
     if (aErr) errors.adultCm = aErr
+  }
+  if (input.tankLengthCm !== null && input.tankLengthCm !== undefined) {
+    const lErr = validateDimension(input.tankLengthCm, "Tank length", { min: 10, max: 1000 })
+    if (lErr) errors.tankLengthCm = lErr
+  }
+  if (input.groupSize !== null && input.groupSize !== undefined) {
+    const gErr = validateDimension(input.groupSize, "Group size", { min: 1, max: 500 })
+    if (gErr) errors.groupSize = gErr
+  }
+  if (input.filtrationTurnover !== null && input.filtrationTurnover !== undefined) {
+    const tErr = validateDimension(input.filtrationTurnover, "Filtration turnover", { min: 0, max: 30 })
+    if (tErr) errors.filtrationTurnover = tErr
   }
   return errors
 }

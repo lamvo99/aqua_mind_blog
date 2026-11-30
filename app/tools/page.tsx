@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Ruler, Droplets, Wind, Syringe, Beaker, Waves, FlaskConical, Lightbulb, Fish, ListChecks, HeartCrack, LayoutDashboard, Stethoscope, Wallet, ArrowRight } from "lucide-react"
+import { Ruler, Droplets, Wind, Syringe, Beaker, Waves, FlaskConical, Lightbulb, Fish, ListChecks, HeartCrack, LayoutDashboard, Wallet, ArrowRight } from "lucide-react"
 import { toolsNav } from "@/lib/navigation"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
@@ -30,7 +30,6 @@ const icons: Record<string, React.ReactNode> = {
   "/tools/stocking": <Fish className="w-6 h-6" />,
   "/tools/compatibility-checker": <HeartCrack className="w-6 h-6" />,
   "/tools/aquarium-calculator": <LayoutDashboard className="w-6 h-6" />,
-  "/tools/diagnostic": <Stethoscope className="w-6 h-6" />,
   "/tools/aquarium-water-test-interpreter": <Droplets className="w-6 h-6" />,
   "/tools/aquarium-setup-cost-calculator": <Wallet className="w-6 h-6" />,
 }

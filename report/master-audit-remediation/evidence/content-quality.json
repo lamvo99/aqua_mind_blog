@@ -1,30 +1,24 @@
 {
-  "generatedAt": "2026-11-29T10:14:30.045Z",
+  "generatedAt": "2026-11-30T02:45:32.176Z",
   "dataset": "production",
   "projectId": "zeohjejw",
   "summary": {
-    "records": 526,
-    "affectedRecords": 73,
-    "total": 83,
+    "records": 531,
+    "affectedRecords": 50,
+    "total": 58,
     "blockers": 3,
-    "review": 80,
+    "review": 55,
     "info": 0
   },
   "byType": {
-    "coral": 20,
+    "coral": 6,
     "equipment": 4,
-    "invertebrate": 8,
-    "plant": 23,
+    "plant": 20,
     "post": 1,
     "problem": 23,
     "species": 4
   },
   "codes": [
-    {
-      "code": "scientific-name-syntax",
-      "severity": "review",
-      "count": 32
-    },
     {
       "code": "redundant-slug-prefix",
       "severity": "review",
@@ -34,6 +28,11 @@
       "code": "article-a-before-vowel",
       "severity": "review",
       "count": 8
+    },
+    {
+      "code": "scientific-name-syntax",
+      "severity": "review",
+      "count": 7
     },
     {
       "code": "coral-problem-labelled-algae",
@@ -68,48 +67,6 @@
   ],
   "findings": [
     {
-      "id": "1z8rQFHeojDMTUo2hX9Rpx",
-      "type": "coral",
-      "slug": "dendronephthya",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Dendronephthya sp."
-        }
-      ]
-    },
-    {
-      "id": "1z8rQFHeojDMTUo2hXSXVJ",
-      "type": "coral",
-      "slug": "sinularia-leather",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Sinularia sp."
-        }
-      ]
-    },
-    {
-      "id": "Gk33CfLE6ahVd3Ve601Vay",
-      "type": "coral",
-      "slug": "fungia-coral",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Fungia spp."
-        }
-      ]
-    },
-    {
       "id": "I9bI8W8ZWcEwyIzM9CjDmS",
       "type": "coral",
       "slug": "briareum-asbestinum",
@@ -120,118 +77,6 @@
           "field": "excerpt",
           "message": "Possible grammar issue: \"a\" before a vowel sound.",
           "match": "A e"
-        }
-      ]
-    },
-    {
-      "id": "I9bI8W8ZWcEwyIzM9CttlY",
-      "type": "coral",
-      "slug": "palythoa-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Palythoa spp."
-        }
-      ]
-    },
-    {
-      "id": "I9bI8W8ZWcEwyIzM9Ctty8",
-      "type": "coral",
-      "slug": "lobophyllia-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Lobophyllia spp."
-        }
-      ]
-    },
-    {
-      "id": "I9bI8W8ZWcEwyIzM9DJffc",
-      "type": "coral",
-      "slug": "dendrophyllia-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Dendrophyllia spp."
-        }
-      ]
-    },
-    {
-      "id": "IlX7xILobrukz7d5JnTgZ4",
-      "type": "coral",
-      "slug": "discosoma-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Discosoma spp."
-        }
-      ]
-    },
-    {
-      "id": "IlX7xILobrukz7d5Jnvipy",
-      "type": "coral",
-      "slug": "echinophyllia-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Echinophyllia spp."
-        }
-      ]
-    },
-    {
-      "id": "IlX7xILobrukz7d5Jo2rGw",
-      "type": "coral",
-      "slug": "rhodactis-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Rhodactis spp."
-        }
-      ]
-    },
-    {
-      "id": "J1Tx0fWCuGNPno99A6TtVz",
-      "type": "coral",
-      "slug": "xenia-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Xenia spp."
-        }
-      ]
-    },
-    {
-      "id": "bXkDxvOEdfzf4NR9Z3Reey",
-      "type": "coral",
-      "slug": "alveopora-coral",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Alveopora spp."
         }
       ]
     },
@@ -260,13 +105,6 @@
           "field": "slug",
           "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
           "match": "coral-lobophytum-leather"
-        },
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Lobophytum sp."
         }
       ]
     },
@@ -299,20 +137,6 @@
       ]
     },
     {
-      "id": "coral-toadstool-leather",
-      "type": "coral",
-      "slug": "toadstool-leather",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Sarcophyton spp."
-        }
-      ]
-    },
-    {
       "id": "coral-turbinaria",
       "type": "coral",
       "slug": "coral-turbinaria",
@@ -323,20 +147,6 @@
           "field": "slug",
           "message": "Slug repeats the collection prefix \"coral-\"; the route already provides the collection.",
           "match": "coral-turbinaria"
-        }
-      ]
-    },
-    {
-      "id": "coral-zoanthids",
-      "type": "coral",
-      "slug": "zoanthids",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Zoanthus spp."
         }
       ]
     },
@@ -397,118 +207,6 @@
       ]
     },
     {
-      "id": "1z8rQFHeojDMTUo2hXSXkw",
-      "type": "invertebrate",
-      "slug": "brittle-star",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Ophiocoma sp."
-        }
-      ]
-    },
-    {
-      "id": "I9bI8W8ZWcEwyIzM9DJhXM",
-      "type": "invertebrate",
-      "slug": "tylomelania-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Tylomelania spp."
-        }
-      ]
-    },
-    {
-      "id": "IlX7xILobrukz7d5JnfmDG",
-      "type": "invertebrate",
-      "slug": "nassarius-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Nassarius spp."
-        }
-      ]
-    },
-    {
-      "id": "IlX7xILobrukz7d5JnfmKU",
-      "type": "invertebrate",
-      "slug": "turbo-spp",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Turbo spp."
-        }
-      ]
-    },
-    {
-      "id": "J1Tx0fWCuGNPno99A6hj3X",
-      "type": "invertebrate",
-      "slug": "caridina-blue-tiger",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Caridina sp."
-        }
-      ]
-    },
-    {
-      "id": "J1Tx0fWCuGNPno99A6iAEQ",
-      "type": "invertebrate",
-      "slug": "caridina-snowball",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Caridina sp."
-        }
-      ]
-    },
-    {
-      "id": "PZ8Kai1VvEL468NS2LLeDy",
-      "type": "invertebrate",
-      "slug": "holothuria",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Holothuria sp."
-        }
-      ]
-    },
-    {
-      "id": "sebdKYryWZgYP2rm3or1pg",
-      "type": "invertebrate",
-      "slug": "cerith-snail",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Cerithium sp."
-        }
-      ]
-    },
-    {
       "id": "1z8rQFHeojDMTUo2hXSWv7",
       "type": "plant",
       "slug": "alternanthera-reineckii-mini",
@@ -547,20 +245,6 @@
           "field": "scientificName",
           "message": "Scientific name does not match 'Genus species' capitalisation.",
           "match": "Rotala sp. h'ra"
-        }
-      ]
-    },
-    {
-      "id": "I9bI8W8ZWcEwyIzM9CuIEm",
-      "type": "plant",
-      "slug": "peacock-moss",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Taxiphyllum sp."
         }
       ]
     },
@@ -612,13 +296,6 @@
       "slug": "flame-moss",
       "issues": [
         {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Taxiphyllum sp."
-        },
-        {
           "code": "article-a-before-vowel",
           "severity": "review",
           "field": "excerpt",
@@ -666,20 +343,6 @@
           "field": "slug",
           "message": "Slug repeats the collection prefix \"plant-\"; the route already provides the collection.",
           "match": "plant-bolbitis-heudelotii"
-        }
-      ]
-    },
-    {
-      "id": "plant-bucephalandra",
-      "type": "plant",
-      "slug": "bucephalandra",
-      "issues": [
-        {
-          "code": "scientific-name-syntax",
-          "severity": "review",
-          "field": "scientificName",
-          "message": "Scientific name does not match 'Genus species' capitalisation.",
-          "match": "Bucephalandra spp."
         }
       ]
     },

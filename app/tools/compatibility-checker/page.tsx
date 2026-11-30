@@ -65,7 +65,7 @@ export default async function CompatibilityCheckerPage() {
       description="Plan a community tank with evidence. Select species and tank details to see shared temperature, pH and hardness windows, footprint and volume warnings, curated conflicts and exactly which care data is missing."
       disclaimer="This is a screening tool, not a guarantee. Compatibility depends on individual temperament, tank layout, group size, quarantine and long-term care. Always verify the species profile and observe new fish closely."
       related={[
-        { href: "/tools/stocking", label: "Fish Stocking Calculator" },
+        { href: "/tools/stocking", label: "Stocking Review" },
         { href: "/species", label: "Fish Species Database" },
         { href: "/problems", label: "Common Fish Problems" },
         { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter" },

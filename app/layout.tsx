@@ -4,6 +4,7 @@ import Navbar from "./components/navbar"
 import Footer from "./components/footer"
 import BackToTop from "./components/BackToTop"
 import RegisterSW from "./components/RegisterSW"
+import OfflineNotice from "./components/OfflineNotice"
 import CookieConsentBanner from "./components/CookieConsentBanner"
 import CookieSettings from "./components/CookieSettings"
 import { JsonLd, websiteSchema, organizationSchema } from "@/lib/seo/jsonld"
@@ -60,6 +61,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <JsonLd data={websiteSchema()} />
         <JsonLd data={organizationSchema()} />
         <RegisterSW />
+        <OfflineNotice />
       </body>
     </html>
   )

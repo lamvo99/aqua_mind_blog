@@ -33,7 +33,8 @@ const CJK = /[\u3400-\u9fff\uf900-\ufaff]/
 // Mojibake produced when UTF-8 is decoded as Windows-1252.
 const MOJIBAKE = /(?:\u00c3[\u0080-\u00bf]|\u00e2\u20ac[\u0080-\u00bf\u2013\u2014\u2018-\u201d\u00a6]|\u00e2\u201a[\u0080-\u00bf\u201a-\u201e]|\u00c2[\u00a0-\u00bf])/
 const MISSING_SPACE_AFTER_PERIOD = /[a-z]\.[A-Z]/
-const A_BEFORE_VOWEL = /\b[Aa] [aeiouAEIOU]/
+// "a unique", "a user", "a one-off" are correct English; only flag a/e/i/o.
+const A_BEFORE_VOWEL = /\b[Aa] [aeioAEIO]/
 
 export const REDUNDANT_SLUG_PREFIXES = [
   "plant-",
@@ -105,20 +106,26 @@ export function auditScientificName(value: string | null | undefined, field = "s
   const name = value.trim()
   const issues: QualityIssue[] = []
 
-  if (!/^[A-Z][a-zA-Z-]+(?:(?:\s+(?:cf\.\s+|sp\.\s+|spp\.\s+)?[a-z][a-zA-Z-]+)+|\s+(?:sp|spp)\.?)$/.test(name)) {
+  const match = name.match(/^([A-Z][a-zA-Z-]+)\s+(.+)$/)
+  let valid = false
+  if (match) {
+    const rest = match[2].trim()
+    if (/^(?:cf\.|sp\.|spp\.)\s*\S*$/.test(rest)) {
+      // Genus-level identification such as "Palythoa spp." or "Xenia sp."
+      valid = true
+    } else {
+      const withoutQualifier = rest.replace(/^(?:cf\.|sp\.|spp\.)\s+/, "")
+      const epithet = withoutQualifier.split(/\s+/)[0] || ""
+      valid = /^[a-z][a-zA-Z'’-]*$/.test(epithet)
+    }
+  }
+
+  if (!valid) {
     issues.push({
       code: "scientific-name-syntax",
       severity: "review",
       field,
-      message: "Scientific name does not match 'Genus species' capitalisation.",
-      match: name,
-    })
-  } else if (/\b[A-Z][a-z]+ [A-Z][a-z]+\b/.test(name)) {
-    issues.push({
-      code: "scientific-name-capitalisation",
-      severity: "review",
-      field,
-      message: "Species epithet should be lowercase.",
+      message: "Scientific name does not start with a capitalised genus and a lowercase species epithet.",
       match: name,
     })
   }

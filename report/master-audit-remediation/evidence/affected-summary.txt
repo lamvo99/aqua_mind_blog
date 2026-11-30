@@ -1,0 +1,104 @@
+plant | alternanthera-reineckii-mini | cat=None | sci=Alternanthera reineckii Mini | name=Alternanthera Reineckii Mini
+  excerpt: A compact red plant perfect for foreground/midground. Needs high light to maintain its red coloration.
+post | Slug neocaridina-shrimp-reproduction-cycle | cat=None | sci=None | name=The Neocaridina Shrimp Reproduction Cycle: Every Stage Explained
+  excerpt: Follow the Neocaridina shrimp reproduction cycle from sexual maturity and mating to egg development, hatching, juvenile growth, and the next generation.
+plant | anubias-nana-petite | cat=None | sci=Anubias barteri var. nana | name=Anubias nana Petite
+  excerpt: Care profile for Anubias nana Petite: low light, none CO₂, beginner difficulty.
+problem | plant-nutrient-deficiency | cat=plants | sci=None | name=Plant Nutrient Deficiency
+  excerpt: Leaves yellow, develop pinholes or new growth looks twisted and stunted.
+plant | rotala-sp-hra | cat=None | sci=Rotala sp. h'ra | name=Rotala sp. h'ra
+  excerpt: A stunning stem plant that develops intense orange-red coloration under high light and CO2. Narrow leaves arranged in whorls create a striking background accent in aquascapes.
+coral | briareum-asbestinum | cat=None | sci=Briareum asbestinum | name=Green Star Polyps
+  excerpt: A encrusting soft coral that forms a bright green mat of polyps that wave in the current. Fast-growing and very hardy, but can become invasive if not managed.
+species | gnathonemus-petersii | cat=None | sci=Gnathonemus petersii | name=Elephantnose Fish
+  excerpt: A unique, dark brown fish with an elongated snout used to probe substrate for food. Uses weak electrical fields to navigate and communicate in murky water.
+plant | limnophila-aromatica | cat=None | sci=Limnophila aromatica | name=Rice Paddy Herb
+  excerpt: A aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes.
+plant | limnobium-laevigatum | cat=None | sci=Limnobium laevigatum | name=Frogbit
+  excerpt: A popular floating plant with round, lily-pad-like leaves and long, trailing roots. Excellent for nutrient吸收 and providing cover for fish fry and shy species.
+problem | planaria-infestation | cat=algae | sci=None | name=Planaria Infestation
+  excerpt: Small flatworm pests that multiply rapidly in aquariums. Harmless to adult fish but can attack shrimp fry and compete for food. Often a sign of overfeeding.
+species | salarias-fasciatus | cat=None | sci=Salarias fasciatus | name=Lawnmower Blenny
+  excerpt: The most effective algae-eating blenny for marine aquariums. Mottled brown camouflage pattern and distinctive bristly lips.Active and entertaining personality.
+species | sewellia-lineolata | cat=None | sci=Sewellia lineolata | name=Hillstream Loach
+  excerpt: A unique bottom-dwelling fish with a flattened body shaped like a suction cup, adapted to cling to rocks in fast-moving streams. Fascinating to watch and excellent algae grazers.
+plant | vesicularia-ferriei | cat=None | sci=Vesicularia ferriei | name=Weeping Moss
+  excerpt: A unique aquarium moss with fronds that droop downward, creating a distinctive weeping effect. Perfect for attaching to driftwood or rock overhangs for dramatic visual impact.
+plant | flame-moss | cat=None | sci=Taxiphyllum sp. | name=Flame Moss
+  excerpt: A unique aquarium moss with upward-growing fronds that resemble flames. Creates a distinctive vertical texture different from traditional trailing mosses.
+species | chrysiptera-cyanea | cat=None | sci=Chrysiptera cyanea | name=Blue Devil Damselfish
+  excerpt: One of the hardiest and most colorful marine fish, with an electric blue body. Extremely tough and adaptable — ideal for cycling new marine tanks. Can be territorial.
+problem | fish-lice-argulus | cat=fish | sci=None | name=Fish Lice (Argulus)
+  excerpt: A parasitic crustacean that attaches to fish, causing visible disc-shaped parasites, scratching, and blood spots. Common in ponds. Treatment: manual removal + potassium permanganate.
+species | pseudocheilinus-hexataenia | cat=None | sci=Pseudocheilinus hexataenia | name=Six Line Wrasse
+  excerpt: A small, active marine fish with six vibrant purple-pink horizontal lines on a orange body. Excellent reef inhabitant that hunts flatworms and parasitic snails.
+plant | ludwigia-super-red | cat=None | sci=Ludwigia sp. Super Red | name=Ludwigia Super Red
+  excerpt: A vivid red stem plant that maintains its intense red coloration even under moderate lighting. Hardy and fast-growing, making it accessible for intermediate aquascapers.
+problem | hydra-infestation | cat=algae | sci=None | name=Hydra Infestation
+  excerpt: Small, tentacled freshwater polyps that can sting and kill tiny shrimp fry. They multiply rapidly through budding and are often introduced on plants or live food.
+plant | salvinia-cucullata | cat=None | sci=Salvinia cucullata | name=Salvinia
+  excerpt: A small floating fern with distinctive cup-shaped leaves. Fast-growing and excellent for nutrient吸收 in shrimp tanks. Does not reproduce as aggressively as duckweed.
+coral | coral-gorgonian | cat=None | sci=Eunicella cavolini | name=Gorgonian
+  excerpt: A non-photosynthetic sea fan requiring frequent target feeding.
+coral | coral-lobophytum-leather | cat=None | sci=Lobophytum sp. | name=Lobophytum Leather
+  excerpt: A hardy soft coral with a thick leather-like body and short polyps.
+coral | coral-porites | cat=None | sci=Porites lobata | name=Porites
+  excerpt: A massive boulder coral with a calm growth form.
+coral | coral-table-acropora | cat=None | sci=Acropora hyacinthus | name=Table Acropora
+  excerpt: A classic table-shaped SPS coral forming wide flat colonies.
+coral | coral-turbinaria | cat=None | sci=Turbinaria reniformis | name=Turbinaria
+  excerpt: A plate-shaped LPS coral that thrives in lower light conditions.
+equipment | equip-co2-diffuser | cat=CO₂ System | sci=None | name=CO2 Diffuser
+  excerpt: Essential component for dissolving CO2 into aquarium water
+equipment | equip-co2-drop-checker | cat=CO₂ System | sci=None | name=CO2 Drop Checker
+  excerpt: Visual indicator of CO2 levels in aquarium water
+equipment | equip-t5-fluorescent-light | cat=Light | sci=None | name=T5 Fluorescent Light
+  excerpt: Traditional fluorescent lighting popular for reef and planted tanks
+equipment | co-cylinder | cat=CO₂ System | sci=None | name=CO₂ Cylinder
+  excerpt: Pressurized container feeding CO₂ through a regulator into the planted tank. The reliable heart of a high-tech setup.
+plant | plant-bolbitis-heudelotii | cat=None | sci=Bolbitis heudelotii | name=Bolbitis Heudelotii
+  excerpt: A dark green African fern ideal for low-tech planted tanks.
+plant | plant-cryptocoryne-parva | cat=None | sci=Cryptocoryne parva | name=Cryptocoryne Parva
+  excerpt: The smallest Cryptocoryne species, ideal for foreground carpeting.
+plant | plant-java-fern-narrow-leaf | cat=None | sci=Microsorum pteropus 'Narrow' | name=Java Fern Narrow Leaf
+  excerpt: A Java Fern cultivar with slender elongated leaves.
+plant | plant-java-fern-windelov | cat=None | sci=Microsorum pteropus 'Windelov' | name=Java Fern Windelov
+  excerpt: A Java Fern cultivar with finely branched leaf tips.
+plant | plant-pogostemon-helferi | cat=None | sci=Pogostemon helferi | name=Pogostemon Helferi
+  excerpt: A unique star-shaped foreground plant also known as Downoi.
+plant | plant-rotala-wallichii | cat=None | sci=Rotala wallichii | name=Rotala Wallichii
+  excerpt: A striking red stem plant requiring high light and CO2.
+plant | plant-thai-onion-plant | cat=None | sci=Crinum thaianum | name=Thai Onion Plant
+  excerpt: An aquatic onion plant with long ribbon-like leaves.
+problem | problem-aiptasia-infestation | cat=algae | sci=None | name=Aiptasia Infestation
+  excerpt: Pest anemone infestation in reef tanks
+problem | problem-brown-jelly-disease | cat=algae | sci=None | name=Brown Jelly Disease
+  excerpt: Common LPS coral disease causing tissue loss
+problem | problem-coral-bleaching | cat=algae | sci=None | name=Coral Bleaching
+  excerpt: Stress response causing coral to expel zooxanthellae
+problem | fish-gasping-surface | cat=fish | sci=None | name=Fish Gasping at Surface
+  excerpt: Fish hover at the surface, breathing rapidly. A possible oxygen emergency.
+problem | fish-hiding | cat=fish | sci=None | name=Fish Hiding or Chronic Stress
+  excerpt: Fish hide constantly, refuse food and fade in color.
+problem | problem-heater-stuck-off | cat=equipment | sci=None | name=Heater Stuck Off
+  excerpt: Heater failure causing temperature drop
+problem | problem-heater-stuck-on | cat=equipment | sci=None | name=Heater Stuck On
+  excerpt: Heater malfunction causing overheating
+problem | problem-high-nitrate | cat=water | sci=None | name=High Nitrate
+  excerpt: Algae driver and long-term fish health concern
+problem | problem-high-nitrite | cat=water | sci=None | name=High Nitrite
+  excerpt: Toxic nitrogen cycle intermediate harmful to fish
+problem | problem-ph-crash | cat=water | sci=None | name=pH Crash
+  excerpt: Rapid dangerous drop in aquarium pH
+problem | problem-ph-drift | cat=water | sci=None | name=pH Drift
+  excerpt: Gradual pH change over time
+problem | plant-leaves-melting | cat=plants | sci=None | name=Plant Leaves Melting
+  excerpt: Leaves turn transparent, mushy and fall apart shortly after planting.
+problem | problem-rapid-tissue-necrosis-rtn | cat=algae | sci=None | name=Rapid Tissue Necrosis (RTN)
+  excerpt: Fast-progressing coral tissue death, typically SPS
+problem | problem-slow-tissue-necrosis-stn | cat=algae | sci=None | name=Slow Tissue Necrosis (STN)
+  excerpt: Gradual coral tissue recession
+plant | scarlet-temple | cat=None | sci=Alternanthera reineckii Rosanervig | name=Scarlet Temple
+  excerpt: A variety of Alternanthera with vibrant red-pink leaves. Striking accent plant for high-tech setups.
+species | betta-splendens | cat=None | sci=Betta splendens | name=Siamese Fighting Fish
+  excerpt: One of the most popular aquarium fish, known for flowing fins and labyrinth breathing. Best kept alone or with peaceful tankmates.

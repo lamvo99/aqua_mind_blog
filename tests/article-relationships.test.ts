@@ -90,7 +90,6 @@ describe('buildArticleRelationships', () => {
     expect(STATIC_TOOL_ROUTES).toEqual([
       '/tools/aquarium-calculator',
       '/tools/compatibility-checker',
-      '/tools/diagnostic',
     ])
   })
 

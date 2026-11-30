@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:30:18.834Z",
+  "generatedAt": "2026-11-30T02:47:05.842Z",
   "executed": false,
   "plan": [
     {
@@ -7,18 +7,18 @@
       "taxon": "Gasteropelecus sternicla",
       "status": "planned",
       "keep": {
-        "id": "1z8rQFHeojDMTUo2hXSV4m",
-        "name": "Hatchetfish",
-        "slug": "gasteropelecus-sternicla-hatchetfish"
-      },
-      "drop": {
         "id": "ofTl1CTOUWuLwM28PxTEQ3",
         "name": "Silver Hatchetfish",
-        "slug": "gasteropelecus-sternicla",
+        "slug": "gasteropelecus-sternicla"
+      },
+      "drop": {
+        "id": "1z8rQFHeojDMTUo2hXSV4m",
+        "name": "Hatchetfish",
+        "slug": "gasteropelecus-sternicla-hatchetfish",
         "references": 0
       },
-      "redirect": "/species/gasteropelecus-sternicla -> gasteropelecus-sternicla-hatchetfish",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "redirect": "/species/gasteropelecus-sternicla-hatchetfish -> gasteropelecus-sternicla",
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "species",
@@ -36,7 +36,7 @@
         "references": 0
       },
       "redirect": "/species/poecilia-sphenops -> poecilia-sphenops-molly",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "coral",
@@ -54,7 +54,7 @@
         "references": 0
       },
       "redirect": "/corals/candy-cane-coral -> caulastrea-furcata",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "coral",
@@ -72,7 +72,7 @@
         "references": 0
       },
       "redirect": "/corals/stylophora-pistillata-catspaw -> stylophora-pistillata",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "coral",
@@ -90,7 +90,7 @@
         "references": 0
       },
       "redirect": "/corals/cauliflower-coral -> pocillopora",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "coral",
@@ -108,7 +108,7 @@
         "references": 0
       },
       "redirect": "/corals/honeycomb-brain-coral -> favia-favus",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "plant",
@@ -126,12 +126,12 @@
         "references": 32
       },
       "redirect": "/plants/red-rotala -> rotala-rotundifolia",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "invertebrate",
       "taxon": "Neocaridina davidi",
-      "status": "planned",
+      "status": "variety-keep",
       "keep": {
         "id": "5oQB2MZ7gmZXjdwFqSs4kl",
         "name": "Cherry Shrimp (Red Trade Form)",
@@ -140,16 +140,14 @@
       "drop": {
         "id": "IlX7xILobrukz7d5JngE2Q",
         "name": "Blue Diamond Shrimp",
-        "slug": "neocaridina-blue-diamond",
-        "references": 13
+        "slug": "neocaridina-blue-diamond"
       },
-      "redirect": "/invertebrates/neocaridina-blue-diamond -> neocaridina-davidi-cherry",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Distinct colour/trade form; keep as a variety and add variety/commonNames metadata instead of merging."
     },
     {
       "type": "invertebrate",
       "taxon": "Neocaridina davidi",
-      "status": "planned",
+      "status": "variety-keep",
       "keep": {
         "id": "5oQB2MZ7gmZXjdwFqSs4kl",
         "name": "Cherry Shrimp (Red Trade Form)",
@@ -158,11 +156,9 @@
       "drop": {
         "id": "J1Tx0fWCuGNPno99A6iAOg",
         "name": "Golden Back Yellow Shrimp",
-        "slug": "neocaridina-golden-back-yellow",
-        "references": 12
+        "slug": "neocaridina-golden-back-yellow"
       },
-      "redirect": "/invertebrates/neocaridina-golden-back-yellow -> neocaridina-davidi-cherry",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Distinct colour/trade form; keep as a variety and add variety/commonNames metadata instead of merging."
     },
     {
       "type": "invertebrate",
@@ -180,7 +176,7 @@
         "references": 37
       },
       "redirect": "/invertebrates/neocaridina-davidi -> neocaridina-davidi-cherry",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "invertebrate",
@@ -198,7 +194,7 @@
         "references": 14
       },
       "redirect": "/invertebrates/vittina-natalensis -> neritina-natalensis",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "invertebrate",
@@ -216,13 +212,25 @@
         "references": 0
       },
       "redirect": "/invertebrates/caridina-dennerli-red-cherry -> caridina-dennerli",
-      "action": "Move the dropped display name into commonNames[], migrate references, delete the dropped document, then add a 301 redirect."
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     },
     {
       "type": "problem",
-      "taxon": "Ichthyophthirius multifiliis",
-      "status": "not-found",
-      "records": []
+      "taxon": null,
+      "status": "planned",
+      "keep": {
+        "id": "J1Tx0fWCuGNPno99A7AE36",
+        "name": "Ich (White Spot Disease)",
+        "slug": "ich-white-spot-disease"
+      },
+      "drop": {
+        "id": "problem-white-spot-disease",
+        "name": "White Spot Disease (Ich)",
+        "slug": "white-spot-disease",
+        "references": 60
+      },
+      "redirect": "/problems/white-spot-disease -> ich-white-spot-disease",
+      "action": "Move the dropped display name into aliases/commonNames, migrate references, delete the dropped document, then add a 301 redirect."
     }
   ]
 }

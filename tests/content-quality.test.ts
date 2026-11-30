@@ -41,6 +41,10 @@ describe('content quality — encoding and prose', () => {
     expect(issues.some((issue) => issue.code === 'article-a-before-vowel')).toBe(true)
   })
 
+  it('does not flag "a unique" before a consonant sound', () => {
+    expect(scanEditorialText('A unique aquascape with a user-friendly layout.')).toEqual([])
+  })
+
   it('ignores empty and non-string values', () => {
     expect(scanEditorialText('')).toEqual([])
     expect(scanEditorialText(null)).toEqual([])
@@ -55,6 +59,9 @@ describe('content quality — scientific names', () => {
     expect(auditScientificName('Caridina cf. dennerli')).toEqual([])
     expect(auditScientificName('Palythoa spp.')).toEqual([])
     expect(auditScientificName('Xenia sp.')).toEqual([])
+    expect(auditScientificName('Anubias barteri var. nana')).toEqual([])
+    expect(auditScientificName("Microsorum pteropus 'Narrow'")).toEqual([])
+    expect(auditScientificName("Rotala sp. h'ra")).toEqual([])
     expect(auditScientificName('Alternanthera reineckii')).toEqual([])
   })
 

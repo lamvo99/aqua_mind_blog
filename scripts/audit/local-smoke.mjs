@@ -15,6 +15,7 @@ const ROUTES = [
   { path: "/tools/compatibility-checker", h1: "Fish Compatibility Checker" },
   { path: "/tools/aquarium-water-test-interpreter", h1: "Aquarium Water Test Interpreter" },
   { path: "/tools/aquarium-setup-cost-calculator", h1: "Aquarium Setup Cost Calculator" },
+  { path: "/tools/stocking", h1: "Aquarium Stocking Review" },
   { path: "/problems/diagnose", h1: "Aquarium SOS" },
   { path: "/species", h1: "Fish" },
   { path: "/corals", h1: "Corals" },
@@ -65,6 +66,16 @@ for (const route of ROUTES) {
   check(
     (response.headers.get("location") || "").endsWith("/setup-planner"),
     `/tools/setup-planner location is /setup-planner (${response.headers.get("location")})`
+  )
+
+  const diagnostic = await fetch(`${BASE}/tools/diagnostic`, { redirect: "manual" })
+  check(
+    [301, 302, 307, 308].includes(diagnostic.status),
+    `/tools/diagnostic redirects (${diagnostic.status})`
+  )
+  check(
+    (diagnostic.headers.get("location") || "").endsWith("/problems/diagnose"),
+    `/tools/diagnostic location is /problems/diagnose (${diagnostic.headers.get("location")})`
   )
 }
 
