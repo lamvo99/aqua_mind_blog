@@ -25,6 +25,13 @@ function Highlighted({ text, query }: { text: string; query: string }) {
   )
 }
 
+const POPULAR_SEARCHES = ["Guppy", "Betta", "Java Fern", "Nitrate", "Cherry Shrimp"]
+const QUICK_LINKS = [
+  { href: "/species", label: "Browse fish" },
+  { href: "/problems/diagnose", label: "Diagnose a problem" },
+  { href: "/tools", label: "Calculators & tools" },
+]
+
 export default function SearchModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const router = useRouter()
   const [query, setQuery] = useState("")
@@ -150,7 +157,7 @@ export default function SearchModal({ open, onClose }: { open: boolean; onClose:
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Search articles"
+        aria-label="Search AquaMind"
         className="relative w-full max-w-xl mx-4 bg-white dark:bg-slate-800 rounded-2xl shadow-2xl overflow-hidden"
       >
         <div className="flex items-center gap-3 px-4 border-b border-gray-200 dark:border-slate-700">
@@ -173,6 +180,40 @@ export default function SearchModal({ open, onClose }: { open: boolean; onClose:
             <X className="w-4 h-4 text-gray-500" />
           </button>
         </div>
+        {!error && !query.trim() && (
+          <div className="p-4">
+            <p className="px-1 text-[11px] font-semibold uppercase tracking-wide text-gray-500 dark:text-slate-400">
+              Popular searches
+            </p>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {POPULAR_SEARCHES.map((term) => (
+                <button
+                  key={term}
+                  type="button"
+                  onClick={() => setQuery(term)}
+                  className="rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-700 transition-colors hover:border-aqua-300 hover:text-aqua-700 dark:border-slate-700 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:border-aqua-700 dark:hover:text-aqua-300"
+                >
+                  {term}
+                </button>
+              ))}
+            </div>
+            <p className="mt-4 px-1 text-[11px] font-semibold uppercase tracking-wide text-gray-500 dark:text-slate-400">
+              Go straight there
+            </p>
+            <div className="mt-2 grid gap-1 sm:grid-cols-3">
+              {QUICK_LINKS.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={onClose}
+                  className="rounded-lg px-2 py-2 text-sm font-medium text-aqua-700 hover:bg-aqua-50 dark:text-aqua-300 dark:hover:bg-aqua-950/40"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
         {error && (
           <div className="p-6 text-center text-sm text-red-500" role="alert">
             <p>Search unavailable right now. Please try again.</p>

@@ -8,7 +8,7 @@ export function organizationSchema() {
     "@type": "Organization",
     name: "AquaMind Blog",
     url: siteUrl,
-    logo: `${siteUrl}/logo.png`,
+    logo: `${siteUrl}/logo-3d.png`,
     description: "Leading aquarium & aquascaping blog",
   }
 }
@@ -34,12 +34,16 @@ export function articleSchema(post: any) {
     articleSection: post.categories?.[0]?.title,
     inLanguage: "en",
     author: post.author
-      ? { "@type": "Person", name: post.author.name }
+      ? {
+          "@type": "Person",
+          name: post.author.name,
+          url: post.author.slug?.current ? `${siteUrl}/authors/${post.author.slug.current}` : undefined,
+        }
       : undefined,
     publisher: {
       "@type": "Organization",
       name: "AquaMind Blog",
-      logo: `${siteUrl}/logo.png`,
+      logo: `${siteUrl}/logo-3d.png`,
     },
     mainEntityOfPage: {
       "@type": "WebPage",

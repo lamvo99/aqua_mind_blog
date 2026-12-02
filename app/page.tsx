@@ -4,7 +4,7 @@ import PostCard from "./components/PostCard"
 import NewsletterSection from "./components/NewsletterSection"
 import CategoryGrid from "./components/category/CategoryGrid"
 import { selectCategoryLinks } from "@/lib/category-links"
-import { Droplets, Sparkles, ArrowRight, Database, Wrench, Bug, Palette, GraduationCap, BookOpen, Compass } from "lucide-react"
+import { Droplets, Sparkles, ArrowRight, Database, Wrench, Bug, Palette, GraduationCap, BookOpen, Compass, LifeBuoy, Fish } from "lucide-react"
 import strings from "@/lib/i18n/strings"
 import type { Metadata } from "next"
 
@@ -127,7 +127,9 @@ export default async function Home() {
               { href: "/database", icon: Database, label: "Database", desc: "Fish, plants, corals, equipment & invertebrates" },
               { href: "/collections", icon: Compass, label: "Collections", desc: "Start from a tank goal or setup style" },
               { href: "/problems", icon: Bug, label: "Problems", desc: "Diagnose symptoms and find solutions" },
+              { href: "/problems/diagnose", icon: LifeBuoy, label: "Aquarium SOS", desc: "Triage urgent fish, water and equipment problems" },
               { href: "/tools", icon: Wrench, label: "Tools", desc: "Calculators, planners & compatibility checker" },
+              { href: "/finder", icon: Fish, label: "Stocking Finder", desc: "Rank fish, plants and corals for your tank" },
               { href: "/inspiration", icon: Palette, label: "Inspiration", desc: "Aquascaping galleries with species links" },
               { href: "/learn", icon: GraduationCap, label: "Learning Paths", desc: "Structured step-by-step guides" },
               { href: "/wiki", icon: BookOpen, label: "Wiki", desc: "Unified search across all database entries" },
@@ -170,7 +172,7 @@ export default async function Home() {
                 href="/finder"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-white text-aqua-700 font-semibold rounded-xl hover:bg-aqua-50 transition-all shadow-lg"
               >
-                Take the Finder Quiz
+                Open Stocking Finder
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

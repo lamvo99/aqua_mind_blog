@@ -3,6 +3,7 @@ import { POSTS_PER_PAGE, parsePageParam, parseRequestedPage } from "@/lib/pagina
 import PostsPageClient from "./PostsPageClient"
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
+import { JsonLd, collectionPageSchema } from "@/lib/seo/jsonld"
 
 export const revalidate = 300
 
@@ -52,11 +53,12 @@ export async function generateMetadata({
 export default async function PostsPage({
   searchParams: searchParamsPromise,
 }: {
-  searchParams: Promise<{ category?: string; group?: string; page?: string | string[] }>
+  searchParams: Promise<{ category?: string; group?: string; search?: string; page?: string | string[] }>
 }) {
   const searchParams = await searchParamsPromise
   const categorySlug = searchParams?.category
   const group = searchParams?.group
+  const search = searchParams?.search
 
   const [posts, categories] = await Promise.all([getAllPosts(), getAllCategories()])
 
@@ -65,12 +67,27 @@ export default async function PostsPage({
   if (outOfRange) notFound()
 
   return (
-    <PostsPageClient
-      posts={posts}
-      categories={categories}
-      categorySlug={categorySlug}
-      group={group}
-      initialPage={initialPage}
-    />
+    <>
+      {initialPage === 1 && !categorySlug && !group && !search && (
+        <JsonLd
+          data={collectionPageSchema({
+            name: "Aquarium & Aquascaping Articles",
+            description: postsDescription,
+            url: `${siteUrl}/posts`,
+            items: posts.slice(0, POSTS_PER_PAGE).map((post: any) => ({
+              title: post.title,
+              url: `${siteUrl}/posts/${post.slug.current}`,
+            })),
+          })}
+        />
+      )}
+      <PostsPageClient
+        posts={posts}
+        categories={categories}
+        categorySlug={categorySlug}
+        group={group}
+        initialPage={initialPage}
+      />
+    </>
   )
 }

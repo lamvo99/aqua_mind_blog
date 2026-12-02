@@ -151,6 +151,16 @@ export async function getRelatedPosts(slug: string, categories: string[], limit 
   return filterValidPosts(posts)
 }
 
+export async function getAuthorBySlug(slug: string) {
+  if (!isValidSlugValue(slug)) return null
+  return client.fetch(
+    `*[_type == "author" && slug.current == $slug][0]{
+      _id, name, "slug": slug.current, bio, image
+    }`,
+    { slug }
+  )
+}
+
 export async function getAllCategories() {
   return await client.fetch(`
     *[_type == "category"] | order(title asc) {

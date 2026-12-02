@@ -51,6 +51,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   }
 
   const { title: metaTitle, description: metaDescription, image: metaImage } = resolvePostSeo(post)
+  const ogImage = metaImage ? [{ url: urlFor(metaImage).width(1200).height(630).url(), width: 1200, height: 630 }] : undefined
 
   return {
     title: metaTitle,
@@ -58,12 +59,19 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
     openGraph: {
       title: metaTitle,
       description: metaDescription,
-      images: metaImage ? [{ url: urlFor(metaImage).width(1200).url() }] : [],
+      siteName: "AquaMind Blog",
+      images: ogImage,
       type: "article",
       publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt || post.publishedAt,
       authors: post.author ? [post.author.name] : [],
     },
-    twitter: { card: "summary_large_image", title: metaTitle, description: metaDescription },
+    twitter: {
+      card: "summary_large_image",
+      title: metaTitle,
+      description: metaDescription,
+      images: ogImage?.map((image) => image.url),
+    },
     alternates: { canonical: `${siteUrl}/posts/${slug}` },
   }
 }
@@ -143,7 +151,13 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
                     ) : (
                       <User className="w-4 h-4" />
                     )}
-                    <span className="font-medium text-white/90">{post.author.name}</span>
+                    {post.author.slug?.current ? (
+                      <Link href={`/authors/${post.author.slug.current}`} className="font-medium text-white/90 underline-offset-2 hover:underline">
+                        {post.author.name}
+                      </Link>
+                    ) : (
+                      <span className="font-medium text-white/90">{post.author.name}</span>
+                    )}
                   </span>
                 )}
                 <span className="flex items-center gap-1.5">
@@ -220,7 +234,15 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
                   </div>
                 )}
                 <div>
-                  <h3 className="font-bold text-gray-900 dark:text-slate-100">{post.author.name}</h3>
+                  <h3 className="font-bold text-gray-900 dark:text-slate-100">
+                    {post.author.slug?.current ? (
+                      <Link href={`/authors/${post.author.slug.current}`} className="hover:text-aqua-700 dark:hover:text-aqua-300">
+                        {post.author.name}
+                      </Link>
+                    ) : (
+                      post.author.name
+                    )}
+                  </h3>
                   {post.author.bio && (
                     <p className="text-sm text-gray-500 dark:text-slate-400 mt-1 leading-relaxed">
                       {post.author.bio.map((b: any) => b.children?.map((c: any) => c.text).join(" ")).join(" ")}

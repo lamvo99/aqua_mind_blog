@@ -38,7 +38,7 @@ export default function PostCard({ post, featured, priority }: PostCardProps) {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
         {post.isFeatured && (
-          <span className="absolute top-3 left-3 px-2.5 py-1 bg-aqua-500 text-white text-xs font-semibold rounded-lg">
+          <span className="absolute top-3 left-3 px-2.5 py-1 bg-aqua-700 text-white text-xs font-semibold rounded-lg">
             {strings.home.featured}
           </span>
         )}

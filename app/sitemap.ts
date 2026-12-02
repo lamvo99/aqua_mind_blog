@@ -118,7 +118,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   }
 
-  const [categories, learnPaths] = await Promise.all([
+  const [categories, learnPaths, authors] = await Promise.all([
     client.fetch(
       `*[_type == "category" && defined(slug)] {
         "slug": slug.current,
@@ -126,6 +126,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }`
     ),
     client.fetch(`*[_type == "collection" && defined(slug)] { "slug": slug.current, _updatedAt }`),
+    client.fetch(
+      `*[_type == "author" && defined(slug.current) && count(*[_type == "post" && defined(publishedAt) && references(^._id)]) > 0] {
+        "slug": slug.current, _updatedAt
+      }`
+    ),
   ])
 
   for (const cat of categories) {
@@ -143,6 +148,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...(learn._updatedAt ? { lastModified: learn._updatedAt } : {}),
       changeFrequency: "monthly" as const,
       priority: 0.5,
+    })
+  }
+
+  for (const author of authors) {
+    entries.push({
+      url: `${siteUrl}/authors/${author.slug}`,
+      ...(author._updatedAt ? { lastModified: author._updatedAt } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.4,
     })
   }
 
