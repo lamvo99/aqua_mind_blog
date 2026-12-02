@@ -1,0 +1,261 @@
+{
+  "accessDate": "2026-11-22",
+  "readOnly": true,
+  "sources": [
+    {
+      "sourceId": "S01",
+      "title": "Disorders and Diseases of Fish",
+      "publisher": "Merck & Co., Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish",
+      "date": "Last updated Apr 2026",
+      "accessDate": "2026-11-22",
+      "sourceType": "veterinary_reference",
+      "claimsSupported": "General fish disease signs; columnaris; ich; velvet; anchor worm; fish lice; monogeneans; Saprolegnia; Aeromonas/dropsy/pop-eye; Hexamita; quarantine and stress.",
+      "recordsReferencingSource": [
+        "anchor-worm-lernaea",
+        "columnaris-cotton-mouth",
+        "dropsy",
+        "fin-rot",
+        "fish-hiding",
+        "fish-lice-argulus",
+        "flukes-gill-skin-parasites",
+        "hole-in-the-head-disease",
+        "ich-white-spot-disease",
+        "pop-eye-exophthalmia",
+        "saprolegnia-water-mold",
+        "velvet-disease-oodinium",
+        "white-spot-disease"
+      ]
+    },
+    {
+      "sourceId": "S02",
+      "title": "Environmental Diseases of Aquatic Animals in Aquatic Systems",
+      "publisher": "Merck & Co., Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+      "date": "Last updated Jun 2026",
+      "accessDate": "2026-11-22",
+      "sourceType": "veterinary_reference",
+      "claimsSupported": "Ammonia, nitrite and nitrate toxicity; hypoxia; temperature fluctuation; pH/alkalinity; old tank syndrome; reference ranges and water-change guidance.",
+      "recordsReferencingSource": [
+        "cloudy-water",
+        "filter-crash",
+        "fish-gasping-surface",
+        "high-ammonia",
+        "old-tank-syndrome",
+        "problem-heater-stuck-off",
+        "problem-heater-stuck-on",
+        "problem-high-nitrate",
+        "problem-high-nitrite",
+        "problem-ph-crash",
+        "problem-ph-drift",
+        "temperature-shock"
+      ]
+    },
+    {
+      "sourceId": "S03",
+      "title": "Management of Aquarium Fish",
+      "publisher": "Merck & Co., Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+      "date": "Last updated Jun 2026",
+      "accessDate": "2026-11-22",
+      "sourceType": "veterinary_reference",
+      "claimsSupported": "Quarantine/biosecurity; biofilter establishment; swim-bladder anatomy; treatment caution; diagnostic testing before medication.",
+      "recordsReferencingSource": [
+        "cloudy-water",
+        "columnaris-cotton-mouth",
+        "filter-crash",
+        "fish-hiding",
+        "low-filter-flow",
+        "swim-bladder-disease"
+      ]
+    },
+    {
+      "sourceId": "S04",
+      "title": "Parasitic Diseases of Fish",
+      "publisher": "Merck & Co., Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "veterinary_reference",
+      "claimsSupported": "Ich/Cryptocaryon; Lernaea; Argulus; Saprolegnia; monogenean gill and skin parasites; lifecycle-based treatment caution.",
+      "recordsReferencingSource": [
+        "anchor-worm-lernaea",
+        "fish-lice-argulus",
+        "flukes-gill-skin-parasites",
+        "ich-white-spot-disease",
+        "saprolegnia-water-mold",
+        "velvet-disease-oodinium",
+        "white-spot-disease"
+      ]
+    },
+    {
+      "sourceId": "S05",
+      "title": "Ammonia in Aquatic Systems (FA16/FA031)",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/fa031",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "Ammonia and nitrite toxicity; nitrification; oxygen and alkalinity needs of nitrifying bacteria; water-change guidance.",
+      "recordsReferencingSource": [
+        "high-ammonia",
+        "problem-high-nitrite"
+      ]
+    },
+    {
+      "sourceId": "S06",
+      "title": "Argulus (Fish Louse) Infections in Fish (FA184)",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/FA184",
+      "date": "Revised Jul 2025; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "Argulus identification, attachment damage, lifecycle and management.",
+      "recordsReferencingSource": [
+        "fish-lice-argulus"
+      ]
+    },
+    {
+      "sourceId": "S07",
+      "title": "Lernaea (Anchorworm) Infestations in Fish (FA185)",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/FA185",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "Lernaea lifecycle, embedded adult damage, and management principles.",
+      "recordsReferencingSource": [
+        "anchor-worm-lernaea"
+      ]
+    },
+    {
+      "sourceId": "S08",
+      "title": "Monogenean Parasites of Fish (FA28/FA033)",
+      "publisher": "University of Florida IFAS Extension",
+      "url": "https://ask.ifas.ufl.edu/publication/FA033",
+      "date": "Revised Oct 2023; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "Dactylogyrus and Gyrodactylus identification, gill/skin damage, and management.",
+      "recordsReferencingSource": [
+        "flukes-gill-skin-parasites"
+      ]
+    },
+    {
+      "sourceId": "S09",
+      "title": "Interactions of pH, Carbon Dioxide, Alkalinity and Hardness in Fish Ponds (SRAC 464)",
+      "publisher": "Southern Regional Aquaculture Center",
+      "url": "https://www.ncrac.org/files/inline-files/SRAC0464.pdf",
+      "date": "Dec 1992",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "pH, alkalinity and hardness interactions; low alkalinity reduces buffering and increases pH instability.",
+      "recordsReferencingSource": [
+        "old-tank-syndrome",
+        "problem-ph-crash",
+        "problem-ph-drift"
+      ]
+    },
+    {
+      "sourceId": "S10",
+      "title": "Learn about Harmful Algae, Cyanobacteria and Cyanotoxins",
+      "publisher": "United States Environmental Protection Agency",
+      "url": "https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "government",
+      "claimsSupported": "Some cyanobacteria produce cyanotoxins; green algae are not generally known to produce toxins; blooms can deplete oxygen.",
+      "recordsReferencingSource": [
+        "cyanobacteria"
+      ]
+    },
+    {
+      "sourceId": "S11",
+      "title": "Coral Bleaching (Coral Reef Watch tutorial)",
+      "publisher": "NOAA Coral Reef Watch",
+      "url": "https://coralreefwatch.noaa.gov/product/5km/tutorial/crw02b_more_bleaching.php",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "government",
+      "claimsSupported": "Heat stress causes corals to expel zooxanthellae; prolonged/severe bleaching can lead to mortality.",
+      "recordsReferencingSource": [
+        "problem-coral-bleaching"
+      ]
+    },
+    {
+      "sourceId": "S12",
+      "title": "Stony Coral Tissue Loss Disease (SCTLD)",
+      "publisher": "NOAA Coral Disease and Health Consortium",
+      "url": "https://cdhc.noaa.gov/coral-disease/characterized-diseases/stony-coral-tissue-loss-disease-sctld",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "government",
+      "claimsSupported": "Some coral tissue-loss diseases spread rapidly and can kill colonies in weeks; cause may be uncertain.",
+      "recordsReferencingSource": [
+        "problem-brown-jelly-disease",
+        "problem-rapid-tissue-necrosis-rtn",
+        "problem-slow-tissue-necrosis-stn"
+      ]
+    },
+    {
+      "sourceId": "S13",
+      "title": "Clinical Evaluation of Fish; Common Clinical Signs of Fish Diseases",
+      "publisher": "WSAVA 2017 Congress / VIN",
+      "url": "https://www.vin.com/apputil/content/defaultadv1.aspx?pId=20539&catId=113452&id=8506471&ind=291&objTypeID=17",
+      "date": "2017; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "professional_conference",
+      "claimsSupported": "Buoyancy disorders have multiple causes, including diet, systemic bacterial infection and organ disease; diagnosis requires clinical evaluation.",
+      "recordsReferencingSource": [
+        "swim-bladder-disease"
+      ]
+    },
+    {
+      "sourceId": "S14",
+      "title": "Nutrient Deficiencies and Application Injuries in Field Crops",
+      "publisher": "Iowa State University Extension and Outreach",
+      "url": "https://crops.extension.iastate.edu/files/article/nutrientdeficiency.pdf",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "university_extension",
+      "claimsSupported": "Mobile nutrients show symptoms on older leaves; immobile nutrients show symptoms on newer leaves. Terrestrial crop guidance; aquatic application is cautious inference.",
+      "recordsReferencingSource": [
+        "plant-nutrient-deficiency"
+      ]
+    },
+    {
+      "sourceId": "S15",
+      "title": "Principles and research progress of physical prevention and control technologies for algae in eutrophic water",
+      "publisher": "iScience (Cell Press), 2024;27(6):109990",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11152667",
+      "date": "2024-05-15; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "peer_reviewed_review",
+      "claimsSupported": "Light, temperature, nutrients and hydrodynamics drive algal growth; physical shading and nutrient control can suppress algae; chemical controls can harm ecosystems.",
+      "recordsReferencingSource": [
+        "black-beard-algae",
+        "brown-diatom-algae",
+        "cyanobacteria",
+        "green-water",
+        "hair-algae",
+        "staghorn-algae"
+      ]
+    },
+    {
+      "sourceId": "S16",
+      "title": "Common Environmental Hazards for Fish (table)",
+      "publisher": "Merck & Co., Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish",
+      "date": "n.d.; accessed 2026-11-22",
+      "accessDate": "2026-11-22",
+      "sourceType": "veterinary_reference",
+      "claimsSupported": "Temperature fluctuation from power/thermostat failure, hypoxia, ammonia, nitrite, nitrate and old tank syndrome can cause acute or chronic mortality.",
+      "recordsReferencingSource": [
+        "fish-gasping-surface",
+        "problem-heater-stuck-off",
+        "problem-heater-stuck-on",
+        "temperature-shock"
+      ]
+    }
+  ]
+}

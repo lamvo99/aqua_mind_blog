@@ -1,0 +1,322 @@
+{
+  "generatedBy": "scripts/phase3/audit.mjs",
+  "readOnly": true,
+  "source": {
+    "projectId": "zeohjejw",
+    "dataset": "production",
+    "perspective": "published"
+  },
+  "outputs": [
+    "problem-triage-review.csv",
+    "problem-triage-review.json",
+    "equipment-metadata-review.csv",
+    "equipment-metadata-review.json",
+    "vietnam-native-range-review.csv",
+    "vietnam-native-range-review.json",
+    "content-plan-reconciliation.csv",
+    "content-plan-reconciliation.json",
+    "content-plan-reconciliation-summary.md"
+  ],
+  "counts": {
+    "problems": 43,
+    "equipment": 46,
+    "species": 218,
+    "contentRecords": 541,
+    "workbookTopics": 1004,
+    "problemRows": 43,
+    "equipmentRows": 46,
+    "vietnamRows": 5,
+    "workbookRows": 1004,
+    "draftProblems": 0,
+    "draftEquipment": 0,
+    "draftSpecies": 1
+  },
+  "problem": {
+    "categoryCounts": {
+      "algae": 13,
+      "equipment": 4,
+      "fish": 16,
+      "plants": 2,
+      "water": 8
+    },
+    "taxonomy": {
+      "canonical": 33,
+      "legacy_mapped": 10
+    },
+    "legacyValues": [
+      "plants",
+      "water"
+    ],
+    "reviewStatusCounts": {
+      "insufficient_evidence": 43
+    },
+    "fieldCoverage": {
+      "symptoms": 43,
+      "causes": 43,
+      "whatToCheck": 43,
+      "whatNotToDo": 43,
+      "waterType": 21,
+      "relatedPosts": 20,
+      "relatedTools": 16,
+      "publishedAt": 32,
+      "severity": 0,
+      "timeSensitivity": 0,
+      "affectedTypes": 0,
+      "tags": 0,
+      "immediateAction": 0,
+      "treatment": 0,
+      "recovery": 0,
+      "prevention": 0,
+      "monitoring": 0,
+      "escalation": 0,
+      "howToDistinguish": 0,
+      "whenToSeekHelp": 0,
+      "claimConfidence": 0,
+      "evidenceSources": 0,
+      "lastReviewedAt": 0,
+      "reviewStatus": 0
+    }
+  },
+  "equipment": {
+    "categoryCounts": {
+      "CO₂ System": 4,
+      "Filter": 4,
+      "Heater": 2,
+      "Light": 4,
+      "Other": 17,
+      "Pump": 5,
+      "Substrate": 3,
+      "Test Kit": 7
+    },
+    "fieldStates": {
+      "brand": {
+        "missing": 46
+      },
+      "model": {
+        "missing": 46
+      },
+      "waterType": {
+        "missing_unknown_applicability": 46
+      },
+      "flowRateLh": {
+        "missing": 3,
+        "missing_unknown_applicability": 17,
+        "not_applicable": 20,
+        "populated": 6
+      },
+      "powerW": {
+        "missing": 8,
+        "missing_unknown_applicability": 7,
+        "not_applicable": 10,
+        "populated": 21
+      },
+      "tankSize": {
+        "missing": 6,
+        "missing_unknown_applicability": 7,
+        "not_applicable": 10,
+        "populated": 23
+      },
+      "category": {
+        "populated": 46
+      },
+      "aquariumStyle": {
+        "populated": 46
+      }
+    },
+    "reviewStatusCounts": {
+      "needs_editorial_review": 46
+    }
+  },
+  "vietnam": {
+    "publishedSpecies": 218,
+    "draftSpecies": 1,
+    "originPopulated": 131,
+    "regionPopulated": 180,
+    "regionMissing": 38,
+    "originMentionsVietnam": 5,
+    "regionValueVietnam": 0,
+    "explicitNativeFieldMentionsVietnam": 0,
+    "textMentionOnly": 5,
+    "introducedMention": 0
+  },
+  "workbook": {
+    "integrity": {
+      "index": {
+        "entries": [
+          {
+            "label": "🦐 Tôm Cảnh",
+            "declaredCount": 71,
+            "description": "Neocaridina, Caridina, Sulawesi, bệnh, sinh sản, thiết lập hồ tôm"
+          },
+          {
+            "label": "🐠 Cá Nước Ngọt",
+            "declaredCount": 85,
+            "description": "Betta, Discus, Goldfish, Tetra, Cichlid, Corydoras, Pleco..."
+          },
+          {
+            "label": "🌊 Cá & Sinh Vật Biển",
+            "declaredCount": 47,
+            "description": "Cá biển, hải quỳ, tôm biển, cua, ốc, thiết lập hồ biển"
+          },
+          {
+            "label": "🪸 San Hô & Reef",
+            "declaredCount": 46,
+            "description": "LPS, SPS, Soft coral, dinh dưỡng, ánh sáng reef tank"
+          },
+          {
+            "label": "🌿 Thủy Sinh",
+            "declaredCount": 56,
+            "description": "Cây tiền/trung/hậu cảnh, rêu, CO2, phân bón, tảo"
+          },
+          {
+            "label": "🎨 Phong Cách Nghệ Thuật",
+            "declaredCount": 38,
+            "description": "Iwagumi, Nature Aquarium, Dutch, Biotope, Jungle"
+          },
+          {
+            "label": "🔧 DIY Tự Làm",
+            "declaredCount": 41,
+            "description": "Lọc, CO2, đèn, hồ, trang trí, tự động hóa"
+          },
+          {
+            "label": "💊 Bệnh & Điều Trị",
+            "declaredCount": 35,
+            "description": "Ký sinh trùng, vi khuẩn, nấm, chẩn đoán, điều trị"
+          },
+          {
+            "label": "⚙️ Kỹ Thuật & Thiết Bị",
+            "declaredCount": 38,
+            "description": "Lọc, đèn, nhiệt, test nước, bơm, thay nước"
+          },
+          {
+            "label": "🌱 Terrarium & Paludarium",
+            "declaredCount": 25,
+            "description": "Vivarium, thiết lập, sinh vật, thác nước"
+          },
+          {
+            "label": "🛒 Mua Bán & Cộng Đồng",
+            "declaredCount": 23,
+            "description": "Hướng dẫn mua, nhập khẩu, cộng đồng, kinh doanh"
+          },
+          {
+            "label": "🎓 Hướng Dẫn Người Mới",
+            "declaredCount": 28,
+            "description": "Bắt đầu, kiến thức cơ bản, FAQ, series newbie"
+          },
+          {
+            "label": "⭐ Review Thiết Bị",
+            "declaredCount": 24,
+            "description": "Đèn, lọc, substrate, thương hiệu"
+          },
+          {
+            "label": "🔬 Khoa Học & Nghiên Cứu",
+            "declaredCount": 20,
+            "description": "Sinh thái, phân loại, bảo tồn, hóa học nước"
+          },
+          {
+            "label": "📱 Social Media Content",
+            "declaredCount": 28,
+            "description": "TikTok, Twitter, Facebook, Blog content plan"
+          },
+          {
+            "label": "💡 Mẹo & Tricks",
+            "declaredCount": 26,
+            "description": "Tiết kiệm chi phí, kỹ thuật, xử lý khẩn cấp"
+          },
+          {
+            "label": "🎵 Trải Nghiệm & Lifestyle",
+            "declaredCount": 22,
+            "description": "Sức khỏe tâm thần, không gian sống, mùa vụ"
+          },
+          {
+            "label": "🐞 Pest & Problem Solving",
+            "declaredCount": 27,
+            "description": "Sinh vật phá hoại, sự cố nước, hành vi bất thường"
+          },
+          {
+            "label": "📚 Lịch Sử & Văn Hóa",
+            "declaredCount": 15,
+            "description": "Lịch sử nghề cá cảnh, văn hóa và biểu tượng"
+          },
+          {
+            "label": "🔄 Chăm Sóc Định Kỳ",
+            "declaredCount": 50,
+            "description": "Lịch bảo dưỡng, dụng cụ, vệ sinh sâu, upgrade"
+          },
+          {
+            "label": "📖 Hướng Dẫn Loài Cụ Thể",
+            "declaredCount": 77,
+            "description": "Betta wild, Tetra hiếm, Cichlid nhỏ, cá nano, tôm cao cấp"
+          }
+        ],
+        "declaredGroupCount": 21,
+        "declaredTotal": 1004,
+        "sumOfListedGroups": 822
+      },
+      "indexHasTotal": true,
+      "indexGroupCount": 21,
+      "contentSheetCount": 29,
+      "sheetsMissingFromIndex": [
+        {
+          "sheet": "🐢 Bò Sát & Lưỡng Cư Bán Thủy",
+          "topicCount": 24
+        },
+        {
+          "sheet": "🎣 Câu Cá & Hồ Ngoài Trời",
+          "topicCount": 26
+        },
+        {
+          "sheet": "🧪 Hóa Chất & Sản Phẩm",
+          "topicCount": 30
+        },
+        {
+          "sheet": "📸 Nhiếp Ảnh & Video",
+          "topicCount": 17
+        },
+        {
+          "sheet": "🌏 Cá Bản Địa Việt Nam",
+          "topicCount": 17
+        },
+        {
+          "sheet": "🌡️ Quản Lý Hồ Nâng Cao",
+          "topicCount": 23
+        },
+        {
+          "sheet": "🧩 Sinh Vật Đặc Biệt",
+          "topicCount": 29
+        },
+        {
+          "sheet": "🗺️ Thủy Sinh Thế Giới",
+          "topicCount": 16
+        }
+      ]
+    },
+    "matching": {
+      "overall": {
+        "total": 1004,
+        "exact_match": 46,
+        "strong_candidate": 129,
+        "weak_candidate": 41,
+        "requires_human_review": 42,
+        "no_match": 745,
+        "false_match_rejected": 1
+      },
+      "inScope": {
+        "total": 824,
+        "exact_match": 46,
+        "strong_candidate": 126,
+        "weak_candidate": 41,
+        "requires_human_review": 40,
+        "no_match": 570,
+        "false_match_rejected": 1
+      },
+      "confirmedCoverage": 46,
+      "candidateCoverage": 207,
+      "trueGaps": 571,
+      "outOfScope": 180
+    },
+    "highPriorityGapCount": 50,
+    "cannibalizationClusterCount": 20,
+    "duplicateTitleGroupCount": 0
+  }
+}

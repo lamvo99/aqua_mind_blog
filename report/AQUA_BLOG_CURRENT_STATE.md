@@ -2128,3 +2128,49 @@ long-term workflow. See `report/WEB_NATIVE_TABLE_BLOCK_PHASE_01_DOCUMENTATION.md
 
 *Native Table block live in Sanity Portable Text + Next.js renderer. All verification PASS
 (253/254 tests, one pre-existing failure; lint, types, and 563-page build green).*
+
+---
+
+## 43. DATABASE PHASE 3 - Data Quality, Editorial Readiness & Evidence-Based Coverage (2026-11-21)
+
+**Status:** PASS for the read-only audit, tooling, tests, and report scope. Editorial data decisions remain open by design.
+
+- **Baseline:** `tmp/core-impl-worktree` at Phase 2 commit `9077023` (= `origin/main`), clean before Phase 3; root checkout `48148ac` untouched. No Sanity writes, schema/content changes, commit, push, or deploy.
+- **Problems:** 43 published, 0 drafts. `water` 8 -> `water_quality`, `plants` 2 -> `plant`; no unknown values. Core sections 43/43, but severity, timeSensitivity, affectedTypes, tags, immediateAction, treatment, recovery, prevention, monitoring, escalation, whenToSeekHelp, claimConfidence, evidenceSources, lastReviewedAt, and reviewStatus are **0/43**. Queue: 43 rows, all `insufficient_evidence`.
+- **Equipment:** 46 published, 0 drafts. brand/model/waterType **0/46**; flow 6, power 21, tank size 23 populated in applicable states. Queue: 46 rows, all `needs_editorial_review`; missing, not-applicable, and unknown applicability are separated.
+- **Vietnam/native range:** 218 published species, 1 draft. Origin 131, region 180 (38 missing), 5 origin text mentions of Vietnam, **0** region=Vietnam, **0** explicit native-range fields. The schema has only `origin` and `region`; no nativeRange/distribution/locality/introducedRange. Queue: 5 rows, all text-mention-only, no candidate region.
+- **Workbook:** 30 sheets, 29 content sheets, **1,004 topics** (889 Bài đơn, 115 Series). Index lists 21 groups and total 1,004 but omits 8 sheets / 182 topics. Conservative matching: **46 exact**, 129 strong, 41 weak, 42 human review, 745 no match, 1 false-match rejected; in-scope gaps 571; out-of-scope/adjacent 180. Previous 202 matches were not accepted as validated.
+- **Tooling:** `npm run audit:phase3` writes deterministic read-only outputs; duplicate runs produced identical hashes. `lib/phase3-data-quality.ts` holds pure helpers. 18 new tests cover optional triage fields, legacy categories, equipment applicability, Vietnam evidence, workbook false-positive guardrails, deterministic CSV, and absence of Sanity mutation paths.
+- **Checks:** tsc exit 0; lint exit 0; build exit 0; full suite **603 tests / 598 pass**, same five known failures + `search.test.ts` suite error as the 585/580 Phase 2 baseline; 6 route smoke tests HTTP 200; sitemap 588 URLs with 0 query URLs; no UI change, so no new accessibility surface.
+- **Reports:** `report/AQUAMIND_DATABASE_PHASE_3_IMPLEMENTATION.md`, `report/AQUAMIND_DATABASE_COVERAGE_CHECKPOINT.md`, `report/phase-3/*`.
+- **Decision:** no data coverage improved because no data was changed. Human editorial review is required before any candidate value or native-range assignment is written to Sanity. Phase 4 not started.
+
+## 44. PROBLEM EDITORIAL TRIAGE - 43 RECORDS (2026-11-22)
+
+**Status:** PASS for the read-only editorial research package. No Sanity write, schema/content change, app route change, commit, push, or deploy.
+
+- **Scope:** All **43 published Problem records** reconciled against the Phase 3 queue: 43 unique IDs/slugs, 0 missing, 0 extra. 32 have `publishedAt`; 11 are published documents with no date.
+- **Review status:** 11 `ready_for_human_approval`, 4 `conflicting_evidence`, 8 `insufficient_evidence`, 20 `needs_editorial_review`.
+- **Candidate coverage:** severity/time 38/43, affectedTypes/tags/immediateAction/prevention/escalation 43/43, treatment 31/43. Treatment is withheld where dose/product/system/species are unresolved.
+- **Evidence:** 16 real sources registered, including Merck Veterinary Manual, UF/IFAS Extension, SRAC, EPA, NOAA, WSAVA/VIN, Iowa State Extension, and an iScience review. All sources accessed 2026-11-22.
+- **Conflicts:** HITH (Hexamita causation), Ich heat-only/medication protocols, swim-bladder fasting/generalisation, duplicate Ich pages (`ich-white-spot-disease`, `white-spot-disease`).
+- **Insufficient:** dinoflagellates, hydra, planaria, plant-leaf melt, Aiptasia, Brown Jelly, RTN, STN. Coral tissue-loss records retain cautious severity/time but no treatment; the rest have blank severity/time/treatment.
+- **Taxonomy:** no values normalized. `water` 8 and `plants` 2 remain legacy; 5 coral conditions and 2 animal hitchhikers remain under `algae`; duplicate Ich requires a canonical/redirect decision.
+- **Schema note:** `evidenceSources` requires real `evidenceSource` references that do not exist; local source IDs are not Sanity IDs. Action/prevention text is Portable Text in schema, not plain strings.
+- **Outputs:** `report/problem-editorial-triage/problem-editorial-triage.csv` / `.json` (43 rows), 43 dossiers, `source-register.csv` / `.json` (16), `PROBLEM_EDITORIAL_TRIAGE_SUMMARY.md`.
+- **Verification:** tsc exit 0; lint exit 0; build exit 0; full suite **603 tests / 598 pass**, same five baseline failures + `search.test.ts` suite error; generator deterministic across two runs.
+- **Decision:** candidates remain local review artifacts only. Human approval and source-specific checks are required before any Sanity write; equipment/workbook/native-range remediation and Phase 4 were not started.
+
+## 45. GSC INDEXING REMEDIATION (2026-11-22)
+
+**Status:** PARTIAL - repository-level defects fixed and verified; GSC URL-level confirmation blocked because the supplied exports contain aggregate counts only.
+
+- **Production baseline:** sitemap 588 URLs; all 588 HTTP 200, self-canonical, indexable; 0 query/redirect/noindex/noncanonical sitemap URLs. `/styles` was the only indexable public page missing from sitemap. Internal crawl found 13 soft-404 patterns (12 unknown dynamic slugs + the legacy invalid post slug) and 0 internal redirect links.
+- **Soft 404:** added `dynamicParams = false` to all 12 generated dynamic route families; unknown detail/category/collection/style/learn/inspiration URLs now return real 404s. The 15-route probe set returns 404/404 locally.
+- **Invalid post slug:** `lib/posts.ts` filters invalid slugs from lists/related posts; `getPostBySlug` rejects invalid slugs; `/posts/Slug%20neocaridina-shrimp-reproduction-cycle` is 404 and no longer linked from `/posts`.
+- **Sitemap:** added `/styles` (588 -> 589); excluded unpublished posts; local crawl 589/589 HTTP 200, self-canonical, indexable, 0 query/duplicate/redirect URLs.
+- **Server HTML:** added Suspense around `WikiHub` and `AquariumPlanner`; `/wiki` and `/tools/aquarium-calculator` now render the server H1 and page shell instead of a full client bailout.
+- **GSC groups:** Soft 404 addressed at route-family level. Discovered 374 / Crawled 21 / Redirect 143 / Noindex 5 / Duplicate 4 / Alternate 2 remain blocked on exact URL exports; no URL was invented or assigned to those groups.
+- **Evidence:** `report/GSC_INDEXING_REMEDIATION_2026-11-22.md`; production inventory under `report/gsc-2026-11-22/baseline-production/`; post-fix local verification under `report/gsc-2026-11-22/postfix-local/`.
+- **Verification:** tsc exit 0; lint exit 0; build exit 0; full suite **613 tests / 608 pass**, same five baseline failures + `search.test.ts`; +10 tests and +10 passing vs Phase 3.
+- **Safety:** no Sanity/schema/content changes, no commit/push/deploy, root checkout untouched. Production is not yet updated; all post-fix evidence is local.

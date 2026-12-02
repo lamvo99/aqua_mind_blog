@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "verify:seo": "node scripts/verify-rendered-seo.cjs"
+    "verify:seo": "node scripts/verify-rendered-seo.cjs",
+    "audit:phase3": "node --no-warnings --experimental-strip-types scripts/phase3/audit.mjs"
   },
   "dependencies": {
     "@sanity/client": "^7.22.1",
