@@ -42,8 +42,8 @@ The primary tree was not reset, cleaned, checked out over, or otherwise modified
 Local branches retained (all important tips exist on origin or are ancestors of `main`):
 
 - `main` — `48148ac` (local, behind `origin/main` `9b4e7b7`)
-- `develop` — `8e5b3fc`, tracking `origin/develop`
-- `feat/master-audit-remediation-2026-11-29` — `8e5b3fc`, tracking origin
+- `develop` — tracks `origin/develop`
+- `feat/master-audit-remediation-2026-11-29` — `939051f`, tracking origin
 - `backup/core-impl-phase3-2026-12-02` — `9a04122`, tracking origin (new backup branch)
 - `feat/aquarium-utility-suite-2026-11-29` — `8a33201`, tracking origin
 - `feat/core-web-vitals-2026-11-26` — `5d7ea8f`, tracking origin
@@ -83,7 +83,7 @@ After removal: `git worktree prune`; `git worktree list` shows only the primary 
 
 ### Git branches/commits
 
-- Master audit + full remediation reports: `feat/master-audit-remediation-2026-11-29` at `8e5b3fc`, pushed to origin and also the base of `develop`.
+- Master audit + full remediation reports: `feat/master-audit-remediation-2026-11-29` at `939051f`, pushed to origin and also the base of `develop`.
 - Phase 3/editorial work from `core-impl-worktree`: `backup/core-impl-phase3-2026-12-02` at `9a04122`, pushed to origin.
 - All other worktree branch tips were already on origin or ancestors of `main` (verified with `git rev-list`).
 - `release-worktree` had no content diff; only Git line-ending normalization status.
@@ -124,7 +124,7 @@ After removal: `git worktree prune`; `git worktree list` shows only the primary 
 ## 7. Workflow established
 
 - `main` remains production.
-- `develop` created at `8e5b3fc` and tracks `origin/develop`.
+- `develop` created from `main` and contains the report branch; it tracks `origin/develop`.
 - Feature branches are created from `develop` in the primary working directory.
 - No feature worktree is required.
 - `docs/development/GIT_WORKFLOW.md` documents the branch model, merge/release flow, conflict handling, exceptional worktree use, cleanup, and destructive-command restrictions.
@@ -135,7 +135,7 @@ After removal: `git worktree prune`; `git worktree list` shows only the primary 
 | --- | --- |
 | `tmp` exists | No |
 | Worktrees after cleanup | Primary only |
-| `develop` exists and tracks origin | Yes (`8e5b3fc`) |
+| `develop` exists and tracks origin | Yes |
 | `main` unchanged | Yes (`48148ac` local, `9b4e7b7` origin) |
 | Important branches reachable on origin/ancestor of main | Yes |
 | Core-impl work preserved | Yes (`9a04122`) |
