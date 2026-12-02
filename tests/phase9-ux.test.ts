@@ -21,10 +21,10 @@ describe("phase 9 — database UX & discovery", () => {
       expect(hrefs).toContain("/finder")
     })
 
-    it("each category has a count", async () => {
+    it("does not hardcode category counts", async () => {
       const { databaseCategories } = await import("@/lib/navigation")
       for (const cat of databaseCategories) {
-        expect(cat.count).toBeGreaterThan(0)
+        expect("count" in cat).toBe(false)
       }
     })
   })
@@ -119,7 +119,7 @@ describe("phase 9 — database UX & discovery", () => {
 
     it("all databaseNav hrefs are valid routes", async () => {
       const { databaseNav } = await import("@/lib/navigation")
-      const validPrefixes = ["/wiki", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/inspiration", "/finder"]
+      const validPrefixes = ["/wiki", "/hubs", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/collections", "/inspiration", "/finder"]
       for (const item of databaseNav) {
         const isValid = validPrefixes.some((p) => item.href.startsWith(p))
         expect(isValid).toBe(true)

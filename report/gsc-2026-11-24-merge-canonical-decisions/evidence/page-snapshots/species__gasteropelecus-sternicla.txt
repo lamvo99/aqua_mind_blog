@@ -1,0 +1,141 @@
+URL: https://www.aquamind.life/species/gasteropelecus-sternicla
+Title: Silver Hatchetfish: Care, Tank Size & Water Parameters
+H1: Silver Hatchetfish
+Canonical: https://www.aquamind.life/species/gasteropelecus-sternicla
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 923
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Schooling
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Common Problems
+Practical Verdict
+Suitable Plants
+Compatible Invertebrates
+Suitable Equipment
+Related Problems
+Related articles
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Silver Hatchetfish Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Silver Hatchetfish
+Gasteropelecus sternicla
+Care profile for Silver Hatchetfish (Gasteropelecus sternicla): 6.5 cm adult size, 24–28°C, pH 6–7.5, intermediate difficulty.
+Care Parameters
+Adult size
+6.5 cm
+Min tank
+80 L
+Temperature
+24–28°C
+pH
+6–7.5
+GH
+4–12 dGH
+Diet
+Carnivore
+Temperament
+Peaceful
+Water zone
+Top
+Difficulty
+Intermediate
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Intermediate ; this is a qualification, not a rewritten enum.
+This Intermediate rating should be read against the stored adult size of 6.5 cm, minimum volume of 80 L, and recorded temperament is Peaceful. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.
+Schooling
+Group of 6 or more; cover the tank!
+Overview
+Silver Hatchetfish (Gasteropelecus sternicla) is a freshwater species in the family Gasteropelecidae, grouped as Characin. The stored record gives a Intermediate care level, an adult size of about 6.5 cm, and a minimum aquarium volume of 80 L. The recorded origin is Amazon basin, South America.
+Adult Size & Growth
+The database lists an adult size of about 6.5 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Peaceful. Group of 6 or more; cover the tank! Typical water zone: Top.
+Tank Requirements
+Minimum recorded volume is 80 L. Recorded aquarium styles: Betta / Nano, Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 24 °C–28 °C; pH 6–7.5; GH 4 dGH–12 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Carnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Peaceful. Adult size: about 6.5 cm. Water type: freshwater. Water zone: Top. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Common Problems
+The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Silver Hatchetfish (Gasteropelecus sternicla) is recorded as a Intermediate freshwater species reaching about 6.5 cm, with a minimum volume of 80 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 24 °C–28 °C, pH 6–7.5, GH 4 dGH–12 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Suitable Plants
+5
+Ludwigia arcuata
+A delicate stem plant with thin, needle-like leaves that turn deep red under high light. Also known as Needle Leaf Ludwigia, it adds fine texture and vibrant color to aquascapes.
+Ludwigia Super Red
+A vivid red stem plant that maintains its intense red coloration even under moderate lighting. Hardy and fast-growing, making it accessible for intermediate aquascapers.
+Rice Paddy Herb
+A aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes.
+Bucephalandra
+Care profile for Bucephalandra: low light, low CO₂, intermediate difficulty.
+Ludwigia repens
+Care profile for Ludwigia repens: medium light, low-medium CO₂, intermediate difficulty.
+Compatible Invertebrates
+4
+Thai Micro Crab
+A pea-sized, fully aquatic crab - no land zone needed - that perches on driftwood and picks microparticles from the water. Fragile and easily overlooked; keep a group of 3 or more in a mature nano tank, and never expose it to copper or sharp parameter swings.
+Golden Back Yellow Shrimp
+A bright yellow color morph of Neocaridina davidi with a distinctive golden back stripe. Hardy, prolific breeder, and excellent algae consumer for planted tanks.
+R
+Rabbit Snail
+A large, striking freshwater snail with a conical shell and colorful body. Comes in orange, yellow, and dark variants. Active algae and detritus consumer, but slow breeder.
+Bamboo Shrimp
+Also called the wood shrimp, it stations itself in the current and fans microscopic food from the water with its four feathery feeding fans. Needs brisk flow (8-10x tank volume per hour) and regular feedings of powdered or micro food, or it will slowly starve in a clean tank.
+Suitable Equipment
+5
+CO₂ Cylinder
+CO₂ System
+Sponge Filter
+Circulation Pump (Powerhead)
+CO₂ Regulator Kit
+CO₂ System
+Canister Filter
+Related Problems
+5
+O
+Old Tank Syndrome
+Water quality slowly worsens over months or years despite regular small water changes.
+water
+T
+Temperature Shock
+Sudden temperature swings after water changes, heater failure or power cuts stress fish.
+fish
+L
+Low Filter Flow
+The filter output weakens, reducing circulation and filtration.
+equipment
+W
+White Spot Disease (Ich)
+Tiny white salt-like grains on the body and fins of fish.
+fish
+C
+Cloudy Water
+Milky or hazy water that never fully clears.
+Related articles
+Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide A practical beginner’s guide to getting started with aquarium fish, from choosing the right tank and fish to setting up the aquarium, cycling the tank, selecting equipment, feeding, and maintaining a healthy aquatic environment. Jul 30, 2026
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker

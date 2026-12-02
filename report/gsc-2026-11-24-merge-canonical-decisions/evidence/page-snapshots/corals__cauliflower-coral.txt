@@ -1,0 +1,100 @@
+URL: https://www.aquamind.life/corals/cauliflower-coral
+Title: Cauliflower Coral — Coral Profile | AquaMind Blog
+H1: Cauliflower Coral
+Canonical: https://www.aquamind.life/corals/cauliflower-coral
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 390
+
+HEADINGS
+Care Parameters
+Overview
+Placement
+Lighting & PAR
+Flow
+Water Chemistry
+Nutrition
+Aggression & Spacing
+Compatibility
+Common Problems
+Practical Verdict
+Suitable Equipment
+Related Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Corals Cauliflower Coral Back to Corals
+Cauliflower Coral
+Pocillopora damicornis
+A branching SPS that is hardy by acropora standards; brown bases with pink tips.
+Care Parameters
+Light
+High
+Flow
+High
+Difficulty
+Intermediate
+Placement
+High rock
+Type
+SPS
+Aggression
+Semi-aggressive
+Reef compatibility
+Legacy flag: Yes — meaning not established
+Temperature
+24–27°C
+The stored reef-compatibility field is a legacy boolean (Yes). No reefSafetyMeaning is recorded, so this is not a confirmed reef-safety conclusion. Do not read it as safe with every coral or invertebrate.
+Overview
+Cauliflower Coral (Pocillopora damicornis) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow High.
+Placement
+Recommended placement in the stored record: High rock.
+Lighting & PAR
+Recorded light requirement: High. No PAR range is stored, so do not infer a PAR target from the light label alone.
+Flow
+Recorded flow requirement: High. Avoid treating the label as a guaranteed flow rate.
+Water Chemistry
+Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.
+Nutrition
+Photosynthetic: yes. The record does not provide a feeding schedule; use the stored feeding type plus the linked sources.
+Aggression & Spacing
+Aggression: Semi-aggressive.
+Compatibility
+Reef compatibility flag: reef safe. The record links 3 problem records.
+Common Problems
+The record links 3 problem records. Use those linked pages for pest, bleaching, tissue-recession and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Cauliflower Coral (Pocillopora damicornis) is an SPS coral, recorded for High rock placement with light High and flow High. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements.
+Suitable Equipment
+4
+R
+Return Pump
+Circulation Pump (Powerhead)
+R
+Refractometer
+Test Kit
+W
+Wave Maker
+Pump
+Related Problems
+3
+F
+Filter Crash
+The biological filter fails after aggressive cleaning, media replacement or a long outage.
+equipment
+O
+Old Tank Syndrome
+Water quality slowly worsens over months or years despite regular small water changes.
+water
+L
+Low Filter Flow
+The filter output weakens, reducing circulation and filtration.
+equipment
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common coral problems
+Tool Compatibility checker
+Tool Salt mixing calculator

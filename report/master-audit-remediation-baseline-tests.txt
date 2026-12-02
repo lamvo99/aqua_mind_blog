@@ -1,0 +1,266 @@
+﻿
+ RUN  v4.1.10 F:/AquaMind/aqua_mind_blog/tmp/master-audit-2026-11-29
+
+┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stdout | tests/seo-regression.test.ts > SEO regression ΓÇö sitemap invariants > keeps every sitemap URL absolute, canonical and query-free
+[seo-regression] observed sitemap count: 63
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖
+node.exe : 
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Suites 1 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+
+ FAIL  tests/search.test.ts [ tests/search.test.ts ]
+Error: Cannot find package '@/lib/search' imported from 
+F:/AquaMind/aqua_mind_blog/tmp/master-audit-2026-11-29/tests/search.test.ts
+ Γ¥» tests/search.test.ts:7:1
+      5| }))
+      6|
+      7| import { searchContent, typeLabels, searchTypes } from '@/lib/search'
+       | ^
+      8| import { client } from '@/lib/sanity'
+      9|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/6]ΓÄ»
+
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 5 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+
+ FAIL  tests/compare.test.ts > compare config > covers all four database types
+AssertionError: expected [ 'coral', 'equipment', ΓÇª(3) ] to deeply equal [ 'coral', 'equipment', 'plant', ΓÇª(1) ]
+
+- Expected
++ Received
+
+  [
+    "coral",
+    "equipment",
++   "invertebrate",
+    "plant",
+    "species",
+  ]
+
+ Γ¥» tests/compare.test.ts:6:48
+      4| describe('compare config', () => {
+      5|   it('covers all four database types', () => {
+      6|     expect(Object.keys(COMPARE_FIELDS).sort()).toEqual(['coral', 'equiΓÇª
+       |                                                ^
+      7|   })
+      8|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/6]ΓÄ»
+
+ FAIL  tests/compatibility.test.ts > checkCompatibility > known compatible pair with no other issues ΓåÆ ok severity 
+message
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ Γ¥» tests/compatibility.test.ts:98:69
+     96|     const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compaΓÇª
+     97|     const r = checkCompatibility({ a: A, c }, [{ slug: 'a', count: 1 }ΓÇª
+     98|     expect(r.pairIssues[0].issues.some((i) => i.severity === 'ok')).toΓÇª
+       |                                                                     ^
+     99|   })
+    100|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/6]ΓÄ»
+
+ FAIL  tests/phase9-ux.test.ts > phase 9 ΓÇö database UX & discovery > database hub > each category has a count
+TypeError: actual value must be number or bigint, received "undefined"
+ Γ¥» tests/phase9-ux.test.ts:27:27
+     25|       const { databaseCategories } = await import("@/lib/navigation")
+     26|       for (const cat of databaseCategories) {
+     27|         expect(cat.count).toBeGreaterThan(0)
+       |                           ^
+     28|       }
+     29|     })
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[4/6]ΓÄ»
+
+ FAIL  tests/phase9-ux.test.ts > phase 9 ΓÇö database UX & discovery > navigation consistency > all databaseNav hrefs 
+are valid routes
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ Γ¥» tests/phase9-ux.test.ts:125:25
+    123|       for (const item of databaseNav) {
+    124|         const isValid = validPrefixes.some((p) => item.href.startsWithΓÇª
+    125|         expect(isValid).toBe(true)
+       |                         ^
+    126|       }
+    127|     })
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[5/6]ΓÄ»
+
+ FAIL  tests/spec10n-integration.test.ts > SPEC 10N ΓÇö GROQ projection integration > compatibility-checker query 
+dereferences the entry ref, not the entry object
+AssertionError: expected 'import type { Metadata } from "next"\ΓÇª' to contain 
+'compatibleSpecies[defined(ref)].ref->ΓÇª'
+
+- Expected
++ Received
+
+- compatibleSpecies[defined(ref)].ref->slug.current
++ import type { Metadata } from "next"
++ import Link from "next/link"
++ import { Suspense } from "react"
++ import CalculatorLayout from "@/app/components/tools/CalculatorLayout"
++ import FishCompatibilityChecker from "@/app/components/tools/FishCompatibilityChecker"
++ import { UtilitySection } from "@/app/components/tools/utility/UtilityUi"
++ import { client } from "@/lib/sanity"
++ import type { CompatSpecies } from "@/lib/tools/compatibility/engine"
++ import { TOOL_LEARN_LINKS } from "@/lib/related"
++ 
++ const CANONICAL = "https://www.aquamind.life/tools/compatibility-checker"
++ const TITLE = "Fish Compatibility Checker"
++ const DESCRIPTION =
++   "Check whether fish species can share a tank using published care data: water type, temperature, pH, hardness, 
+tank volume and footprint, temperament, social needs and curated conflicts."
++ 
++ const STATE_KEYS = ["fish", "volume", "system", "length", "width", "temp", "ph", "gh"] as const
++ 
++ export async function generateMetadata({
++   searchParams,
++ }: {
++   searchParams: Promise<Record<string, string | string[] | undefined>>
++ }): Promise<Metadata> {
++   const params = await searchParams
++   const hasState = STATE_KEYS.some((key) => {
++     const value = params[key]
++     return typeof value === "string" ? value.length > 0 : Array.isArray(value) && value.length > 0
++   })
++   return {
++     title: TITLE,
++     description: DESCRIPTION,
++     alternates: { canonical: CANONICAL },
+
+ Test Files  5 failed | 59 passed (64)
+      Tests  5 failed | 789 passed (794)
+   Start at  17:04:22
+   Duration  63.94s (transform 5.93s, setup 4.62s, import 63.25s, tests 10.77s, environment 67.18s)
+
++     ...(hasState ? { robots: { index: false, follow: true } } : {}),
++     openGraph: { title: TITLE, description: DESCRIPTION, url: CANONICAL, type: "website", locale: "en_US" },
++     twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
++   }
++ }
++ 
++ export const revalidate = 86400
++ 
++ async function getSpecies(): Promise<CompatSpecies[]> {
++   const rows = await client.fetch<CompatSpecies[]>(
++     `*[_type == "species" && defined(slug.current) && defined(name) && !(_id in path("drafts.**"))] | order(name 
+asc) {
++       _id, name, scientificName, "slug": slug.current,
++       waterType, sizeCm, tankSizeMinL, minTankLengthCm, minTankWidthCm,
++       tempMinC, tempMaxC, phMin, phMax, ghMin, ghMax,
++       temperament, waterZone, schooling, diet, isPredator, reefCompatibility,
++       compatibleSpecies[]{ "slug": ref->slug.current, conditions, confidence },
++       incompatibleSpecies[]{ "slug": ref->slug.current, reason },
++       predatorPrey[]{ "slug": ref->slug.current, sizeCondition }
++     }`
++   )
++   return (rows || []).map((species) => ({
++     ...species,
++     compatibleSpecies: (species.compatibleSpecies || []).filter((entry) => entry && entry.slug),
++     incompatibleSpecies: (species.incompatibleSpecies || []).filter((entry) => entry && entry.slug),
++     predatorPrey: (species.predatorPrey || []).filter((entry) => entry && entry.slug),
++   }))
++ }
++ 
++ export default async function CompatibilityCheckerPage() {
++   const species = await getSpecies()
++ 
++   return (
++     <CalculatorLayout
++       title={TITLE}
++       description="Plan a community tank with evidence. Select species and tank details to see shared temperature, 
+pH and hardness windows, footprint and volume warnings, curated conflicts and exactly which care data is missing."
++       disclaimer="This is a screening tool, not a guarantee. Compatibility depends on individual temperament, tank 
+layout, group size, quarantine and long-term care. Always verify the species profile and observe new fish closely."
++       related={[
++         { href: "/tools/stocking", label: "Fish Stocking Calculator" },
++         { href: "/species", label: "Fish Species Database" },
++         { href: "/problems", label: "Common Fish Problems" },
++         { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter" },
++       ]}
++       learn={TOOL_LEARN_LINKS["/tools/compatibility-checker"]}
++       howTo={{
++         url: "/tools/compatibility-checker",
++         steps: [
++           { name: "Choose your system", text: "Select freshwater, saltwater, brackish or reef." },
++           { name: "Add tank context", text: "Enter volume, and length/width when a species has a footprint 
+requirement." },
++           { name: "Select species", text: "Search published species and add 2-8 candidates with group counts." },
++           { name: "Review the factors", text: "Read hard conflicts, cautions, missing data and next checks before 
+purchase." },
++         ],
++       }}
++     >
++       <Suspense fallback={<p className="text-sm text-gray-500 dark:text-slate-400">Loading species dataΓÇª</p>}>
++         <FishCompatibilityChecker species={species} />
++       </Suspense>
++ 
++       <UtilitySection title="How the compatibility screening works">
++         <p>
++           The checker compares published care fields from the AquaMind species database. Curated
++           incompatible and predator/prey records are treated as hard conflicts. Water type, temperature,
++           pH, GH, minimum volume, footprint, temperament and social needs are then screened in order.
++         </p>
++         <p>
++           A missing value is shown as unknown ΓÇö it is never treated as a pass. A high number of passing
++           checks cannot override a curated incompatibility, a freshwater/marine mismatch or no shared
++           temperature window.
++         </p>
++       </UtilitySection>
++ 
++       <UtilitySection title="What this tool does not do">
++         <p>
++           It does not calculate fish per gallon, promise a disease-free community, or replace quarantine.
++           It does not use a universal size ratio as proof of predation; `isPredator` is only a warning
++           signal when the curated predator/prey data is absent.
++         </p>
++       </UtilitySection>
++ 
++       <UtilitySection title="Before you buy">
++         <ul className="list-disc pl-5 space-y-1">
++           <li>Verify adult size, minimum footprint and group size on each species profile.</li>
++           <li>Check the shared temperature and pH window; do not force a compromise with rapid additives.</li>
++           <li>Plan hiding places and territories, especially with semi-aggressive species.</li>
++           <li>Quarantine new fish and monitor behavior for the first weeks.</li>
++         </ul>
++         <p className="text-xs text-gray-500 dark:text-slate-400">
++           Data source: AquaMind published species records. Related reading:{" "}
++           <Link href="/posts" className="underline">aquarium articles</Link> and{" "}
++           <Link href="/problems" className="underline">problem guides</Link>.
++         </p>
++       </UtilitySection>
++     </CalculatorLayout>
++   )
++ }
++
+
+ Γ¥» tests/spec10n-integration.test.ts:34:17
+     32|   it('compatibility-checker query dereferences the entry ref, not the ΓÇª
+     33|     const src = read('app/tools/compatibility-checker/page.tsx')
+     34|     expect(src).toContain('compatibleSpecies[defined(ref)].ref->slug.cΓÇª
+       |                 ^
+     35|     expect(src).not.toContain('compatibleSpecies[]->slug.current')
+     36|   })
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[6/6]ΓÄ»
+

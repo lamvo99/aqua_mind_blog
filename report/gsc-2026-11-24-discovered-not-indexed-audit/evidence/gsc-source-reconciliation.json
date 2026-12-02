@@ -1,0 +1,42 @@
+{
+  "source": "report/gsc-2026-11-23-url-triage/url-triage.json",
+  "sourceGeneratedAt": "2026-11-23T11:49:31.608Z",
+  "sourceDeployedCommit": "01e867929dbdc15c1a0a1271b6bf9cba608bf883",
+  "currentProductionCommit": "c4a54a28927f1e9bcb2c4e009d6a4584570725a6",
+  "rowCount": 374,
+  "uniqueUrlCount": 374,
+  "duplicateCount": 0,
+  "familyDistribution": {
+    "category/detail": 10,
+    "corals/detail": 32,
+    "equipment/detail": 22,
+    "hubs/index": 1,
+    "hubs/detail": 1,
+    "inspiration/detail": 4,
+    "invertebrates/detail": 42,
+    "plants/detail": 52,
+    "posts/detail": 2,
+    "problems/detail": 25,
+    "species/detail": 181,
+    "styles/detail": 2
+  },
+  "gscLastCrawlDistribution": {
+    "1970-01-01 00:00:00": 374
+  },
+  "gscStatusTextDistribution": {
+    "": 374
+  },
+  "priorOneInboundCount": 189,
+  "currentOneInboundCount": 189,
+  "priorVsCurrentOneInboundSetEqual": true,
+  "currentZeroInboundCount": 0,
+  "exactEqualsPathCount": 374,
+  "statusChanges": {
+    "allStill200": true,
+    "allStillSelfCanonical": true,
+    "allStillInSitemap": true,
+    "allStillIndexable": true
+  },
+  "wordCountComparability": "Prior word counts included global nav/footer/cookie boilerplate; this audit excludes it. Differences are methodological, not evidence of content change.",
+  "sentinelRule": "GSC last_crawl = 1970-01-01 is treated as a no-crawl sentinel, never as a real date."
+}

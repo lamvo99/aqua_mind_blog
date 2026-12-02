@@ -1,0 +1,149 @@
+URL: https://www.aquamind.life/species/pterophyllum-scalare-marble
+Title: Marble Angelfish: Care, Tank Size & Water Parameters
+H1: Marble Angelfish
+Canonical: https://www.aquamind.life/species/pterophyllum-scalare-marble
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 919
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Schooling
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Common Problems
+Practical Verdict
+Predator & prey
+Suitable Plants
+Compatible Invertebrates
+Suitable Equipment
+Related Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Marble Angelfish Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Marble Angelfish
+Pterophyllum scalare
+A selectively bred color variant of the freshwater angelfish with a striking marbled pattern of black, white, and silver. Classic centerpiece fish for community tanks.
+Care Parameters
+Adult size
+15 cm
+Min tank
+100 L
+Temperature
+24–28°C
+pH
+6–7.5
+GH
+2–10 dGH
+Diet
+Omnivore
+Temperament
+Peaceful
+Water zone
+Middle
+Difficulty
+Beginner
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Beginner ; this is a qualification, not a rewritten enum.
+This Beginner rating should be read against the stored adult size of 15 cm, minimum volume of 100 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.
+Schooling
+Pairs or small groups.
+Overview
+Marble Angelfish (Pterophyllum scalare) is a freshwater species in the family Cichlidae, grouped as Cichlid. The stored record gives a Beginner care level, an adult size of about 15 cm, and a minimum aquarium volume of 100 L. The recorded origin is South America, Amazon River basin (cultivar).
+Adult Size & Growth
+The database lists an adult size of about 15 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Peaceful. Pairs or small groups. Typical water zone: Middle.
+Tank Requirements
+Minimum recorded volume is 100 L. Recorded aquarium styles: Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 24 °C–28 °C; pH 6–7.5; GH 2 dGH–10 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Omnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Peaceful. Adult size: about 15 cm. Water type: freshwater. Water zone: Middle. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Common Problems
+The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Marble Angelfish (Pterophyllum scalare) is recorded as a Beginner freshwater species reaching about 15 cm, with a minimum volume of 100 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 24 °C–28 °C, pH 6–7.5, GH 2 dGH–10 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Predator & prey
+Organisms this species is documented as preying on. Size notes describe when predation is most likely.
+Prey Neon Tetra
+adult angelfish; neon tetra is small enough to swallow
+Evidence: Seriously Fish - Pterophyllum "scalare" (Angelfish) - https://www.seriouslyfish.com/species/pterophyllum-scalare/
+Prey Green Neon Tetra
+adult angelfish; green neon tetra is small enough to swallow
+Evidence: Seriously Fish - Pterophyllum "scalare" (Angelfish) - https://www.seriouslyfish.com/species/pterophyllum-scalare/
+Prey Cardinal Tetra
+adult angelfish; cardinal tetra is small enough to swallow
+Evidence: Seriously Fish - Pterophyllum "scalare" (Angelfish) - https://www.seriouslyfish.com/species/pterophyllum-scalare/
+Suitable Plants
+5
+Rice Paddy Herb
+A aromatic stem plant with narrow leaves that develop purple undersides under strong light and iron supplementation. Adds unique color and fragrance to aquascapes.
+Red Rotala
+Red stem plant. Turns red under high light with CO₂.
+Ambulia
+Care profile for Ambulia: medium light, low CO₂, beginner difficulty.
+Bucephalandra
+Care profile for Bucephalandra: low light, low CO₂, intermediate difficulty.
+Peacock Moss
+A delicate aquarium moss with fine, feathery fronds that create a soft, flowing carpet. Attaches easily to hardscape and tolerates a wide range of conditions.
+Compatible Invertebrates
+4
+Blue Tiger Shrimp
+A selectively bred freshwater shrimp with striking deep blue coloration. Requires soft, acidic water and careful parameter maintenance. Prized by shrimp collectors.
+Blue Bolt Shrimp
+A striking blue color morph of Caridina cantonensis. Deep blue body with white banding. Extremely sensitive to water parameters — requires very soft, acidic water.
+B
+Babaulti Shrimp
+A small, colorful freshwater shrimp available in green, brown, and striped morphs. Hardy and easy to breed, making them excellent additions to planted community tanks.
+Thai Micro Crab
+A pea-sized, fully aquatic crab - no land zone needed - that perches on driftwood and picks microparticles from the water. Fragile and easily overlooked; keep a group of 3 or more in a mature nano tank, and never expose it to copper or sharp parameter swings.
+Suitable Equipment
+5
+Air Pump
+R
+Return Pump
+CO₂ Regulator Kit
+CO₂ System
+Internal Filter
+Sponge Filter
+Related Problems
+5
+T
+Temperature Shock
+Sudden temperature swings after water changes, heater failure or power cuts stress fish.
+fish
+D
+Dropsy
+A swollen abdomen with scales standing out like a pinecone is a sign of fluid imbalance, not a single disease. Cause and treatment depend on the species and diagnosis; seek aquatic-veterinary advice.
+fish
+L
+Low Filter Flow
+The filter output weakens, reducing circulation and filtration.
+equipment
+F
+Fish Gasping at Surface
+Fish hover at the surface, breathing rapidly. A possible oxygen emergency.
+C
+Cloudy Water
+Milky or hazy water that never fully clears.
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker

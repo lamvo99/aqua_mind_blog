@@ -1,0 +1,16 @@
+Local production build verification (http://localhost:3106)
+
+posts                           200  chain 200   canonical=https://www.aquamind.life/posts robots="index, follow" sitemap=true h1="All Articles"
+posts?search={search_term_string} 200 chain 200 canonical=https://www.aquamind.life/posts robots="noindex, follow" sitemap=false h1="All Articles"
+posts?category=cá cảnh          200  chain 200   canonical=https://www.aquamind.life/posts robots="noindex, follow" sitemap=false
+posts?category=thiết bị         200  chain 200   canonical=https://www.aquamind.life/posts robots="noindex, follow" sitemap=false
+posts?category=cây thuỷ sinh    200  chain 200   canonical=https://www.aquamind.life/posts robots="noindex, follow" sitemap=false
+posts?search=tetra              200  chain 200   canonical=https://www.aquamind.life/posts robots="noindex, follow" sitemap=false
+plants/java-moss                 200  chain 308>200 final=/plants/taxiphyllum-barbieri canonical=https://www.aquamind.life/plants/taxiphyllum-barbieri robots="index, follow"
+plants/taxiphyllum-barbieri      200  chain 200   canonical=https://www.aquamind.life/plants/taxiphyllum-barbieri robots="index, follow" sitemap=true
+corals/acan-lords                200  chain 308>200 final=/corals/acan-lord canonical=https://www.aquamind.life/corals/acan-lord robots="index, follow"
+corals/acan-lord                 200  chain 200   canonical=https://www.aquamind.life/corals/acan-lord robots="index, follow" sitemap=true
+posts/__missing__                404
+species/__missing__              404
+
+Sitemap: 589 URLs, 0 query URLs, 0 duplicate URLs.

@@ -1,0 +1,21 @@
+﻿TDS_HERO src=https://cdn.sanity.io/images/zeohjejw/production/6eaa50c2bb67d47c124356847cd4f46c19eeee73-1536x1024.png?rect=0%2C128%2C1536%2C768&w=1536&q=75&auto=format
+TDS_HERO srcset_entries=8
+TDS_HERO descriptor_mismatches=0
+TDS_HERO 320w url_w=320 actual_w=320 match=True
+TDS_HERO 480w url_w=480 actual_w=480 match=True
+TDS_HERO 640w url_w=640 actual_w=640 match=True
+TDS_HERO 750w url_w=750 actual_w=750 match=True
+TDS_HERO 828w url_w=828 actual_w=828 match=True
+TDS_HERO 1080w url_w=1080 actual_w=1080 match=True
+TDS_HERO 1200w url_w=1200 actual_w=1200 match=True
+TDS_HERO 1536w url_w=1536 actual_w=1536 match=True
+TDS_HERO fallback_src actual_w=1536
+AVATAR srcset_entries=3 descriptors=28w,56w,84w
+AVATAR 28w url_w=28 actual_w=28 match=True
+AVATAR 56w url_w=56 actual_w=56 match=True
+AVATAR 84w url_w=84 actual_w=84 match=True
+CARD srcset_entries=2 descriptors=320w,470w
+CARD 470w url_w=470 actual_w=470 match=True
+SANITY_VIA_NEXT=0
+PRELOAD_LINKS=1
+PRELOAD <link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://cdn.sanity.io/images/zeohjejw/production/6eaa50c2bb67d47c124356847cd4f46c19eeee73-1536x1024.png?rect=0%2C128%2C1536%2C768&amp;w=320&amp;q=75&amp;au

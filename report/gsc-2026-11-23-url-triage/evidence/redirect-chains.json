@@ -1,0 +1,1154 @@
+[
+  {
+    "url": "https://aquamind.life/posts/aquarium-algae-types-causes-identification",
+    "issueGroup": "Crawled — currently not indexed",
+    "redirectChain": "308 https://aquamind.life/posts/aquarium-algae-types-causes-identification -> https://www.aquamind.life/posts/aquarium-algae-types-causes-identification",
+    "finalUrl": "https://www.aquamind.life/posts/aquarium-algae-types-causes-identification",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/low-tech-aquarium-without-co2",
+    "issueGroup": "Crawled — currently not indexed",
+    "redirectChain": "308 https://aquamind.life/posts/low-tech-aquarium-without-co2 -> https://www.aquamind.life/posts/low-tech-aquarium-without-co2",
+    "finalUrl": "https://www.aquamind.life/posts/low-tech-aquarium-without-co2",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/open-brain-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/open-brain-coral -> https://www.aquamind.life/corals/open-brain-coral",
+    "finalUrl": "https://www.aquamind.life/corals/open-brain-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "http://www.aquamind.life/",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 http://www.aquamind.life/ -> https://www.aquamind.life/",
+    "finalUrl": "https://www.aquamind.life/",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/ -> https://www.aquamind.life/",
+    "finalUrl": "https://www.aquamind.life/",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/gymnocorymbus-ternetzi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/gymnocorymbus-ternetzi -> https://www.aquamind.life/species/gymnocorymbus-ternetzi",
+    "finalUrl": "https://www.aquamind.life/species/gymnocorymbus-ternetzi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/styles/jungle",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/styles/jungle -> https://www.aquamind.life/styles/jungle",
+    "finalUrl": "https://www.aquamind.life/styles/jungle",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/mikrogeophagus-ramirezi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/mikrogeophagus-ramirezi -> https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+    "finalUrl": "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/privacy-policy",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/privacy-policy -> https://www.aquamind.life/privacy-policy",
+    "finalUrl": "https://www.aquamind.life/privacy-policy",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/start-here",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/start-here -> https://www.aquamind.life/start-here",
+    "finalUrl": "https://www.aquamind.life/start-here",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "http://aquamind.life/",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 http://aquamind.life/ -> https://aquamind.life/ | 308 https://aquamind.life/ -> https://www.aquamind.life/",
+    "finalUrl": "https://www.aquamind.life/",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species -> https://www.aquamind.life/species",
+    "finalUrl": "https://www.aquamind.life/species",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide -> https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+    "finalUrl": "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply -> https://www.aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+    "finalUrl": "https://www.aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/master-test-kit",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/master-test-kit -> https://www.aquamind.life/equipment/master-test-kit",
+    "finalUrl": "https://www.aquamind.life/equipment/master-test-kit",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/temperature-shock",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/temperature-shock -> https://www.aquamind.life/problems/temperature-shock",
+    "finalUrl": "https://www.aquamind.life/problems/temperature-shock",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants -> https://www.aquamind.life/plants",
+    "finalUrl": "https://www.aquamind.life/plants",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/first-aquarium-equipment-checklist",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/first-aquarium-equipment-checklist -> https://www.aquamind.life/posts/first-aquarium-equipment-checklist",
+    "finalUrl": "https://www.aquamind.life/posts/first-aquarium-equipment-checklist",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it -> https://www.aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it",
+    "finalUrl": "https://www.aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/automatic-fish-feeder",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/automatic-fish-feeder -> https://www.aquamind.life/equipment/automatic-fish-feeder",
+    "finalUrl": "https://www.aquamind.life/equipment/automatic-fish-feeder",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee -> https://www.aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee",
+    "finalUrl": "https://www.aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/terms-of-service",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/terms-of-service -> https://www.aquamind.life/terms-of-service",
+    "finalUrl": "https://www.aquamind.life/terms-of-service",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools -> https://www.aquamind.life/tools",
+    "finalUrl": "https://www.aquamind.life/tools",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/malpulutta-kretseri",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/malpulutta-kretseri -> https://www.aquamind.life/species/malpulutta-kretseri",
+    "finalUrl": "https://www.aquamind.life/species/malpulutta-kretseri",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/why-does-a-planted-aquarium-need-co2",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/why-does-a-planted-aquarium-need-co2 -> https://www.aquamind.life/posts/why-does-a-planted-aquarium-need-co2",
+    "finalUrl": "https://www.aquamind.life/posts/why-does-a-planted-aquarium-need-co2",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/microdevario-kubotai",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/microdevario-kubotai -> https://www.aquamind.life/species/microdevario-kubotai",
+    "finalUrl": "https://www.aquamind.life/species/microdevario-kubotai",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/finder",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/finder -> https://www.aquamind.life/finder",
+    "finalUrl": "https://www.aquamind.life/finder",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/neocaridina-golden-back-yellow",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/neocaridina-golden-back-yellow -> https://www.aquamind.life/invertebrates/neocaridina-golden-back-yellow",
+    "finalUrl": "https://www.aquamind.life/invertebrates/neocaridina-golden-back-yellow",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/stocking",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/stocking -> https://www.aquamind.life/tools/stocking",
+    "finalUrl": "https://www.aquamind.life/tools/stocking",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/caridina-blue-tiger",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/caridina-blue-tiger -> https://www.aquamind.life/invertebrates/caridina-blue-tiger",
+    "finalUrl": "https://www.aquamind.life/invertebrates/caridina-blue-tiger",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/equip-co2-diffuser",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/equip-co2-diffuser -> https://www.aquamind.life/equipment/equip-co2-diffuser",
+    "finalUrl": "https://www.aquamind.life/equipment/equip-co2-diffuser",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/canister-filter",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/canister-filter -> https://www.aquamind.life/equipment/canister-filter",
+    "finalUrl": "https://www.aquamind.life/equipment/canister-filter",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/toadstool-leather",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/toadstool-leather -> https://www.aquamind.life/corals/toadstool-leather",
+    "finalUrl": "https://www.aquamind.life/corals/toadstool-leather",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/fish-gasping-surface",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/fish-gasping-surface -> https://www.aquamind.life/problems/fish-gasping-surface",
+    "finalUrl": "https://www.aquamind.life/problems/fish-gasping-surface",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/fromia-starfish",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/fromia-starfish -> https://www.aquamind.life/invertebrates/fromia-starfish",
+    "finalUrl": "https://www.aquamind.life/invertebrates/fromia-starfish",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/tinfoil-barb",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/tinfoil-barb -> https://www.aquamind.life/species/tinfoil-barb",
+    "finalUrl": "https://www.aquamind.life/species/tinfoil-barb",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates -> https://www.aquamind.life/invertebrates",
+    "finalUrl": "https://www.aquamind.life/invertebrates",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/dosing-pump",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/dosing-pump -> https://www.aquamind.life/equipment/dosing-pump",
+    "finalUrl": "https://www.aquamind.life/equipment/dosing-pump",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/phymanthus-crucifer",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/phymanthus-crucifer -> https://www.aquamind.life/invertebrates/phymanthus-crucifer",
+    "finalUrl": "https://www.aquamind.life/invertebrates/phymanthus-crucifer",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/inspiration/nano-paludarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/inspiration/nano-paludarium -> https://www.aquamind.life/inspiration/nano-paludarium",
+    "finalUrl": "https://www.aquamind.life/inspiration/nano-paludarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/atractosteus-spatula",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/atractosteus-spatula -> https://www.aquamind.life/species/atractosteus-spatula",
+    "finalUrl": "https://www.aquamind.life/species/atractosteus-spatula",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/nemateleotris-magnifica",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/nemateleotris-magnifica -> https://www.aquamind.life/species/nemateleotris-magnifica",
+    "finalUrl": "https://www.aquamind.life/species/nemateleotris-magnifica",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them -> https://www.aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them",
+    "finalUrl": "https://www.aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/inspiration/mountain-valley-scape",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/inspiration/mountain-valley-scape -> https://www.aquamind.life/inspiration/mountain-valley-scape",
+    "finalUrl": "https://www.aquamind.life/inspiration/mountain-valley-scape",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/arapaima-gigas",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/arapaima-gigas -> https://www.aquamind.life/species/arapaima-gigas",
+    "finalUrl": "https://www.aquamind.life/species/arapaima-gigas",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/styles/nature-aquarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/styles/nature-aquarium -> https://www.aquamind.life/styles/nature-aquarium",
+    "finalUrl": "https://www.aquamind.life/styles/nature-aquarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/digital-ph-meter",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/digital-ph-meter -> https://www.aquamind.life/equipment/digital-ph-meter",
+    "finalUrl": "https://www.aquamind.life/equipment/digital-ph-meter",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/equip-co2-drop-checker",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/equip-co2-drop-checker -> https://www.aquamind.life/equipment/equip-co2-drop-checker",
+    "finalUrl": "https://www.aquamind.life/equipment/equip-co2-drop-checker",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants/plant-bolbitis-heudelotii",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants/plant-bolbitis-heudelotii -> https://www.aquamind.life/plants/plant-bolbitis-heudelotii",
+    "finalUrl": "https://www.aquamind.life/plants/plant-bolbitis-heudelotii",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants/plant-thai-onion-plant",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants/plant-thai-onion-plant -> https://www.aquamind.life/plants/plant-thai-onion-plant",
+    "finalUrl": "https://www.aquamind.life/plants/plant-thai-onion-plant",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/pajama-cardinalfish",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/pajama-cardinalfish -> https://www.aquamind.life/species/pajama-cardinalfish",
+    "finalUrl": "https://www.aquamind.life/species/pajama-cardinalfish",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants/plant-java-fern-narrow-leaf",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants/plant-java-fern-narrow-leaf -> https://www.aquamind.life/plants/plant-java-fern-narrow-leaf",
+    "finalUrl": "https://www.aquamind.life/plants/plant-java-fern-narrow-leaf",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/polypterus-endlicheri",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/polypterus-endlicheri -> https://www.aquamind.life/species/polypterus-endlicheri",
+    "finalUrl": "https://www.aquamind.life/species/polypterus-endlicheri",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/green-terror",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/green-terror -> https://www.aquamind.life/species/green-terror",
+    "finalUrl": "https://www.aquamind.life/species/green-terror",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/learn",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/learn -> https://www.aquamind.life/learn",
+    "finalUrl": "https://www.aquamind.life/learn",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants/peacock-moss",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants/peacock-moss -> https://www.aquamind.life/plants/peacock-moss",
+    "finalUrl": "https://www.aquamind.life/plants/peacock-moss",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/trochus-snail",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/trochus-snail -> https://www.aquamind.life/invertebrates/trochus-snail",
+    "finalUrl": "https://www.aquamind.life/invertebrates/trochus-snail",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/plants/plant-pogostemon-helferi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/plants/plant-pogostemon-helferi -> https://www.aquamind.life/plants/plant-pogostemon-helferi",
+    "finalUrl": "https://www.aquamind.life/plants/plant-pogostemon-helferi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium -> https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+    "finalUrl": "https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/coral-table-acropora",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/coral-table-acropora -> https://www.aquamind.life/corals/coral-table-acropora",
+    "finalUrl": "https://www.aquamind.life/corals/coral-table-acropora",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/equip-t5-fluorescent-light",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/equip-t5-fluorescent-light -> https://www.aquamind.life/equipment/equip-t5-fluorescent-light",
+    "finalUrl": "https://www.aquamind.life/equipment/equip-t5-fluorescent-light",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/nanochromis-parilus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/nanochromis-parilus -> https://www.aquamind.life/species/nanochromis-parilus",
+    "finalUrl": "https://www.aquamind.life/species/nanochromis-parilus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts/how-often-should-you-change-aquarium-water",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts/how-often-should-you-change-aquarium-water -> https://www.aquamind.life/posts/how-often-should-you-change-aquarium-water",
+    "finalUrl": "https://www.aquamind.life/posts/how-often-should-you-change-aquarium-water",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/corydoras-sterbai",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/corydoras-sterbai -> https://www.aquamind.life/species/corydoras-sterbai",
+    "finalUrl": "https://www.aquamind.life/species/corydoras-sterbai",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/calcium-reactor",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/calcium-reactor -> https://www.aquamind.life/equipment/calcium-reactor",
+    "finalUrl": "https://www.aquamind.life/equipment/calcium-reactor",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/centropyge-bispinosa",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/centropyge-bispinosa -> https://www.aquamind.life/species/centropyge-bispinosa",
+    "finalUrl": "https://www.aquamind.life/species/centropyge-bispinosa",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/automatic-water-change-system",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/automatic-water-change-system -> https://www.aquamind.life/equipment/automatic-water-change-system",
+    "finalUrl": "https://www.aquamind.life/equipment/automatic-water-change-system",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/learn/marine-and-reef-fundamentals",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/learn/marine-and-reef-fundamentals -> https://www.aquamind.life/learn/marine-and-reef-fundamentals",
+    "finalUrl": "https://www.aquamind.life/learn/marine-and-reef-fundamentals",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/hemigrammus-rhodostomus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/hemigrammus-rhodostomus -> https://www.aquamind.life/species/hemigrammus-rhodostomus",
+    "finalUrl": "https://www.aquamind.life/species/hemigrammus-rhodostomus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/green-water",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/green-water -> https://www.aquamind.life/problems/green-water",
+    "finalUrl": "https://www.aquamind.life/problems/green-water",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/goniopora",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/goniopora -> https://www.aquamind.life/corals/goniopora",
+    "finalUrl": "https://www.aquamind.life/corals/goniopora",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/duncan-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/duncan-coral -> https://www.aquamind.life/corals/duncan-coral",
+    "finalUrl": "https://www.aquamind.life/corals/duncan-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/zoanthids",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/zoanthids -> https://www.aquamind.life/corals/zoanthids",
+    "finalUrl": "https://www.aquamind.life/corals/zoanthids",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/bird-s-nest-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/bird-s-nest-coral -> https://www.aquamind.life/corals/bird-s-nest-coral",
+    "finalUrl": "https://www.aquamind.life/corals/bird-s-nest-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/montipora-capricornis",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/montipora-capricornis -> https://www.aquamind.life/corals/montipora-capricornis",
+    "finalUrl": "https://www.aquamind.life/corals/montipora-capricornis",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/symphysodon-aequifasciatus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/symphysodon-aequifasciatus -> https://www.aquamind.life/species/symphysodon-aequifasciatus",
+    "finalUrl": "https://www.aquamind.life/species/symphysodon-aequifasciatus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/gasteropelecus-sternicla",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/gasteropelecus-sternicla -> https://www.aquamind.life/species/gasteropelecus-sternicla",
+    "finalUrl": "https://www.aquamind.life/species/gasteropelecus-sternicla",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/wiki",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/wiki -> https://www.aquamind.life/wiki",
+    "finalUrl": "https://www.aquamind.life/wiki",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/protein-skimmer",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/protein-skimmer -> https://www.aquamind.life/equipment/protein-skimmer",
+    "finalUrl": "https://www.aquamind.life/equipment/protein-skimmer",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/filter-crash",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/filter-crash -> https://www.aquamind.life/problems/filter-crash",
+    "finalUrl": "https://www.aquamind.life/problems/filter-crash",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/elegance-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/elegance-coral -> https://www.aquamind.life/corals/elegance-coral",
+    "finalUrl": "https://www.aquamind.life/corals/elegance-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/about",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/about -> https://www.aquamind.life/about",
+    "finalUrl": "https://www.aquamind.life/about",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/diagnose",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/diagnose -> https://www.aquamind.life/problems/diagnose",
+    "finalUrl": "https://www.aquamind.life/problems/diagnose",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/hang-on-back-filter",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/hang-on-back-filter -> https://www.aquamind.life/equipment/hang-on-back-filter",
+    "finalUrl": "https://www.aquamind.life/equipment/hang-on-back-filter",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/planorbarius-corneus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/planorbarius-corneus -> https://www.aquamind.life/invertebrates/planorbarius-corneus",
+    "finalUrl": "https://www.aquamind.life/invertebrates/planorbarius-corneus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/staghorn-acropora",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/staghorn-acropora -> https://www.aquamind.life/corals/staghorn-acropora",
+    "finalUrl": "https://www.aquamind.life/corals/staghorn-acropora",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/ricordea-mushroom",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/ricordea-mushroom -> https://www.aquamind.life/corals/ricordea-mushroom",
+    "finalUrl": "https://www.aquamind.life/corals/ricordea-mushroom",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/fin-rot",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/fin-rot -> https://www.aquamind.life/problems/fin-rot",
+    "finalUrl": "https://www.aquamind.life/problems/fin-rot",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/low-filter-flow",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/low-filter-flow -> https://www.aquamind.life/problems/low-filter-flow",
+    "finalUrl": "https://www.aquamind.life/problems/low-filter-flow",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/old-tank-syndrome",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/old-tank-syndrome -> https://www.aquamind.life/problems/old-tank-syndrome",
+    "finalUrl": "https://www.aquamind.life/problems/old-tank-syndrome",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/fish-hiding",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/fish-hiding -> https://www.aquamind.life/problems/fish-hiding",
+    "finalUrl": "https://www.aquamind.life/problems/fish-hiding",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/honeycomb-brain-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/honeycomb-brain-coral -> https://www.aquamind.life/corals/honeycomb-brain-coral",
+    "finalUrl": "https://www.aquamind.life/corals/honeycomb-brain-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/botia-striata",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/botia-striata -> https://www.aquamind.life/species/botia-striata",
+    "finalUrl": "https://www.aquamind.life/species/botia-striata",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/boraras-brigittae",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/boraras-brigittae -> https://www.aquamind.life/species/boraras-brigittae",
+    "finalUrl": "https://www.aquamind.life/species/boraras-brigittae",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/sponge-filter",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/sponge-filter -> https://www.aquamind.life/equipment/sponge-filter",
+    "finalUrl": "https://www.aquamind.life/equipment/sponge-filter",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/inspiration/jungle-biotope",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/inspiration/jungle-biotope -> https://www.aquamind.life/inspiration/jungle-biotope",
+    "finalUrl": "https://www.aquamind.life/inspiration/jungle-biotope",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/dosing",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/dosing -> https://www.aquamind.life/tools/dosing",
+    "finalUrl": "https://www.aquamind.life/tools/dosing",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/co-regulator-kit",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/co-regulator-kit -> https://www.aquamind.life/equipment/co-regulator-kit",
+    "finalUrl": "https://www.aquamind.life/equipment/co-regulator-kit",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/led-aquarium-light",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/led-aquarium-light -> https://www.aquamind.life/equipment/led-aquarium-light",
+    "finalUrl": "https://www.aquamind.life/equipment/led-aquarium-light",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/ro-di-water-filter",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/ro-di-water-filter -> https://www.aquamind.life/equipment/ro-di-water-filter",
+    "finalUrl": "https://www.aquamind.life/equipment/ro-di-water-filter",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/inspiration/classic-iwagumi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/inspiration/classic-iwagumi -> https://www.aquamind.life/inspiration/classic-iwagumi",
+    "finalUrl": "https://www.aquamind.life/inspiration/classic-iwagumi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/candy-cane-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/candy-cane-coral -> https://www.aquamind.life/corals/candy-cane-coral",
+    "finalUrl": "https://www.aquamind.life/corals/candy-cane-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/cloudy-water",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/cloudy-water -> https://www.aquamind.life/problems/cloudy-water",
+    "finalUrl": "https://www.aquamind.life/problems/cloudy-water",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/dropsy",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/dropsy -> https://www.aquamind.life/problems/dropsy",
+    "finalUrl": "https://www.aquamind.life/problems/dropsy",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/submersible-heater",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/submersible-heater -> https://www.aquamind.life/equipment/submersible-heater",
+    "finalUrl": "https://www.aquamind.life/equipment/submersible-heater",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/acan-lords",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/acan-lords -> https://www.aquamind.life/corals/acan-lords",
+    "finalUrl": "https://www.aquamind.life/corals/acan-lords",
+    "finalStatus": 404,
+    "disposition": "FIX_HTTP_OR_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/aquarium-gravel",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/aquarium-gravel -> https://www.aquamind.life/equipment/aquarium-gravel",
+    "finalUrl": "https://www.aquamind.life/equipment/aquarium-gravel",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/plant-nutrient-deficiency",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/plant-nutrient-deficiency -> https://www.aquamind.life/problems/plant-nutrient-deficiency",
+    "finalUrl": "https://www.aquamind.life/problems/plant-nutrient-deficiency",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/posts?search=%7Bsearch_term_string%7D",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/posts?search=%7Bsearch_term_string%7D -> https://www.aquamind.life/posts?search=%7Bsearch_term_string%7D",
+    "finalUrl": "https://www.aquamind.life/posts?search=%7Bsearch_term_string%7D",
+    "finalStatus": 200,
+    "disposition": "FIX_CANONICAL_OR_ROBOTS"
+  },
+  {
+    "url": "https://aquamind.life/species/paracheirodon-axelrodi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/paracheirodon-axelrodi -> https://www.aquamind.life/species/paracheirodon-axelrodi",
+    "finalUrl": "https://www.aquamind.life/species/paracheirodon-axelrodi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/invertebrates/mespilia-globulus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/invertebrates/mespilia-globulus -> https://www.aquamind.life/invertebrates/mespilia-globulus",
+    "finalUrl": "https://www.aquamind.life/invertebrates/mespilia-globulus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/trichogaster-lalius",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/trichogaster-lalius -> https://www.aquamind.life/species/trichogaster-lalius",
+    "finalUrl": "https://www.aquamind.life/species/trichogaster-lalius",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/hyphessobrycon-megalopterus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/hyphessobrycon-megalopterus -> https://www.aquamind.life/species/hyphessobrycon-megalopterus",
+    "finalUrl": "https://www.aquamind.life/species/hyphessobrycon-megalopterus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment -> https://www.aquamind.life/equipment",
+    "finalUrl": "https://www.aquamind.life/equipment",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/styles/iwagumi",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/styles/iwagumi -> https://www.aquamind.life/styles/iwagumi",
+    "finalUrl": "https://www.aquamind.life/styles/iwagumi",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/flake-fish-food",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/flake-fish-food -> https://www.aquamind.life/equipment/flake-fish-food",
+    "finalUrl": "https://www.aquamind.life/equipment/flake-fish-food",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/hypostomus-plecostomus",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/hypostomus-plecostomus -> https://www.aquamind.life/species/hypostomus-plecostomus",
+    "finalUrl": "https://www.aquamind.life/species/hypostomus-plecostomus",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/equipment/circulation-pump-powerhead",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/equipment/circulation-pump-powerhead -> https://www.aquamind.life/equipment/circulation-pump-powerhead",
+    "finalUrl": "https://www.aquamind.life/equipment/circulation-pump-powerhead",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/puntigrus-tetrazona",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/puntigrus-tetrazona -> https://www.aquamind.life/species/puntigrus-tetrazona",
+    "finalUrl": "https://www.aquamind.life/species/puntigrus-tetrazona",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/hair-algae",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/hair-algae -> https://www.aquamind.life/problems/hair-algae",
+    "finalUrl": "https://www.aquamind.life/problems/hair-algae",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/apistogramma-cacatuoides",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/apistogramma-cacatuoides -> https://www.aquamind.life/species/apistogramma-cacatuoides",
+    "finalUrl": "https://www.aquamind.life/species/apistogramma-cacatuoides",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/styles/paludarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/styles/paludarium -> https://www.aquamind.life/styles/paludarium",
+    "finalUrl": "https://www.aquamind.life/styles/paludarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/hammer-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/hammer-coral -> https://www.aquamind.life/corals/hammer-coral",
+    "finalUrl": "https://www.aquamind.life/corals/hammer-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/blastomussa",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/blastomussa -> https://www.aquamind.life/corals/blastomussa",
+    "finalUrl": "https://www.aquamind.life/corals/blastomussa",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/corals/cauliflower-coral",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/corals/cauliflower-coral -> https://www.aquamind.life/corals/cauliflower-coral",
+    "finalUrl": "https://www.aquamind.life/corals/cauliflower-coral",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/styles/dutch",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/styles/dutch -> https://www.aquamind.life/styles/dutch",
+    "finalUrl": "https://www.aquamind.life/styles/dutch",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/problems/black-beard-algae",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/problems/black-beard-algae -> https://www.aquamind.life/problems/black-beard-algae",
+    "finalUrl": "https://www.aquamind.life/problems/black-beard-algae",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/aquarium-calculator",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/aquarium-calculator -> https://www.aquamind.life/tools/aquarium-calculator",
+    "finalUrl": "https://www.aquamind.life/tools/aquarium-calculator",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/species/pangio-kuhlii",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/pangio-kuhlii -> https://www.aquamind.life/species/pangio-kuhlii",
+    "finalUrl": "https://www.aquamind.life/species/pangio-kuhlii",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/diagnostic",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/diagnostic -> https://www.aquamind.life/tools/diagnostic",
+    "finalUrl": "https://www.aquamind.life/tools/diagnostic",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/pump-flow",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/pump-flow -> https://www.aquamind.life/tools/pump-flow",
+    "finalUrl": "https://www.aquamind.life/tools/pump-flow",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/inspiration/low-tech-nature-aquarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/inspiration/low-tech-nature-aquarium -> https://www.aquamind.life/inspiration/low-tech-nature-aquarium",
+    "finalUrl": "https://www.aquamind.life/inspiration/low-tech-nature-aquarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/salt-mixing",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/salt-mixing -> https://www.aquamind.life/tools/salt-mixing",
+    "finalUrl": "https://www.aquamind.life/tools/salt-mixing",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/learn/understanding-and-managing-the-nitrogen-cycle",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/learn/understanding-and-managing-the-nitrogen-cycle -> https://www.aquamind.life/learn/understanding-and-managing-the-nitrogen-cycle",
+    "finalUrl": "https://www.aquamind.life/learn/understanding-and-managing-the-nitrogen-cycle",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/setup-planner",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/setup-planner -> https://www.aquamind.life/setup-planner",
+    "finalUrl": "https://www.aquamind.life/setup-planner",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/learn/beginner-s-first-freshwater-aquarium",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/learn/beginner-s-first-freshwater-aquarium -> https://www.aquamind.life/learn/beginner-s-first-freshwater-aquarium",
+    "finalUrl": "https://www.aquamind.life/learn/beginner-s-first-freshwater-aquarium",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/learn/planted-tank-essentials",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/learn/planted-tank-essentials -> https://www.aquamind.life/learn/planted-tank-essentials",
+    "finalUrl": "https://www.aquamind.life/learn/planted-tank-essentials",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/database",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/database -> https://www.aquamind.life/database",
+    "finalUrl": "https://www.aquamind.life/database",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/search?q=%7Bsearch_term_string%7D",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/search?q=%7Bsearch_term_string%7D -> https://www.aquamind.life/search?q=%7Bsearch_term_string%7D",
+    "finalUrl": "https://www.aquamind.life/search?q=%7Bsearch_term_string%7D",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_NOINDEX"
+  },
+  {
+    "url": "https://aquamind.life/species/melanotaenia-boesemani",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/species/melanotaenia-boesemani -> https://www.aquamind.life/species/melanotaenia-boesemani",
+    "finalUrl": "https://www.aquamind.life/species/melanotaenia-boesemani",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/water-change",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/water-change -> https://www.aquamind.life/tools/water-change",
+    "finalUrl": "https://www.aquamind.life/tools/water-change",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/lighting",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/lighting -> https://www.aquamind.life/tools/lighting",
+    "finalUrl": "https://www.aquamind.life/tools/lighting",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/compatibility-checker",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/compatibility-checker -> https://www.aquamind.life/tools/compatibility-checker",
+    "finalUrl": "https://www.aquamind.life/tools/compatibility-checker",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  },
+  {
+    "url": "https://aquamind.life/tools/aquarium-volume",
+    "issueGroup": "Page with redirect",
+    "redirectChain": "308 https://aquamind.life/tools/aquarium-volume -> https://www.aquamind.life/tools/aquarium-volume",
+    "finalUrl": "https://www.aquamind.life/tools/aquarium-volume",
+    "finalStatus": 200,
+    "disposition": "INTENTIONAL_REDIRECT"
+  }
+]

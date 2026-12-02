@@ -1,0 +1,2542 @@
+{
+  "generatedAt": "2026-11-26T02:38:54.345Z",
+  "dataset": "production",
+  "apply": true,
+  "counts": {
+    "contentMutations": 3,
+    "linkMutations": 26,
+    "skipped": 2,
+    "linkDocuments": 26
+  },
+  "contentRows": [
+    {
+      "group": "W1-09",
+      "documentId": "IlX7xILobrukz7d5JnvloE",
+      "field": "aliases, excerpt, pros",
+      "action": "SET",
+      "status": "READY_TO_APPLY"
+    },
+    {
+      "group": "W1-10",
+      "documentId": "invertebrate-neocaridina-davidi",
+      "field": "knowledgeBody.overview, knowledgeBody.waterParameters, relatedPosts",
+      "action": "SET",
+      "status": "READY_TO_APPLY"
+    },
+    {
+      "group": "W1-10",
+      "documentId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "field": "relatedPosts",
+      "action": "SET_EMPTY_AFTER_MIGRATION",
+      "status": "READY_TO_APPLY"
+    }
+  ],
+  "mutations": [
+    {
+      "group": "W1-09",
+      "documentId": "IlX7xILobrukz7d5JnvloE",
+      "type": "content",
+      "set": {
+        "aliases": [
+          "Aquasoil",
+          "Aqua Soil"
+        ],
+        "excerpt": "Active buffering substrates such as ADA Aqua Soil, Tropica Aquarium Soil, or Controsoil lower pH and provide nutrients for planted tanks. Choose by tank size, buffering strength and grain size.",
+        "pros": [
+          "Buffers water to ideal pH",
+          "Provides plant nutrients",
+          "Natural appearance",
+          "Suitable for high-tech aquascaping"
+        ]
+      },
+      "before": {
+        "aliases": null,
+        "excerpt": "Active buffering substrates like ADA Amazonia, Tropica Soil, or Controsoil that lower pH and provide nutrients for planted tanks. Essential for soft-water plant setups.",
+        "pros": [
+          "Buffers water to ideal pH",
+          "Provides plant nutrients",
+          "Natural appearance"
+        ]
+      },
+      "after": {
+        "aliases": [
+          "Aquasoil",
+          "Aqua Soil"
+        ],
+        "excerpt": "Active buffering substrates such as ADA Aqua Soil, Tropica Aquarium Soil, or Controsoil lower pH and provide nutrients for planted tanks. Choose by tank size, buffering strength and grain size.",
+        "pros": [
+          "Buffers water to ideal pH",
+          "Provides plant nutrients",
+          "Natural appearance",
+          "Suitable for high-tech aquascaping"
+        ]
+      },
+      "note": "Exact approved alias/excerpt values; high-tech framing preserved as a use case in pros."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "invertebrate-neocaridina-davidi",
+      "type": "content",
+      "set": {
+        "relatedPosts": [
+          {
+            "_key": "w03g-a1-01",
+            "_ref": "6fec430c-cb66-4dbc-85e1-fb719c71c405",
+            "_type": "reference"
+          },
+          {
+            "_key": "w03g-a1-02",
+            "_ref": "b712d132-61bb-41e9-bb5d-cec62964eb0f",
+            "_type": "reference"
+          },
+          {
+            "_key": "w1w10-post-1",
+            "_type": "reference",
+            "_ref": "358ae9b7-d28e-486f-8395-91b8eea2592f"
+          },
+          {
+            "_key": "w1w10-post-2",
+            "_type": "reference",
+            "_ref": "d07f41f4-58e1-4794-aaa1-2c6873e1b866"
+          }
+        ],
+        "knowledgeBody": {
+          "_type": "invertebrateKnowledgeBody",
+          "compatibility": [
+            {
+              "_key": "spec28-neocaridina-compatibility",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "spec28-neocaridina-compatibility-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The stored Peaceful temperament matches the hobby sources. Small shrimp can still be eaten by larger fish, so “peaceful” is not a universal community guarantee. No copper or medication protocol is given here."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "dietAndFeeding": [
+            {
+              "_key": "spec28-neocaridina-diet",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "spec28-neocaridina-diet-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Wikipedia and the Aquarium Co-Op guide describe an omnivore that grazes algae, "
+                },
+                {
+                  "_key": "spec28-neocaridina-diet-s-E-01-anchor",
+                  "_type": "span",
+                  "marks": [
+                    "w03g-e-01-link"
+                  ],
+                  "text": "biofilm"
+                },
+                {
+                  "_key": "spec28-neocaridina-diet-s-E-01-after",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ", leftover fish food and shrimp food. The stored Omnivore diet is supported; no feeding schedule or dose is asserted."
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "w03g-e-01-link",
+                  "_type": "link",
+                  "href": "/posts/what-is-biofilm-and-why-do-shrimp-need-it"
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "overview": [
+            {
+              "_key": "spec28-neocaridina-overview",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "spec28-neocaridina-overview-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "w1w10-overview-trade",
+              "_type": "block",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_key": "w1w10-overview-trade-span",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The red \"Cherry Shrimp\" trade form is one of these colour morphs, not a separate species; the species-level care on this page applies to it."
+                }
+              ]
+            }
+          ],
+          "waterParameters": [
+            {
+              "_key": "spec28-neocaridina-water",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "spec28-neocaridina-water-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "w1w10-water-history",
+              "_type": "block",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_key": "w1w10-water-history-span",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Earlier trade-form sources listed pH 6.5–7.5 and 18–26 °C. Those values are retained as source history only; the species-level ranges above remain the care reference."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "before": {
+        "relatedPosts": [
+          {
+            "_key": "w03g-a1-01",
+            "_ref": "6fec430c-cb66-4dbc-85e1-fb719c71c405",
+            "_type": "reference"
+          },
+          {
+            "_key": "w03g-a1-02",
+            "_ref": "b712d132-61bb-41e9-bb5d-cec62964eb0f",
+            "_type": "reference"
+          }
+        ],
+        "overview": [
+          {
+            "_key": "spec28-neocaridina-overview",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-overview-s",
+                "_type": "span",
+                "marks": [],
+                "text": "GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "waterParameters": [
+          {
+            "_key": "spec28-neocaridina-water",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-water-s",
+                "_type": "span",
+                "marks": [],
+                "text": "LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ]
+      },
+      "after": {
+        "relatedPosts": [
+          {
+            "_key": "w03g-a1-01",
+            "_ref": "6fec430c-cb66-4dbc-85e1-fb719c71c405",
+            "_type": "reference"
+          },
+          {
+            "_key": "w03g-a1-02",
+            "_ref": "b712d132-61bb-41e9-bb5d-cec62964eb0f",
+            "_type": "reference"
+          },
+          {
+            "_key": "w1w10-post-1",
+            "_type": "reference",
+            "_ref": "358ae9b7-d28e-486f-8395-91b8eea2592f"
+          },
+          {
+            "_key": "w1w10-post-2",
+            "_type": "reference",
+            "_ref": "d07f41f4-58e1-4794-aaa1-2c6873e1b866"
+          }
+        ],
+        "overview": [
+          {
+            "_key": "spec28-neocaridina-overview",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-overview-s",
+                "_type": "span",
+                "marks": [],
+                "text": "GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "w1w10-overview-trade",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "w1w10-overview-trade-span",
+                "_type": "span",
+                "marks": [],
+                "text": "The red \"Cherry Shrimp\" trade form is one of these colour morphs, not a separate species; the species-level care on this page applies to it."
+              }
+            ]
+          }
+        ],
+        "waterParameters": [
+          {
+            "_key": "spec28-neocaridina-water",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-water-s",
+                "_type": "span",
+                "marks": [],
+                "text": "LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "w1w10-water-history",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "w1w10-water-history-span",
+                "_type": "span",
+                "marks": [],
+                "text": "Earlier trade-form sources listed pH 6.5–7.5 and 18–26 °C. Those values are retained as source history only; the species-level ranges above remain the care reference."
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Trade-name continuity and earlier source history migrated as history; related posts merged without duplicates."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "type": "content",
+      "set": {
+        "relatedPosts": []
+      },
+      "before": {
+        "relatedPosts": [
+          {
+            "_key": "7b61debfa0c9e4a0",
+            "_ref": "358ae9b7-d28e-486f-8395-91b8eea2592f",
+            "_type": "reference"
+          },
+          {
+            "_key": "5e27a9b214e657cb",
+            "_ref": "d07f41f4-58e1-4794-aaa1-2c6873e1b866",
+            "_type": "reference"
+          }
+        ]
+      },
+      "after": {
+        "relatedPosts": []
+      },
+      "note": "Related posts migrated to the primary so the post page links to the canonical record; document retained."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "7kdig6Bk6SZq4GZkXcVXjK",
+      "type": "link",
+      "slug": "oscar",
+      "set": {
+        "predatorPrey": [
+          {
+            "_key": "rel5f453f5b12",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "ofTl1CTOUWuLwM28PxTCRz",
+              "_type": "reference"
+            },
+            "sizeCondition": "prey much smaller than adult oscar"
+          },
+          {
+            "_key": "relb2cc81bee2",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "J1Tx0fWCuGNPno99A79RmJ",
+              "_type": "reference"
+            },
+            "sizeCondition": "prey much smaller than adult oscar"
+          },
+          {
+            "_key": "rel13c34f6c7e",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "species-paracheirodon-innesi",
+              "_type": "reference"
+            },
+            "sizeCondition": "prey much smaller than adult oscar"
+          },
+          {
+            "_key": "rel4a59022b49",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+          },
+          {
+            "_key": "rela800c865ad",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "invertebrate-caridina-multidentata",
+              "_type": "reference"
+            },
+            "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+          },
+          {
+            "_key": "reld7d540353a",
+            "_type": "predatorPreyEntry",
+            "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+            "ref": {
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "predatorPrey",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "rel5f453f5b12",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "ofTl1CTOUWuLwM28PxTCRz",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "relb2cc81bee2",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "J1Tx0fWCuGNPno99A79RmJ",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "rel13c34f6c7e",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "species-paracheirodon-innesi",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "rel4a59022b49",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            },
+            {
+              "_key": "rela800c865ad",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "invertebrate-caridina-multidentata",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            },
+            {
+              "_key": "reld7d540353a",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "invertebrate-palaemon-paludosus",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            }
+          ],
+          "after": [
+            {
+              "_key": "rel5f453f5b12",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "ofTl1CTOUWuLwM28PxTCRz",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "relb2cc81bee2",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "J1Tx0fWCuGNPno99A79RmJ",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "rel13c34f6c7e",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "species-paracheirodon-innesi",
+                "_type": "reference"
+              },
+              "sizeCondition": "prey much smaller than adult oscar"
+            },
+            {
+              "_key": "rel4a59022b49",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "invertebrate-neocaridina-davidi",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            },
+            {
+              "_key": "rela800c865ad",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "invertebrate-caridina-multidentata",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            },
+            {
+              "_key": "reld7d540353a",
+              "_type": "predatorPreyEntry",
+              "evidenceNote": "Seriously Fish - Astronotus ocellatus (Oscar) - https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+              "ref": {
+                "_ref": "invertebrate-palaemon-paludosus",
+                "_type": "reference"
+              },
+              "sizeCondition": "adult oscar; shrimp are prey-sized crustaceans"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9Ci1Vw",
+      "type": "link",
+      "slug": "corydoras-sterbai",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1xgIG",
+            "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1xgJZ",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1xgKs",
+            "_ref": "invertebrate-planorbarius-corneus",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1xgMB",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgIG",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgJZ",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgKs",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgMB",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgIG",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgJZ",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgKs",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1xgMB",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9CuG2u",
+      "type": "link",
+      "slug": "peckoltia-compta",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xadxo",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xae09",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xae2U",
+            "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xae4p",
+            "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xadxo",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae09",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae2U",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae4p",
+              "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xadxo",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae09",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae2U",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xae4p",
+              "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9CuWy8",
+      "type": "link",
+      "slug": "parosphromenus-linkei",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "G6zzfp6s5dlbun6AVyLUec",
+            "_ref": "invertebrate-anentome-helena",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyLUfZ",
+            "_ref": "invertebrate-planorbarius-corneus",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyLUgW",
+            "_ref": "invertebrate-caridina-multidentata",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyLUhT",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUec",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUfZ",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUgW",
+              "_ref": "invertebrate-caridina-multidentata",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUhT",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUec",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUfZ",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUgW",
+              "_ref": "invertebrate-caridina-multidentata",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyLUhT",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9DJbye",
+      "type": "link",
+      "slug": "betta-macrostoma",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xepBQ",
+            "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xepG6",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xepIR",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REMOVE_DUPLICATE",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepBQ",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepDl",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepG6",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepIR",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepBQ",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepG6",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xepIR",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9DJePc",
+      "type": "link",
+      "slug": "iriatherina-werneri",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "G6zzfp6s5dlbun6AVyMQt2",
+            "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyMQtz",
+            "_ref": "invertebrate-melanoides-tuberculata",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyMQuw",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyMQvt",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQt2",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQtz",
+              "_ref": "invertebrate-melanoides-tuberculata",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQuw",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQvt",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQt2",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQtz",
+              "_ref": "invertebrate-melanoides-tuberculata",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQuw",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyMQvt",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "IlX7xILobrukz7d5JnfjuY",
+      "type": "link",
+      "slug": "apistogramma-trifasciata",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xER8u",
+            "_ref": "invertebrate-atyopsis-moluccensis",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xERBF",
+            "_ref": "J1Tx0fWCuGNPno99A79WPX",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xERDa",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xERFv",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xER8u",
+              "_ref": "invertebrate-atyopsis-moluccensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERBF",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERDa",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERFv",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xER8u",
+              "_ref": "invertebrate-atyopsis-moluccensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERBF",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERDa",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xERFv",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "IlX7xILobrukz7d5Jng1HC",
+      "type": "link",
+      "slug": "boraras-maculatus",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xEy9H",
+            "_ref": "invertebrate-vittina-natalensis",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xEyBc",
+            "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xEyDx",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xEyGI",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEy9H",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyBc",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyDx",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyGI",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEy9H",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyBc",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyDx",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xEyGI",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "J1Tx0fWCuGNPno99A6hq84",
+      "type": "link",
+      "slug": "sundadanio-axelrodi",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1weLB",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1weMU",
+            "_ref": "invertebrate-caridina-cantonensis",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1weNn",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1weP6",
+            "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weLB",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weMU",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weNn",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weP6",
+              "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weLB",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weMU",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weNn",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1weP6",
+              "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "J1Tx0fWCuGNPno99A79RMf",
+      "type": "link",
+      "slug": "botia-almorhae",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xBdR9",
+            "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xBdTU",
+            "_ref": "invertebrate-limnopilos-naiyanetri",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5xBdVp",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REMOVE_DUPLICATE",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdOo",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdR9",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdTU",
+              "_ref": "invertebrate-limnopilos-naiyanetri",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdVp",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdR9",
+              "_ref": "J1Tx0fWCuGNPno99A6UVmA",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdTU",
+              "_ref": "invertebrate-limnopilos-naiyanetri",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5xBdVp",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTCP9",
+      "type": "link",
+      "slug": "microdevario-kubotai",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "G6zzfp6s5dlbun6AVyCsbF",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyCscC",
+            "_ref": "IlX7xILobrukz7d5JngE2Q",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVyCse6",
+            "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REMOVE_DUPLICATE",
+          "before": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCsbF",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCscC",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCsd9",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCse6",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCsbF",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCscC",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVyCse6",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTCXf",
+      "type": "link",
+      "slug": "mikrogeophagus-ramirezi",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1rBAX",
+            "_ref": "IlX7xILobrukz7d5JngE2Q",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1rBBq",
+            "_ref": "invertebrate-vittina-natalensis",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1rBD9",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1rBES",
+            "_ref": "invertebrate-caridina-cantonensis",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBAX",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBBq",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBD9",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBES",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBAX",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBBq",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBD9",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1rBES",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTESt",
+      "type": "link",
+      "slug": "betta-smaragdina",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1Cgre",
+            "_ref": "IlX7xILobrukz7d5JngE2Q",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1Cgsx",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1CguG",
+            "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1CgvZ",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1Cgre",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1Cgsx",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1CguG",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1CgvZ",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1Cgre",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1Cgsx",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1CguG",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1CgvZ",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "sebdKYryWZgYP2rm3noHTq",
+      "type": "link",
+      "slug": "bucktooth-parrot",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1GYIr",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1GYKA",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1GYLT",
+            "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z1GYMm",
+            "_ref": "invertebrate-caridina-cantonensis",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYIr",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYKA",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYLT",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYMm",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYIr",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYKA",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYLT",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z1GYMm",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-aphyosemion-australe",
+      "type": "link",
+      "slug": "aphyosemion-australe",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "G6zzfp6s5dlbun6AVxh28o",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVxh29l",
+            "_ref": "J1Tx0fWCuGNPno99A79WPX",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVxh2Ai",
+            "_ref": "invertebrate-planorbarius-corneus",
+            "_type": "reference"
+          },
+          {
+            "_key": "G6zzfp6s5dlbun6AVxh2Bf",
+            "_ref": "invertebrate-caridina-cantonensis",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh28o",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh29l",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh2Ai",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh2Bf",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh28o",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh29l",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh2Ai",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "G6zzfp6s5dlbun6AVxh2Bf",
+              "_ref": "invertebrate-caridina-cantonensis",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-corydoras-aeneus",
+      "type": "link",
+      "slug": "corydoras-aeneus",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w04j7",
+            "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w04lS",
+            "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w04nn",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w04q8",
+            "_ref": "invertebrate-pomacea-bridgesii",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04j7",
+              "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04lS",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04nn",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04q8",
+              "_ref": "invertebrate-pomacea-bridgesii",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04j7",
+              "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04lS",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04nn",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w04q8",
+              "_ref": "invertebrate-pomacea-bridgesii",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-corydoras-trilineatus",
+      "type": "link",
+      "slug": "corydoras-trilineatus",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w1PDs",
+            "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w1PGD",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w1PIY",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5w1PKt",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PDs",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PGD",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PIY",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PKt",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PDs",
+              "_ref": "J1Tx0fWCuGNPno99A6UVyz",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PGD",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PIY",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5w1PKt",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-hyphessobrycon-pulchripinnis",
+      "type": "link",
+      "slug": "hyphessobrycon-pulchripinnis",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vtv43",
+            "_ref": "invertebrate-anentome-helena",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vtv8j",
+            "_ref": "invertebrate-planorbarius-corneus",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vtvB4",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REMOVE_DUPLICATE",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtv43",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtv6O",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtv8j",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtvB4",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtv43",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtv8j",
+              "_ref": "invertebrate-planorbarius-corneus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vtvB4",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-melanotaenia-boesemani",
+      "type": "link",
+      "slug": "melanotaenia-boesemani",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vu2wq",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vu2zB",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vu31W",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vu33r",
+            "_ref": "invertebrate-vittina-natalensis",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu2wq",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu2zB",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu31W",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu33r",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu2wq",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu2zB",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu31W",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vu33r",
+              "_ref": "invertebrate-vittina-natalensis",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-pangio-kuhlii",
+      "type": "link",
+      "slug": "pangio-kuhlii",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z18m26",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z18m3P",
+            "_ref": "IlX7xILobrukz7d5JngE2Q",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z18m4i",
+            "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z18m61",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m26",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m3P",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m4i",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m61",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m26",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m3P",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m4i",
+              "_ref": "J1Tx0fWCuGNPno99A6iAEQ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z18m61",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-pethia-padamya",
+      "type": "link",
+      "slug": "pethia-padamya",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19Ss7",
+            "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19StQ",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19Suj",
+            "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19Sw2",
+            "_ref": "invertebrate-limnopilos-naiyanetri",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Ss7",
+              "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19StQ",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Suj",
+              "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Sw2",
+              "_ref": "invertebrate-limnopilos-naiyanetri",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Ss7",
+              "_ref": "I9bI8W8ZWcEwyIzM9DJhXM",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19StQ",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Suj",
+              "_ref": "J1Tx0fWCuGNPno99A7KIaj",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19Sw2",
+              "_ref": "invertebrate-limnopilos-naiyanetri",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-poecilia-reticulata",
+      "type": "link",
+      "slug": "poecilia-reticulata",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19fHc",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19fIv",
+            "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19fKE",
+            "_ref": "J1Tx0fWCuGNPno99A79WPX",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z19fLX",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fHc",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fIv",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fKE",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fLX",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fHc",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fIv",
+              "_ref": "J1Tx0fWCuGNPno99A7KIq7",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fKE",
+              "_ref": "J1Tx0fWCuGNPno99A79WPX",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z19fLX",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-poecilia-wingei",
+      "type": "link",
+      "slug": "poecilia-wingei",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vxnlM",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vxnnh",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vxnq2",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5vxnsN",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnlM",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnnh",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnq2",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnsN",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnlM",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXP0y",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnnh",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnq2",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5vxnsN",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-trichopodus-leerii",
+      "type": "link",
+      "slug": "trichopodus-leerii",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5uMzoZ",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5uMzqu",
+            "_ref": "invertebrate-palaemon-paludosus",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5uMztF",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+            "_type": "reference"
+          },
+          {
+            "_key": "Gk33CfLE6ahVd3Ve5uMzva",
+            "_ref": "invertebrate-atyopsis-moluccensis",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzoZ",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzqu",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMztF",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzva",
+              "_ref": "invertebrate-atyopsis-moluccensis",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzoZ",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzqu",
+              "_ref": "invertebrate-palaemon-paludosus",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMztF",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "Gk33CfLE6ahVd3Ve5uMzva",
+              "_ref": "invertebrate-atyopsis-moluccensis",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-trichopsis-pumila",
+      "type": "link",
+      "slug": "trichopsis-pumila",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9YzucxX",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Yzucyq",
+            "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Yzud09",
+            "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Yzud1S",
+            "_ref": "invertebrate-anentome-helena",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REPLACE_REF",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9YzucxX",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzucyq",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzud09",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzud1S",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9YzucxX",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzucyq",
+              "_ref": "I9bI8W8ZWcEwyIzM9DXOqu",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzud09",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs8fJ",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Yzud1S",
+              "_ref": "invertebrate-anentome-helena",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-xiphophorus-maculatus",
+      "type": "link",
+      "slug": "xiphophorus-maculatus",
+      "set": {
+        "compatibleInvertebrates": [
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z144iP",
+            "_ref": "IlX7xILobrukz7d5JngE2Q",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z144ji",
+            "_ref": "invertebrate-neocaridina-davidi",
+            "_type": "reference"
+          },
+          {
+            "_key": "bXkDxvOEdfzf4NR9Z144mK",
+            "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+            "_type": "reference"
+          }
+        ]
+      },
+      "changes": [
+        {
+          "field": "compatibleInvertebrates",
+          "action": "REMOVE_DUPLICATE",
+          "before": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144iP",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144ji",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144l1",
+              "_ref": "5oQB2MZ7gmZXjdwFqSs4kl",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144mK",
+              "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+              "_type": "reference"
+            }
+          ],
+          "after": [
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144iP",
+              "_ref": "IlX7xILobrukz7d5JngE2Q",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144ji",
+              "_ref": "invertebrate-neocaridina-davidi",
+              "_type": "reference"
+            },
+            {
+              "_key": "bXkDxvOEdfzf4NR9Z144mK",
+              "_ref": "J1Tx0fWCuGNPno99A6hj3X",
+              "_type": "reference"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "group": "W1-10",
+      "documentId": "invertebrate-neocaridina-davidi",
+      "field": "aliases",
+      "reason": "Row is marked BLOCKED_BY_EDITORIAL_DECISION in the approved Sanity mutation package; existing aliases already include Cherry Shrimp and Red Cherry Shrimp."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "invertebrate-neocaridina-davidi",
+      "field": "reviewStatus",
+      "reason": "Row is marked BLOCKED_BY_EDITORIAL_DECISION in the approved Sanity mutation package; skipped without changing the record."
+    }
+  ]
+}

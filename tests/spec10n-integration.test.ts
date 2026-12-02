@@ -29,9 +29,12 @@ describe('SPEC 10N — GROQ projection integration', () => {
     expect(db).toContain('compatibleSpecies[]{ ref->')
     expect(db).not.toMatch(/compatibleSpecies\[\]->/)
   })
-  it('compatibility-checker query dereferences the entry ref, not the entry object', () => {
+  it('compatibility-checker query dereferences the entry ref and keeps conditions/confidence', () => {
     const src = read('app/tools/compatibility-checker/page.tsx')
-    expect(src).toContain('compatibleSpecies[defined(ref)].ref->slug.current')
+    expect(src).toContain('compatibleSpecies[defined(ref)]')
+    expect(src).toContain('"slug": ref->slug.current')
+    expect(src).toContain('conditions')
+    expect(src).toContain('confidence')
     expect(src).not.toContain('compatibleSpecies[]->slug.current')
   })
 })

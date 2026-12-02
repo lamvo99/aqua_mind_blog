@@ -1,0 +1,68 @@
+URL: https://www.aquamind.life/invertebrates/vittina-natalensis
+Title: Zebra Nerite Snail — Invertebrate Profile | AquaMind Blog
+H1: Zebra Nerite Snail
+Canonical: https://www.aquamind.life/invertebrates/vittina-natalensis
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 309
+
+HEADINGS
+Care Parameters
+Overview
+Water Parameters
+Breeding
+Common Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Invertebrates Zebra Nerite Snail Back to Invertebrates
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Zebra Nerite Snail
+Vittina natalensis
+A striped, hard-working algae grazer that never overpopulates: its eggs are laid all over the glass but only hatch in brackish water, so they simply stay put. Prefers harder water (GH 6-20 dGH) with calcium for a healthy shell; watch for escapes, as it can climb out of open tanks.
+Care Parameters
+Water type
+Freshwater
+Adult size
+2.5 cm
+Temperature
+22–28°C
+pH
+7–8.5
+Diet
+Herbivore
+Group
+snail
+Temperament
+Peaceful
+Difficulty
+Beginner
+Overview
+GBIF accepts Vittina natalensis. Wikipedia describes an East African coastal-plain species, about 2.5 cm in the aquarium, with a striped shell sold as zebra or tiger nerite. A second record, `neritina-natalensis`, uses the synonym; both are retained and no merge or redirect is performed.
+Water Parameters
+Wikipedia gives a 22–26 °C preference and the Aquarium Co-Op guide says pH above 7.0. The stored 20–28 °C and pH 7–8.5 are broader and are retained as partially supported. No GH or KH target is added.
+Breeding
+Reproduction requires brackish or salt water, so the species does not sustain a freshwater population. The duplicate record and its inbound relationships are preserved pending separate approval.
+Common Problems
+3
+C
+Cyanobacteria (Blue-Green Slime)
+Slimy blue-green or dark purple patches with a foul odor.
+water
+T
+Temperature Shock
+Sudden temperature swings after water changes, heater failure or power cuts stress fish.
+fish
+W
+White Spot Disease (Ich)
+Tiny white salt-like grains on the body and fins of fish.
+fish
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common invertebrate problems
+Tool Stocking calculator
+Tool Compatibility checker

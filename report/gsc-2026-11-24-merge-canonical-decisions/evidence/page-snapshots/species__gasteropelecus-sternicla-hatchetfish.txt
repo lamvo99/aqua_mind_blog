@@ -1,0 +1,71 @@
+URL: https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish
+Title: Hatchetfish: Care, Tank Size & Water Parameters
+H1: Hatchetfish
+Canonical: https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 417
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Practical Verdict
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Hatchetfish Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Hatchetfish
+Gasteropelecus sternicla
+A surface-dwelling fish with a distinctive hatchet-shaped body. Can leap from the water to catch insects. Needs a tight-fitting lid.
+Care Parameters
+Adult size
+6.5 cm
+Min tank
+60 L
+Temperature
+23–28°C
+pH
+6–7.5
+Diet
+Carnivore
+Temperament
+Peaceful
+Difficulty
+Intermediate
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Intermediate ; this is a qualification, not a rewritten enum.
+This Intermediate rating should be read against the stored adult size of 6.5 cm, minimum volume of 60 L, and recorded temperament is Peaceful. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.
+Overview
+Hatchetfish (Gasteropelecus sternicla) is a freshwater species. The stored record gives a Intermediate care level, an adult size of about 6.5 cm, and a minimum aquarium volume of 60 L.
+Adult Size & Growth
+The database lists an adult size of about 6.5 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Peaceful.
+Tank Requirements
+Minimum recorded volume is 60 L. Recorded aquarium styles: Community, Planted. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 23 °C–28 °C; pH 6–7.5. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Carnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Peaceful. Adult size: about 6.5 cm. Water type: freshwater. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Practical Verdict
+Hatchetfish (Gasteropelecus sternicla) is recorded as a Intermediate freshwater species reaching about 6.5 cm, with a minimum volume of 60 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 23 °C–28 °C, pH 6–7.5. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker

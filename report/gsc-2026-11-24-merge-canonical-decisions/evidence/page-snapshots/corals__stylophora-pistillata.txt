@@ -1,0 +1,100 @@
+URL: https://www.aquamind.life/corals/stylophora-pistillata
+Title: Stylophora Coral — Coral Profile | AquaMind Blog
+H1: Stylophora Coral
+Canonical: https://www.aquamind.life/corals/stylophora-pistillata
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 398
+
+HEADINGS
+Care Parameters
+Overview
+Placement
+Lighting & PAR
+Flow
+Water Chemistry
+Nutrition
+Aggression & Spacing
+Compatibility
+Common Problems
+Practical Verdict
+Suitable Equipment
+Related Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Corals Stylophora Coral Back to Corals
+Stylophora Coral
+Stylophora pistillata
+A branching SPS coral with a distinctive fuzzy appearance from extended polyps. Hardy for an SPS coral, making it a good first Acropora-family species. Available in pink, purple, and brown.
+Care Parameters
+Light
+High
+Flow
+Moderate-High
+Difficulty
+Intermediate
+Placement
+Top
+Type
+SPS
+Aggression
+Peaceful
+Reef compatibility
+Legacy flag: Yes — meaning not established
+Temperature
+24–27°C
+The stored reef-compatibility field is a legacy boolean (Yes). No reefSafetyMeaning is recorded, so this is not a confirmed reef-safety conclusion. Do not read it as safe with every coral or invertebrate.
+Overview
+Stylophora Coral (Stylophora pistillata) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow Moderate-High.
+Placement
+Recommended placement in the stored record: Top.
+Lighting & PAR
+Recorded light requirement: High. No PAR range is stored, so do not infer a PAR target from the light label alone.
+Flow
+Recorded flow requirement: Moderate-High. Avoid treating the label as a guaranteed flow rate.
+Water Chemistry
+Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.
+Nutrition
+Photosynthetic: yes. The record does not provide a feeding schedule; use the stored feeding type plus the linked sources.
+Aggression & Spacing
+Aggression: Peaceful.
+Compatibility
+Reef compatibility flag: reef safe. The record links 3 problem records.
+Common Problems
+The record links 3 problem records. Use those linked pages for pest, bleaching, tissue-recession and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Stylophora Coral (Stylophora pistillata) is an SPS coral, recorded for Top placement with light High and flow Moderate-High. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements.
+Suitable Equipment
+4
+P
+PAR Meter
+Test Kit
+Master Test Kit
+T
+TDS Meter
+Test Kit
+R
+Refractometer
+Test Kit
+Related Problems
+3
+C
+Cyanobacteria (Blue-Green Slime)
+Slimy blue-green or dark purple patches with a foul odor.
+water
+C
+Cloudy Water
+Milky or hazy water that never fully clears.
+H
+High Ammonia Poisoning
+Elevated ammonia levels cause burns, redness and rapid breathing.
+water
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common coral problems
+Tool Compatibility checker
+Tool Salt mixing calculator

@@ -1,0 +1,389 @@
+﻿{
+    "checkedAt":  "2026-11-26T03:28:02.2941029Z",
+    "base":  "http://localhost:3100",
+    "redirects":  [
+                      {
+                          "Path":  "/equipment/aquasoil-substrate",
+                          "Status":  301,
+                          "Location":  "http://localhost:3100/equipment/aquarium-soil-substrate"
+                      },
+                      {
+                          "Path":  "/invertebrates/neocaridina-davidi-cherry",
+                          "Status":  301,
+                          "Location":  "http://localhost:3100/invertebrates/neocaridina-davidi"
+                      },
+                      {
+                          "Path":  "/tools/setup-planner",
+                          "Status":  308,
+                          "Location":  "http://localhost:3100/setup-planner"
+                      },
+                      {
+                          "Path":  "/plants/java-moss",
+                          "Status":  308,
+                          "Location":  "http://localhost:3100/plants/taxiphyllum-barbieri"
+                      },
+                      {
+                          "Path":  "/corals/acan-lords",
+                          "Status":  308,
+                          "Location":  "http://localhost:3100/corals/acan-lord"
+                      }
+                  ],
+    "missing_status":  404,
+    "sitemap":  {
+                    "status":  200,
+                    "count":  587,
+                    "has_primary_09":  true,
+                    "has_secondary_09":  false,
+                    "has_primary_10":  true,
+                    "has_secondary_10":  false
+                },
+    "primary_09":  {
+                       "status_200":  true,
+                       "self_canonical":  true,
+                       "no_noindex":  true,
+                       "new_excerpt":  true,
+                       "high_tech":  true
+                   },
+    "primary_10":  {
+                       "status_200":  true,
+                       "self_canonical":  true,
+                       "no_noindex":  true,
+                       "trade_name_note":  true,
+                       "source_history":  true,
+                       "related_post_easiest":  true,
+                       "related_post_nano":  false
+                   },
+    "sources":  [
+                    {
+                        "family":  "equipment",
+                        "source_path":  "/equipment",
+                        "status":  200,
+                        "forbidden_text":  "aquasoil-substrate",
+                        "forbidden_count":  0,
+                        "primary_text":  "/equipment/aquarium-soil-substrate",
+                        "primary_count":  3,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "invertebrates",
+                        "source_path":  "/invertebrates",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  3,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "post",
+                        "source_path":  "/posts/20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  3,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "collection",
+                        "source_path":  "/collections/beginner-freshwater",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  2,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "collection",
+                        "source_path":  "/collections/beginner-invertebrates",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  2,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "collection",
+                        "source_path":  "/collections/nano-aquarium",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  2,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "collection",
+                        "source_path":  "/collections/shrimp-aquarium",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  2,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/aphyosemion-australe",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/apistogramma-trifasciata",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/betta-macrostoma",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/betta-smaragdina",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/boraras-maculatus",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/botia-almorhae",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/bucktooth-parrot",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/corydoras-aeneus",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/corydoras-sterbai",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/corydoras-trilineatus",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/hyphessobrycon-pulchripinnis",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/iriatherina-werneri",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/melanotaenia-boesemani",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/microdevario-kubotai",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/mikrogeophagus-ramirezi",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/oscar",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  2,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/pangio-kuhlii",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/parosphromenus-linkei",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/peckoltia-compta",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/pethia-padamya",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/poecilia-reticulata",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/poecilia-wingei",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/sundadanio-axelrodi",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/trichopodus-leerii",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/trichopsis-pumila",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    },
+                    {
+                        "family":  "species",
+                        "source_path":  "/species/xiphophorus-maculatus",
+                        "status":  200,
+                        "forbidden_text":  "neocaridina-davidi-cherry",
+                        "forbidden_count":  0,
+                        "primary_text":  "/invertebrates/neocaridina-davidi",
+                        "primary_count":  1,
+                        "result":  "PASS"
+                    }
+                ],
+    "failures":  0
+}

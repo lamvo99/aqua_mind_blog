@@ -1,0 +1,4 @@
+﻿"path","status","location","expected","result"
+"/tools/setup-planner","308","https://www.aquamind.life/setup-planner","https://www.aquamind.life/setup-planner","PASS"
+"/corals/acan-lords","308","https://www.aquamind.life/corals/acan-lord","https://www.aquamind.life/corals/acan-lord","PASS"
+"/plants/java-moss","308","https://www.aquamind.life/plants/taxiphyllum-barbieri","https://www.aquamind.life/plants/taxiphyllum-barbieri","PASS"

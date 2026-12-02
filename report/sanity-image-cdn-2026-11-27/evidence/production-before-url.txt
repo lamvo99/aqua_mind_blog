@@ -1,0 +1,2 @@
+﻿before_url=https://www.aquamind.life/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fzeohjejw%2Fproduction%2F6eaa50c2bb67d47c124356847cd4f46c19eeee73-1536x1024.png%3Frect%3D0%2C128%2C1536%2C768%26w%3D1200%26h%3D600&w=3840&q=75
+before_status=200

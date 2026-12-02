@@ -1,0 +1,1883 @@
+{
+  "method": "Case-insensitive whole-phrase match of target H1 or scientific name in post content text.",
+  "posts": [
+    {
+      "postUrl": "https://www.aquamind.life/posts/low-tech-aquarium-without-co2",
+      "postH1": "Low-Tech Aquarium: How to Grow Plants Without CO₂",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-equipment",
+          "h1": "Aquarium Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/par-meter",
+          "h1": "PAR Meter",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs/aquarium-equipment",
+          "h1": "Aquarium equipment",
+          "family": "hubs/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/bacopa-caroliniana",
+          "h1": "Bacopa caroliniana",
+          "family": "plants/detail",
+          "scientificName": "Bacopa caroliniana"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/bucephalandra",
+          "h1": "Bucephalandra",
+          "family": "plants/detail",
+          "scientificName": "Bucephalandra spp."
+        },
+        {
+          "url": "https://www.aquamind.life/plants/ceratopteris-thalictroides",
+          "h1": "Water Sprite",
+          "family": "plants/detail",
+          "scientificName": "Ceratopteris thalictroides"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/dwarf-sagittaria",
+          "h1": "Dwarf Sagittaria",
+          "family": "plants/detail",
+          "scientificName": "Sagittaria subulata"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/flame-moss",
+          "h1": "Flame Moss",
+          "family": "plants/detail",
+          "scientificName": "Taxiphyllum sp."
+        },
+        {
+          "url": "https://www.aquamind.life/plants/hornwort",
+          "h1": "Hornwort",
+          "family": "plants/detail",
+          "scientificName": "Ceratophyllum demersum"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/plant-cryptocoryne-parva",
+          "h1": "Cryptocoryne Parva",
+          "family": "plants/detail",
+          "scientificName": "Cryptocoryne parva"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/sagittaria-platyphylla",
+          "h1": "Sagittaria",
+          "family": "plants/detail",
+          "scientificName": "Sagittaria platyphylla"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/vesicularia-montagnei",
+          "h1": "Christmas Moss",
+          "family": "plants/detail",
+          "scientificName": "Vesicularia montagnei"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/first-aquarium-equipment-checklist",
+      "postH1": "First Aquarium Equipment Checklist: Everything You Actually Need",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-equipment",
+          "h1": "Aquarium Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-pump",
+          "h1": "Air Pump",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-stone",
+          "h1": "Air Stone",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/algae-scraper",
+          "h1": "Algae Scraper",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs/aquarium-equipment",
+          "h1": "Aquarium equipment",
+          "family": "hubs/detail",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/essential-minerals-for-aquarium-shrimp",
+      "postH1": "Essential Minerals for Aquarium Shrimp: What They Need and Why",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-cantonensis",
+          "h1": "Crystal Red Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina cantonensis"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-blue-diamond",
+          "h1": "Blue Diamond Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+          "h1": "Red Cherry Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+          "h1": "Cherry Shrimp (Red Trade Form)",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/aquarium-ph-fluctuations-day-and-night",
+      "postH1": "Aquarium pH Fluctuations Between Day and Night: Normal or a Problem?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/freshwater-fish",
+          "h1": "Freshwater Fish",
+          "family": "category/detail",
+          "scientificName": "Species profiles and care guides for freshwater fish."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/aquarium-ph-understanding-adjusting-safely",
+      "postH1": "Aquarium pH: Understanding and Adjusting pH Safely",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/your-first-30-days-with-an-aquarium-a-beginner-s-journal",
+      "postH1": "Your First 30 Days With an Aquarium: A Beginner's Journal",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/dechlorinator",
+          "h1": "Dechlorinator",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/filter-floss",
+          "h1": "Filter Floss",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/problems/brown-diatom-algae",
+          "h1": "Brown Diatom Algae",
+          "family": "problems/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/species/aphyosemion-australe",
+          "h1": "Lyretail Killifish",
+          "family": "species/detail",
+          "scientificName": "Aphyosemion australe"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/the-easiest-aquarium-fish-for-beginners",
+      "postH1": "The Easiest Aquarium Fish for Beginners",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/freshwater-fish",
+          "h1": "Freshwater Fish",
+          "family": "category/detail",
+          "scientificName": "Species profiles and care guides for freshwater fish."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/species/corydoras-aeneus",
+          "h1": "Bronze Corydoras",
+          "family": "species/detail",
+          "scientificName": "Corydoras aeneus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "h1": "Pygmy Corydoras",
+          "family": "species/detail",
+          "scientificName": "Corydoras pygmaeus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/paracheirodon-innesi",
+          "h1": "Neon Tetra",
+          "family": "species/detail",
+          "scientificName": "Paracheirodon innesi"
+        },
+        {
+          "url": "https://www.aquamind.life/species/poecilia-reticulata",
+          "h1": "Guppy",
+          "family": "species/detail",
+          "scientificName": "Poecilia reticulata"
+        },
+        {
+          "url": "https://www.aquamind.life/species/puntius-titteya",
+          "h1": "Cherry Barb",
+          "family": "species/detail",
+          "scientificName": "Puntius titteya"
+        },
+        {
+          "url": "https://www.aquamind.life/species/trichogaster-chuna",
+          "h1": "Honey Gourami",
+          "family": "species/detail",
+          "scientificName": "Trichogaster chuna"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/green-spot-algae-causes-and-how-to-get-rid-of-it",
+      "postH1": "Green Spot Algae: Why It Appears and How to Get Rid of It",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+      "postH1": "The Nitrogen Cycle: The Foundation of Every Aquarium",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/water-test-strips",
+          "h1": "Water Test Strips",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/mini-cycle-after-cleaning-aquarium-filter",
+      "postH1": "Mini-Cycle After Cleaning Your Aquarium Filter: Why It Happens and What to Do",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/setting-up-a-40cm-aquarium-for-beginners-step-by-step",
+      "postH1": "Setting Up a 40cm Aquarium for Beginners: Step by Step",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/dechlorinator",
+          "h1": "Dechlorinator",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/internal-filter",
+          "h1": "Internal Filter",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/amazon-sword",
+          "h1": "Amazon Sword",
+          "family": "plants/detail",
+          "scientificName": "Echinodorus grisebachii"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/ambulia",
+          "h1": "Ambulia",
+          "family": "plants/detail",
+          "scientificName": "Limnophila sessiliflora"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/anubias-barteri",
+          "h1": "Anubias barteri",
+          "family": "plants/detail",
+          "scientificName": "Anubias barteri"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/anubias-nana-petite",
+          "h1": "Anubias nana Petite",
+          "family": "plants/detail",
+          "scientificName": "Anubias barteri var. nana"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "h1": "Pygmy Corydoras",
+          "family": "species/detail",
+          "scientificName": "Corydoras pygmaeus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/koi",
+          "h1": "Koi",
+          "family": "species/detail",
+          "scientificName": "Cyprinus rubrofuscus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/the-nitrogen-cycle-explained-simply",
+      "postH1": "The Nitrogen Cycle Explained Simply",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/ambulia",
+          "h1": "Ambulia",
+          "family": "plants/detail",
+          "scientificName": "Limnophila sessiliflora"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/anacharis",
+          "h1": "Anacharis",
+          "family": "plants/detail",
+          "scientificName": "Egeria densa"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/cabomba-caroliniana",
+          "h1": "Cabomba caroliniana",
+          "family": "plants/detail",
+          "scientificName": "Cabomba caroliniana"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/hornwort",
+          "h1": "Hornwort",
+          "family": "plants/detail",
+          "scientificName": "Ceratophyllum demersum"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/danio-rerio",
+          "h1": "Zebrafish",
+          "family": "species/detail",
+          "scientificName": "Danio rerio"
+        },
+        {
+          "url": "https://www.aquamind.life/species/poecilia-reticulata",
+          "h1": "Guppy",
+          "family": "species/detail",
+          "scientificName": "Poecilia reticulata"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/how-to-set-up-a-neocaridina-shrimp-tank",
+      "postH1": "How to Set Up a Neocaridina Shrimp Tank From Scratch",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-pump",
+          "h1": "Air Pump",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-blue-diamond",
+          "h1": "Blue Diamond Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+          "h1": "Red Cherry Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+          "h1": "Cherry Shrimp (Red Trade Form)",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+          "h1": "Java Moss",
+          "family": "plants/detail",
+          "scientificName": "Taxiphyllum barbieri"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/ammonia-nitrite-nitrate-aquarium",
+      "postH1": "Ammonia, Nitrite, and Nitrate in Aquariums: The 3 Critical Water Parameter",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/freshwater-fish",
+          "h1": "Freshwater Fish",
+          "family": "category/detail",
+          "scientificName": "Species profiles and care guides for freshwater fish."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/posts/why-is-my-aquarium-nitrate-always-high",
+          "h1": "Why Is My Aquarium Nitrate Always High? Causes and Solutions",
+          "family": "posts/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/problems/problem-high-nitrate",
+          "h1": "High Nitrate",
+          "family": "problems/detail",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/how-to-change-aquarium-water-without-stressing-fish",
+      "postH1": "How to Change Aquarium Water Without Stressing Fish",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/dechlorinator",
+          "h1": "Dechlorinator",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/species/carassius-auratus",
+          "h1": "Fancy Goldfish",
+          "family": "species/detail",
+          "scientificName": "Carassius auratus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/carassius-auratus-common",
+          "h1": "Common Goldfish",
+          "family": "species/detail",
+          "scientificName": "Carassius auratus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+      "postH1": "pH, GH, KH, TDS & Ammonia Explained Simply",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/problems/problem-ph-crash",
+          "h1": "pH Crash",
+          "family": "problems/detail",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/different-types-of-aquarium-filters-pros-and-cons",
+      "postH1": "Different Types of Aquarium Filters: Pros and Cons",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-equipment",
+          "h1": "Aquarium Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-pump",
+          "h1": "Air Pump",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-stone",
+          "h1": "Air Stone",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs/aquarium-equipment",
+          "h1": "Aquarium equipment",
+          "family": "hubs/detail",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/tds-meter-aquarium-total-dissolved-solids",
+      "postH1": "TDS in Aquariums: What Does a TDS Meter Actually Measure?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/aquarium-algae-types-causes-identification",
+      "postH1": "Aquarium Algae: Types, Causes, and How to Identify Them",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/how-to-cycle-a-shrimp-tank",
+      "postH1": "How to Cycle a Shrimp Tank Before Adding Shrimp",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+          "h1": "Red Cherry Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/posts/how-to-cycle-a-shrimp-tank",
+          "h1": "How to Cycle a Shrimp Tank Before Adding Shrimp",
+          "family": "posts/detail",
+          "scientificName": "Articles How to Cycle a Shrimp Tank Before Adding Shrimp"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/aquarium-ph-buffering",
+      "postH1": "Aquarium pH Buffering: Understanding Buffer Capacity and Water Stability",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/why-does-aquarium-tds-keep-increasing",
+      "postH1": "Why Does Aquarium TDS Keep Increasing? Caus",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them",
+      "postH1": "Aquarium Fish Food: Types and How to Use Them",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-care",
+          "h1": "Aquarium Care",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/species/panaqolus-maccus",
+          "h1": "Clown Pleco",
+          "family": "species/detail",
+          "scientificName": "Panaqolus maccus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/poecilia-reticulata",
+          "h1": "Guppy",
+          "family": "species/detail",
+          "scientificName": "Poecilia reticulata"
+        },
+        {
+          "url": "https://www.aquamind.life/species/pterophyllum-scalare",
+          "h1": "Angelfish",
+          "family": "species/detail",
+          "scientificName": "Pterophyllum scalare"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+      "postH1": "20–30L Nano Aquarium: The Perfect Choice for Beginners?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-multidentata",
+          "h1": "Amano Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina multidentata"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-blue-diamond",
+          "h1": "Blue Diamond Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+          "h1": "Red Cherry Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+          "h1": "Cherry Shrimp (Red Trade Form)",
+          "family": "invertebrates/detail",
+          "scientificName": "Neocaridina davidi"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/neritina-natalensis",
+          "h1": "Nerite Snail",
+          "family": "invertebrates/detail",
+          "scientificName": "Neritina natalensis"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/anubias-nana-petite",
+          "h1": "Anubias nana Petite",
+          "family": "plants/detail",
+          "scientificName": "Anubias barteri var. nana"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/lemna-minor",
+          "h1": "Duckweed",
+          "family": "plants/detail",
+          "scientificName": "Lemna minor"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/limnobium-laevigatum",
+          "h1": "Frogbit",
+          "family": "plants/detail",
+          "scientificName": "Limnobium laevigatum"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+          "h1": "Java Moss",
+          "family": "plants/detail",
+          "scientificName": "Taxiphyllum barbieri"
+        },
+        {
+          "url": "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "h1": "Pygmy Corydoras",
+          "family": "species/detail",
+          "scientificName": "Corydoras pygmaeus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/trichogaster-chuna",
+          "h1": "Honey Gourami",
+          "family": "species/detail",
+          "scientificName": "Trichogaster chuna"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/cloudy-aquarium-water",
+      "postH1": "Cloudy Aquarium Water: Why It Happens and What to Do",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/filter-floss",
+          "h1": "Filter Floss",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/how-often-should-you-change-aquarium-water",
+      "postH1": "How Often Should You Change Aquarium Water?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/anacharis",
+          "h1": "Anacharis",
+          "family": "plants/detail",
+          "scientificName": "Egeria densa"
+        },
+        {
+          "url": "https://www.aquamind.life/species/carassius-auratus",
+          "h1": "Fancy Goldfish",
+          "family": "species/detail",
+          "scientificName": "Carassius auratus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/carassius-auratus-common",
+          "h1": "Common Goldfish",
+          "family": "species/detail",
+          "scientificName": "Carassius auratus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/budgeting-for-your-first-aquarium-how-much-is-enough",
+      "postH1": "Budgeting for Your First Aquarium: How Much Is Enough?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-equipment",
+          "h1": "Aquarium Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/algae-scraper",
+          "h1": "Algae Scraper",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/dechlorinator",
+          "h1": "Dechlorinator",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs/aquarium-equipment",
+          "h1": "Aquarium equipment",
+          "family": "hubs/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+          "h1": "Java Moss",
+          "family": "plants/detail",
+          "scientificName": "Taxiphyllum barbieri"
+        },
+        {
+          "url": "https://www.aquamind.life/species/carassius-auratus-common",
+          "h1": "Common Goldfish",
+          "family": "species/detail",
+          "scientificName": "Carassius auratus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/poecilia-reticulata",
+          "h1": "Guppy",
+          "family": "species/detail",
+          "scientificName": "Poecilia reticulata"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+      "postH1": "Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquarium-equipment",
+          "h1": "Aquarium Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-pump",
+          "h1": "Air Pump",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-stone",
+          "h1": "Air Stone",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/algae-scraper",
+          "h1": "Algae Scraper",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/gravel-vacuum",
+          "h1": "Gravel Vacuum",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs/aquarium-equipment",
+          "h1": "Aquarium equipment",
+          "family": "hubs/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/species/pterophyllum-scalare",
+          "h1": "Angelfish",
+          "family": "species/detail",
+          "scientificName": "Pterophyllum scalare"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/why-is-my-aquarium-nitrate-always-high",
+      "postH1": "Why Is My Aquarium Nitrate Always High? Causes and Solutions",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/posts/why-is-my-aquarium-nitrate-always-high",
+          "h1": "Why Is My Aquarium Nitrate Always High? Causes and Solutions",
+          "family": "posts/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/problems/problem-high-nitrate",
+          "h1": "High Nitrate",
+          "family": "problems/detail",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/brown-diatoms-in-a-new-aquarium",
+      "postH1": "Brown Diatoms in a New Aquarium: Why They Appear and What to Do",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-multidentata",
+          "h1": "Amano Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina multidentata"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/why-do-shrimp-fail-to-molt-successfully",
+      "postH1": "Why Do Shrimp Fail to Molt Successfully? Causes and What to Check",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-cantonensis",
+          "h1": "Crystal Red Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina cantonensis"
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-cantonensis-king-kong",
+          "h1": "King Kong Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina cantonensis"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/new-tank-syndrome",
+      "postH1": "New Tank Syndrome: What It Is and How to Get Through It",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/equipment/air-stone",
+          "h1": "Air Stone",
+          "family": "equipment/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/posts/how-to-cycle-a-shrimp-tank",
+          "h1": "How to Cycle a Shrimp Tank Before Adding Shrimp",
+          "family": "posts/detail",
+          "scientificName": "Articles How to Cycle a Shrimp Tank Before Adding Shrimp"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/gh-kh-aquarium-water-hardness",
+      "postH1": "GH and KH in Aquariums: What Is Water Hardness?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/beginner-guides",
+          "h1": "Beginner Guides",
+          "family": "category/detail",
+          "scientificName": "Step-by-step guides for new aquarium hobbyists."
+        },
+        {
+          "url": "https://www.aquamind.life/category/freshwater-fish",
+          "h1": "Freshwater Fish",
+          "family": "category/detail",
+          "scientificName": "Species profiles and care guides for freshwater fish."
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/science-and-research",
+          "h1": "Science & Research",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/why-does-a-planted-aquarium-need-co2",
+      "postH1": "Why Does a Planted Aquarium Need CO₂?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/dwarf-baby-tears",
+          "h1": "Dwarf Baby Tears",
+          "family": "plants/detail",
+          "scientificName": "Hemianthus callitrichoides"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/plant-rotala-wallichii",
+          "h1": "Rotala Wallichii",
+          "family": "plants/detail",
+          "scientificName": "Rotala wallichii"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/pogostemon-stellatus",
+          "h1": "Pogostemon stellatus",
+          "family": "plants/detail",
+          "scientificName": "Pogostemon stellatus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it",
+      "postH1": "Black Beard Algae (BBA): Causes and How to Get Rid of It",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/pest-and-problems",
+          "h1": "Pest & Problems",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/hubs",
+          "h1": "Knowledge hubs",
+          "family": "hubs/index",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/invertebrates/caridina-multidentata",
+          "h1": "Amano Shrimp",
+          "family": "invertebrates/detail",
+          "scientificName": "Caridina multidentata"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/species/crossocheilus-oblongus",
+          "h1": "Siamese Algae Eater",
+          "family": "species/detail",
+          "scientificName": "Crossocheilus oblongus"
+        }
+      ]
+    },
+    {
+      "postUrl": "https://www.aquamind.life/posts/what-is-biofilm-and-why-do-shrimp-need-it",
+      "postH1": "What Is Biofilm and Why Do Shrimp Need It?",
+      "mentions": [
+        {
+          "url": "https://www.aquamind.life/category/aquatic-plants",
+          "h1": "Aquatic Plants",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/equipment",
+          "h1": "Equipment",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/category/maintenance",
+          "h1": "Maintenance",
+          "family": "category/detail",
+          "scientificName": "Routine maintenance guides for healthy aquariums."
+        },
+        {
+          "url": "https://www.aquamind.life/category/shrimp",
+          "h1": "Shrimp",
+          "family": "category/detail",
+          "scientificName": ""
+        },
+        {
+          "url": "https://www.aquamind.life/plants/java-fern",
+          "h1": "Java Fern",
+          "family": "plants/detail",
+          "scientificName": "Microsorum pteropus"
+        },
+        {
+          "url": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+          "h1": "Java Moss",
+          "family": "plants/detail",
+          "scientificName": "Taxiphyllum barbieri"
+        }
+      ]
+    }
+  ]
+}

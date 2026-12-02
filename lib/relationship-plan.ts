@@ -28,7 +28,7 @@ export const RELATIONSHIP_FIELDS: Record<string, Record<string, RelFieldSpec>> =
     relatedProblems: { kind: 'refArray', targets: ['problem'] },
     relatedPosts: { kind: 'refArray', targets: ['post'] },
     predatorPrey: { kind: 'objectArray', targets: ['species', 'invertebrate'], entryRef: 'ref' },
-    parentSpecies: { kind: 'ref', targets: ['species'] },
+    parentSpecies: { kind: 'ref', targets: ['invertebrate'] },
   },
   coral: {
     suitableEquipment: { kind: 'refArray', targets: ['equipment'] },

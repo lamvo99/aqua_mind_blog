@@ -1,0 +1,15 @@
+﻿path,status,change_summary,hunk_identifier,provenance_classification,evidence,release_inclusion_recommendation
+app/posts/page.tsx,unstaged,"Add search param type; detect category/group/search; noindex,follow query variants","@@ -17 +17; @@ -20,0 +21,3; @@ -45 +48",P1 cleanup,Matches P1 task 5.1 and report; no unrelated hunk,INCLUDE
+next.config.js,unstaged,Add permanent redirects for java-moss and acan-lords,"@@ -20,0 +21,10",P1 cleanup,Matches P1 task 5.2/5.3; existing setup-planner redirect unchanged,INCLUDE
+tests/seo-routes.test.ts,unstaged,"Add query noindex/canonical, encoded/decoded category, search placeholder, filtered render tests","@@ -117,0 +118,19",P1 cleanup,Tests only P1 behavior; existing tests unchanged,INCLUDE
+tests/gsc-p1-redirects.test.ts,untracked,"New redirect tests for exact destinations, permanence, no loops, existing redirect",whole file,P1 cleanup,New file from P1 task; no unrelated content,INCLUDE
+package.json,unstaged,Phase 3 audit:phase3 script,n/a,pre-existing/unrelated,Diff only adds audit:phase3; not P1,EXCLUDE
+report/AQUA_BLOG_CURRENT_STATE.md,unstaged,Phase 3 / Editorial / earlier GSC report sections,n/a,pre-existing/unrelated,No P1 source change,EXCLUDE
+lib/phase3-data-quality.ts,untracked,Phase 3 helper,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE
+report/phase-3/,untracked,Phase 3 report artifacts,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE
+report/problem-editorial-triage/,untracked,Problem Editorial Triage artifacts,n/a,pre-existing/unrelated,Editorial work,EXCLUDE
+scripts/phase3/,untracked,Phase 3 audit scripts,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE
+scripts/problem-triage/,untracked,Problem Editorial Triage scripts,n/a,pre-existing/unrelated,Editorial work,EXCLUDE
+tests/phase3-data-quality.test.ts,untracked,Phase 3 tests,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE
+report/AQUAMIND_DATABASE_PHASE_3_IMPLEMENTATION.md,untracked,Phase 3 report,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE
+report/AQUAMIND_DATABASE_COVERAGE_CHECKPOINT.md,untracked,Phase 3 checkpoint,n/a,pre-existing/unrelated,Phase 3 work,EXCLUDE

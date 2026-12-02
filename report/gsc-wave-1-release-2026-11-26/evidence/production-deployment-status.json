@@ -1,0 +1,11 @@
+﻿{
+    "deploymentId":  8077004762,
+    "sha":  "2af845c98b610daa340cd02fbb86e0c61db1ed25",
+    "environment":  "Production",
+    "createdAt":  "2026-11-26T05:05:22Z",
+    "state":  "success",
+    "description":  "Deployment has completed",
+    "environmentUrl":  "https://aqua-mind-blog-kdxg441lu-xing-zhuang-s-projects.vercel.app",
+    "targetUrl":  "https://aqua-mind-blog-kdxg441lu-xing-zhuang-s-projects.vercel.app",
+    "statusesUrl":  "https://api.github.com/repos/lamvo99/aqua_mind_blog/deployments/8077004762/statuses"
+}

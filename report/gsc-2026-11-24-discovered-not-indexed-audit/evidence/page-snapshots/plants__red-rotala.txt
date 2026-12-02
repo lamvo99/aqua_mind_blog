@@ -1,0 +1,86 @@
+URL: https://www.aquamind.life/plants/red-rotala
+Fetched: 2026-11-24T09:18:29.681Z
+Title: Red Rotala — Plant Profile | AquaMind Blog
+H1: Red Rotala
+Canonical: https://www.aquamind.life/plants/red-rotala
+Robots: index, follow
+Status: 200
+Content words: 346
+
+HEADINGS
+Care Parameters
+Overview
+Light
+CO₂
+Placement
+Growth & Trimming
+Water Parameters
+Common Deficiencies
+Practical Verdict
+Suitable Equipment
+Common Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Plants Red Rotala Back to Plants
+Red Rotala
+Rotala rotundifolia
+Red stem plant. Turns red under high light with CO₂.
+Care Parameters
+Light
+Medium-High
+CO₂
+Medium
+Growth
+Fast
+Difficulty
+Intermediate
+Placement
+Background
+Temperature
+22–28°C
+pH
+6–7.5
+Overview
+Red Rotala (Rotala rotundifolia) is recorded as a stem with background placement. Its stored care profile is Intermediate, light Medium-High, CO₂ Medium, and growth Fast.
+Light
+Recorded light requirement: Medium-High. These values are the database baseline; they do not guarantee growth in every aquarium.
+CO₂
+Recorded CO₂ requirement: Medium. Provide consistent CO₂ rather than unstable fluctuations.
+Placement
+Placement: Background. Growth form: Stem.
+Growth & Trimming
+Growth rate: Fast. No propagation method is stored for this record.
+Water Parameters
+Stored water baseline: temperature 22 °C–28 °C; pH 6–7.5. These are the current record values, not an independently verified tolerance limit.
+Common Deficiencies
+No fertilization plan or substrate requirement is stored for this record. Diagnose deficiencies from the linked problem records and the stored light/CO₂ baseline before adding nutrients; this page does not prescribe a dose.
+Practical Verdict
+Red Rotala (Rotala rotundifolia) is a Intermediate stem for background placement, with recorded light Medium-High, CO₂ Medium, and growth Fast. Use the stored water and placement values as the starting plan, then confirm them against the linked sources.
+Suitable Equipment
+4
+A
+Aquarium Soil Substrate
+Canister Filter
+Internal Filter
+CO₂ Regulator Kit
+CO₂ System
+Common Problems
+3
+H
+Hair Algae
+Long green strands coat plants, hardscape and glass. Common in young or bright tanks.
+B
+Black Beard Algae (BBA)
+A stubborn, dark algae that grows in tufts on plants, decorations and equipment. It is associated with fluctuating CO₂, plant stress and organic buildup. Correct the husbandry cause first; any chemical treatment requires a livestock-safety review and specialist guidance.
+G
+Green Water Algae Bloom
+Water turns bright green from suspended single-celled algae.
+Continue learning
+Planted tank A practical path into planted aquariums: light, CO₂, nutrients, algae and low-tech plant choices.
+Related resources
+Solve Common plant problems
+Tool Lighting calculator
+Tool CO₂ estimator
+Tool Dosing calculator

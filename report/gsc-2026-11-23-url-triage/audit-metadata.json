@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-23T11:49:31.608Z",
+  "production": "https://www.aquamind.life",
+  "deployedCommit": "01e867929dbdc15c1a0a1271b6bf9cba608bf883",
+  "sitemap": {
+    "status": 200,
+    "urlCount": 589,
+    "duplicateUrls": 0,
+    "queryUrls": 0
+  },
+  "robots": {
+    "status": 200,
+    "allowsRoot": true,
+    "disallowsStudio": true
+  },
+  "gsc": {
+    "discovered": 374,
+    "crawled": 21,
+    "redirects": 143,
+    "totalOccurrences": 538,
+    "uniqueUrls": 528
+  },
+  "crawl": {
+    "targetUrls": 538,
+    "sitemapCrawled": 589,
+    "totalCrawled": 743,
+    "concurrency": 6,
+    "timeoutSeconds": 30
+  },
+  "limitations": [
+    "Internal inbound links are measured from server-rendered HTML of the 589 current sitemap pages only; client-only links and links added after crawl are not counted.",
+    "GSC last-crawl 1970-01-01 for Discovered URLs is an export sentinel, not a crawl date.",
+    "Content quality is assessed only from title/H1/word count/duplication signals, not editorial judgment.",
+    "Vercel deployment URL is SSO-protected; production alias was crawled."
+  ]
+}

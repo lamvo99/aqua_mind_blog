@@ -1,0 +1,50 @@
+URL: https://www.aquamind.life/corals/pocillopora
+Title: Pocillopora — Coral Profile | AquaMind Blog
+H1: Pocillopora
+Canonical: https://www.aquamind.life/corals/pocillopora
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 227
+
+HEADINGS
+Care Parameters
+Overview
+Lighting & PAR
+Nutrition
+Compatibility
+Practical Verdict
+Continue learning
+Related resources
+
+TEXT
+Home Database Corals Pocillopora Back to Corals
+Pocillopora
+Pocillopora damicornis
+A branching SPS coral also known as Cauliflower Coral. Relatively hardy for an SPS. Good for beginner SPS keepers.
+Care Parameters
+Light
+High
+Difficulty
+Intermediate
+Type
+SPS
+Reef compatibility
+Legacy flag: Yes — meaning not established
+The stored reef-compatibility field is a legacy boolean (Yes). No reefSafetyMeaning is recorded, so this is not a confirmed reef-safety conclusion. Do not read it as safe with every coral or invertebrate.
+Overview
+Pocillopora (Pocillopora damicornis) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow not recorded.
+Lighting & PAR
+Recorded light requirement: High. No PAR range is stored, so do not infer a PAR target from the light label alone.
+Nutrition
+Photosynthetic: yes. The record does not provide a feeding schedule; use the stored feeding type plus the linked sources.
+Compatibility
+Reef compatibility flag: reef safe.
+Practical Verdict
+Pocillopora (Pocillopora damicornis) is an SPS coral, recorded for unspecified placement with light High and flow not recorded. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements.
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common coral problems
+Tool Compatibility checker
+Tool Salt mixing calculator

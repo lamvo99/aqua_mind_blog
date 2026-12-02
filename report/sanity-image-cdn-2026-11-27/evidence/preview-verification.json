@@ -1,0 +1,82 @@
+{
+  "preview_url": "https://aqua-mind-blog-93b4kjvu0-xing-zhuang-s-projects.vercel.app",
+  "deployment_id": 8105562813,
+  "sha": "ace3fbba13d77b2c03f406f861ae469b7192eebb",
+  "checked": "2026-11-27",
+  "environment": "Preview",
+  "state": "success",
+  "descriptor_verification": {
+    "tds_hero": {
+      "source": "6eaa50c2...-1536x1024.png rect 1536x768",
+      "entries": [
+        { "descriptor": "320w", "url_w": 320, "measured_width": 320, "match": true },
+        { "descriptor": "480w", "url_w": 480, "measured_width": 480, "match": true },
+        { "descriptor": "640w", "url_w": 640, "measured_width": 640, "match": true },
+        { "descriptor": "750w", "url_w": 750, "measured_width": 750, "match": true },
+        { "descriptor": "828w", "url_w": 828, "measured_width": 828, "match": true },
+        { "descriptor": "1080w", "url_w": 1080, "measured_width": 1080, "match": true },
+        { "descriptor": "1200w", "url_w": 1200, "measured_width": 1200, "match": true },
+        { "descriptor": "1536w", "url_w": 1536, "measured_width": 1536, "match": true }
+      ],
+      "mismatches": 0,
+      "largest_descriptor": "1536w",
+      "preload_link": true
+    },
+    "avatar_fixed_28": {
+      "entries": [
+        { "descriptor": "28w", "measured_width": 28, "match": true },
+        { "descriptor": "56w", "measured_width": 56, "match": true },
+        { "descriptor": "84w", "measured_width": 84, "match": true }
+      ],
+      "mismatches": 0
+    },
+    "posts_card_470": {
+      "entries": [
+        { "descriptor": "320w", "measured_width": 320, "match": true },
+        { "descriptor": "470w", "measured_width": 470, "match": true }
+      ],
+      "mismatches": 0
+    },
+    "species_card_603": {
+      "entries": [
+        { "descriptor": "320w", "measured_width": 320, "match": true },
+        { "descriptor": "480w", "measured_width": 480, "match": true },
+        { "descriptor": "603w", "measured_width": 603, "match": true }
+      ],
+      "mismatches": 0
+    }
+  },
+  "routes": [
+    {
+      "route": "/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+      "sanity_img_tags": 6,
+      "sanity_network_requests": 12,
+      "sanity_statuses": [200],
+      "sanity_402": 0,
+      "sanity_via_next_image": 0,
+      "preload_links": 1
+    },
+    {
+      "route": "/posts",
+      "sanity_img_tags": 18,
+      "sanity_network_requests": 2,
+      "sanity_statuses": [200],
+      "sanity_402": 0,
+      "sanity_via_next_image": 0
+    },
+    {
+      "route": "/species",
+      "sanity_img_tags": 217,
+      "sanity_network_requests": 3,
+      "sanity_statuses": [200],
+      "sanity_402": 0,
+      "sanity_via_next_image": 0
+    }
+  ],
+  "notes": [
+    "Every srcSet descriptor was verified by loading the candidate URL and comparing naturalWidth to the descriptor.",
+    "No Sanity request used /_next/image; no request returned 402.",
+    "Only local /logo-3d.png images remain on /_next/image.",
+    "Priority TDS hero emits <link rel=preload as=image imagesrcset=... imagesizes=100vw>."
+  ]
+}

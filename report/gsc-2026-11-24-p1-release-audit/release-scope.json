@@ -1,0 +1,106 @@
+{
+  "auditDate": "2026-11-24",
+  "production": "https://www.aquamind.life",
+  "root": {
+    "path": "F:\\AquaMind\\aqua_mind_blog",
+    "branch": "main",
+    "head": "48148acf499714b04dcdb6af9fcee5649dd2b462",
+    "upstream": "origin/main",
+    "aheadBehind": "behind 10",
+    "stagedFiles": 0,
+    "statusEntries": 545
+  },
+  "worktree": {
+    "path": "F:\\AquaMind\\aqua_mind_blog\\tmp\\core-impl-worktree",
+    "branch": "detached HEAD",
+    "head": "01e867929dbdc15c1a0a1271b6bf9cba608bf883",
+    "upstream": null,
+    "aheadBehind": "0 0 vs origin/main",
+    "stagedFiles": 0,
+    "statusEntries": 72
+  },
+  "intendedSourcePaths": [
+    "app/posts/page.tsx",
+    "next.config.js",
+    "tests/seo-routes.test.ts",
+    "tests/gsc-p1-redirects.test.ts"
+  ],
+  "additionalP1SourcePaths": [],
+  "p1Attributable": {
+    "app/posts/page.tsx": [
+      "@@ -17 +17 @@ — add search to metadata searchParams type",
+      "@@ -20,0 +21,3 @@ — add hasQueryFilter for category/group/search",
+      "@@ -45 +48 @@ — noindex,follow for paginated or query-filtered posts"
+    ],
+    "next.config.js": [
+      "@@ -20,0 +21,10 @@ — add /plants/java-moss and /corals/acan-lords permanent redirects"
+    ],
+    "tests/seo-routes.test.ts": [
+      "@@ -117,0 +118,19 @@ — add query metadata, encoded/decoded category, search placeholder, filtered-render tests"
+    ],
+    "tests/gsc-p1-redirects.test.ts": [
+      "new file — exact redirect destinations, permanence, no-loop, and existing-redirect tests"
+    ]
+  },
+  "unrelatedOrUncertain": [
+    {
+      "path": "package.json",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Diff only adds the Phase 3 audit:phase3 script; not part of P1."
+    },
+    {
+      "path": "report/AQUA_BLOG_CURRENT_STATE.md",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Contains Phase 3, Problem Editorial Triage, and earlier GSC sections; no P1 source change."
+    },
+    {
+      "path": "lib/phase3-data-quality.ts",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 helper."
+    },
+    {
+      "path": "report/phase-3/",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 evidence."
+    },
+    {
+      "path": "report/problem-editorial-triage/",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Problem Editorial Triage package."
+    },
+    {
+      "path": "scripts/phase3/",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 scripts."
+    },
+    {
+      "path": "scripts/problem-triage/",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Problem Editorial Triage scripts."
+    },
+    {
+      "path": "tests/phase3-data-quality.test.ts",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 test."
+    },
+    {
+      "path": "report/AQUAMIND_DATABASE_PHASE_3_IMPLEMENTATION.md",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 report."
+    },
+    {
+      "path": "report/AQUAMIND_DATABASE_COVERAGE_CHECKPOINT.md",
+      "classification": "pre-existing/unrelated",
+      "evidence": "Untracked Phase 3 checkpoint."
+    }
+  ],
+  "isolationFeasible": true,
+  "releaseGate": "PASS_WITH_RISKS",
+  "risks": [
+    "The worktree contains unrelated Phase 3 / Problem Editorial changes. A future release must stage only the four P1 source/test paths.",
+    "The repo root is a separate dirty checkout and is 10 commits behind origin/main; it must not be used for the P1 release.",
+    "P1 code has local verification but is not deployed; production still shows pre-P1 behavior.",
+    "Apex-to-www plus path redirect can be a two-hop chain because Vercel handles host canonicalization; path-level redirects are verified locally."
+  ],
+  "outstandingApproval": "Separate explicit approval is required before staging, committing, pushing, or deploying the four P1 paths."
+}

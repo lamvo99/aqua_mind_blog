@@ -1,0 +1,476 @@
+{
+  "startedAt": "2026-11-26T02:39:08.359Z",
+  "dataset": "production",
+  "mutations": [
+    {
+      "group": "W1-09",
+      "documentId": "IlX7xILobrukz7d5JnvloE",
+      "slug": null,
+      "type": "content",
+      "fields": [
+        "aliases",
+        "excerpt",
+        "pros"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "sebdKYryWZgYP2rm3nnvlu",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS11u",
+      "updatedAtBefore": "2026-09-17T02:38:47Z",
+      "updatedAtAfter": "2026-11-26T02:39:12Z",
+      "note": "Exact approved alias/excerpt values; high-tech framing preserved as a use case in pros."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "invertebrate-neocaridina-davidi",
+      "slug": null,
+      "type": "content",
+      "fields": [
+        "relatedPosts",
+        "knowledgeBody"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "H7ydt045wGXQqlBbVxxcYb",
+      "revAfter": "QrIEUoYy3d5CBif391K47P",
+      "updatedAtBefore": "2026-11-18T04:56:28Z",
+      "updatedAtAfter": "2026-11-26T02:39:14Z",
+      "note": "Trade-name continuity and earlier source history migrated as history; related posts merged without duplicates."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "slug": null,
+      "type": "content",
+      "fields": [
+        "relatedPosts"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rlNgTY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS1te",
+      "updatedAtBefore": "2026-11-15T02:19:31Z",
+      "updatedAtAfter": "2026-11-26T02:39:16Z",
+      "note": "Related posts migrated to the primary so the post page links to the canonical record; document retained."
+    },
+    {
+      "group": "W1-10",
+      "documentId": "7kdig6Bk6SZq4GZkXcVXjK",
+      "slug": "oscar",
+      "type": "link",
+      "fields": [
+        "predatorPrey"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "QrIEUoYy3d5CBif391K6wr",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:19Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9Ci1Vw",
+      "slug": "corydoras-sterbai",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVqRY",
+      "revAfter": "Xg20Wv2j3EDSXri15rTPID",
+      "updatedAtBefore": "2026-11-14T17:07:18Z",
+      "updatedAtAfter": "2026-11-26T02:39:21Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9CuG2u",
+      "slug": "peckoltia-compta",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW0JY",
+      "revAfter": "QrIEUoYy3d5CBif391K9i8",
+      "updatedAtBefore": "2026-11-14T17:07:25Z",
+      "updatedAtAfter": "2026-11-26T02:39:23Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9CuWy8",
+      "slug": "parosphromenus-linkei",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW0JY",
+      "revAfter": "Xg20Wv2j3EDSXri15rTRQD",
+      "updatedAtBefore": "2026-11-14T17:07:25Z",
+      "updatedAtAfter": "2026-11-26T02:39:25Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9DJbye",
+      "slug": "betta-macrostoma",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS4Y2",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:28Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "I9bI8W8ZWcEwyIzM9DJePc",
+      "slug": "iriatherina-werneri",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS5OC",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:30Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "IlX7xILobrukz7d5JnfjuY",
+      "slug": "apistogramma-trifasciata",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "QrIEUoYy3d5CBif391KFN2",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:33Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "IlX7xILobrukz7d5Jng1HC",
+      "slug": "boraras-maculatus",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS6UA",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:36Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "J1Tx0fWCuGNPno99A6hq84",
+      "slug": "sundadanio-axelrodi",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW4k3",
+      "revAfter": "QrIEUoYy3d5CBif391KHzx",
+      "updatedAtBefore": "2026-11-14T17:07:29Z",
+      "updatedAtAfter": "2026-11-26T02:39:38Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "J1Tx0fWCuGNPno99A79RMf",
+      "slug": "botia-almorhae",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS7xq",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:40Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTCP9",
+      "slug": "microdevario-kubotai",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "QrIEUoYy3d5CBif391KLIe",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:42Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTCXf",
+      "slug": "mikrogeophagus-ramirezi",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtS8sk",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:44Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "ofTl1CTOUWuLwM28PxTESt",
+      "slug": "betta-smaragdina",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "QrIEUoYy3d5CBif391KNrO",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:46Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "sebdKYryWZgYP2rm3noHTq",
+      "slug": "bucktooth-parrot",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "QrIEUoYy3d5CBif391KPCw",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:48Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-aphyosemion-australe",
+      "slug": "aphyosemion-australe",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVlwY",
+      "revAfter": "QrIEUoYy3d5CBif391KQgq",
+      "updatedAtBefore": "2026-11-14T17:07:13Z",
+      "updatedAtAfter": "2026-11-26T02:39:51Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-corydoras-aeneus",
+      "slug": "corydoras-aeneus",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVqRY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtSB9Q",
+      "updatedAtBefore": "2026-11-14T17:07:18Z",
+      "updatedAtAfter": "2026-11-26T02:39:53Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-corydoras-trilineatus",
+      "slug": "corydoras-trilineatus",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVqRY",
+      "revAfter": "QrIEUoYy3d5CBif391KTJl",
+      "updatedAtBefore": "2026-11-14T17:07:18Z",
+      "updatedAtAfter": "2026-11-26T02:39:54Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-hyphessobrycon-pulchripinnis",
+      "slug": "hyphessobrycon-pulchripinnis",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtSBuq",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:56Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-melanotaenia-boesemani",
+      "slug": "melanotaenia-boesemani",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtSCQS",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:39:59Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-pangio-kuhlii",
+      "slug": "pangio-kuhlii",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhVvEY",
+      "revAfter": "Xg20Wv2j3EDSXri15rTiYD",
+      "updatedAtBefore": "2026-11-14T17:07:22Z",
+      "updatedAtAfter": "2026-11-26T02:40:01Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-pethia-padamya",
+      "slug": "pethia-padamya",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW0JY",
+      "revAfter": "Xg20Wv2j3EDSXri15rTjiD",
+      "updatedAtBefore": "2026-11-14T17:07:25Z",
+      "updatedAtAfter": "2026-11-26T02:40:03Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-poecilia-reticulata",
+      "slug": "poecilia-reticulata",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW0JY",
+      "revAfter": "SX9zd7vNby3Sw1BdAtSEii",
+      "updatedAtBefore": "2026-11-14T17:07:25Z",
+      "updatedAtAfter": "2026-11-26T02:40:05Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-poecilia-wingei",
+      "slug": "poecilia-wingei",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW0JY",
+      "revAfter": "Xg20Wv2j3EDSXri15rTlbD",
+      "updatedAtBefore": "2026-11-14T17:07:25Z",
+      "updatedAtAfter": "2026-11-26T02:40:08Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-trichopodus-leerii",
+      "slug": "trichopodus-leerii",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW4k3",
+      "revAfter": "Xg20Wv2j3EDSXri15rTn9D",
+      "updatedAtBefore": "2026-11-14T17:07:29Z",
+      "updatedAtAfter": "2026-11-26T02:40:10Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-trichopsis-pumila",
+      "slug": "trichopsis-pumila",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "6qLw2pLgYP1DIYD0rhW4k3",
+      "revAfter": "QrIEUoYy3d5CBif391Kgj4",
+      "updatedAtBefore": "2026-11-14T17:07:29Z",
+      "updatedAtAfter": "2026-11-26T02:40:12Z",
+      "note": null
+    },
+    {
+      "group": "W1-10",
+      "documentId": "species-xiphophorus-maculatus",
+      "slug": "xiphophorus-maculatus",
+      "type": "link",
+      "fields": [
+        "compatibleInvertebrates"
+      ],
+      "status": "APPLIED",
+      "transactionId": null,
+      "revBefore": "eV1Ld2djqe3lo9dN9oz92u",
+      "revAfter": "SX9zd7vNby3Sw1BdAtSHuI",
+      "updatedAtBefore": "2026-11-18T04:56:01Z",
+      "updatedAtAfter": "2026-11-26T02:40:14Z",
+      "note": null
+    }
+  ],
+  "finishedAt": "2026-11-26T02:40:13.054Z",
+  "applied": 29,
+  "failed": 0
+}

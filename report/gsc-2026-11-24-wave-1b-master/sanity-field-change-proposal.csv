@@ -1,0 +1,44 @@
+﻿group_id,document_id,document_type,field_path,current_value,proposed_value,change_category,evidence_refs,specialist_dependency,approval_required,implementation_notes
+W1-01,problem-white-spot-disease,problem,waterType,null,freshwater,FACTUAL,SR-01; Merck; UF/IFAS,SR-01,Editorial lead,Set freshwater scope; add a separate marine Cryptocaryon differential note in content.
+W1-01,problem-white-spot-disease,problem,title,White Spot Disease (Ich),Ich (White Spot Disease),SEO,SR-01; content comparison,SR-01,Editorial lead,Keep URL /problems/white-spot-disease; title reflects the richer head term.
+W1-01,problem-white-spot-disease,problem,excerpt,Tiny white salt-like grains on the body and fins of fish.,Richer excerpt naming Ichthyophthirius multifiliis and the marine differential.,CONTENT_METADATA,SR-01,SR-01,Editorial lead,Do not add treatment/dose.
+W1-01,problem-white-spot-disease,problem,reviewStatus,null,IN_REVIEW,EDITORIAL,SITE-SANITY,SR-02,Editorial lead,Do not set lastReviewedAt until a real review occurs.
+W1-02,IlX7xILobrukz7d5JnvhK2,coral,aliases,"[""Stylophora Coral"",""Stylophora pistillata""]","Add ""Cat's Paw Coral""",SEO,SR-03; content comparison,SR-03,Editorial lead,Preserve trade-name query.
+W1-02,IlX7xILobrukz7d5JnvhK2,coral,reefSafetyMeaning,null,Legacy boolean retained for compatibility; not a confirmed reef-safety conclusion.,EDITORIAL,SR-03,SR-03,Editorial lead,"Do not render unqualified ""reef safe""."
+W1-02,IlX7xILobrukz7d5JnvhK2,coral,reviewStatus,null,IN_REVIEW,EDITORIAL,SITE-SANITY,SR-03,Editorial lead,Review after content migration.
+W1-03,coral-candy-cane-coral,coral,scientificName,Caulastrea furcata,Caulastraea furcata,TAXONOMY,SR-11; WoRMS 289577,SR-11,Taxonomy editor,Keep Caulastrea furcata as alias.
+W1-03,coral-candy-cane-coral,coral,aliases,"[""Caulastraea furcata""]","Add ""Caulastrea furcata"", ""Trumpet Coral""",SEO,SR-11; content comparison,SR-11,Editorial lead,Preserve both spellings and trade name.
+W1-03,coral-candy-cane-coral,coral,reefSafetyMeaning,null,Legacy boolean retained for compatibility; not a confirmed reef-safety conclusion.,EDITORIAL,SR-03,SR-03,Editorial lead,"Do not render unqualified ""reef safe""."
+W1-04,BruaGKYCGDRQjkiQDnlmrB,coral,scientificName,Favia favus,Dipsastraea favus,TAXONOMY,SR-11; WoRMS 718748,SR-11,Taxonomy editor,Keep Favia favus as alias.
+W1-04,BruaGKYCGDRQjkiQDnlmrB,coral,aliases,"[""Dipsastraea favus""]","Add ""Favia favus"", ""Favia Brain Coral""",SEO,SR-11; content comparison,SR-11,Editorial lead,Preserve legacy/trade names.
+W1-04,BruaGKYCGDRQjkiQDnlmrB,coral,waterType,null,saltwater,FACTUAL,SR-11; both records marine,SR-11,Taxonomy editor,Both pages describe a marine coral.
+W1-04,BruaGKYCGDRQjkiQDnlmrB,coral,reefSafetyMeaning,null,Legacy boolean retained for compatibility; not a confirmed reef-safety conclusion.,EDITORIAL,SR-03,SR-03,Editorial lead,"Do not render unqualified ""reef safe""."
+W1-05,BruaGKYCGDRQjkiQDnlmlr,coral,aliases,"[""Cauliflower Coral"",""Pocillopora damicornis""]","Add ""Pocillopora""",SEO,SR-03; content comparison,SR-03,Editorial lead,Preserve short-name query.
+W1-05,BruaGKYCGDRQjkiQDnlmlr,coral,reefSafetyMeaning,null,Legacy boolean retained for compatibility; not a confirmed reef-safety conclusion.,EDITORIAL,SR-03,SR-03,Editorial lead,"Do not render unqualified ""reef safe""."
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,sizeCm,10,12 with TL basis (7.5–8 cm SL note),FACTUAL,SR-04; FishBase; Seriously Fish,SR-04,Fish-care specialist,Field has no basis; display the TL/SL note in content.
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,tankSizeMinL,60,81,FACTUAL,SR-04; Seriously Fish 90×30 cm ~81 L,SR-04,Fish-care specialist,"FishBase gives 60 cm length, not 60 L volume."
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,tempMinC,22,21,FACTUAL,SR-04; Seriously Fish 21–28 °C,SR-04,Fish-care specialist,Keep tempMaxC 28.
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,ghMin,null,15,FACTUAL,SR-04; Seriously Fish 15–30 dGH,SR-04,Fish-care specialist,FishBase 11–30 dH; 15 is the conservative lower bound.
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,ghMax,null,30,FACTUAL,SR-04; Seriously Fish 15–30 dGH,SR-04,Fish-care specialist,Preserve source range.
+W1-06,PZ8Kai1VvEL468NS2LLaqK,species,aliases,"[""Molly"",""Poecilia sphenops""]","Add ""Short-finned Molly""",SEO,SR-04; content comparison,SR-04,Editorial lead,Preserve form query.
+W1-07,ofTl1CTOUWuLwM28PxTEQ3,species,tankSizeMinL,80,80 (keep); add 120×30 cm preference note,FACTUAL,SR-05; Seriously Fish 120×30 cm ~108 L,SR-05,Fish-care specialist,Do not lower to 60 L. Note the larger recommendation.
+W1-07,ofTl1CTOUWuLwM28PxTEQ3,species,tempMinC,24,23,FACTUAL,SR-05; BMLEH 23–29; Seriously Fish 20–28,SR-05,Fish-care specialist,Keep tempMaxC 28.
+W1-07,ofTl1CTOUWuLwM28PxTEQ3,species,ghMin,4,1,FACTUAL,SR-05; Seriously Fish 1–12 dGH,SR-05,Fish-care specialist,Keep ghMax 12.
+W1-07,ofTl1CTOUWuLwM28PxTEQ3,species,sizeCm,6.5,6.5 with TL/SL basis note (4 cm SL per Seriously Fish),FACTUAL,SR-05,SR-05,Fish-care specialist,Do not present 6.5 cm as SL without basis.
+W1-07,ofTl1CTOUWuLwM28PxTEQ3,species,aliases,"[""Silver Hatchetfish"",""Gasteropelecus sternicla""]","Add ""Hatchetfish""",SEO,SR-05; content comparison,SR-05,Editorial lead,Preserve generic query.
+W1-08,species-pterophyllum-scalare,species,tankSizeMinL,120,200,FACTUAL,SR-06; Seriously Fish 100×40×50 cm ~200 L,SR-06,Fish-care specialist,120×40×50 cm is a practical minimum but below the group recommendation.
+W1-08,species-pterophyllum-scalare,species,ghMax,12,15,FACTUAL,SR-06; Seriously Fish/Practical Fishkeeping 0–15 dGH,SR-06,Fish-care specialist,Keep ghMin 2.
+W1-08,species-pterophyllum-scalare,species,difficulty,Intermediate,Intermediate (keep); editorial note on large-tank/territorial care,EDITORIAL,SR-06; sources vary,SR-06,Fish-care specialist + editorial,Do not switch to Beginner without review.
+W1-08,species-pterophyllum-scalare,species,temperament,Semi-aggressive,"Semi-aggressive (keep); note ""peaceful but territorial when breeding""",EDITORIAL,SR-06; sources vary,SR-06,Fish-care specialist + editorial,Enum remains Semi-aggressive.
+W1-08,species-pterophyllum-scalare,species,aliases,"[""Pterophyllum"",""Marble Angelfish"",""Angelfish"",""Pterophyllum scalare""]",Keep; add no duplicate morph page,SEO,SR-07,SR-07,Editorial lead,"Marble becomes a section/alias, not a full guide."
+W1-09,IlX7xILobrukz7d5JnvloE,equipment,aliases,null,"Add ""Aquasoil"", ""Aqua Soil""",SEO,SR-08; ADA/Tropica,SR-08,Product editor,Generic/trade label; no brand claim.
+W1-09,IlX7xILobrukz7d5JnvloE,equipment,excerpt,"Active buffering substrates like ADA Amazonia, Tropica Soil, or Controsoil that lower pH and provide nutrients for planted tanks. Essential for soft-water plant setups.",Keep and add selection/sizing language,CONTENT_METADATA,SR-08,SR-08,Product editor,Expand selection guidance; no product-specific claim.
+W1-10,invertebrate-neocaridina-davidi,invertebrate,aliases,"[""Red Cherry Shrimp"",""RCS"",""Cherry Red Shrimp"",""Cherry Shrimp"",""Caridina davidi""]","Add ""Cherry Shrimp (Red Trade Form)"" as alias",SEO,SR-09; content comparison,SR-09,Editorial lead,Preserve trade-name continuity; no standalone morph page.
+W1-10,invertebrate-neocaridina-davidi,invertebrate,reviewStatus,null,IN_REVIEW,EDITORIAL,SITE-SANITY,SR-09,Editorial lead,Review after content migration.
+W1-11,invertebrate-vittina-natalensis,invertebrate,name,Zebra Nerite Snail,Nerite Snail,SEO,SR-10; generic intent,SR-10,Editorial lead,"Set title/H1 ""Nerite Snail (Vittina natalensis)"" in content."
+W1-11,invertebrate-vittina-natalensis,invertebrate,scientificName,Vittina natalensis,Vittina natalensis (keep),TAXONOMY,SR-10; WoRMS 1353177; GBIF 10152671,SR-10,Taxonomy editor,Accepted name.
+W1-11,invertebrate-vittina-natalensis,invertebrate,aliases,"[""Neritina natalensis"",""Zebra Nerite""]","Add ""Nerite Snail"", ""Tiger Nerite"", ""Neritina natalensis""",SEO,SR-10; content comparison,SR-10,Editorial lead,Preserve generic/common-name queries.
+W1-11,invertebrate-vittina-natalensis,invertebrate,tempMinC,22,HOLD — 22 °C retained; 20 °C not adopted,FACTUAL,SR-10; no authoritative husbandry source,SR-10,Snail-care reviewer,Do not publish 20 °C as verified.
+W1-11,invertebrate-vittina-natalensis,invertebrate,ghMin,null,HOLD — 6–20 dGH not verified,FACTUAL,SR-10; no authoritative husbandry source,SR-10,Snail-care reviewer,Do not publish GH 6–20 as verified.
+W1-11,invertebrate-vittina-natalensis,invertebrate,ghMax,null,HOLD — 6–20 dGH not verified,FACTUAL,SR-10; no authoritative husbandry source,SR-10,Snail-care reviewer,Do not publish GH 6–20 as verified.
+W1-11,invertebrate-vittina-natalensis,invertebrate,reviewStatus,null,IN_REVIEW,EDITORIAL,SITE-SANITY,SR-10,Editorial lead,Review after care-value resolution.

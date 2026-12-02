@@ -1,0 +1,278 @@
+[
+  {
+    "route": "home",
+    "mode": "mobile",
+    "before": {
+      "score": 81,
+      "lcp": 2998,
+      "cls": 0.122,
+      "fcp": 1117,
+      "tbt": 387,
+      "bytes": 378,
+      "requests": 27
+    },
+    "after": {
+      "score": 90.5,
+      "lcp": 2574.5,
+      "cls": 0.001,
+      "fcp": 1171.5,
+      "tbt": 298.5,
+      "bytes": 377,
+      "requests": 26
+    },
+    "afterRuns": 4
+  },
+  {
+    "route": "post",
+    "mode": "mobile",
+    "before": {
+      "score": 62,
+      "lcp": 3974,
+      "cls": 0.122,
+      "fcp": 1452,
+      "tbt": 839,
+      "bytes": 388,
+      "requests": 28
+    },
+    "after": {
+      "score": 81,
+      "lcp": 3058,
+      "cls": 0,
+      "fcp": 1287,
+      "tbt": 598,
+      "bytes": 387,
+      "requests": 27
+    },
+    "afterRuns": 3
+  },
+  {
+    "route": "category",
+    "mode": "mobile",
+    "before": {
+      "score": 68,
+      "lcp": 4826,
+      "cls": 0.088,
+      "fcp": 1471,
+      "tbt": 441,
+      "bytes": 304,
+      "requests": 28
+    },
+    "after": {
+      "score": 78,
+      "lcp": 3287,
+      "cls": 0,
+      "fcp": 981,
+      "tbt": 540,
+      "bytes": 304,
+      "requests": 28
+    },
+    "afterRuns": 3
+  },
+  {
+    "route": "search",
+    "mode": "mobile",
+    "before": {
+      "score": 57,
+      "lcp": 2187,
+      "cls": 0.676,
+      "fcp": 870,
+      "tbt": 737,
+      "bytes": 475,
+      "requests": 51
+    },
+    "after": {
+      "score": 95,
+      "lcp": 2429,
+      "cls": 0,
+      "fcp": 1304,
+      "tbt": 168,
+      "bytes": 325,
+      "requests": 30
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "tool",
+    "mode": "mobile",
+    "before": {
+      "score": 80,
+      "lcp": 3112,
+      "cls": 0.122,
+      "fcp": 871,
+      "tbt": 385,
+      "bytes": 264,
+      "requests": 25
+    },
+    "after": {
+      "score": 94,
+      "lcp": 2281,
+      "cls": 0,
+      "fcp": 953,
+      "tbt": 224,
+      "bytes": 251,
+      "requests": 22
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "posts",
+    "mode": "mobile",
+    "before": {
+      "score": 86,
+      "lcp": 3068,
+      "cls": 0.122,
+      "fcp": 956,
+      "tbt": 211,
+      "bytes": 715,
+      "requests": 32
+    },
+    "after": {
+      "score": 88,
+      "lcp": 3337,
+      "cls": 0,
+      "fcp": 1272,
+      "tbt": 217,
+      "bytes": 699,
+      "requests": 32
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "home",
+    "mode": "desktop",
+    "before": {
+      "score": 91,
+      "lcp": 869,
+      "cls": 0.132,
+      "fcp": 801,
+      "tbt": 21,
+      "bytes": 512,
+      "requests": 40
+    },
+    "after": {
+      "score": 100,
+      "lcp": 694,
+      "cls": 0.001,
+      "fcp": 410,
+      "tbt": 37,
+      "bytes": 510,
+      "requests": 37
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "post",
+    "mode": "desktop",
+    "before": {
+      "score": 92,
+      "lcp": 810,
+      "cls": 0.131,
+      "fcp": 420,
+      "tbt": 38,
+      "bytes": 559,
+      "requests": 42
+    },
+    "after": {
+      "score": 99,
+      "lcp": 742,
+      "cls": 0,
+      "fcp": 437,
+      "tbt": 47,
+      "bytes": 557,
+      "requests": 40
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "category",
+    "mode": "desktop",
+    "before": {
+      "score": 98,
+      "lcp": 1089,
+      "cls": 0.045,
+      "fcp": 291,
+      "tbt": 44,
+      "bytes": 494,
+      "requests": 50
+    },
+    "after": {
+      "score": 95,
+      "lcp": 1389,
+      "cls": 0,
+      "fcp": 537,
+      "tbt": 86,
+      "bytes": 429,
+      "requests": 41
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "search",
+    "mode": "desktop",
+    "before": {
+      "score": 75,
+      "lcp": 743,
+      "cls": 0.947,
+      "fcp": 383,
+      "tbt": 15,
+      "bytes": 511,
+      "requests": 60
+    },
+    "after": {
+      "score": 99,
+      "lcp": 898,
+      "cls": 0,
+      "fcp": 386,
+      "tbt": 26,
+      "bytes": 493,
+      "requests": 51
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "tool",
+    "mode": "desktop",
+    "before": {
+      "score": 100,
+      "lcp": 544,
+      "cls": 0,
+      "fcp": 275,
+      "tbt": 24,
+      "bytes": 371,
+      "requests": 34
+    },
+    "after": {
+      "score": 100,
+      "lcp": 636,
+      "cls": 0,
+      "fcp": 415,
+      "tbt": 38,
+      "bytes": 371,
+      "requests": 34
+    },
+    "afterRuns": 1
+  },
+  {
+    "route": "posts",
+    "mode": "desktop",
+    "before": {
+      "score": 95,
+      "lcp": 1035,
+      "cls": 0.104,
+      "fcp": 426,
+      "tbt": 38,
+      "bytes": 1020,
+      "requests": 58
+    },
+    "after": {
+      "score": 97,
+      "lcp": 1074,
+      "cls": 0,
+      "fcp": 337,
+      "tbt": 88,
+      "bytes": 1006,
+      "requests": 53
+    },
+    "afterRuns": 1
+  }
+]

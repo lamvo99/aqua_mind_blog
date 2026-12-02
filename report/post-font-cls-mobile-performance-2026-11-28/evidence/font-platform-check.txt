@@ -1,0 +1,21 @@
+Chrome DevTools Protocol evidence (recorded 2026-11-28)
+Method: CSS.getPlatformFontsForNode on the article excerpt, mobile emulation 412x732,
+network throttling 1.6 Mbps / 150 ms, CPU slowdown 4x.
+
+Selector: main#main-content article div.max-w-5xl p.text-lg
+
+BASELINE (http://localhost:3113, commit 7febefb, Inter display=swap)
+  platform font: Inter (postScriptName: Inter, isCustomFont: true, glyphCount: 201)
+  computed family: Inter, "Inter Fallback", system-ui, sans-serif
+  document.fonts.check('italic 16px Inter') = true
+  Lighthouse post CLS: 0.145 (5/5 local runs)
+
+AFTER (http://localhost:3112, commit e4234d1, Inter display=optional, Playfair removed)
+  platform font: Arial (postScriptName: ArialMT, isCustomFont: false, glyphCount: 201)
+  computed family: Inter, "Inter Fallback", system-ui, sans-serif
+  document.fonts.check('italic 16px Inter') = true
+  Lighthouse post CLS: 0 (5/5 local runs)
+
+Conclusion: display=optional prevents the swap and the CLS, but the excerpt renders with
+the fallback Arial face on slow loads. Product/design approval is required before shipping
+this typography tradeoff.

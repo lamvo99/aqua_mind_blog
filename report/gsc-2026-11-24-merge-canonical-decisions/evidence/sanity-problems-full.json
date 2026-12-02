@@ -1,0 +1,431 @@
+{
+  "queriedAt": "2026-11-24T10:59:55.613Z",
+  "documents": [
+    {
+      "_id": "J1Tx0fWCuGNPno99A7AE36",
+      "affectedTypes": null,
+      "category": "fish",
+      "causes": [
+        {
+          "_key": "ichwhitespotdisease-causes-0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-causes-0-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Caused by Ichthyophthirius multifiliis (E1); marine white spot is a separate parasite (Cryptocaryon)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-causes-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-causes-1-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Introduced with new fish or contaminated water without quarantine."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-causes-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-causes-2-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Stress and temperature swings weaken resistance and speed the cycle."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "claimConfidence": null,
+      "escalation": null,
+      "evidenceSources": null,
+      "excerpt": "The most common fish disease — caused by Ichthyophthirius multifiliis, appearing as small white spots like salt grains. Highly contagious but treatable with temperature increase and medication.",
+      "howToDistinguish": null,
+      "immediateAction": null,
+      "lastReviewedAt": null,
+      "monitoring": null,
+      "prevention": null,
+      "recovery": null,
+      "relatedPosts": null,
+      "relatedTools": null,
+      "reviewStatus": null,
+      "reviewedBy": null,
+      "severity": null,
+      "slug": "ich-white-spot-disease",
+      "symptoms": [
+        {
+          "_key": "ichwhitespotdisease-symptoms-0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-symptoms-0-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Small white spots like grains of salt scattered over body, fins, and gills (E1)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-symptoms-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-symptoms-1-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Fish scratch against decor, clamp fins, and breathe rapidly."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-symptoms-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-symptoms-2-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Spots multiply as the parasite completes its life cycle in the water."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "tags": null,
+      "timeSensitivity": null,
+      "title": "Ich (White Spot Disease)",
+      "treatment": null,
+      "waterType": "both",
+      "whatNotToDo": [
+        {
+          "_key": "ichwhitespotdisease-whatNotToDo-0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-whatNotToDo-0-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Do not treat saltwater ich with freshwater ich medication — the organisms are different."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-whatNotToDo-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-whatNotToDo-1-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Do not rely on temperature increase alone; sources differ on heat-only protocols — if pairing heat with medication, follow product guidance closely and monitor oxygen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "whatToCheck": [
+        {
+          "_key": "ichwhitespotdisease-whatToCheck-0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-whatToCheck-0-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Check all fish for salt-grain spots — treat the whole tank, not only spotted fish."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-whatToCheck-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-whatToCheck-1-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Confirm freshwater vs marine system — the parasites differ and need different medication."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ichwhitespotdisease-whatToCheck-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ichwhitespotdisease-whatToCheck-2-s",
+              "_type": "span",
+              "marks": [],
+              "text": "Stabilize temperature and improve water quality to support recovery."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "whenToSeekHelp": null
+    },
+    {
+      "_id": "problem-white-spot-disease",
+      "affectedTypes": null,
+      "category": "fish",
+      "causes": [
+        {
+          "_key": "li0",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Ich parasite (Ichthyophthirius multifiliis)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li1",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "New fish introduced without quarantine"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li2",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Temperature stress"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        }
+      ],
+      "claimConfidence": null,
+      "escalation": null,
+      "evidenceSources": null,
+      "excerpt": "Tiny white salt-like grains on the body and fins of fish.",
+      "howToDistinguish": null,
+      "immediateAction": null,
+      "lastReviewedAt": null,
+      "monitoring": null,
+      "prevention": null,
+      "recovery": null,
+      "relatedPosts": [
+        {
+          "_id": "86ba539d-352a-416c-9a7b-5031d396e7a1",
+          "slug": "how-to-change-aquarium-water-without-stressing-fish",
+          "title": "How to Change Aquarium Water Without Stressing Fish"
+        }
+      ],
+      "relatedTools": [
+        {
+          "_id": "BruaGKYCGDRQjkiQDp45hZ",
+          "slug": "water-change",
+          "title": null
+        }
+      ],
+      "reviewStatus": null,
+      "reviewedBy": null,
+      "severity": null,
+      "slug": "white-spot-disease",
+      "symptoms": [
+        {
+          "_key": "li0",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "White dots smaller than 1 mm on body and fins"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li1",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Fish flashing against decor"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li2",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Clamped fins and loss of appetite"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        }
+      ],
+      "tags": null,
+      "timeSensitivity": null,
+      "title": "White Spot Disease (Ich)",
+      "treatment": null,
+      "waterType": null,
+      "whatNotToDo": [
+        {
+          "_key": "li0",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Do not stop treatment early when spots disappear"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li1",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Do not mix incompatible treatments"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li2",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Do not ignore stress factors"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        }
+      ],
+      "whatToCheck": [
+        {
+          "_key": "li0",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Quarantine any new additions"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li1",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Water temperature stability"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        },
+        {
+          "_key": "li2",
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Treatment duration (follow the full lifecycle)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "style": "normal"
+        }
+      ],
+      "whenToSeekHelp": null
+    }
+  ]
+}

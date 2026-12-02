@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "J1Tx0fWCuGNPno99A79Tvf",
+    "title": "Hydra Infestation",
+    "slug": "hydra-infestation",
+    "category": "algae",
+    "waterType": "freshwater",
+    "excerpt": "Small, tentacled freshwater polyps that can sting and kill tiny shrimp fry. They multiply rapidly through budding and are often introduced on plants or live food."
+  },
+  {
+    "_id": "I9bI8W8ZWcEwyIzM9DFYtM",
+    "title": "Planaria Infestation",
+    "slug": "planaria-infestation",
+    "category": "algae",
+    "waterType": null,
+    "excerpt": "Small flatworm pests that multiply rapidly in aquariums. Harmless to adult fish but can attack shrimp fry and compete for food. Often a sign of overfeeding."
+  },
+  {
+    "_id": "problem-aiptasia-infestation",
+    "title": "Aiptasia Infestation",
+    "slug": "problem-aiptasia-infestation",
+    "category": "algae",
+    "waterType": "saltwater",
+    "excerpt": "Pest anemone infestation in reef tanks"
+  },
+  {
+    "_id": "problem-brown-jelly-disease",
+    "title": "Brown Jelly Disease",
+    "slug": "problem-brown-jelly-disease",
+    "category": "algae",
+    "waterType": "both",
+    "excerpt": "Common LPS coral disease causing tissue loss"
+  },
+  {
+    "_id": "problem-coral-bleaching",
+    "title": "Coral Bleaching",
+    "slug": "problem-coral-bleaching",
+    "category": "algae",
+    "waterType": "both",
+    "excerpt": "Stress response causing coral to expel zooxanthellae"
+  },
+  {
+    "_id": "problem-rapid-tissue-necrosis-rtn",
+    "title": "Rapid Tissue Necrosis (RTN)",
+    "slug": "problem-rapid-tissue-necrosis-rtn",
+    "category": "algae",
+    "waterType": "both",
+    "excerpt": "Fast-progressing coral tissue death, typically SPS"
+  },
+  {
+    "_id": "problem-slow-tissue-necrosis-stn",
+    "title": "Slow Tissue Necrosis (STN)",
+    "slug": "problem-slow-tissue-necrosis-stn",
+    "category": "algae",
+    "waterType": "both",
+    "excerpt": "Gradual coral tissue recession"
+  }
+]

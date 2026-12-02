@@ -1,0 +1,142 @@
+URL: https://www.aquamind.life/species/pterophyllum-scalare
+Title: Angelfish: Care, Tank Size & Water Parameters
+H1: Angelfish
+Canonical: https://www.aquamind.life/species/pterophyllum-scalare
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 907
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Schooling
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Common Problems
+Practical Verdict
+Suitable Plants
+Compatible Invertebrates
+Suitable Equipment
+Related Problems
+Related articles
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Angelfish Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Angelfish
+Pterophyllum scalare
+Graceful, tall-bodied cichlid. Semi-aggressive when breeding; pairs may defend territory.
+Care Parameters
+Adult size
+15 cm
+Min tank
+120 L
+Temperature
+24–30°C
+pH
+6–7.5
+GH
+2–12 dGH
+Diet
+Carnivore
+Temperament
+Semi-aggressive
+Water zone
+Middle
+Difficulty
+Intermediate
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Intermediate ; this is a qualification, not a rewritten enum.
+This Intermediate rating should be read against the stored adult size of 15 cm, minimum volume of 120 L, and recorded temperament is Semi-aggressive. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.
+Schooling
+Keep in pairs or small groups.
+Overview
+Angelfish (Pterophyllum scalare) is a freshwater species in the family Cichlidae, grouped as Cichlid. The stored record gives a Intermediate care level, an adult size of about 15 cm, and a minimum aquarium volume of 120 L. The recorded origin is Amazon basin, Peru, Colombia, Brazil.
+Adult Size & Growth
+The database lists an adult size of about 15 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Semi-aggressive. Keep in pairs or small groups. Typical water zone: Middle. The record flags predatory behaviour, so tankmate choice needs particular care.
+Tank Requirements
+Minimum recorded volume is 120 L. Recorded aquarium styles: Predator. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 24 °C–30 °C; pH 6–7.5; GH 2 dGH–12 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Carnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Semi-aggressive. Adult size: about 15 cm. Water type: freshwater. Water zone: Middle. Predatory behaviour is flagged; avoid assuming community safety. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Common Problems
+The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Angelfish (Pterophyllum scalare) is recorded as a Intermediate freshwater species reaching about 15 cm, with a minimum volume of 120 L. Its recorded temperament is Semi-aggressive, and the stored water baseline is temperature 24 °C–30 °C, pH 6–7.5, GH 2 dGH–12 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Suitable Plants
+5
+Bucephalandra
+Care profile for Bucephalandra: low light, low CO₂, intermediate difficulty.
+Bacopa caroliniana
+A hardy, straightforward stem plant with thick, oval leaves on upright stems. One of the easiest background plants, tolerating a wide range of conditions and requiring minimal maintenance.
+Cryptocoryne wendtii
+Care profile for Cryptocoryne wendtii: low-medium light, low CO₂, beginner difficulty.
+Glossostigma
+One of the smallest aquarium plants, forming a dense carpet of tiny green leaves. Requires high light and CO2 to stay compact; Without it, stems stretch upward.
+Staurogyne repens
+Care profile for Staurogyne repens: medium light, low CO₂, beginner difficulty.
+Compatible Invertebrates
+3
+Thai Micro Crab
+A pea-sized, fully aquatic crab - no land zone needed - that perches on driftwood and picks microparticles from the water. Fragile and easily overlooked; keep a group of 3 or more in a mature nano tank, and never expose it to copper or sharp parameter swings.
+Blue Crayfish
+A selectively bred color morph of the red swamp crayfish with brilliant blue coloration. Hardy and active, but will eat plants and harass tank mates.
+Vampire Crab
+A small, semi-terrestrial crab with striking purple coloration and bright yellow eyes. Requires a paludarium setup with both land and water areas.
+Suitable Equipment
+5
+H
+Hang-On-Back Filter
+Internal Filter
+Aquarium Gravel
+Substrate
+CO₂ Cylinder
+CO₂ System
+W
+Wave Maker
+Pump
+Related Problems
+5
+W
+White Spot Disease (Ich)
+Tiny white salt-like grains on the body and fins of fish.
+fish
+D
+Dropsy
+A swollen abdomen with scales standing out like a pinecone is a sign of fluid imbalance, not a single disease. Cause and treatment depend on the species and diagnosis; seek aquatic-veterinary advice.
+fish
+O
+Old Tank Syndrome
+Water quality slowly worsens over months or years despite regular small water changes.
+water
+F
+Fin Rot
+Fins look frayed, ragged or are visibly shrinking with white or red edges.
+fish
+H
+High Ammonia Poisoning
+Elevated ammonia levels cause burns, redness and rapid breathing.
+water
+Related articles
+Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide A practical beginner’s guide to getting started with aquarium fish, from choosing the right tank and fish to setting up the aquarium, cycling the tank, selecting equipment, feeding, and maintaining a healthy aquatic environment. Jul 30, 2026 Setting Up a 40cm Aquarium for Beginners: Step by Step A 40cm tank is the sweet spot for beginners: big enough to be stable, small enough to fit anywhere. Here is a complete, step-by-step setup walkthrough. Jul 30, 2026
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker

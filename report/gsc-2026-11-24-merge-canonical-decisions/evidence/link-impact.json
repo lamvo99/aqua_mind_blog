@@ -1,0 +1,1137 @@
+{
+  "groups": [
+    {
+      "group_id": "W1-01",
+      "label": "Ich / White Spot",
+      "a": {
+        "slug": "ich-white-spot-disease",
+        "url": "https://www.aquamind.life/problems/ich-white-spot-disease",
+        "name": "Ich (White Spot Disease)",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/problems"
+        ],
+        "anchors": [
+          [
+            "Ich (White Spot Disease) 🐠 Fish health The most common fish disease — caused by Ichthyophthirius multifiliis, appearing as small white spots like salt grains. Highly contagious but treatable with temperature increase and medication.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "white-spot-disease",
+        "url": "https://www.aquamind.life/problems/white-spot-disease",
+        "name": "White Spot Disease (Ich)",
+        "inbound_count": 61,
+        "contextual_count": 60,
+        "by_family": {
+          "invertebrates": 13,
+          "other": 1,
+          "species": 47
+        },
+        "sources": [
+          "https://www.aquamind.life/invertebrates/anentome-helena",
+          "https://www.aquamind.life/invertebrates/atyopsis-moluccensis",
+          "https://www.aquamind.life/invertebrates/caridina-blue-tiger",
+          "https://www.aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee",
+          "https://www.aquamind.life/invertebrates/hymenocera-picta",
+          "https://www.aquamind.life/invertebrates/limnopilos-naiyanetri",
+          "https://www.aquamind.life/invertebrates/lysmata-amboinensis",
+          "https://www.aquamind.life/invertebrates/lysmata-wurdemanni",
+          "https://www.aquamind.life/invertebrates/melanoides-tuberculata",
+          "https://www.aquamind.life/invertebrates/nassarius-spp",
+          "https://www.aquamind.life/invertebrates/neritina-natalensis",
+          "https://www.aquamind.life/invertebrates/pomacea-bridgesii",
+          "https://www.aquamind.life/invertebrates/vittina-natalensis",
+          "https://www.aquamind.life/problems",
+          "https://www.aquamind.life/species/amatitlania-nigrofasciata",
+          "https://www.aquamind.life/species/amphiprion-percula",
+          "https://www.aquamind.life/species/andinoacara-pulcher",
+          "https://www.aquamind.life/species/apistogramma-agassizii",
+          "https://www.aquamind.life/species/apistogramma-trifasciata",
+          "https://www.aquamind.life/species/aplocheilus-lineatus",
+          "https://www.aquamind.life/species/betta-imbellis",
+          "https://www.aquamind.life/species/boraras-maculatus",
+          "https://www.aquamind.life/species/botia-almorhae",
+          "https://www.aquamind.life/species/celestichthys-erythromicron",
+          "https://www.aquamind.life/species/chromobotia-macracanthus",
+          "https://www.aquamind.life/species/corydoras-aeneus",
+          "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "https://www.aquamind.life/species/corydoras-trilineatus",
+          "https://www.aquamind.life/species/crossocheilus-oblongus",
+          "https://www.aquamind.life/species/cryptocentrus-cinctus",
+          "https://www.aquamind.life/species/ctenochaetus-strigosus",
+          "https://www.aquamind.life/species/danio-rerio",
+          "https://www.aquamind.life/species/ecsenius-stigmatura",
+          "https://www.aquamind.life/species/garra-rufa",
+          "https://www.aquamind.life/species/gasteropelecus-sternicla",
+          "https://www.aquamind.life/species/hemigrammus-rhodostomus",
+          "https://www.aquamind.life/species/hypancistrus-zebra",
+          "https://www.aquamind.life/species/hyphessobrycon-eques",
+          "https://www.aquamind.life/species/hyphessobrycon-megalopterus",
+          "https://www.aquamind.life/species/hypostomus-plecostomus",
+          "https://www.aquamind.life/species/iriatherina-werneri",
+          "https://www.aquamind.life/species/labidochromis-caeruleus",
+          "https://www.aquamind.life/species/melanotaenia-boesemani",
+          "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+          "https://www.aquamind.life/species/nannostomus-beckfordi",
+          "https://www.aquamind.life/species/nanochromis-parilus",
+          "https://www.aquamind.life/species/oscar",
+          "https://www.aquamind.life/species/otocinclus-affinis",
+          "https://www.aquamind.life/species/panaque-nigrolineatus",
+          "https://www.aquamind.life/species/paracheirodon-innesi",
+          "https://www.aquamind.life/species/parosphromenus-linkei",
+          "https://www.aquamind.life/species/pelvicachromis-pulcher",
+          "https://www.aquamind.life/species/pethia-padamya",
+          "https://www.aquamind.life/species/phenacogrammus-interruptus",
+          "https://www.aquamind.life/species/poecilia-wingei",
+          "https://www.aquamind.life/species/pseudosphromenus-dayi",
+          "https://www.aquamind.life/species/pterapogon-kauderni",
+          "https://www.aquamind.life/species/pterophyllum-scalare",
+          "https://www.aquamind.life/species/synodontis-multipunctatus",
+          "https://www.aquamind.life/species/trichogaster-chuna",
+          "https://www.aquamind.life/species/trigonostigma-espei"
+        ],
+        "anchors": [
+          [
+            "W White Spot Disease (Ich) Tiny white salt-like grains on the body and fins of fish. fish",
+            60
+          ],
+          [
+            "White Spot Disease (Ich) 🐠 Fish health Tiny white salt-like grains on the body and fins of fish.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [
+          "How to Change Aquarium Water Without Stressing Fish"
+        ],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/problems"
+      ],
+      "union_source_count": 61
+    },
+    {
+      "group_id": "W1-02",
+      "label": "Stylophora / Cat's Paw",
+      "a": {
+        "slug": "stylophora-pistillata",
+        "url": "https://www.aquamind.life/corals/stylophora-pistillata",
+        "name": "Stylophora Coral",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Intermediate 🌊 saltwater Stylophora Coral Stylophora pistillata A branching SPS coral with a distinctive fuzzy appearance from extended polyps. Hardy for an SPS coral, making it a good first Acropora-family species. Available in pink, purple, and brown.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Cyanobacteria (Blue-Green Slime)",
+          "Cloudy Water",
+          "High Ammonia Poisoning"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "PAR Meter",
+          "Master Test Kit",
+          "TDS Meter",
+          "Refractometer"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "stylophora-pistillata-catspaw",
+        "url": "https://www.aquamind.life/corals/stylophora-pistillata-catspaw",
+        "name": "Cat's Paw Coral",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Intermediate 🌊 saltwater Cat's Paw Coral Stylophora pistillata A branching SPS coral with rounded tips. Hardy and fast-growing for an SPS. Available in pink, purple, and green.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/corals"
+      ],
+      "union_source_count": 1
+    },
+    {
+      "group_id": "W1-03",
+      "label": "Caulastrea / Candy Cane",
+      "a": {
+        "slug": "caulastrea-furcata",
+        "url": "https://www.aquamind.life/corals/caulastrea-furcata",
+        "name": "Trumpet Coral",
+        "inbound_count": 2,
+        "contextual_count": 1,
+        "by_family": {
+          "collections": 1,
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-reef",
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Beginner Trumpet Coral Caulastrea furcata An LPS coral with trumpet-shaped polyps that extend feeding tentacles at night. Hardy and tolerant, making it suitable for beginners. Available in green, brown, and purple morphs.",
+            1
+          ],
+          [
+            "Trumpet Coral Difficulty: Beginner Reef compatibility: true (as stored) Type: LPS",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Filter Crash",
+          "High Ammonia Poisoning",
+          "Old Tank Syndrome"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Wave Maker",
+          "Protein Skimmer",
+          "LED Aquarium Light",
+          "Internal Filter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "candy-cane-coral",
+        "url": "https://www.aquamind.life/corals/candy-cane-coral",
+        "name": "Candy Cane Coral",
+        "inbound_count": 2,
+        "contextual_count": 1,
+        "by_family": {
+          "collections": 1,
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-reef",
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Beginner Candy Cane Coral Caulastrea furcata Distinctive fleshy polyps on a branching skeleton; great first LPS.",
+            1
+          ],
+          [
+            "Candy Cane Coral Difficulty: Beginner Reef compatibility: true (as stored) Type: LPS",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Cyanobacteria (Blue-Green Slime)",
+          "Cloudy Water",
+          "High Ammonia Poisoning"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Water Test Strips",
+          "Refractometer",
+          "PAR Meter",
+          "Canister Filter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/collections/beginner-reef",
+        "https://www.aquamind.life/corals"
+      ],
+      "union_source_count": 2
+    },
+    {
+      "group_id": "W1-04",
+      "label": "Favia / Honeycomb Brain",
+      "a": {
+        "slug": "honeycomb-brain-coral",
+        "url": "https://www.aquamind.life/corals/honeycomb-brain-coral",
+        "name": "Honeycomb Brain Coral",
+        "inbound_count": 2,
+        "contextual_count": 1,
+        "by_family": {
+          "collections": 1,
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-reef",
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Beginner 🌊 saltwater Honeycomb Brain Coral Favia favus A hardy massive LPS with maze-like grooves; tolerant of less stable conditions.",
+            1
+          ],
+          [
+            "Honeycomb Brain Coral Difficulty: Beginner Reef compatibility: true (as stored) Type: LPS",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Cyanobacteria (Blue-Green Slime)",
+          "Cloudy Water",
+          "Old Tank Syndrome"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "PAR Meter",
+          "Refractometer",
+          "Canister Filter",
+          "Aquarium Thermometer"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "favia-favus",
+        "url": "https://www.aquamind.life/corals/favia-favus",
+        "name": "Favia Brain Coral",
+        "inbound_count": 2,
+        "contextual_count": 1,
+        "by_family": {
+          "collections": 1,
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-reef",
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Beginner Favia Brain Coral Favia favus A classic brain coral with a distinctive honeycomb pattern. Hardy LPS coral available in green, red, and purple. Night-feeding tentacles extend to capture food.",
+            1
+          ],
+          [
+            "Favia Brain Coral Difficulty: Beginner Reef compatibility: true (as stored) Type: LPS",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Filter Crash",
+          "High Ammonia Poisoning",
+          "Low Filter Flow"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Refractometer",
+          "Air Pump",
+          "Internal Filter",
+          "PAR Meter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/collections/beginner-reef",
+        "https://www.aquamind.life/corals"
+      ],
+      "union_source_count": 2
+    },
+    {
+      "group_id": "W1-05",
+      "label": "Pocillopora / Cauliflower",
+      "a": {
+        "slug": "cauliflower-coral",
+        "url": "https://www.aquamind.life/corals/cauliflower-coral",
+        "name": "Cauliflower Coral",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Intermediate Cauliflower Coral Pocillopora damicornis A branching SPS that is hardy by acropora standards; brown bases with pink tips.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Filter Crash",
+          "Old Tank Syndrome",
+          "Low Filter Flow"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Return Pump",
+          "Circulation Pump (Powerhead)",
+          "Refractometer",
+          "Wave Maker"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "pocillopora",
+        "url": "https://www.aquamind.life/corals/pocillopora",
+        "name": "Pocillopora",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/corals"
+        ],
+        "anchors": [
+          [
+            "Intermediate 🌊 saltwater Pocillopora Pocillopora damicornis A branching SPS coral also known as Cauliflower Coral. Relatively hardy for an SPS. Good for beginner SPS keepers.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/corals"
+      ],
+      "union_source_count": 1
+    },
+    {
+      "group_id": "W1-06",
+      "label": "Molly / Short-finned Molly",
+      "a": {
+        "slug": "poecilia-sphenops-molly",
+        "url": "https://www.aquamind.life/species/poecilia-sphenops-molly",
+        "name": "Molly",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Beginner 💧 freshwater Molly Poecilia sphenops A hardy livebearer available in many colors. Tolerates a wide range of water conditions. Breeds readily in captivity.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "poecilia-sphenops",
+        "url": "https://www.aquamind.life/species/poecilia-sphenops",
+        "name": "Short-finned Molly",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Beginner 💧 freshwater Short-finned Molly Poecilia sphenops A versatile livebearer that tolerates hard, even brackish water. Males reach 8 cm while females can grow to 12 cm.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Cloudy Water",
+          "Fish Gasping at Surface",
+          "Low Filter Flow",
+          "Fin Rot",
+          "Dropsy"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Wave Maker",
+          "Hang-On-Back Filter",
+          "Sponge Filter",
+          "Protein Skimmer",
+          "CO₂ Cylinder"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/species"
+      ],
+      "union_source_count": 1
+    },
+    {
+      "group_id": "W1-07",
+      "label": "Hatchetfish / Silver Hatchetfish",
+      "a": {
+        "slug": "gasteropelecus-sternicla-hatchetfish",
+        "url": "https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish",
+        "name": "Hatchetfish",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Intermediate 💧 freshwater Hatchetfish Gasteropelecus sternicla A surface-dwelling fish with a distinctive hatchet-shaped body. Can leap from the water to catch insects. Needs a tight-fitting lid.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "gasteropelecus-sternicla",
+        "url": "https://www.aquamind.life/species/gasteropelecus-sternicla",
+        "name": "Silver Hatchetfish",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Intermediate 💧 freshwater Silver Hatchetfish Gasteropelecus sternicla Care profile for Silver Hatchetfish (Gasteropelecus sternicla): 6.5 cm adult size, 24–28°C, pH 6–7.5, intermediate difficulty.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Old Tank Syndrome",
+          "Temperature Shock",
+          "Low Filter Flow",
+          "White Spot Disease (Ich)",
+          "Cloudy Water"
+        ],
+        "related_posts": [
+          "Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide"
+        ],
+        "suitable_equipment": [
+          "CO₂ Cylinder",
+          "Sponge Filter",
+          "Circulation Pump (Powerhead)",
+          "CO₂ Regulator Kit",
+          "Canister Filter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/species"
+      ],
+      "union_source_count": 1
+    },
+    {
+      "group_id": "W1-08",
+      "label": "Marble Angelfish / Angelfish",
+      "a": {
+        "slug": "pterophyllum-scalare-marble",
+        "url": "https://www.aquamind.life/species/pterophyllum-scalare-marble",
+        "name": "Marble Angelfish",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Beginner 💧 freshwater Marble Angelfish Pterophyllum scalare A selectively bred color variant of the freshwater angelfish with a striking marbled pattern of black, white, and silver. Classic centerpiece fish for community tanks.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Temperature Shock",
+          "Dropsy",
+          "Low Filter Flow",
+          "Fish Gasping at Surface",
+          "Cloudy Water"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [
+          "Air Pump",
+          "Return Pump",
+          "CO₂ Regulator Kit",
+          "Internal Filter",
+          "Sponge Filter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "pterophyllum-scalare",
+        "url": "https://www.aquamind.life/species/pterophyllum-scalare",
+        "name": "Angelfish",
+        "inbound_count": 2,
+        "contextual_count": 1,
+        "by_family": {
+          "posts": 1,
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+          "https://www.aquamind.life/species"
+        ],
+        "anchors": [
+          [
+            "Intermediate 💧 freshwater Angelfish Pterophyllum scalare Graceful, tall-bodied cichlid. Semi-aggressive when breeding; pairs may defend territory.",
+            1
+          ],
+          [
+            "Fish Angelfish Graceful, tall-bodied cichlid. Semi-aggressive when breeding; pairs may defend territory.",
+            1
+          ]
+        ],
+        "related_problems": [
+          "White Spot Disease (Ich)",
+          "Dropsy",
+          "Old Tank Syndrome",
+          "Fin Rot",
+          "High Ammonia Poisoning"
+        ],
+        "related_posts": [
+          "Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide",
+          "Setting Up a 40cm Aquarium for Beginners: Step by Step"
+        ],
+        "suitable_equipment": [
+          "Hang-On-Back Filter",
+          "Internal Filter",
+          "Aquarium Gravel",
+          "CO₂ Cylinder",
+          "Wave Maker"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/species"
+      ],
+      "union_source_count": 2
+    },
+    {
+      "group_id": "W1-09",
+      "label": "Aquasoil / Aquarium Soil",
+      "a": {
+        "slug": "aquarium-soil-substrate",
+        "url": "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+        "name": "Aquarium Soil Substrate",
+        "inbound_count": 89,
+        "contextual_count": 88,
+        "by_family": {
+          "collections": 1,
+          "other": 1,
+          "plants": 30,
+          "species": 57
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/nano-aquarium",
+          "https://www.aquamind.life/equipment",
+          "https://www.aquamind.life/plants/alternanthera-reineckii",
+          "https://www.aquamind.life/plants/amazon-sword",
+          "https://www.aquamind.life/plants/anacharis",
+          "https://www.aquamind.life/plants/anubias-nana-petite",
+          "https://www.aquamind.life/plants/bacopa-caroliniana",
+          "https://www.aquamind.life/plants/blyxa-japonica",
+          "https://www.aquamind.life/plants/bucephalandra",
+          "https://www.aquamind.life/plants/ceratopteris-thalictroides",
+          "https://www.aquamind.life/plants/cryptocoryne-balansae",
+          "https://www.aquamind.life/plants/cryptocoryne-beckettii",
+          "https://www.aquamind.life/plants/cryptocoryne-wendtii",
+          "https://www.aquamind.life/plants/dwarf-hairgrass",
+          "https://www.aquamind.life/plants/flame-moss",
+          "https://www.aquamind.life/plants/hornwort",
+          "https://www.aquamind.life/plants/hydrocotyle-tripartita",
+          "https://www.aquamind.life/plants/java-fern",
+          "https://www.aquamind.life/plants/lilaeopsis-brasiliensis",
+          "https://www.aquamind.life/plants/ludwigia-arcuata",
+          "https://www.aquamind.life/plants/ludwigia-repens",
+          "https://www.aquamind.life/plants/ludwigia-super-red",
+          "https://www.aquamind.life/plants/red-rotala",
+          "https://www.aquamind.life/plants/rotala-indica",
+          "https://www.aquamind.life/plants/rotala-macrandra",
+          "https://www.aquamind.life/plants/rotala-sp-hra",
+          "https://www.aquamind.life/plants/staurogyne-repens",
+          "https://www.aquamind.life/plants/taxiphyllum-alternans",
+          "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+          "https://www.aquamind.life/plants/vallisneria-spiralis",
+          "https://www.aquamind.life/plants/vesicularia-montagnei",
+          "https://www.aquamind.life/plants/water-wisteria",
+          "https://www.aquamind.life/species/amatitlania-nigrofasciata",
+          "https://www.aquamind.life/species/ancistrus-cf-cirrhosus",
+          "https://www.aquamind.life/species/andinoacara-pulcher",
+          "https://www.aquamind.life/species/aphyosemion-australe",
+          "https://www.aquamind.life/species/apistogramma-cacatuoides",
+          "https://www.aquamind.life/species/asian-snakehead",
+          "https://www.aquamind.life/species/betta-imbellis",
+          "https://www.aquamind.life/species/betta-macrostoma",
+          "https://www.aquamind.life/species/betta-splendens",
+          "https://www.aquamind.life/species/biotodoma-cupido",
+          "https://www.aquamind.life/species/boraras-brigittae",
+          "https://www.aquamind.life/species/botia-striata",
+          "https://www.aquamind.life/species/carassius-auratus",
+          "https://www.aquamind.life/species/carinotetraodon-travancoricus",
+          "https://www.aquamind.life/species/celestichthys-erythromicron",
+          "https://www.aquamind.life/species/chromobotia-macracanthus",
+          "https://www.aquamind.life/species/corydoras-aeneus",
+          "https://www.aquamind.life/species/corydoras-panda",
+          "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "https://www.aquamind.life/species/corydoras-sterbai",
+          "https://www.aquamind.life/species/corydoras-trilineatus",
+          "https://www.aquamind.life/species/danio-rerio",
+          "https://www.aquamind.life/species/dwarf-chain-loach",
+          "https://www.aquamind.life/species/geophagus-altifrons",
+          "https://www.aquamind.life/species/gnathonemus-petersii",
+          "https://www.aquamind.life/species/hemigrammus-rhodostomus",
+          "https://www.aquamind.life/species/hypancistrus-zebra",
+          "https://www.aquamind.life/species/hyphessobrycon-amandae",
+          "https://www.aquamind.life/species/hyphessobrycon-eques",
+          "https://www.aquamind.life/species/hyphessobrycon-herbertaxelrodi",
+          "https://www.aquamind.life/species/hyphessobrycon-pulchripinnis",
+          "https://www.aquamind.life/species/hypostomus-plecostomus",
+          "https://www.aquamind.life/species/iriatherina-werneri",
+          "https://www.aquamind.life/species/labidochromis-caeruleus",
+          "https://www.aquamind.life/species/laetacara-curviceps",
+          "https://www.aquamind.life/species/melanotaenia-boesemani",
+          "https://www.aquamind.life/species/melanotaenia-praecox",
+          "https://www.aquamind.life/species/microdevario-kubotai",
+          "https://www.aquamind.life/species/mikrogeophagus-altispinosus",
+          "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+          "https://www.aquamind.life/species/nanochromis-parilus",
+          "https://www.aquamind.life/species/nematobrycon-palmeri",
+          "https://www.aquamind.life/species/oscar",
+          "https://www.aquamind.life/species/panaque-nigrolineatus",
+          "https://www.aquamind.life/species/paracheirodon-axelrodi",
+          "https://www.aquamind.life/species/pethia-conchonius",
+          "https://www.aquamind.life/species/phenacogrammus-interruptus",
+          "https://www.aquamind.life/species/pseudepiplatys-annulatus",
+          "https://www.aquamind.life/species/pseudosphromenus-dayi",
+          "https://www.aquamind.life/species/pseudotropheus-zebra",
+          "https://www.aquamind.life/species/puntigrus-tetrazona",
+          "https://www.aquamind.life/species/sewellia-lineolata",
+          "https://www.aquamind.life/species/sundadanio-axelrodi",
+          "https://www.aquamind.life/species/trichopodus-trichopterus",
+          "https://www.aquamind.life/species/trichopsis-pumila",
+          "https://www.aquamind.life/species/trigonostigma-heteromorpha",
+          "https://www.aquamind.life/species/xiphophorus-maculatus"
+        ],
+        "anchors": [
+          [
+            "A Aquarium Soil Substrate",
+            87
+          ],
+          [
+            "🐠 Substrate Aquarium Soil Substrate Active buffering substrates like ADA Amazonia, Tropica Soil, or Controsoil that lower pH and provide nutrients for planted tanks. Essential for soft-water plant setups.",
+            1
+          ],
+          [
+            "Aquarium Soil Substrate Suitable from 20 L Category: Substrate",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "aquasoil-substrate",
+        "url": "https://www.aquamind.life/equipment/aquasoil-substrate",
+        "name": "Aquasoil Substrate",
+        "inbound_count": 1,
+        "contextual_count": 0,
+        "by_family": {
+          "other": 1
+        },
+        "sources": [
+          "https://www.aquamind.life/equipment"
+        ],
+        "anchors": [
+          [
+            "🐠 Substrate Aquasoil Substrate Active substrate that lowers pH and provides nutrients for planted tanks. Essential for high-tech aquascaping.",
+            1
+          ]
+        ],
+        "related_problems": [],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/equipment"
+      ],
+      "union_source_count": 89
+    },
+    {
+      "group_id": "W1-10",
+      "label": "Cherry Shrimp trade form / Red Cherry",
+      "a": {
+        "slug": "neocaridina-davidi-cherry",
+        "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+        "name": "Cherry Shrimp (Red Trade Form)",
+        "inbound_count": 32,
+        "contextual_count": 31,
+        "by_family": {
+          "collections": 4,
+          "other": 1,
+          "posts": 1,
+          "species": 26
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-freshwater",
+          "https://www.aquamind.life/collections/beginner-invertebrates",
+          "https://www.aquamind.life/collections/nano-aquarium",
+          "https://www.aquamind.life/collections/shrimp-aquarium",
+          "https://www.aquamind.life/invertebrates",
+          "https://www.aquamind.life/posts/20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+          "https://www.aquamind.life/species/aphyosemion-australe",
+          "https://www.aquamind.life/species/apistogramma-trifasciata",
+          "https://www.aquamind.life/species/betta-macrostoma",
+          "https://www.aquamind.life/species/betta-smaragdina",
+          "https://www.aquamind.life/species/boraras-maculatus",
+          "https://www.aquamind.life/species/botia-almorhae",
+          "https://www.aquamind.life/species/bucktooth-parrot",
+          "https://www.aquamind.life/species/corydoras-aeneus",
+          "https://www.aquamind.life/species/corydoras-sterbai",
+          "https://www.aquamind.life/species/corydoras-trilineatus",
+          "https://www.aquamind.life/species/hyphessobrycon-pulchripinnis",
+          "https://www.aquamind.life/species/iriatherina-werneri",
+          "https://www.aquamind.life/species/melanotaenia-boesemani",
+          "https://www.aquamind.life/species/microdevario-kubotai",
+          "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+          "https://www.aquamind.life/species/oscar",
+          "https://www.aquamind.life/species/pangio-kuhlii",
+          "https://www.aquamind.life/species/parosphromenus-linkei",
+          "https://www.aquamind.life/species/peckoltia-compta",
+          "https://www.aquamind.life/species/pethia-padamya",
+          "https://www.aquamind.life/species/poecilia-reticulata",
+          "https://www.aquamind.life/species/poecilia-wingei",
+          "https://www.aquamind.life/species/sundadanio-axelrodi",
+          "https://www.aquamind.life/species/trichopodus-leerii",
+          "https://www.aquamind.life/species/trichopsis-pumila",
+          "https://www.aquamind.life/species/xiphophorus-maculatus"
+        ],
+        "anchors": [
+          [
+            "Cherry Shrimp (Red Trade Form) Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.",
+            25
+          ],
+          [
+            "Beginner 💧 freshwater Cherry Shrimp (Red Trade Form) Neocaridina davidi Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.",
+            1
+          ],
+          [
+            "Cherry Shrimp (Red Trade Form)",
+            1
+          ],
+          [
+            "Invertebrate Cherry Shrimp (Red Trade Form) Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.",
+            1
+          ],
+          [
+            "Cherry Shrimp (Red Trade Form) Freshwater Difficulty: Beginner Group: shrimp",
+            1
+          ],
+          [
+            "Cherry Shrimp (Red Trade Form) Adult size: 3 cm Group: shrimp",
+            1
+          ],
+          [
+            "Cherry Shrimp (Red Trade Form) Freshwater Group: Shrimp Difficulty: Beginner",
+            1
+          ],
+          [
+            "Cherry Shrimp (Red Trade Form) Water: freshwater Group: shrimp",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Fin Rot",
+          "Cloudy Water",
+          "Fish Hiding or Chronic Stress"
+        ],
+        "related_posts": [
+          "The Easiest Aquarium Fish for Beginners",
+          "20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+        ],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "neocaridina-davidi",
+        "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+        "name": "Red Cherry Shrimp",
+        "inbound_count": 22,
+        "contextual_count": 21,
+        "by_family": {
+          "collections": 3,
+          "other": 1,
+          "invertebrates": 2,
+          "posts": 2,
+          "species": 14
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-freshwater",
+          "https://www.aquamind.life/collections/nano-aquarium",
+          "https://www.aquamind.life/collections/shrimp-aquarium",
+          "https://www.aquamind.life/invertebrates",
+          "https://www.aquamind.life/invertebrates/neocaridina-blue-diamond",
+          "https://www.aquamind.life/invertebrates/neocaridina-golden-back-yellow",
+          "https://www.aquamind.life/posts/how-to-cycle-a-shrimp-tank",
+          "https://www.aquamind.life/posts/how-to-set-up-a-neocaridina-shrimp-tank",
+          "https://www.aquamind.life/species/betta-macrostoma",
+          "https://www.aquamind.life/species/botia-almorhae",
+          "https://www.aquamind.life/species/botia-striata",
+          "https://www.aquamind.life/species/corydoras-panda",
+          "https://www.aquamind.life/species/corydoras-pygmaeus",
+          "https://www.aquamind.life/species/epalzeorhynchos-frenatum",
+          "https://www.aquamind.life/species/hyphessobrycon-pulchripinnis",
+          "https://www.aquamind.life/species/malpulutta-kretseri",
+          "https://www.aquamind.life/species/microdevario-kubotai",
+          "https://www.aquamind.life/species/otocinclus-affinis",
+          "https://www.aquamind.life/species/panaqolus-maccus",
+          "https://www.aquamind.life/species/paracheirodon-innesi",
+          "https://www.aquamind.life/species/poecilia-sphenops",
+          "https://www.aquamind.life/species/xiphophorus-maculatus"
+        ],
+        "anchors": [
+          [
+            "Red Cherry Shrimp A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.",
+            14
+          ],
+          [
+            "Invertebrate Red Cherry Shrimp A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.",
+            2
+          ],
+          [
+            "Red Cherry Shrimp",
+            2
+          ],
+          [
+            "Beginner 💧 freshwater Red Cherry Shrimp Neocaridina davidi A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.",
+            1
+          ],
+          [
+            "Red Cherry Shrimp Freshwater Difficulty: Beginner Group: shrimp",
+            1
+          ],
+          [
+            "Red Cherry Shrimp Adult size: 3 cm Group: shrimp",
+            1
+          ],
+          [
+            "Red Cherry Shrimp Freshwater Group: Shrimp Difficulty: Beginner",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Old Tank Syndrome",
+          "Fish Hiding or Chronic Stress",
+          "Fish Gasping at Surface"
+        ],
+        "related_posts": [
+          "How to Set Up a Neocaridina Shrimp Tank From Scratch",
+          "How to Cycle a Shrimp Tank Before Adding Shrimp"
+        ],
+        "suitable_equipment": [
+          "Sponge Filter"
+        ],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/collections/beginner-freshwater",
+        "https://www.aquamind.life/collections/nano-aquarium",
+        "https://www.aquamind.life/collections/shrimp-aquarium",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/species/betta-macrostoma",
+        "https://www.aquamind.life/species/botia-almorhae",
+        "https://www.aquamind.life/species/hyphessobrycon-pulchripinnis",
+        "https://www.aquamind.life/species/microdevario-kubotai",
+        "https://www.aquamind.life/species/xiphophorus-maculatus"
+      ],
+      "union_source_count": 45
+    },
+    {
+      "group_id": "W1-11",
+      "label": "Neritina / Vittina",
+      "a": {
+        "slug": "neritina-natalensis",
+        "url": "https://www.aquamind.life/invertebrates/neritina-natalensis",
+        "name": "Nerite Snail",
+        "inbound_count": 21,
+        "contextual_count": 20,
+        "by_family": {
+          "collections": 2,
+          "other": 1,
+          "posts": 1,
+          "species": 17
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-freshwater",
+          "https://www.aquamind.life/collections/nano-aquarium",
+          "https://www.aquamind.life/invertebrates",
+          "https://www.aquamind.life/posts/20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+          "https://www.aquamind.life/species/apistogramma-trifasciata",
+          "https://www.aquamind.life/species/bucktooth-parrot",
+          "https://www.aquamind.life/species/danio-margaritatus",
+          "https://www.aquamind.life/species/gymnocorymbus-ternetzi",
+          "https://www.aquamind.life/species/hemigrammus-rhodostomus",
+          "https://www.aquamind.life/species/iriatherina-werneri",
+          "https://www.aquamind.life/species/malpulutta-kretseri",
+          "https://www.aquamind.life/species/melanotaenia-boesemani",
+          "https://www.aquamind.life/species/melanotaenia-praecox",
+          "https://www.aquamind.life/species/pangio-kuhlii",
+          "https://www.aquamind.life/species/peckoltia-compta",
+          "https://www.aquamind.life/species/poecilia-sphenops",
+          "https://www.aquamind.life/species/poecilia-wingei",
+          "https://www.aquamind.life/species/puntigrus-tetrazona",
+          "https://www.aquamind.life/species/sphaerichthys-osphromenoides",
+          "https://www.aquamind.life/species/trichopodus-trichopterus",
+          "https://www.aquamind.life/species/trichopsis-pumila"
+        ],
+        "anchors": [
+          [
+            "Nerite Snail The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.",
+            17
+          ],
+          [
+            "Beginner 💧 freshwater Nerite Snail Neritina natalensis The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.",
+            1
+          ],
+          [
+            "Invertebrate Nerite Snail The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.",
+            1
+          ],
+          [
+            "Nerite Snail Freshwater Difficulty: Beginner Group: snail",
+            1
+          ],
+          [
+            "Nerite Snail Adult size: 2.5 cm Group: snail",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Fin Rot",
+          "White Spot Disease (Ich)",
+          "Fish Hiding or Chronic Stress"
+        ],
+        "related_posts": [
+          "20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+        ],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "b": {
+        "slug": "vittina-natalensis",
+        "url": "https://www.aquamind.life/invertebrates/vittina-natalensis",
+        "name": "Zebra Nerite Snail",
+        "inbound_count": 16,
+        "contextual_count": 15,
+        "by_family": {
+          "collections": 1,
+          "other": 1,
+          "species": 14
+        },
+        "sources": [
+          "https://www.aquamind.life/collections/beginner-freshwater",
+          "https://www.aquamind.life/invertebrates",
+          "https://www.aquamind.life/species/betta-imbellis",
+          "https://www.aquamind.life/species/betta-splendens",
+          "https://www.aquamind.life/species/boraras-maculatus",
+          "https://www.aquamind.life/species/celestichthys-erythromicron",
+          "https://www.aquamind.life/species/corydoras-panda",
+          "https://www.aquamind.life/species/crossocheilus-oblongus",
+          "https://www.aquamind.life/species/hemigrammus-bleheri",
+          "https://www.aquamind.life/species/melanotaenia-boesemani",
+          "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+          "https://www.aquamind.life/species/nematobrycon-palmeri",
+          "https://www.aquamind.life/species/paracheirodon-axelrodi",
+          "https://www.aquamind.life/species/paracheirodon-simulans",
+          "https://www.aquamind.life/species/phenacogrammus-interruptus",
+          "https://www.aquamind.life/species/sewellia-lineolata"
+        ],
+        "anchors": [
+          [
+            "Zebra Nerite Snail A striped, hard-working algae grazer that never overpopulates: its eggs are laid all over the glass but only hatch in brackish water, so they simply stay put. Prefers harder water (GH 6-20 dGH) with calcium for a healthy shell; watch for escapes, as it can climb out of open tanks.",
+            14
+          ],
+          [
+            "Beginner 💧 freshwater Zebra Nerite Snail Vittina natalensis A striped, hard-working algae grazer that never overpopulates: its eggs are laid all over the glass but only hatch in brackish water, so they simply stay put. Prefers harder water (GH 6-20 dGH) with calcium for a healthy shell; watch for escapes, as it can climb out of open tanks.",
+            1
+          ],
+          [
+            "Zebra Nerite Snail Freshwater Difficulty: Beginner Group: snail",
+            1
+          ]
+        ],
+        "related_problems": [
+          "Cyanobacteria (Blue-Green Slime)",
+          "Temperature Shock",
+          "White Spot Disease (Ich)"
+        ],
+        "related_posts": [],
+        "suitable_equipment": [],
+        "compatible_equipment": [],
+        "outbound_candidate_links": []
+      },
+      "shared_sources": [
+        "https://www.aquamind.life/collections/beginner-freshwater",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/species/melanotaenia-boesemani"
+      ],
+      "union_source_count": 34
+    }
+  ]
+}

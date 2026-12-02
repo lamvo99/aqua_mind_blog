@@ -1,0 +1,702 @@
+[
+  {
+    "label": "post-baseline-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "baseline-local-post-mobile-r1.json",
+        "score": 85,
+        "lcp": 2830,
+        "cls": 0.145,
+        "tbt": 261
+      },
+      {
+        "file": "baseline-local-post-mobile-r2.json",
+        "score": 82,
+        "lcp": 3118,
+        "cls": 0.145,
+        "tbt": 293
+      },
+      {
+        "file": "baseline-local-post-mobile-r3.json",
+        "score": 84,
+        "lcp": 3058,
+        "cls": 0.145,
+        "tbt": 227
+      },
+      {
+        "file": "baseline-local-post-mobile-r4.json",
+        "score": 87,
+        "lcp": 2851,
+        "cls": 0.145,
+        "tbt": 181
+      },
+      {
+        "file": "baseline-local-post-mobile-r5.json",
+        "score": 71,
+        "lcp": 5301,
+        "cls": 0.145,
+        "tbt": 216
+      }
+    ],
+    "median": {
+      "score": 84,
+      "lcp": 3058,
+      "cls": 0.145,
+      "tbt": 227
+    },
+    "range": {
+      "score": [
+        71,
+        87
+      ],
+      "lcp": [
+        2830,
+        5301
+      ],
+      "cls": [
+        0.145,
+        0.145
+      ],
+      "tbt": [
+        181,
+        293
+      ]
+    }
+  },
+  {
+    "label": "post-font-fix-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "font2-post-mobile-r1.json",
+        "score": 71,
+        "lcp": 3413,
+        "cls": 0,
+        "tbt": 856
+      },
+      {
+        "file": "font2-post-mobile-r2.json",
+        "score": 66,
+        "lcp": 3713,
+        "cls": 0,
+        "tbt": 1146
+      },
+      {
+        "file": "font2-post-mobile-r3.json",
+        "score": 76,
+        "lcp": 3168,
+        "cls": 0,
+        "tbt": 698
+      },
+      {
+        "file": "font2-post-mobile-r4.json",
+        "score": 83,
+        "lcp": 3228,
+        "cls": 0,
+        "tbt": 394
+      },
+      {
+        "file": "font2-post-mobile-r5.json",
+        "score": 86,
+        "lcp": 3283,
+        "cls": 0,
+        "tbt": 278
+      }
+    ],
+    "median": {
+      "score": 76,
+      "lcp": 3283,
+      "cls": 0,
+      "tbt": 698
+    },
+    "range": {
+      "score": [
+        66,
+        86
+      ],
+      "lcp": [
+        3168,
+        3713
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        278,
+        1146
+      ]
+    }
+  },
+  {
+    "label": "posts-baseline-ab-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "ab-baseline-posts-mobile-r1.json",
+        "score": 78,
+        "lcp": 3629,
+        "cls": 0,
+        "tbt": 463
+      },
+      {
+        "file": "ab-baseline-posts-mobile-r2.json",
+        "score": 67,
+        "lcp": 4383,
+        "cls": 0,
+        "tbt": 749
+      },
+      {
+        "file": "ab-baseline-posts-mobile-r3.json",
+        "score": 74,
+        "lcp": 4061,
+        "cls": 0,
+        "tbt": 501
+      },
+      {
+        "file": "ab-baseline-posts-mobile-r4.json",
+        "score": 76,
+        "lcp": 3659,
+        "cls": 0,
+        "tbt": 551
+      },
+      {
+        "file": "ab-baseline-posts-mobile-r5.json",
+        "score": 72,
+        "lcp": 4105,
+        "cls": 0,
+        "tbt": 576
+      }
+    ],
+    "median": {
+      "score": 74,
+      "lcp": 4061,
+      "cls": 0,
+      "tbt": 551
+    },
+    "range": {
+      "score": [
+        67,
+        78
+      ],
+      "lcp": [
+        3629,
+        4383
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        463,
+        749
+      ]
+    }
+  },
+  {
+    "label": "posts-priority-experiment-ab-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "ab-after-posts-mobile-r1.json",
+        "score": 75,
+        "lcp": 3774,
+        "cls": 0,
+        "tbt": 548
+      },
+      {
+        "file": "ab-after-posts-mobile-r2.json",
+        "score": 74,
+        "lcp": 4088,
+        "cls": 0,
+        "tbt": 507
+      },
+      {
+        "file": "ab-after-posts-mobile-r3.json",
+        "score": 76,
+        "lcp": 4046,
+        "cls": 0,
+        "tbt": 446
+      },
+      {
+        "file": "ab-after-posts-mobile-r4.json",
+        "score": 73,
+        "lcp": 4078,
+        "cls": 0,
+        "tbt": 549
+      },
+      {
+        "file": "ab-after-posts-mobile-r5.json",
+        "score": 78,
+        "lcp": 3769,
+        "cls": 0,
+        "tbt": 423
+      }
+    ],
+    "median": {
+      "score": 75,
+      "lcp": 4046,
+      "cls": 0,
+      "tbt": 507
+    },
+    "range": {
+      "score": [
+        73,
+        78
+      ],
+      "lcp": [
+        3769,
+        4088
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        423,
+        549
+      ]
+    }
+  },
+  {
+    "label": "posts-font-only-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "final-posts-mobile-r1.json",
+        "score": 83,
+        "lcp": 3275,
+        "cls": 0,
+        "tbt": 384
+      },
+      {
+        "file": "final-posts-mobile-r2.json",
+        "score": 82,
+        "lcp": 3418,
+        "cls": 0,
+        "tbt": 365
+      },
+      {
+        "file": "final-posts-mobile-r3.json",
+        "score": 74,
+        "lcp": 3695,
+        "cls": 0,
+        "tbt": 597
+      },
+      {
+        "file": "final-posts-mobile-r4.json",
+        "score": 82,
+        "lcp": 4192,
+        "cls": 0,
+        "tbt": 231
+      },
+      {
+        "file": "final-posts-mobile-r5.json",
+        "score": 69,
+        "lcp": 4261,
+        "cls": 0,
+        "tbt": 689
+      }
+    ],
+    "median": {
+      "score": 82,
+      "lcp": 3695,
+      "cls": 0,
+      "tbt": 384
+    },
+    "range": {
+      "score": [
+        69,
+        83
+      ],
+      "lcp": [
+        3275,
+        4261
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        231,
+        689
+      ]
+    }
+  },
+  {
+    "label": "post-final-quiet-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "final-post-mobile-r1.json",
+        "score": 95,
+        "lcp": 2828,
+        "cls": 0,
+        "tbt": 94
+      }
+    ],
+    "median": {
+      "score": 95,
+      "lcp": 2828,
+      "cls": 0,
+      "tbt": 94
+    },
+    "range": {
+      "score": [
+        95,
+        95
+      ],
+      "lcp": [
+        2828,
+        2828
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "label": "home-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "final-home-mobile-r1.json",
+        "score": 96,
+        "lcp": 2636,
+        "cls": 0,
+        "tbt": 123
+      }
+    ],
+    "median": {
+      "score": 96,
+      "lcp": 2636,
+      "cls": 0,
+      "tbt": 123
+    },
+    "range": {
+      "score": [
+        96,
+        96
+      ],
+      "lcp": [
+        2636,
+        2636
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        123,
+        123
+      ]
+    }
+  },
+  {
+    "label": "category-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "final-category-mobile-r1.json",
+        "score": 89,
+        "lcp": 2939,
+        "cls": 0,
+        "tbt": 284
+      }
+    ],
+    "median": {
+      "score": 89,
+      "lcp": 2939,
+      "cls": 0,
+      "tbt": 284
+    },
+    "range": {
+      "score": [
+        89,
+        89
+      ],
+      "lcp": [
+        2939,
+        2939
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        284,
+        284
+      ]
+    }
+  },
+  {
+    "label": "search-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "final-search-mobile-r1.json",
+        "score": 88,
+        "lcp": 2637,
+        "cls": 0,
+        "tbt": 356
+      }
+    ],
+    "median": {
+      "score": 88,
+      "lcp": 2637,
+      "cls": 0,
+      "tbt": 356
+    },
+    "range": {
+      "score": [
+        88,
+        88
+      ],
+      "lcp": [
+        2637,
+        2637
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        356,
+        356
+      ]
+    }
+  },
+  {
+    "label": "prod-post-final-5",
+    "runs": 5,
+    "runsData": [
+      {
+        "file": "prod-final-post-mobile-r1.json",
+        "score": 92,
+        "lcp": 2516,
+        "cls": 0,
+        "tbt": 226
+      },
+      {
+        "file": "prod-final-post-mobile-r2.json",
+        "score": 89,
+        "lcp": 3039,
+        "cls": 0,
+        "tbt": 255
+      },
+      {
+        "file": "prod-final-post-mobile-r3.json",
+        "score": 92,
+        "lcp": 2875,
+        "cls": 0,
+        "tbt": 189
+      },
+      {
+        "file": "prod-final-post-mobile-r4.json",
+        "score": 80,
+        "lcp": 3141,
+        "cls": 0,
+        "tbt": 505
+      },
+      {
+        "file": "prod-final-post-mobile-r5.json",
+        "score": 76,
+        "lcp": 3271,
+        "cls": 0,
+        "tbt": 629
+      }
+    ],
+    "median": {
+      "score": 89,
+      "lcp": 3039,
+      "cls": 0,
+      "tbt": 255
+    },
+    "range": {
+      "score": [
+        76,
+        92
+      ],
+      "lcp": [
+        2516,
+        3271
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        189,
+        629
+      ]
+    }
+  },
+  {
+    "label": "prod-posts-final-3",
+    "runs": 3,
+    "runsData": [
+      {
+        "file": "prod-final-posts-mobile-r1.json",
+        "score": 77,
+        "lcp": 3986,
+        "cls": 0,
+        "tbt": 402
+      },
+      {
+        "file": "prod-final-posts-mobile-r2.json",
+        "score": 74,
+        "lcp": 3966,
+        "cls": 0,
+        "tbt": 526
+      },
+      {
+        "file": "prod-final-posts-mobile-r3.json",
+        "score": 66,
+        "lcp": 4502,
+        "cls": 0,
+        "tbt": 707
+      }
+    ],
+    "median": {
+      "score": 74,
+      "lcp": 3986,
+      "cls": 0,
+      "tbt": 526
+    },
+    "range": {
+      "score": [
+        66,
+        77
+      ],
+      "lcp": [
+        3966,
+        4502
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        402,
+        707
+      ]
+    }
+  },
+  {
+    "label": "prod-home-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "prod-final-home-mobile-r1.json",
+        "score": 96,
+        "lcp": 2201,
+        "cls": 0,
+        "tbt": 198
+      }
+    ],
+    "median": {
+      "score": 96,
+      "lcp": 2201,
+      "cls": 0,
+      "tbt": 198
+    },
+    "range": {
+      "score": [
+        96,
+        96
+      ],
+      "lcp": [
+        2201,
+        2201
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        198,
+        198
+      ]
+    }
+  },
+  {
+    "label": "prod-category-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "prod-final-category-mobile-r1.json",
+        "score": 88,
+        "lcp": 3114,
+        "cls": 0,
+        "tbt": 271
+      }
+    ],
+    "median": {
+      "score": 88,
+      "lcp": 3114,
+      "cls": 0,
+      "tbt": 271
+    },
+    "range": {
+      "score": [
+        88,
+        88
+      ],
+      "lcp": [
+        3114,
+        3114
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        271,
+        271
+      ]
+    }
+  },
+  {
+    "label": "prod-search-final-1",
+    "runs": 1,
+    "runsData": [
+      {
+        "file": "prod-final-search-mobile-r1.json",
+        "score": 89,
+        "lcp": 2200,
+        "cls": 0,
+        "tbt": 206
+      }
+    ],
+    "median": {
+      "score": 89,
+      "lcp": 2200,
+      "cls": 0,
+      "tbt": 206
+    },
+    "range": {
+      "score": [
+        89,
+        89
+      ],
+      "lcp": [
+        2200,
+        2200
+      ],
+      "cls": [
+        0,
+        0
+      ],
+      "tbt": [
+        206,
+        206
+      ]
+    }
+  }
+]

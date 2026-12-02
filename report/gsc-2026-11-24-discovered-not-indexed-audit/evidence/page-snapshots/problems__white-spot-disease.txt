@@ -1,0 +1,57 @@
+URL: https://www.aquamind.life/problems/white-spot-disease
+Fetched: 2026-11-24T09:18:29.681Z
+Title: White Spot Disease (Ich) — Aquarium Problem | AquaMind Blog
+H1: White Spot Disease (Ich)
+Canonical: https://www.aquamind.life/problems/white-spot-disease
+Robots: index, follow
+Status: 200
+Content words: 247
+
+HEADINGS
+Symptoms
+What to check
+Possible causes
+What not to do
+Treatment not yet verified
+Recommended
+Continue learning
+
+TEXT
+Home Problems White Spot Disease (Ich) All problems 🐠 Fish health White Spot Disease (Ich)
+Tiny white salt-like grains on the body and fins of fish.
+Not yet reviewed Urgency not yet classified
+This is general guidance, not a definitive diagnosis. Measure before changing anything, and seek qualified aquatic or veterinary help for severe or spreading disease.
+Symptoms
+White dots smaller than 1 mm on body and fins
+Fish flashing against decor
+Clamped fins and loss of appetite
+What to check
+Quarantine any new additions
+Water temperature stability
+Treatment duration (follow the full lifecycle)
+Possible causes
+Ich parasite (Ichthyophthirius multifiliis)
+New fish introduced without quarantine
+Temperature stress
+What not to do
+Do not stop treatment early when spots disappear
+Do not mix incompatible treatments
+Do not ignore stress factors
+Treatment not yet verified
+No medication, dosage or chemical treatment protocol is provided for this record.
+Triage coverage ( 5 / 11 sections with a state) Symptoms : Draft / in review
+Immediate actions : Not yet researched
+What to check : Draft / in review
+Possible causes : Draft / in review
+What not to do : Draft / in review
+How to distinguish : Not yet researched
+Treatment / correction : Not yet verified
+Recovery : Not yet researched
+Monitoring : Not yet researched
+Escalation / when to seek help : Not yet researched
+Prevention : Not yet researched
+Recommended
+Tool: Water Change Calculator
+Continue learning
+Aquarium problems Learn from real aquarium problems: algae, cloudy water, new-tank syndrome, mini-cycles and water-quality crashes.
+Informational guidance only. It does not replace a definitive diagnosis or professional veterinary advice.

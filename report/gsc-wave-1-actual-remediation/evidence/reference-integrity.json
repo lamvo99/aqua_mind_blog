@@ -1,0 +1,221 @@
+{
+  "checkedAt": "2026-11-26T02:41:04.868Z",
+  "documents": [
+    {
+      "slug": "oscar",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "corydoras-sterbai",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "peckoltia-compta",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "parosphromenus-linkei",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "betta-macrostoma",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "iriatherina-werneri",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "apistogramma-trifasciata",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "boraras-maculatus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "sundadanio-axelrodi",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "malpulutta-kretseri",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "epalzeorhynchos-frenatum",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "botia-almorhae",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "corydoras-pygmaeus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "microdevario-kubotai",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "mikrogeophagus-ramirezi",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "betta-smaragdina",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "panaqolus-maccus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "bucktooth-parrot",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "aphyosemion-australe",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "botia-striata",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "corydoras-aeneus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "corydoras-panda",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "corydoras-trilineatus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "hyphessobrycon-pulchripinnis",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "melanotaenia-boesemani",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "otocinclus-affinis",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "pangio-kuhlii",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "paracheirodon-innesi",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "pethia-padamya",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "poecilia-reticulata",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "poecilia-sphenops",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "poecilia-wingei",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "trichopodus-leerii",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "trichopsis-pumila",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    },
+    {
+      "slug": "xiphophorus-maculatus",
+      "primaryCount": 1,
+      "secondaryCount": 0,
+      "duplicatePrimary": false
+    }
+  ],
+  "counts": {
+    "documents": 35,
+    "withPrimary": 35,
+    "withDuplicatePrimary": 0,
+    "withSecondary": 0
+  }
+}

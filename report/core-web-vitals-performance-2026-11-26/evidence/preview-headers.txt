@@ -1,0 +1,13 @@
+﻿HTTP/1.1 302 Found
+Cache-Control: no-store, max-age=0
+Content-Type: text/plain
+Date: Thu, 26 Nov 2026 16:23:50 GMT
+Location: https://vercel.com/sso-api?url=https%3A%2F%2Faqua-mind-blog-45jw0ogtl-xing-zhuang-s-projects.vercel.app%2F&nonce=13546e345a58a9d6bbc745148aead6f74a06db4e995548cfa664785efb8b8eec
+Server: Vercel
+Set-Cookie: _vercel_sso_nonce=17dbf02fc69e9aaceafb03038a67eec255d5268be096402b; Max-Age=3600; Path=/; Secure; HttpOnly; SameSite=Lax
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Frame-Options: DENY
+X-Robots-Tag: noindex
+X-Vercel-Id: hkg1::ggmbc-1795710230693-1df9411aa4ee
+Transfer-Encoding: chunked
+

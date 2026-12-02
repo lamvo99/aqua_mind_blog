@@ -1,0 +1,39 @@
+Production post-deploy smoke — 2026-11-29
+Domain: https://www.aquamind.life
+Commit: 8a33201d0f6ef9899a4e0af7a061a652b56851bb
+Deployment: 8140717742 (Production, success)
+Deployment URL: https://aqua-mind-blog-o3inmhf2p-xing-zhuang-s-projects.vercel.app
+
+HTTP:
+/ -> 200
+/tools -> 200
+/tools/compatibility-checker -> 200
+/tools/aquarium-water-test-interpreter -> 200
+/tools/aquarium-setup-cost-calculator -> 200
+/problems/diagnose -> 200
+/sitemap.xml -> 200
+/robots.txt -> 200
+
+Canonical:
+/tools/compatibility-checker -> https://www.aquamind.life/tools/compatibility-checker
+/tools/aquarium-water-test-interpreter -> https://www.aquamind.life/tools/aquarium-water-test-interpreter
+/tools/aquarium-setup-cost-calculator -> https://www.aquamind.life/tools/aquarium-setup-cost-calculator
+/problems/diagnose -> https://www.aquamind.life/problems/diagnose
+
+Sitemap: 594 URLs (includes both new tool routes; production content is 3 URLs larger than the local 591 build)
+
+Browser smoke:
+- SOS gasping -> emergency low-oxygen safe-first guidance.
+- SOS white spots -> possible ich/parasite, canonical Ich link, no medication certainty.
+- Compatibility Neon + Harlequin 100 L (default group 6) -> No known conflict; 100% coverage both.
+- Compatibility Neon + Ocellaris Clownfish -> Not recommended (freshwater/saltwater + pH).
+- Water 25 C, pH 7.2, ammonia 0.5 -> urgent review; NH3 0.0045 mg/L (freshwater only).
+- Water saltwater 25 C, pH 7.2/ammonia 0.5 -> no NH3 estimate; pH outside saltwater band.
+- Budget 20 L default -> $299 / $578 / $1,277; monthly $7-$32; electricity 0.72 kWh/day, $45/yr.
+- Budget 10-gallon + starter kit -> $284 / $470 / $962; 13 lines; kit components marked included.
+- Console errors on four utility routes: 0.
+- Mobile 320/390/768/1440: no horizontal overflow on all four routes.
+
+Preview:
+- Deployment 8140551736 for the same commit is 302 -> Vercel SSO; preview access remained blocked.
+- Production deployment was explicitly authorized by the user after the blocker was reported.

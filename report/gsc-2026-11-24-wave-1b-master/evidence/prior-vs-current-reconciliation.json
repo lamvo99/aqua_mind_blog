@@ -1,0 +1,18 @@
+{
+  "priorProductionCheckedAt": "2026-11-24T11:01:22.070Z",
+  "currentProductionCheckedAt": "2026-11-24T16:57:18.417Z",
+  "priorSanityQueriedAt": "2026-11-24T10:58:16.743Z",
+  "currentSanityQueriedAt": "2026-11-24T16:57:23.633Z",
+  "priorSitemapCount": 589,
+  "currentSitemapCount": 589,
+  "priorSitemapQueryCount": 0,
+  "currentSitemapQueryCount": 0,
+  "productionChanges": [],
+  "sanityChanges": [],
+  "inboundChanges": [],
+  "summary": {
+    "productionChangedUrls": 0,
+    "sanityChangedDocs": 0,
+    "inboundChangedTargets": 0
+  }
+}

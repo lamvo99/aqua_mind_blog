@@ -1,0 +1,9 @@
+Live production pre-deploy checks (read-only)
+Base: https://www.aquamind.life
+Deployed commit at time of check: 01e867929dbdc15c1a0a1271b6bf9cba608bf883
+The P1 changes were NOT live during these checks.
+
+/posts                                       200  canonical=https://www.aquamind.life/posts robots="index, follow"
+/posts?category=c%C3%A1%20c%E1%BA%A3nh       200  canonical=https://www.aquamind.life/posts robots="index, follow"
+/plants/java-moss                            404  canonical=https://www.aquamind.life robots="noindex"
+/corals/acan-lords                           404  canonical=https://www.aquamind.life robots="noindex"

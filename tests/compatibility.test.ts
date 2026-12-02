@@ -93,9 +93,30 @@ describe('checkCompatibility', () => {
   })
 
   it('known compatible pair with no other issues → ok severity message', () => {
-    const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compatibleWith: ['a'] })
+    const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compatibleWith: [{ slug: 'a' }] })
     const r = checkCompatibility({ a: A, c }, [{ slug: 'a', count: 1 }, { slug: 'c', count: 1 }], 100)
     expect(r.pairIssues[0].issues.some((i) => i.severity === 'ok')).toBe(true)
+  })
+
+  it('conditional known-compatible pair → qualified info wording, not unconditional', () => {
+    const c = species({
+      _id: 'c', name: 'Compatible', slug: 'c',
+      compatibleWith: [{ slug: 'a', conditions: ['peaceful community tank'], confidence: 'MEDIUM' }],
+    })
+    const r = checkCompatibility({ a: A, c }, [{ slug: 'a', count: 1 }, { slug: 'c', count: 1 }], 100)
+    const compatibilityIssue = r.pairIssues[0].issues.find((i) => i.message.includes('compatible in our database'))
+    expect(compatibilityIssue?.severity).toBe('info')
+    expect(compatibilityIssue?.message).toContain('only under these conditions: peaceful community tank')
+    expect(compatibilityIssue?.message).toContain('Confidence: Medium')
+    expect(compatibilityIssue?.message).not.toContain('marked as known compatible')
+  })
+
+  it('unconditional known-compatible entry without metadata keeps the existing wording', () => {
+    const c = species({ _id: 'c', name: 'Compatible', slug: 'c', compatibleWith: [{ slug: 'a' }] })
+    const r = checkCompatibility({ a: A, c }, [{ slug: 'a', count: 1 }, { slug: 'c', count: 1 }], 100)
+    const compatibilityIssue = r.pairIssues[0].issues.find((i) => i.message.includes('compatible in our database'))
+    expect(compatibilityIssue?.severity).toBe('ok')
+    expect(compatibilityIssue?.message).toBe('Species A and Compatible are marked as known compatible in our database.')
   })
 
   it('unverified pair with no conflicts → explicit info issue about uncertainty', () => {

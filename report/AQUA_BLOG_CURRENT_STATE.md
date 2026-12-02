@@ -1,4 +1,4 @@
-# Aqua Blog — Current State
+﻿# Aqua Blog â€” Current State
 
 ## 1. Executive Summary
 
@@ -31,7 +31,7 @@ The site contains **46 page routes** across blog articles, 5 species/plant/coral
 | Test Framework | Vitest 4.1.10 |
 | Linting | ESLint 8.57.1 + eslint-config-next 14.2.6 |
 | Git Branch | `main` |
-| Git Status | Clean (only `báo_cao.md` untracked) |
+| Git Status | Clean (only `bÃ¡o_cao.md` untracked) |
 
 ---
 
@@ -56,8 +56,8 @@ The site contains **46 page routes** across blog articles, 5 species/plant/coral
 | Email | Resend | API | Active (newsletter) |
 | PWA | Service Worker | Custom route | Registered (sw.js route) |
 | Fonts | Inter + Playfair Display | next/font/google | Active |
-| Animation Libraries | **None** | — | NOT IMPLEMENTED |
-| Framer Motion / GSAP | **None** | — | NOT IMPLEMENTED |
+| Animation Libraries | **None** | â€” | NOT IMPLEMENTED |
+| Framer Motion / GSAP | **None** | â€” | NOT IMPLEMENTED |
 
 ---
 
@@ -65,97 +65,97 @@ The site contains **46 page routes** across blog articles, 5 species/plant/coral
 
 ```
 aqua_mind_blog/
-├── app/                          # Next.js App Router (97 files)
-│   ├── layout.tsx                # Root layout (fonts, navbar, footer, SEO)
-│   ├── page.tsx                  # Home page
-│   ├── loading.tsx               # Root loading state
-│   ├── not-found.tsx             # 404 page
-│   ├── globals.css               # Global styles + Tailwind
-│   ├── manifest.ts               # PWA manifest
-│   ├── robots.ts                 # Robots.txt
-│   ├── sitemap.ts                # Dynamic sitemap
-│   ├── favicon.ico               # Favicon
-│   ├── apple-icon.png            # Apple icon
-│   ├── icon.png                  # Generic icon
-│   ├── logo.png                  # Logo
-│   ├── components/               # Shared UI components (43 files)
-│   │   ├── navbar.tsx            # Sticky nav (client)
-│   │   ├── footer.tsx            # Footer (client)
-│   │   ├── PortableText.tsx      # Rich text renderer (server)
-│   │   ├── PostCard.tsx          # Blog card (server)
-│   │   ├── SearchModal.tsx       # Search overlay (client)
-│   │   ├── Comments.tsx          # Comment system (client)
-│   │   ├── database/             # Database UI (4 files)
-│   │   ├── finder/               # Finder quiz (1 file)
-│   │   ├── learn/                # Learning paths (1 file)
-│   │   ├── problems/             # Diagnosis wizard (1 file)
-│   │   ├── tools/                # Calculators (13 files)
-│   │   └── wiki/                 # Wiki hub (1 file)
-│   ├── api/                      # API routes (4 route files)
-│   │   ├── categories/route.ts
-│   │   ├── comments/route.ts
-│   │   ├── newsletter/route.ts
-│   │   ├── newsletter/confirm/route.ts
-│   │   └── revalidate/route.ts
-│   ├── posts/                    # Blog routes
-│   ├── species/                  # Fish database routes
-│   ├── plants/                   # Plant database routes
-│   ├── corals/                   # Coral database routes
-│   ├── equipment/                # Equipment database routes
-│   ├── invertebrates/            # Invertebrate database routes
-│   ├── problems/                 # Problem solver routes
-│   ├── inspiration/              # Inspiration gallery routes
-│   ├── tools/                    # Calculator tool routes (12 files)
-│   ├── learn/                    # Learning path routes
-│   ├── styles/                   # Aquascaping style guide routes
-│   ├── finder/                   # Species finder quiz
-│   ├── setup-planner/            # Tank setup planner
-│   ├── wiki/                     # Wiki hub
-│   ├── database/                 # Database hub
-│   ├── search/                   # Search page
-│   ├── about/                    # About page
-│   ├── contact/                  # Contact page
-│   ├── start-here/               # Beginner journey
-│   ├── category/                 # Category pages
-│   ├── feed.xml/                 # RSS feed route
-│   ├── llms.txt/                 # LLM sitemap route
-│   ├── sw.js/                    # Service worker route
-│   └── studio/                   # Embedded Sanity Studio
-├── lib/                          # Business logic & data layer (31 files)
-│   ├── sanity.ts                 # Browser Sanity client
-│   ├── sanity-server.ts          # Server Sanity client (with token)
-│   ├── posts.ts                  # Post queries
-│   ├── database.ts               # Database queries
-│   ├── search.ts                 # Search queries
-│   ├── categories.ts             # Category groups
-│   ├── compare.ts                # Comparison logic
-│   ├── related.ts                # Related resources
-│   ├── navigation.ts             # Navigation config
-│   ├── styles.ts                 # Aquascaping styles data
-│   ├── diagnosis.ts              # Diagnosis logic
-│   ├── finder.ts                 # Finder quiz logic
-│   ├── newsletter.ts             # Newsletter token logic
-│   ├── cookie-consent.ts         # Cookie consent hook
-│   ├── store.ts                  # Client state hooks
-│   ├── utils.ts                  # Utility functions
-│   ├── scrollRestoration.ts      # Scroll restoration helpers
-│   ├── calculators/              # Calculator logic (12 files)
-│   ├── i18n/strings.ts           # String constants
-│   └── seo/jsonld.tsx            # JSON-LD generators
-├── sanity/                       # Sanity configuration (17 files)
-│   ├── env.ts                    # Environment variables
-│   ├── structure.ts              # Desk structure
-│   └── schemaTypes/              # 14 schema definitions
-├── tests/                        # Test files (23 files)
-├── scripts/                      # Data scripts (44 files)
-├── public/                       # Static assets (11 files)
-├── next.config.js                # Next.js config
-├── tailwind.config.ts            # Tailwind config
-├── postcss.config.mjs            # PostCSS config
-├── tsconfig.json                 # TypeScript config
-├── vitest.config.ts              # Test config
-├── .eslintrc.json                # ESLint config
-└── package.json                  # Dependencies
+â”œâ”€â”€ app/                          # Next.js App Router (97 files)
+â”‚   â”œâ”€â”€ layout.tsx                # Root layout (fonts, navbar, footer, SEO)
+â”‚   â”œâ”€â”€ page.tsx                  # Home page
+â”‚   â”œâ”€â”€ loading.tsx               # Root loading state
+â”‚   â”œâ”€â”€ not-found.tsx             # 404 page
+â”‚   â”œâ”€â”€ globals.css               # Global styles + Tailwind
+â”‚   â”œâ”€â”€ manifest.ts               # PWA manifest
+â”‚   â”œâ”€â”€ robots.ts                 # Robots.txt
+â”‚   â”œâ”€â”€ sitemap.ts                # Dynamic sitemap
+â”‚   â”œâ”€â”€ favicon.ico               # Favicon
+â”‚   â”œâ”€â”€ apple-icon.png            # Apple icon
+â”‚   â”œâ”€â”€ icon.png                  # Generic icon
+â”‚   â”œâ”€â”€ logo.png                  # Logo
+â”‚   â”œâ”€â”€ components/               # Shared UI components (43 files)
+â”‚   â”‚   â”œâ”€â”€ navbar.tsx            # Sticky nav (client)
+â”‚   â”‚   â”œâ”€â”€ footer.tsx            # Footer (client)
+â”‚   â”‚   â”œâ”€â”€ PortableText.tsx      # Rich text renderer (server)
+â”‚   â”‚   â”œâ”€â”€ PostCard.tsx          # Blog card (server)
+â”‚   â”‚   â”œâ”€â”€ SearchModal.tsx       # Search overlay (client)
+â”‚   â”‚   â”œâ”€â”€ Comments.tsx          # Comment system (client)
+â”‚   â”‚   â”œâ”€â”€ database/             # Database UI (4 files)
+â”‚   â”‚   â”œâ”€â”€ finder/               # Finder quiz (1 file)
+â”‚   â”‚   â”œâ”€â”€ learn/                # Learning paths (1 file)
+â”‚   â”‚   â”œâ”€â”€ problems/             # Diagnosis wizard (1 file)
+â”‚   â”‚   â”œâ”€â”€ tools/                # Calculators (13 files)
+â”‚   â”‚   â””â”€â”€ wiki/                 # Wiki hub (1 file)
+â”‚   â”œâ”€â”€ api/                      # API routes (4 route files)
+â”‚   â”‚   â”œâ”€â”€ categories/route.ts
+â”‚   â”‚   â”œâ”€â”€ comments/route.ts
+â”‚   â”‚   â”œâ”€â”€ newsletter/route.ts
+â”‚   â”‚   â”œâ”€â”€ newsletter/confirm/route.ts
+â”‚   â”‚   â””â”€â”€ revalidate/route.ts
+â”‚   â”œâ”€â”€ posts/                    # Blog routes
+â”‚   â”œâ”€â”€ species/                  # Fish database routes
+â”‚   â”œâ”€â”€ plants/                   # Plant database routes
+â”‚   â”œâ”€â”€ corals/                   # Coral database routes
+â”‚   â”œâ”€â”€ equipment/                # Equipment database routes
+â”‚   â”œâ”€â”€ invertebrates/            # Invertebrate database routes
+â”‚   â”œâ”€â”€ problems/                 # Problem solver routes
+â”‚   â”œâ”€â”€ inspiration/              # Inspiration gallery routes
+â”‚   â”œâ”€â”€ tools/                    # Calculator tool routes (12 files)
+â”‚   â”œâ”€â”€ learn/                    # Learning path routes
+â”‚   â”œâ”€â”€ styles/                   # Aquascaping style guide routes
+â”‚   â”œâ”€â”€ finder/                   # Species finder quiz
+â”‚   â”œâ”€â”€ setup-planner/            # Tank setup planner
+â”‚   â”œâ”€â”€ wiki/                     # Wiki hub
+â”‚   â”œâ”€â”€ database/                 # Database hub
+â”‚   â”œâ”€â”€ search/                   # Search page
+â”‚   â”œâ”€â”€ about/                    # About page
+â”‚   â”œâ”€â”€ contact/                  # Contact page
+â”‚   â”œâ”€â”€ start-here/               # Beginner journey
+â”‚   â”œâ”€â”€ category/                 # Category pages
+â”‚   â”œâ”€â”€ feed.xml/                 # RSS feed route
+â”‚   â”œâ”€â”€ llms.txt/                 # LLM sitemap route
+â”‚   â”œâ”€â”€ sw.js/                    # Service worker route
+â”‚   â””â”€â”€ studio/                   # Embedded Sanity Studio
+â”œâ”€â”€ lib/                          # Business logic & data layer (31 files)
+â”‚   â”œâ”€â”€ sanity.ts                 # Browser Sanity client
+â”‚   â”œâ”€â”€ sanity-server.ts          # Server Sanity client (with token)
+â”‚   â”œâ”€â”€ posts.ts                  # Post queries
+â”‚   â”œâ”€â”€ database.ts               # Database queries
+â”‚   â”œâ”€â”€ search.ts                 # Search queries
+â”‚   â”œâ”€â”€ categories.ts             # Category groups
+â”‚   â”œâ”€â”€ compare.ts                # Comparison logic
+â”‚   â”œâ”€â”€ related.ts                # Related resources
+â”‚   â”œâ”€â”€ navigation.ts             # Navigation config
+â”‚   â”œâ”€â”€ styles.ts                 # Aquascaping styles data
+â”‚   â”œâ”€â”€ diagnosis.ts              # Diagnosis logic
+â”‚   â”œâ”€â”€ finder.ts                 # Finder quiz logic
+â”‚   â”œâ”€â”€ newsletter.ts             # Newsletter token logic
+â”‚   â”œâ”€â”€ cookie-consent.ts         # Cookie consent hook
+â”‚   â”œâ”€â”€ store.ts                  # Client state hooks
+â”‚   â”œâ”€â”€ utils.ts                  # Utility functions
+â”‚   â”œâ”€â”€ scrollRestoration.ts      # Scroll restoration helpers
+â”‚   â”œâ”€â”€ calculators/              # Calculator logic (12 files)
+â”‚   â”œâ”€â”€ i18n/strings.ts           # String constants
+â”‚   â””â”€â”€ seo/jsonld.tsx            # JSON-LD generators
+â”œâ”€â”€ sanity/                       # Sanity configuration (17 files)
+â”‚   â”œâ”€â”€ env.ts                    # Environment variables
+â”‚   â”œâ”€â”€ structure.ts              # Desk structure
+â”‚   â””â”€â”€ schemaTypes/              # 14 schema definitions
+â”œâ”€â”€ tests/                        # Test files (23 files)
+â”œâ”€â”€ scripts/                      # Data scripts (44 files)
+â”œâ”€â”€ public/                       # Static assets (11 files)
+â”œâ”€â”€ next.config.js                # Next.js config
+â”œâ”€â”€ tailwind.config.ts            # Tailwind config
+â”œâ”€â”€ postcss.config.mjs            # PostCSS config
+â”œâ”€â”€ tsconfig.json                 # TypeScript config
+â”œâ”€â”€ vitest.config.ts              # Test config
+â”œâ”€â”€ .eslintrc.json                # ESLint config
+â””â”€â”€ package.json                  # Dependencies
 ```
 
 ### /app/components
@@ -163,33 +163,33 @@ aqua_mind_blog/
 **Purpose**: Shared UI components used across pages.
 
 **Key components**:
-- `navbar.tsx` — Sticky navigation with mobile hamburger, database dropdown, search, dark mode toggle
-- `footer.tsx` — 4-column footer with newsletter signup
-- `PortableText.tsx` — Custom Sanity Portable Text renderer (headings, lists, images, code blocks)
-- `PostCard.tsx` — Blog article card with image, categories, reading time
-- `SearchModal.tsx` — Full-screen search overlay with debounced GROQ queries
-- `Comments.tsx` — Comment form + list with moderation support
-- `CookieConsentBanner.tsx` — GDPR cookie consent dialog
-- `TableOfContents.tsx` — Sticky sidebar ToC with IntersectionObserver
-- `ReadingProgress.tsx` — Fixed scroll progress bar
-- `LikeBookmark.tsx` — Like/bookmark toggles with localStorage
-- `SocialShare.tsx` — Facebook/X/Pinterest share buttons
-- `NewsletterSection.tsx` — Newsletter signup with success/error states
+- `navbar.tsx` â€” Sticky navigation with mobile hamburger, database dropdown, search, dark mode toggle
+- `footer.tsx` â€” 4-column footer with newsletter signup
+- `PortableText.tsx` â€” Custom Sanity Portable Text renderer (headings, lists, images, code blocks)
+- `PostCard.tsx` â€” Blog article card with image, categories, reading time
+- `SearchModal.tsx` â€” Full-screen search overlay with debounced GROQ queries
+- `Comments.tsx` â€” Comment form + list with moderation support
+- `CookieConsentBanner.tsx` â€” GDPR cookie consent dialog
+- `TableOfContents.tsx` â€” Sticky sidebar ToC with IntersectionObserver
+- `ReadingProgress.tsx` â€” Fixed scroll progress bar
+- `LikeBookmark.tsx` â€” Like/bookmark toggles with localStorage
+- `SocialShare.tsx` â€” Facebook/X/Pinterest share buttons
+- `NewsletterSection.tsx` â€” Newsletter signup with success/error states
 
 ### /lib
 
 **Purpose**: Business logic, data fetching, utilities.
 
 **Key files**:
-- `sanity.ts` — Browser Sanity client (useCdn: true)
-- `sanity-server.ts` — Server Sanity client (useCdn: false, with API token)
-- `posts.ts` — 6 GROQ query functions for blog posts
-- `database.ts` — 6 GROQ query functions for database entities
-- `search.ts` — Cross-schema search via GROQ match
-- `calculators/` — 12 calculator logic modules
-- `diagnosis.ts` — Symptom-based problem matching algorithm
-- `finder.ts` — Multi-step species matching algorithm
-- `styles.ts` — 8 aquascaping style definitions (hardcoded)
+- `sanity.ts` â€” Browser Sanity client (useCdn: true)
+- `sanity-server.ts` â€” Server Sanity client (useCdn: false, with API token)
+- `posts.ts` â€” 6 GROQ query functions for blog posts
+- `database.ts` â€” 6 GROQ query functions for database entities
+- `search.ts` â€” Cross-schema search via GROQ match
+- `calculators/` â€” 12 calculator logic modules
+- `diagnosis.ts` â€” Symptom-based problem matching algorithm
+- `finder.ts` â€” Multi-step species matching algorithm
+- `styles.ts` â€” 8 aquascaping style definitions (hardcoded)
 
 ### /sanity
 
@@ -222,10 +222,10 @@ aqua_mind_blog/
 | `/invertebrates/[slug]` | Invertebrate detail | Care parameters | IMPLEMENTED | Sanity (invertebrate) | Yes | revalidate=3600 |
 | `/problems` | Problem hub | Problem cards grouped by category | IMPLEMENTED | Sanity (problem) | Yes | revalidate=300 |
 | `/problems/[slug]` | Problem detail | Symptoms, causes, what to check | IMPLEMENTED | Sanity (problem) | Yes | revalidate=3600 |
-| `/problems/diagnose` | Diagnosis wizard | Symptom picker → ranked results | IMPLEMENTED | Sanity (problems) | Yes | revalidate=86400 |
+| `/problems/diagnose` | Diagnosis wizard | Symptom picker â†’ ranked results | IMPLEMENTED | Sanity (problems) | Yes | revalidate=86400 |
 | `/inspiration` | Inspiration gallery | Filterable grid | IMPLEMENTED | Sanity (inspiration) | Yes | revalidate=300 |
 | `/inspiration/[slug]` | Inspiration detail | Style, plants, equipment | IMPLEMENTED | Sanity (inspiration) | Yes | revalidate=3600 |
-| `/finder` | Species finder | 4-step quiz → matched species | IMPLEMENTED | Sanity (species, plant, coral) | Yes | revalidate=86400 |
+| `/finder` | Species finder | 4-step quiz â†’ matched species | IMPLEMENTED | Sanity (species, plant, coral) | Yes | revalidate=86400 |
 | `/setup-planner` | Setup planner | 3-step personalized checklist | IMPLEMENTED | Client-side | Yes | Static |
 | `/wiki` | Wiki hub | Unified searchable database | IMPLEMENTED | Sanity (all 5 types) | Yes | revalidate=300 |
 | `/learn` | Learning paths | Collection cards | IMPLEMENTED | Sanity (collection) | Yes | revalidate=86400 |
@@ -234,7 +234,7 @@ aqua_mind_blog/
 | `/tools` | Tools hub | Tool cards grid | IMPLEMENTED | Static | Yes | Static |
 | `/tools/aquarium-volume` | Volume calculator | Tank volume calc | IMPLEMENTED | Client-side | Yes | Static |
 | `/tools/water-change` | Water change | Water change calculator | IMPLEMENTED | Client-side | Yes | Static |
-| `/tools/co2` | CO₂ estimator | KH/pH → CO₂ | IMPLEMENTED | Client-side | Yes | Static |
+| `/tools/co2` | COâ‚‚ estimator | KH/pH â†’ COâ‚‚ | IMPLEMENTED | Client-side | Yes | Static |
 | `/tools/dosing` | Dosing calculator | Medication/fertilizer dosing | IMPLEMENTED | Client-side | Yes | Static |
 | `/tools/pump-flow` | Pump flow | Filter/pump flow rate | IMPLEMENTED | Client-side | Yes | Static |
 | `/tools/salt-mixing` | Salt mixing | Marine salt calculator | IMPLEMENTED | Client-side | Yes | Static |
@@ -264,58 +264,58 @@ aqua_mind_blog/
 
 ```
 HOME (app/page.tsx)
-│
-├── RootLayout (app/layout.tsx)
-│   ├── Navbar (client)
-│   ├── <main>
-│   ├── Footer (client)
-│   ├── BackToTop (client)
-│   ├── CookieConsentBanner (client)
-│   ├── CookieSettings (client)
-│   ├── JsonLd (websiteSchema)
-│   ├── JsonLd (organizationSchema)
-│   └── RegisterSW (client)
-│
-├── Hero Section
-│   ├── Gradient background (aqua-50 → white → ocean-50)
-│   ├── Decorative blur circles (2x)
-│   ├── Badge (Sparkles icon + tagline)
-│   ├── H1 title + gradient subtitle
-│   ├── Description paragraph
-│   └── CTA buttons (Explore Articles + About Us)
-│
-├── Featured Posts Section
-│   ├── Section header (title + "View all" link)
-│   └── PostCard grid (max 3, first featured = col-span-2)
-│
-├── Categories Section
-│   ├── Section header (title + description)
-│   └── Category cards grid (2-4 cols)
-│       ├── Droplets icon
-│       ├── Category title
-│       └── Description (line-clamp-2)
-│
-├── Discover Section
-│   ├── Section header (title + description)
-│   └── Surface cards grid (2-3 cols)
-│       ├── Database (Fish, Plants, Corals, Equipment, Invertebrates)
-│       ├── Problems (Diagnose symptoms & find solutions)
-│       ├── Tools (Calculators, planners & compatibility checker)
-│       ├── Inspiration (Aquascaping galleries with species links)
-│       ├── Learning Paths (Structured step-by-step guides)
-│       └── Wiki (Unified search across all database entries)
-│
-├── Finder CTA Section
-│   ├── Gradient background card
-│   ├── Title + description
-│   └── CTA button → /finder
-│
-├── Latest Posts Section
-│   ├── Section header
-│   └── PostCard grid (6 posts, 1-3 cols)
-│
-└── Newsletter Section
-    └── NewsletterSection (client)
+â”‚
+â”œâ”€â”€ RootLayout (app/layout.tsx)
+â”‚   â”œâ”€â”€ Navbar (client)
+â”‚   â”œâ”€â”€ <main>
+â”‚   â”œâ”€â”€ Footer (client)
+â”‚   â”œâ”€â”€ BackToTop (client)
+â”‚   â”œâ”€â”€ CookieConsentBanner (client)
+â”‚   â”œâ”€â”€ CookieSettings (client)
+â”‚   â”œâ”€â”€ JsonLd (websiteSchema)
+â”‚   â”œâ”€â”€ JsonLd (organizationSchema)
+â”‚   â””â”€â”€ RegisterSW (client)
+â”‚
+â”œâ”€â”€ Hero Section
+â”‚   â”œâ”€â”€ Gradient background (aqua-50 â†’ white â†’ ocean-50)
+â”‚   â”œâ”€â”€ Decorative blur circles (2x)
+â”‚   â”œâ”€â”€ Badge (Sparkles icon + tagline)
+â”‚   â”œâ”€â”€ H1 title + gradient subtitle
+â”‚   â”œâ”€â”€ Description paragraph
+â”‚   â””â”€â”€ CTA buttons (Explore Articles + About Us)
+â”‚
+â”œâ”€â”€ Featured Posts Section
+â”‚   â”œâ”€â”€ Section header (title + "View all" link)
+â”‚   â””â”€â”€ PostCard grid (max 3, first featured = col-span-2)
+â”‚
+â”œâ”€â”€ Categories Section
+â”‚   â”œâ”€â”€ Section header (title + description)
+â”‚   â””â”€â”€ Category cards grid (2-4 cols)
+â”‚       â”œâ”€â”€ Droplets icon
+â”‚       â”œâ”€â”€ Category title
+â”‚       â””â”€â”€ Description (line-clamp-2)
+â”‚
+â”œâ”€â”€ Discover Section
+â”‚   â”œâ”€â”€ Section header (title + description)
+â”‚   â””â”€â”€ Surface cards grid (2-3 cols)
+â”‚       â”œâ”€â”€ Database (Fish, Plants, Corals, Equipment, Invertebrates)
+â”‚       â”œâ”€â”€ Problems (Diagnose symptoms & find solutions)
+â”‚       â”œâ”€â”€ Tools (Calculators, planners & compatibility checker)
+â”‚       â”œâ”€â”€ Inspiration (Aquascaping galleries with species links)
+â”‚       â”œâ”€â”€ Learning Paths (Structured step-by-step guides)
+â”‚       â””â”€â”€ Wiki (Unified search across all database entries)
+â”‚
+â”œâ”€â”€ Finder CTA Section
+â”‚   â”œâ”€â”€ Gradient background card
+â”‚   â”œâ”€â”€ Title + description
+â”‚   â””â”€â”€ CTA button â†’ /finder
+â”‚
+â”œâ”€â”€ Latest Posts Section
+â”‚   â”œâ”€â”€ Section header
+â”‚   â””â”€â”€ PostCard grid (6 posts, 1-3 cols)
+â”‚
+â””â”€â”€ Newsletter Section
+    â””â”€â”€ NewsletterSection (client)
 ```
 
 ### Hero Section
@@ -436,7 +436,7 @@ HOME (app/page.tsx)
 | Component | File | Client | Used By | Reusable | Animations | Responsive | Accessibility | Status |
 |---|---|---|---|---|---|---|---|---|
 | navbar | app/components/navbar.tsx | Yes | layout.tsx | Global | Yes (transitions) | Yes (mobile menu) | Yes (aria, keyboard) | IMPLEMENTED |
-| footer | app/components/footer.tsx | Yes | layout.tsx | Global | Yes (transitions) | Yes (4-col → 1-col) | Yes (labels) | IMPLEMENTED |
+| footer | app/components/footer.tsx | Yes | layout.tsx | Global | Yes (transitions) | Yes (4-col â†’ 1-col) | Yes (labels) | IMPLEMENTED |
 | BackToTop | app/components/BackToTop.tsx | Yes | layout.tsx | Global | Yes (fade+slide) | N/A (fixed) | Yes (aria-label) | IMPLEMENTED |
 | Breadcrumb | app/components/Breadcrumb.tsx | No | 20+ pages | Yes | Yes (color transition) | N/A (inline) | Yes (aria-label) | IMPLEMENTED |
 | CategoryFilterModal | app/components/CategoryFilterModal.tsx | Yes | PostsPageClient | Blog | Yes (backdrop blur) | Yes | Yes (dialog, focus trap) | IMPLEMENTED |
@@ -481,10 +481,10 @@ HOME (app/page.tsx)
 
 ### Component Issues Found
 
-1. **No duplicated components** — each component has a single, clear responsibility
-2. **No unused components** — all components are imported by at least one page
-3. **Large components**: `navbar.tsx` (~280 lines), `WikiHub.tsx` (~300 lines), `DatabaseGrid.tsx` (~250 lines), `FinderQuiz.tsx` (~250 lines) — could benefit from splitting but not critical
-4. **`RegisterSW.tsx` renders null** — only has side effect (service worker registration), decorative only
+1. **No duplicated components** â€” each component has a single, clear responsibility
+2. **No unused components** â€” all components are imported by at least one page
+3. **Large components**: `navbar.tsx` (~280 lines), `WikiHub.tsx` (~300 lines), `DatabaseGrid.tsx` (~250 lines), `FinderQuiz.tsx` (~250 lines) â€” could benefit from splitting but not critical
+4. **`RegisterSW.tsx` renders null** â€” only has side effect (service worker registration), decorative only
 
 ---
 
@@ -607,7 +607,7 @@ The navbar (`app/components/navbar.tsx`) is a `"use client"` component rendered 
 - Logo: Yes (text-based "AquaMind" with Droplets icon)
 - Navigation links: Start Here, Articles, Learn Paths, Tools, Database (dropdown), Problems, Inspiration, Finder, About
 - Active state: Yes (`text-aqua-600 dark:text-aqua-400` when pathname matches)
-- Mobile menu: Yes (hamburger → slide-down menu, `lg:hidden`/`lg:flex`)
+- Mobile menu: Yes (hamburger â†’ slide-down menu, `lg:hidden`/`lg:flex`)
 - Sticky: Yes (`sticky top-0 z-50`)
 - Scroll behavior: `backdrop-blur` on scroll (CSS)
 - Search: Yes (opens SearchModal)
@@ -618,7 +618,7 @@ The navbar (`app/components/navbar.tsx`) is a `"use client"` component rendered 
 - Keyboard navigation: Yes (Tab, Escape)
 - Animation: CSS transitions on hover/focus states
 
-### Header animation: **PARTIAL** — CSS transitions only, no entrance/scroll animation
+### Header animation: **PARTIAL** â€” CSS transitions only, no entrance/scroll animation
 
 ---
 
@@ -626,10 +626,10 @@ The navbar (`app/components/navbar.tsx`) is a `"use client"` component rendered 
 
 ### Footer features verified
 
-- Navigation links: Yes — 5-column layout: Brand, Learn (Start Here, Learning Paths, Articles), Explore (Database, Wiki, Fish, Plants, Corals, Invertebrates, Equipment), Solve & Tools (Problems, Tools, Inspiration, Finder Quiz), Newsletter
-- Social links: **NOT IMPLEMENTED** — no social media links in footer
+- Navigation links: Yes â€” 5-column layout: Brand, Learn (Start Here, Learning Paths, Articles), Explore (Database, Wiki, Fish, Plants, Corals, Invertebrates, Equipment), Solve & Tools (Problems, Tools, Inspiration, Finder Quiz), Newsletter
+- Social links: **NOT IMPLEMENTED** â€” no social media links in footer
 - Newsletter: Yes (inline signup form in footer)
-- Copyright: Yes ("© 2026 AquaMind. All rights reserved.")
+- Copyright: Yes ("Â© 2026 AquaMind. All rights reserved.")
 - Legal links: Yes (Privacy Policy, Terms of Service, Cookie Policy)
 - Responsive layout: Yes (`grid-cols-1 md:grid-cols-2 lg:grid-cols-5`)
 - Accessibility: `htmlFor`/`id` on email input, `sr-only` label
@@ -699,18 +699,18 @@ The navbar (`app/components/navbar.tsx`) is a `"use client"` component rendered 
 
 ```
 Sanity Content Lake
-    ↓
+    â†“
 @sanity/client (7.25.0)
-    ↓
+    â†“
 lib/sanity.ts (browser, useCdn: true)
 lib/sanity-server.ts (server, useCdn: false, with token)
-    ↓
+    â†“
 lib/posts.ts / lib/database.ts / lib/search.ts
-    ↓
+    â†“
 Server Components (page.tsx files)
-    ↓
+    â†“
 UI Components
-    ↓
+    â†“
 Rendered HTML
 ```
 
@@ -751,13 +751,13 @@ Rendered HTML
 | publishedAt | datetime | Yes | Default: now |
 | updatedAt | datetime | No | |
 | status | string | No | draft/published, default: draft |
-| author | reference → author | No | |
-| categories | array → reference[] → category | No | |
+| author | reference â†’ author | No | |
+| categories | array â†’ reference[] â†’ category | No | |
 | mainImage | image (hotspot) | No | |
 | body | array (block + image + code) | No | |
 | tags | array of string | No | |
 | isFeatured | boolean | No | Default: false |
-| relatedPosts | array → reference[] → post | No | |
+| relatedPosts | array â†’ reference[] â†’ post | No | |
 | seo | object (metaTitle, metaDescription, ogImage) | No | |
 
 ### Author
@@ -780,7 +780,7 @@ Rendered HTML
 | description | text | No |
 | icon | string | No |
 | color | string | No |
-| parentCategory | reference → category | No |
+| parentCategory | reference â†’ category | No |
 
 ### Species
 
@@ -804,10 +804,10 @@ Rendered HTML
 | schooling | text | No |
 | difficulty | string (enum) | No |
 | waterType | string (enum) | Yes |
-| compatibleSpecies | array → reference[] → species | No |
+| compatibleSpecies | array â†’ reference[] â†’ species | No |
 | mainImage | image (hotspot) | No |
 | seo | object | No |
-| relatedPosts | array → reference[] → post | No |
+| relatedPosts | array â†’ reference[] â†’ post | No |
 
 ### Other schemas: invertebrate, plant, coral, equipment, problem, tool, inspiration, collection, comment, subscriber
 
@@ -841,7 +841,7 @@ Rendered HTML
 
 ### Image Issues
 
-1. **Default Next.js SVGs** (`file.svg`, `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) appear unused — likely leftover from `create-next-app`
+1. **Default Next.js SVGs** (`file.svg`, `globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) appear unused â€” likely leftover from `create-next-app`
 2. **No blur placeholders** configured
 3. **No explicit image dimensions** in most schemas (relies on Sanity asset metadata)
 
@@ -866,7 +866,7 @@ Rendered HTML
 | JSON-LD CollectionPage | IMPLEMENTED | `lib/seo/jsonld.tsx` | Used on category, wiki, and all 5 entity listing pages |
 | RSS feed | IMPLEMENTED | `app/feed.xml/route.ts` | RSS 2.0 with Atom namespace |
 | Semantic HTML | IMPLEMENTED | `<main>`, `<nav>`, `<article>`, headings | |
-| Heading hierarchy | IMPLEMENTED | h1 → h2 → h3 → h4 | |
+| Heading hierarchy | IMPLEMENTED | h1 â†’ h2 â†’ h3 â†’ h4 | |
 | llms.txt | IMPLEMENTED | `app/llms.txt/route.ts` | LLM-readable site map |
 | PWA manifest | IMPLEMENTED | `app/manifest.ts` | name, icons, shortcuts |
 | favicon | IMPLEMENTED | `app/favicon.ico`, `apple-icon.png`, `icon.png` | |
@@ -891,10 +891,10 @@ Rendered HTML
 
 ### Potential Issues
 
-- **No dynamic imports** for heavy client components (FinderQuiz, DiagnosisWiki, calculators) — all loaded eagerly
-- **No `loading.tsx`** at route level (only root) — no per-page loading skeletons
-- **No `error.tsx`** anywhere — no error boundaries
-- **37 client components** — moderate client JS budget
+- **No dynamic imports** for heavy client components (FinderQuiz, DiagnosisWiki, calculators) â€” all loaded eagerly
+- **No `loading.tsx`** at route level (only root) â€” no per-page loading skeletons
+- **No `error.tsx`** anywhere â€” no error boundaries
+- **37 client components** â€” moderate client JS budget
 - **Extraneous npm packages** (@emnapi/*, @napi-rs/wasm-runtime) detected
 - **eslint-config-next pinned to 14.x** while Next.js is 15.x
 
@@ -943,7 +943,7 @@ Build was **not run** during this audit. The `.next/` directory exists from a pr
 
 - **Status**: IMPLEMENTED
 - **Rating**: Good
-- **Notes**: Home → Category → Article → Related content. Clear visual hierarchy.
+- **Notes**: Home â†’ Category â†’ Article â†’ Related content. Clear visual hierarchy.
 
 ### Readability
 
@@ -1013,37 +1013,37 @@ Build was **not run** during this audit. The `.next/` directory exists from a pr
 
 | Element | Animation | Technology | Trigger | Duration | Status |
 |---|---|---|---|---|---|
-| Hero | None | — | — | — | NOT IMPLEMENTED |
+| Hero | None | â€” | â€” | â€” | NOT IMPLEMENTED |
 | Post cards | Image hover scale | CSS transition | Hover | 500ms | IMPLEMENTED |
 | Category cards | Icon scale + shadow | CSS transition | Hover | 300ms | IMPLEMENTED |
-| CTA buttons | Opacity change | CSS transition | Hover | — | IMPLEMENTED |
-| Gradient text | None | — | — | — | NOT IMPLEMENTED |
-| Background blur circles | None (static) | — | — | — | NOT IMPLEMENTED |
+| CTA buttons | Opacity change | CSS transition | Hover | â€” | IMPLEMENTED |
+| Gradient text | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Background blur circles | None (static) | â€” | â€” | â€” | NOT IMPLEMENTED |
 | BackToTop | Fade + slide in | CSS transition | Scroll > 400px | 300ms | IMPLEMENTED |
 | ReadingProgress | Width transition | CSS transition | Scroll | 150ms | IMPLEMENTED |
-| Navbar | Backdrop blur | CSS | Scroll | — | IMPLEMENTED |
-| Search modal | Backdrop blur | CSS | Open | — | IMPLEMENTED |
-| Cookie banner | Backdrop blur | CSS | Open | — | IMPLEMENTED |
+| Navbar | Backdrop blur | CSS | Scroll | â€” | IMPLEMENTED |
+| Search modal | Backdrop blur | CSS | Open | â€” | IMPLEMENTED |
+| Cookie banner | Backdrop blur | CSS | Open | â€” | IMPLEMENTED |
 | Database cards | Hover scale | CSS transition | Hover | 300ms | IMPLEMENTED |
 | Calculator results | Transition | CSS transition | Value change | 300ms | IMPLEMENTED |
-| Scroll reveal | None | — | — | — | NOT IMPLEMENTED |
-| Page transitions | None | — | — | — | NOT IMPLEMENTED |
-| Entrance animations | None | — | — | — | NOT IMPLEMENTED |
-| Parallax | None | — | — | — | NOT IMPLEMENTED |
-| Text animations | None | — | — | — | NOT IMPLEMENTED |
-| Skeleton loading | None | — | — | — | NOT IMPLEMENTED |
-| Micro-interactions | Minimal | CSS | Hover | — | PARTIAL |
+| Scroll reveal | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Page transitions | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Entrance animations | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Parallax | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Text animations | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Skeleton loading | None | â€” | â€” | â€” | NOT IMPLEMENTED |
+| Micro-interactions | Minimal | CSS | Hover | â€” | PARTIAL |
 
 ### Animation Technology
 
 | Technology | Installed | Used |
 |---|---|---|
-| CSS transitions | Yes (Tailwind) | Yes — hover states, state changes |
-| CSS keyframes | Yes (globals.css) | Yes — float, shimmer, pulse |
+| CSS transitions | Yes (Tailwind) | Yes â€” hover states, state changes |
+| CSS keyframes | Yes (globals.css) | Yes â€” float, shimmer, pulse |
 | Framer Motion | **No** | NOT IMPLEMENTED |
 | GSAP | **No** | NOT IMPLEMENTED |
-| IntersectionObserver | Yes | Yes — TableOfContents active section |
-| scroll-behavior: smooth | Yes (globals.css) | Yes — anchor links |
+| IntersectionObserver | Yes | Yes â€” TableOfContents active section |
+| scroll-behavior: smooth | Yes (globals.css) | Yes â€” anchor links |
 
 ---
 
@@ -1063,7 +1063,7 @@ Build was **not run** during this audit. The `.next/` directory exists from a pr
 | Wiki hub | IMPLEMENTED | Unified searchable + filterable | app/wiki/ | ISR 300s |
 | Problem solver | IMPLEMENTED | Hub + detail + diagnostic wizard | app/problems/ | ISR 300/3600s |
 | Inspiration gallery | IMPLEMENTED | Filterable grid + detail | app/inspiration/ | ISR 300/3600s |
-| Finder quiz | IMPLEMENTED | 4-step quiz → matched results | app/finder/ | ISR 86400s |
+| Finder quiz | IMPLEMENTED | 4-step quiz â†’ matched results | app/finder/ | ISR 86400s |
 | Setup planner | IMPLEMENTED | 3-step wizard | app/setup-planner/ | Client-side |
 | Learning paths | IMPLEMENTED | Collection cards + checklist | app/learn/ | ISR 86400/3600s |
 | Style guides | IMPLEMENTED | 8 hardcoded styles + Sanity inspiration | app/styles/ | ISR 86400s |
@@ -1092,14 +1092,14 @@ Build was **not run** during this audit. The `.next/` directory exists from a pr
 | Start here | IMPLEMENTED | 5-step beginner journey | app/start-here/ | Static |
 | Legal pages | IMPLEMENTED | Cookie, Privacy, Terms | app/cookie-policy/, etc. | Static |
 | Sanity Studio | IMPLEMENTED | Embedded at /studio | app/studio/ | **Unprotected** |
-| Analytics | NOT IMPLEMENTED | No analytics packages found | — | — |
+| Analytics | NOT IMPLEMENTED | No analytics packages found | â€” | â€” |
 | i18n | NOT IMPLEMENTED | Only static English strings | lib/i18n/strings.ts | Not a real i18n system |
-| prev/next article | NOT IMPLEMENTED | No navigation between articles | — | — |
-| Tag filtering | NOT IMPLEMENTED | Tags exist but no filter UI | — | — |
-| Error boundaries | NOT IMPLEMENTED | No error.tsx files | — | — |
-| Loading skeletons | NOT IMPLEMENTED | Only root loading.tsx | — | — |
-| Skip to content | NOT IMPLEMENTED | No skip link in layout | — | — |
-| Social media links | NOT IMPLEMENTED | Footer has no social links | — | — |
+| prev/next article | NOT IMPLEMENTED | No navigation between articles | â€” | â€” |
+| Tag filtering | NOT IMPLEMENTED | Tags exist but no filter UI | â€” | â€” |
+| Error boundaries | NOT IMPLEMENTED | No error.tsx files | â€” | â€” |
+| Loading skeletons | NOT IMPLEMENTED | Only root loading.tsx | â€” | â€” |
+| Skip to content | NOT IMPLEMENTED | No skip link in layout | â€” | â€” |
+| Social media links | NOT IMPLEMENTED | Footer has no social links | â€” | â€” |
 
 ---
 
@@ -1111,22 +1111,22 @@ No `TODO` or `FIXME` comments found in source code.
 
 ### Hard-coded Content
 
-1. **`lib/styles.ts`** — 8 aquascaping styles with ~180 lines of content hardcoded (not from CMS)
-2. **`lib/categories.ts`** — 7 category groups with hardcoded slug mappings
-3. **`lib/navigation.ts`** — Navigation items hardcoded
-4. **`lib/related.ts`** — Related resource rules hardcoded
-5. **`lib/diagnosis.ts`** — Symptom options hardcoded
-6. **`lib/i18n/strings.ts`** — All UI strings hardcoded (single language)
+1. **`lib/styles.ts`** â€” 8 aquascaping styles with ~180 lines of content hardcoded (not from CMS)
+2. **`lib/categories.ts`** â€” 7 category groups with hardcoded slug mappings
+3. **`lib/navigation.ts`** â€” Navigation items hardcoded
+4. **`lib/related.ts`** â€” Related resource rules hardcoded
+5. **`lib/diagnosis.ts`** â€” Symptom options hardcoded
+6. **`lib/i18n/strings.ts`** â€” All UI strings hardcoded (single language)
 
 ### Duplicated Patterns
 
-1. **Database detail pages** — Species, plant, coral, invertebrate, equipment detail pages follow nearly identical patterns (image, name, parameters grid, related articles, WikiPromo). Could be refactored into a shared template.
-2. **Calculator pages** — All 9 non-compatibility calculator pages follow identical `CalculatorLayout` wrapper pattern.
+1. **Database detail pages** â€” Species, plant, coral, invertebrate, equipment detail pages follow nearly identical patterns (image, name, parameters grid, related articles, WikiPromo). Could be refactored into a shared template.
+2. **Calculator pages** â€” All 9 non-compatibility calculator pages follow identical `CalculatorLayout` wrapper pattern.
 
 ### Dead Code
 
-1. **`public/file.svg`, `public/globe.svg`, `public/next.svg`, `public/vercel.svg`, `public/window.svg`** — Default Next.js assets, likely unused
-2. **`proxy.ts`** — Exports a middleware-like function but is **not connected** as Next.js middleware (no `middleware.ts`)
+1. **`public/file.svg`, `public/globe.svg`, `public/next.svg`, `public/vercel.svg`, `public/window.svg`** â€” Default Next.js assets, likely unused
+2. **`proxy.ts`** â€” Exports a middleware-like function but is **not connected** as Next.js middleware (no `middleware.ts`)
 
 ### Missing Error Handling
 
@@ -1137,7 +1137,7 @@ No `TODO` or `FIXME` comments found in source code.
 ### Inconsistencies
 
 1. **Three different Sanity API versions**: `2026-05-25` (env.ts), `2023-05-03` (lib/sanity.ts), `2024-01-01` (lib/sanity-server.ts)
-2. **Two data-fetching patterns**: Library functions vs direct GROQ — inconsistent across schema types
+2. **Two data-fetching patterns**: Library functions vs direct GROQ â€” inconsistent across schema types
 3. **eslint-config-next 14.x** with Next.js 15.x
 
 ---
@@ -1152,18 +1152,18 @@ No `TODO` or `FIXME` comments found in source code.
 | NEXT_PUBLIC_SANITY_DATASET | Public | Client + Server | OK |
 | NEXT_PUBLIC_SANITY_API_VERSION | Public | Client + Server | OK |
 | NEXT_PUBLIC_SITE_URL | Public | Client + Server | OK |
-| SANITY_API_TOKEN | **Secret** | Server only | OK — used in sanity-server.ts |
-| SANITY_REVALIDATE_SECRET | **Secret** | Server only | OK — used in revalidate route |
-| STUDIO_USERNAME | **Secret** | Server only | OK — used in proxy.ts |
-| STUDIO_PASSWORD | **Secret** | Server only | OK — used in proxy.ts |
-| RESEND_API_KEY | **Secret** | Server only | OK — used in newsletter |
-| NEWSLETTER_SECRET | **Secret** | Server only | OK — fallback to SANITY_API_TOKEN |
+| SANITY_API_TOKEN | **Secret** | Server only | OK â€” used in sanity-server.ts |
+| SANITY_REVALIDATE_SECRET | **Secret** | Server only | OK â€” used in revalidate route |
+| STUDIO_USERNAME | **Secret** | Server only | OK â€” used in proxy.ts |
+| STUDIO_PASSWORD | **Secret** | Server only | OK â€” used in proxy.ts |
+| RESEND_API_KEY | **Secret** | Server only | OK â€” used in newsletter |
+| NEWSLETTER_SECRET | **Secret** | Server only | OK â€” fallback to SANITY_API_TOKEN |
 
 ### Security Issues Found
 
 | Issue | Severity | Location | Evidence |
 |---|---|---|---|
-| Studio is publicly accessible | **HIGH** | `/studio` | `proxy.ts` exists but no `middleware.ts` — no auth protection |
+| Studio is publicly accessible | **HIGH** | `/studio` | `proxy.ts` exists but no `middleware.ts` â€” no auth protection |
 | No rate limiting on API routes | MEDIUM | `/api/comments`, `/api/newsletter` | No rate limit middleware or implementation |
 | Contact form stores in localStorage only | LOW | `lib/store.ts useContact` | No server-side handling, no email |
 | No CSRF protection on comments | LOW | `/api/comments` | Honeypot only, no token-based CSRF |
@@ -1181,7 +1181,7 @@ No `TODO` or `FIXME` comments found in source code.
 | react | 19.2.8 | UI library | Framework |
 | react-dom | 19.2.8 | DOM rendering | Framework |
 | sanity | 3.99.0 | CMS + Studio | CMS |
-| next-sanity | 9.12.3 | Sanity ↔ Next.js | CMS |
+| next-sanity | 9.12.3 | Sanity â†” Next.js | CMS |
 | @sanity/client | 7.25.0 | API client | CMS |
 | @sanity/image-url | 2.1.1 | Image URLs | CMS |
 | @sanity/vision | 3.99.0 | GROQ tool (Studio) | CMS |
@@ -1208,9 +1208,9 @@ No `TODO` or `FIXME` comments found in source code.
 
 ### Dependency Issues
 
-1. **@tailwindcss/postcss 4.3.3** with **tailwindcss 3.4.19** — potential version mismatch (v4 plugin with v3 core)
-2. **eslint-config-next 14.2.6** with Next.js 15 — major version mismatch
-3. **@types/node 20.x** with Node 22 — minor version mismatch
+1. **@tailwindcss/postcss 4.3.3** with **tailwindcss 3.4.19** â€” potential version mismatch (v4 plugin with v3 core)
+2. **eslint-config-next 14.2.6** with Next.js 15 â€” major version mismatch
+3. **@types/node 20.x** with Node 22 â€” minor version mismatch
 4. **Extraneous packages** in node_modules: @emnapi/*, @napi-rs/wasm-runtime, @tybys/wasm-util
 
 ---
@@ -1270,56 +1270,56 @@ flowchart TD
 ### Home
 
 - **Status**: IMPLEMENTED
-- **UI completeness**: 100% — All 6 sections functional
-- **UX completeness**: 90% — No skeleton loading, no entrance animations
-- **Animation**: PARTIAL — CSS hover transitions only
-- **Responsive**: 100% — Mobile-first, all breakpoints
-- **SEO**: 100% — Metadata, JSON-LD, canonical
-- **Performance**: Good — Server Component, ISR
+- **UI completeness**: 100% â€” All 6 sections functional
+- **UX completeness**: 90% â€” No skeleton loading, no entrance animations
+- **Animation**: PARTIAL â€” CSS hover transitions only
+- **Responsive**: 100% â€” Mobile-first, all breakpoints
+- **SEO**: 100% â€” Metadata, JSON-LD, canonical
+- **Performance**: Good â€” Server Component, ISR
 - **Known issues**: No scroll reveal, no hero animation
 
 ### Posts Listing
 
 - **Status**: IMPLEMENTED
 - **UI completeness**: 100%
-- **UX completeness**: 95% — Missing tag filter
-- **Animation**: PARTIAL — Card hover only
+- **UX completeness**: 95% â€” Missing tag filter
+- **Animation**: PARTIAL â€” Card hover only
 - **Responsive**: 100%
-- **SEO**: 100% — Dynamic metadata
-- **Performance**: Good — ISR 300s
+- **SEO**: 100% â€” Dynamic metadata
+- **Performance**: Good â€” ISR 300s
 - **Known issues**: No tag filter, no sort options
 
 ### Post Detail
 
 - **Status**: IMPLEMENTED
-- **UI completeness**: 100% — 15+ features
-- **UX completeness**: 95% — Missing prev/next navigation
-- **Animation**: PARTIAL — Progress bar, ToC, card hover
-- **Responsive**: 95% — ToC collapses on mobile
-- **SEO**: 100% — Full metadata + JSON-LD
-- **Performance**: Good — ISR 3600s
+- **UI completeness**: 100% â€” 15+ features
+- **UX completeness**: 95% â€” Missing prev/next navigation
+- **Animation**: PARTIAL â€” Progress bar, ToC, card hover
+- **Responsive**: 95% â€” ToC collapses on mobile
+- **SEO**: 100% â€” Full metadata + JSON-LD
+- **Performance**: Good â€” ISR 3600s
 - **Known issues**: No prev/next navigation
 
 ### Database Pages (species/plants/corals/equipment/invertebrates)
 
 - **Status**: IMPLEMENTED
 - **UI completeness**: 100%
-- **UX completeness**: 90% — No tag filtering
-- **Animation**: PARTIAL — Card hover
+- **UX completeness**: 90% â€” No tag filtering
+- **Animation**: PARTIAL â€” Card hover
 - **Responsive**: 100%
-- **SEO**: 100% — Dynamic metadata + JSON-LD
-- **Performance**: Good — ISR
+- **SEO**: 100% â€” Dynamic metadata + JSON-LD
+- **Performance**: Good â€” ISR
 - **Known issues**: Detail pages follow duplicated pattern
 
 ### Calculator Tools
 
 - **Status**: IMPLEMENTED
 - **UI completeness**: 100%
-- **UX completeness**: 90% — No URL state sharing
-- **Animation**: PARTIAL — Result transitions
+- **UX completeness**: 90% â€” No URL state sharing
+- **Animation**: PARTIAL â€” Result transitions
 - **Responsive**: 100%
-- **SEO**: 100% — HowTo JSON-LD on some
-- **Performance**: Good — Client-side, no server load
+- **SEO**: 100% â€” HowTo JSON-LD on some
+- **Performance**: Good â€” Client-side, no server load
 - **Known issues**: No URL state, no share results
 
 ### Wiki Hub
@@ -1327,27 +1327,27 @@ flowchart TD
 - **Status**: IMPLEMENTED
 - **UI completeness**: 100%
 - **UX completeness**: 95%
-- **Animation**: PARTIAL — Filter transitions
-- **Responsive**: 100% — Mobile bottom sheet
-- **SEO**: 100% — JSON-LD CollectionPage
-- **Performance**: Good — ISR 300s
+- **Animation**: PARTIAL â€” Filter transitions
+- **Responsive**: 100% â€” Mobile bottom sheet
+- **SEO**: 100% â€” JSON-LD CollectionPage
+- **Performance**: Good â€” ISR 300s
 
 ### Finder Quiz
 
 - **Status**: IMPLEMENTED
 - **UI completeness**: 100%
-- **UX completeness**: 85% — No results saving
-- **Animation**: PARTIAL — Step transitions
+- **UX completeness**: 85% â€” No results saving
+- **Animation**: PARTIAL â€” Step transitions
 - **Responsive**: 100%
-- **SEO**: 100% — Static metadata
+- **SEO**: 100% â€” Static metadata
 - **Performance**: ISR 86400s
 
 ### Contact Page
 
 - **Status**: IMPLEMENTED
-- **UI completeness**: 90% — No server-side email
-- **UX completeness**: 70% — localStorage only, no actual sending
-- **Animation**: PARTIAL — Form transitions
+- **UI completeness**: 90% â€” No server-side email
+- **UX completeness**: 70% â€” localStorage only, no actual sending
+- **Animation**: PARTIAL â€” Form transitions
 - **Responsive**: 100%
 - **SEO**: 100%
 - **Performance**: Good
@@ -1440,20 +1440,20 @@ Verified by source code inspection:
 
 ### DEAD CODE
 
-- `public/file.svg`, `public/globe.svg`, `public/next.svg`, `public/vercel.svg`, `public/window.svg` — default Next.js assets, likely unused
-- `proxy.ts` — exported middleware function not connected to any middleware.ts
+- `public/file.svg`, `public/globe.svg`, `public/next.svg`, `public/vercel.svg`, `public/window.svg` â€” default Next.js assets, likely unused
+- `proxy.ts` â€” exported middleware function not connected to any middleware.ts
 
 ---
 
 ## 31. Current Problems
 
-### P0 — Critical
+### P0 â€” Critical
 
 | Problem | Evidence | Location | Impact |
 |---|---|---|---|
 | **Studio is publicly accessible** | `proxy.ts` exists with auth logic but no `middleware.ts` file exists | `proxy.ts`, project root | Anyone can access and modify CMS content |
 
-### P1 — High
+### P1 â€” High
 
 | Problem | Evidence | Location | Impact |
 |---|---|---|---|
@@ -1461,18 +1461,18 @@ Verified by source code inspection:
 | **No rate limiting on API routes** | No rate limit implementation | app/api/comments/, app/api/newsletter/ | Vulnerable to abuse |
 | **Contact form doesn't send** | Uses `localStorage` only, no server handling | lib/store.ts `useContact` | Users think message sent but nothing happens |
 
-### P2 — Medium
+### P2 â€” Medium
 
 | Problem | Evidence | Location | Impact |
 |---|---|---|---|
-| **1 failing test** | `compare.test.ts` — "covers all four database types" expects 4 types but 5 exist | tests/compare.test.ts:6 | Test suite not 100% passing |
+| **1 failing test** | `compare.test.ts` â€” "covers all four database types" expects 4 types but 5 exist | tests/compare.test.ts:6 | Test suite not 100% passing |
 | **eslint-config-next version mismatch** | 14.2.6 with Next.js 15.5.22 | package.json | Lint rules may not match framework |
 | **PostCSS plugin v4 with Tailwind v3** | @tailwindcss/postcss 4.3.3 with tailwindcss 3.4.19 | package.json | Potential build issues |
 | **Three different Sanity API versions** | 2026-05-25, 2023-05-03, 2024-01-01 | sanity/env.ts, lib/sanity.ts, lib/sanity-server.ts | Inconsistent API behavior possible |
 | **No dynamic imports for heavy components** | FinderQuiz, DiagnosisWiki, calculators loaded eagerly | Multiple | Larger initial JS bundle |
 | **Database detail page duplication** | 5 nearly identical page files | app/species/, app/plants/, etc. | Maintenance burden |
 
-### P3 — Low
+### P3 â€” Low
 
 | Problem | Evidence | Location | Impact |
 |---|---|---|---|
@@ -1493,8 +1493,8 @@ Verified by source code inspection:
 6. Checked for animations in CSS (globals.css) and components
 7. Checked for responsive classes in all components
 8. Checked for ARIA attributes in all interactive components
-9. Ran `npm run lint` — PASS
-10. Ran `npm test` — 1 failure (compare.test.ts)
+9. Ran `npm run lint` â€” PASS
+10. Ran `npm test` â€” 1 failure (compare.test.ts)
 11. Checked git status and log
 12. Verified each feature claim against actual source code
 
@@ -1504,9 +1504,9 @@ Verified by source code inspection:
 
 ```
 Lint:           PASS (no errors)
-TypeScript:     PASS (npx tsc --noEmit — zero errors)
+TypeScript:     PASS (npx tsc --noEmit â€” zero errors)
 Build:          PASS (449 static pages, all routes compiled, all phases verified, no regression)
-Tests:          1 FAILED (compare.test.ts — pre-existing, expects 4 types but 5 exist) / 238 passed (239 total)
+Tests:          1 FAILED (compare.test.ts â€” pre-existing, expects 4 types but 5 exist) / 238 passed (239 total)
 Warnings:       6 pre-existing react-hooks/exhaustive-deps in AquariumPlanner.tsx (not introduced by Phase 9)
 Git branch:     main
 Latest commit:  a5b518e feat: Phase 9 (Database UX & Discovery) + Schema Deployment Integrity Audit
@@ -1554,26 +1554,26 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 ### Biggest Current Gaps
 
-1. **Animation** — No scroll reveal, entrance animations, or page transitions
-2. **Studio security** — Publicly accessible, no middleware protection
-3. **Analytics** — No tracking or analytics of any kind
-4. **i18n** — No internationalization framework (hardcoded English only)
-5. **Pre-existing lint warnings** — 6 react-hooks/exhaustive-deps in AquariumPlanner.tsx (not blocking)
+1. **Animation** â€” No scroll reveal, entrance animations, or page transitions
+2. **Studio security** â€” Publicly accessible, no middleware protection
+3. **Analytics** â€” No tracking or analytics of any kind
+4. **i18n** â€” No internationalization framework (hardcoded English only)
+5. **Pre-existing lint warnings** â€” 6 react-hooks/exhaustive-deps in AquariumPlanner.tsx (not blocking)
 
 ### Most Important Facts For Future Planning
 
-1. The project uses **Next.js 15 App Router** with React 19 — any new feature must be compatible with this stack
-2. **Server Components are the default** — all 45 pages are server-rendered; client components must be explicitly marked with `"use client"`
-3. **Sanity is the single source of truth** for all content — 14 schemas, dual client pattern, ISR + on-demand revalidation
-4. **No animation library exists** — adding Framer Motion or similar would be a significant visual upgrade
+1. The project uses **Next.js 15 App Router** with React 19 â€” any new feature must be compatible with this stack
+2. **Server Components are the default** â€” all 45 pages are server-rendered; client components must be explicitly marked with `"use client"`
+3. **Sanity is the single source of truth** for all content â€” 14 schemas, dual client pattern, ISR + on-demand revalidation
+4. **No animation library exists** â€” adding Framer Motion or similar would be a significant visual upgrade
 5. **The test suite has 1 failing test** (compare.test.ts) due to the recently added `invertebrate` type not being reflected in the test expectation
 
 ---
 
-## 35. Phase 10 — Real-World Coverage Audit Summary
+## 35. Phase 10 â€” Real-World Coverage Audit Summary
 
 **Date:** 2026-09-20
-**Status:** PASS — Audit Complete
+**Status:** PASS â€” Audit Complete
 
 ### Entity Inventory
 - Total: 403 published entities
@@ -1607,12 +1607,12 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 - `DATABASE_SEARCH_DISCOVERY_GAP_REPORT.md`
 
 ### Next Phase
-- PHASE 11 — DATABASE REAL-WORLD COVERAGE EXPANSION
+- PHASE 11 â€” DATABASE REAL-WORLD COVERAGE EXPANSION
 - Start with duplicate resolution, then P0 entities (Arowana, Piranha, Arapaima)
 
 ---
 
-## 36. Phase 11 — Real-World Coverage Expansion Summary
+## 36. Phase 11 â€” Real-World Coverage Expansion Summary
 
 **Date:** 2026-09-21
 **Status:** PASS
@@ -1644,7 +1644,7 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 ---
 
-## 37. Phase 12 — Taxonomy, Aliases & Global Search Foundation Summary
+## 37. Phase 12 â€” Taxonomy, Aliases & Global Search Foundation Summary
 
 **Date:** 2026-09-21
 **Status:** PASS
@@ -1655,7 +1655,7 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 ### Data Migration
 - 63 documents updated with verified aliases, local names, and groups
-- Vietnamese trade names verified: Huyết Long, Kim Long, Ngân Long, Thanh Long, Hải Tượng Long, Nẻ Nhật/Điện/Bút/Sọc, Tôm Cherry
+- Vietnamese trade names verified: Huyáº¿t Long, Kim Long, NgÃ¢n Long, Thanh Long, Háº£i TÆ°á»£ng Long, Náº» Nháº­t/Äiá»‡n/BÃºt/Sá»c, TÃ´m Cherry
 - Plant aliases: Java Fern, Java Moss, Bucephalandra, Amazon Sword, etc.
 - Coral aliases: Zoas, Hammer, Torch, Frogspawn, Toadstool, etc.
 
@@ -1673,20 +1673,20 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 ---
 
-## 38. Phase 12.1 — Taxonomy Data Integrity Hotfix Summary
+## 38. Phase 12.1 â€” Taxonomy Data Integrity Hotfix Summary
 
 **Date:** 2026-09-21
 **Status:** PASS
-**Why needed:** Phase 12 incorrectly mapped "Kim Long" to Jardini Arowana. FishBase + Vietnamese Wikipedia confirm "Cá Kim Long" = Scleropages formosus (Asian Arowana).
+**Why needed:** Phase 12 incorrectly mapped "Kim Long" to Jardini Arowana. FishBase + Vietnamese Wikipedia confirm "CÃ¡ Kim Long" = Scleropages formosus (Asian Arowana).
 
 ### Data Corrections (5 documents modified)
 
 | Entity | Field | Before | After | Reason |
 |---|---|---|---|---|
-| Asian Arowana | localNames | ["Huyết Long","Thanh Long"] | ["Hutherford Long","Thanh Long","Kim Long"] | FishBase: "Cá Kim Long" = S. formosus |
-| Asian Arowana | aliases | ["Dragon Fish","Asian Dragon Fish","Golden Dragon Fish"] | [..., "Cá Kim Long","Cá Rồng"] | Added Vietnamese search terms |
-| Jardini Arowana | localNames | ["Kim Long"] | ["Cá rồng trân châu","Kim Long Úc"] | Vietnamese Wikipedia: S. jardinii = "Cá rồng trân châu" |
-| Jardini Arowana | aliases | ["Jardinii","Australian Arowana","Northern Spearfish"] | [..., "Gulf Saratoga","Pearl Arowana","Cá trân châu long"] | Verified alternative names |
+| Asian Arowana | localNames | ["Huyáº¿t Long","Thanh Long"] | ["Hutherford Long","Thanh Long","Kim Long"] | FishBase: "CÃ¡ Kim Long" = S. formosus |
+| Asian Arowana | aliases | ["Dragon Fish","Asian Dragon Fish","Golden Dragon Fish"] | [..., "CÃ¡ Kim Long","CÃ¡ Rá»“ng"] | Added Vietnamese search terms |
+| Jardini Arowana | localNames | ["Kim Long"] | ["CÃ¡ rá»“ng trÃ¢n chÃ¢u","Kim Long Ãšc"] | Vietnamese Wikipedia: S. jardinii = "CÃ¡ rá»“ng trÃ¢n chÃ¢u" |
+| Jardini Arowana | aliases | ["Jardinii","Australian Arowana","Northern Spearfish"] | [..., "Gulf Saratoga","Pearl Arowana","CÃ¡ trÃ¢n chÃ¢u long"] | Verified alternative names |
 | Sinularia Leather | name | "Sinularia" | "Sinularia Leather" | Name mismatch with search alias |
 | Cherry Shrimp | aliases | [] | ["Neocaridina","RCS"] | Duplicate of Red Cherry Shrimp, added search aliases |
 | Angelfish | aliases | [] | ["Pterophyllum","Marble Angelfish"] | Same species as Marble Angelfish |
@@ -1695,18 +1695,18 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 | Term | Canonical Entity | Scientific Name | Source | Status |
 |---|---|---|---|---|
-| Huyết Long | Asian Arowana | Scleropages formosus | FishBase + Vietnamese sources | ✓ Verified |
-| Kim Long | Asian Arowana | Scleropages formosus | FishBase: "Cá Kim Long \| Viet Nam" | ✓ Corrected (was on Jardini) |
-| Ngân Long | Silver Arowana | Osteoglossum bicirrhosum | Vietnamese sources | ✓ Verified |
-| Thanh Long | Asian Arowana | Scleropages formosus | Vietnamese sources (Green Arowana) | ✓ Verified |
-| Hải Tượng Long | Arapaima | Arapaima gigas | Vietnamese sources | ✓ Verified |
-| Nẻ Nhật | Bristlenose Pleco | Ancistrus cf. cirrhosus | Vietnamese aquarium trade | ✓ Verified |
-| Nẻ Điện | Zebra Pleco | Hypancistrus zebra | Vietnamese aquarium trade | ✓ Verified |
-| Nẻ Bút | Clown Pleco | Panaqolus maccus | Vietnamese aquarium trade | ✓ Verified |
-| Nẻ Sọc | Common Pleco | Hypostomus plecostomus | Vietnamese aquarium trade | ✓ Verified |
-| Tôm Cherry | Cherry Shrimp | Neocaridina davidi | Vietnamese aquarium trade | ✓ Verified |
-| Cá rồng trân châu | Jardini Arowana | Scleropages jardinii | Vietnamese Wikipedia + Wikispecies | ✓ Verified |
-| Kim Long Úc | Jardini Arowana | Scleropages jardinii | Vietnamese aquarium sources | ✓ Verified |
+| Huyáº¿t Long | Asian Arowana | Scleropages formosus | FishBase + Vietnamese sources | âœ“ Verified |
+| Kim Long | Asian Arowana | Scleropages formosus | FishBase: "CÃ¡ Kim Long \| Viet Nam" | âœ“ Corrected (was on Jardini) |
+| NgÃ¢n Long | Silver Arowana | Osteoglossum bicirrhosum | Vietnamese sources | âœ“ Verified |
+| Thanh Long | Asian Arowana | Scleropages formosus | Vietnamese sources (Green Arowana) | âœ“ Verified |
+| Háº£i TÆ°á»£ng Long | Arapaima | Arapaima gigas | Vietnamese sources | âœ“ Verified |
+| Náº» Nháº­t | Bristlenose Pleco | Ancistrus cf. cirrhosus | Vietnamese aquarium trade | âœ“ Verified |
+| Náº» Äiá»‡n | Zebra Pleco | Hypancistrus zebra | Vietnamese aquarium trade | âœ“ Verified |
+| Náº» BÃºt | Clown Pleco | Panaqolus maccus | Vietnamese aquarium trade | âœ“ Verified |
+| Náº» Sá»c | Common Pleco | Hypostomus plecostomus | Vietnamese aquarium trade | âœ“ Verified |
+| TÃ´m Cherry | Cherry Shrimp | Neocaridina davidi | Vietnamese aquarium trade | âœ“ Verified |
+| CÃ¡ rá»“ng trÃ¢n chÃ¢u | Jardini Arowana | Scleropages jardinii | Vietnamese Wikipedia + Wikispecies | âœ“ Verified |
+| Kim Long Ãšc | Jardini Arowana | Scleropages jardinii | Vietnamese aquarium sources | âœ“ Verified |
 
 ### Search Benchmark
 - 53 queries tested, **100% semantic accuracy** (all resolve to valid entities)
@@ -1727,7 +1727,7 @@ Good: semantic HTML, ARIA on interactive components, focus management, reduced m
 
 ---
 
-## 39. DATABASE PHASE 13 — MASTER AQUARIUM COVERAGE + POPULAR LINE AUDIT
+## 39. DATABASE PHASE 13 â€” MASTER AQUARIUM COVERAGE + POPULAR LINE AUDIT
 
 ### Purpose
 Comprehensive read-only audit of the entire database coverage. Established Master Coverage Matrix and Approved Expansion Manifest ready for Phase 14 migration.
@@ -1782,7 +1782,7 @@ Duplicate scientific names: 14 (across 4 domains)
 ### Key Findings
 
 - **9 aquarium styles with ZERO entities** (Blackwater, Biotope, Amazon/South American, Southeast Asian, African Cichlid, Native/Regional, Anemone/Clownfish, Brackish)
-- **parentSpecies field 0% utilized** — all morphs/variants are standalone
+- **parentSpecies field 0% utilized** â€” all morphs/variants are standalone
 - **17 entities with null name fields**, 8 with null category fields
 - **Coral problems: 0 items** (Brown Jelly, RTN, STN, Bleaching, Aiptasia all missing)
 
@@ -1790,26 +1790,26 @@ Duplicate scientific names: 14 (across 4 domains)
 
 | Feature | species | plant | coral | invertebrate |
 |---------|---------|-------|-------|-------------|
-| parentSpecies | ✅ | ❌ | ❌ | ✅ |
-| localNames | ✅ | ✅ | ✅ | ✅ |
-| aliases | ✅ | ✅ | ✅ | ✅ |
-| Cultivar type field | ❌ | ❌ | ❌ | ❌ |
+| parentSpecies | âœ… | âŒ | âŒ | âœ… |
+| localNames | âœ… | âœ… | âœ… | âœ… |
+| aliases | âœ… | âœ… | âœ… | âœ… |
+| Cultivar type field | âŒ | âŒ | âŒ | âŒ |
 
 ### Regression Results
 
 | Check | Result |
 |-------|--------|
-| TypeScript | ✅ PASS |
-| Lint | ✅ PASS |
-| Tests | ✅ 238/239 |
-| Build | ✅ 465 pages |
+| TypeScript | âœ… PASS |
+| Lint | âœ… PASS |
+| Tests | âœ… 238/239 |
+| Build | âœ… 465 pages |
 
 ### Deliverables
 
 14 reports created in `report/` folder:
-- `DATABASE_PHASE_13_MASTER_COVERAGE_MATRIX.md` — Master summary (70 groups, 8 domains)
-- `DATABASE_PHASE_13_APPROVED_EXPANSION_MANIFEST.md` — 79 entities to create
-- `DATABASE_PHASE_13_EXPANSION_READINESS.md` — VERDICT: READY FOR MIGRATION
+- `DATABASE_PHASE_13_MASTER_COVERAGE_MATRIX.md` â€” Master summary (70 groups, 8 domains)
+- `DATABASE_PHASE_13_APPROVED_EXPANSION_MANIFEST.md` â€” 79 entities to create
+- `DATABASE_PHASE_13_EXPANSION_READINESS.md` â€” VERDICT: READY FOR MIGRATION
 - Plus 11 domain-specific audit reports
 
 ### Ready for Phase 14
@@ -1823,14 +1823,14 @@ Phase 14 should execute the expansion manifest:
 
 ---
 
-## 40. DATABASE PHASE 14 — CONTROLLED COVERAGE EXPANSION
+## 40. DATABASE PHASE 14 â€” CONTROLLED COVERAGE EXPANSION
 
 ### Purpose
-Execute the Phase 13 expansion manifest — create 87 new entities, normalize taxonomy, fix style tags, and verify data integrity.
+Execute the Phase 13 expansion manifest â€” create 87 new entities, normalize taxonomy, fix style tags, and verify data integrity.
 
-### Status: ✅ PASS
+### Status: âœ… PASS
 
-### Baseline → Final
+### Baseline â†’ Final
 
 | Domain | Before | After | Delta |
 |--------|--------|-------|-------|
@@ -1862,7 +1862,7 @@ Execute the Phase 13 expansion manifest — create 87 new entities, normalize ta
 - **parentSpecies links added:** 5 (3 goldfish morphs + 2 Java Fern cultivars)
 - **Aliases added:** 3 (Banggai Clownfish, Boeseman's Rainbowfish, San Francisco Piranha)
 - **Duplicate identities resolved:** 4 (Boeseman's=Boesemani, Striped Snakehead=alias, RTG=alias, SF Piranha=alias)
-- **Style tags corrected:** 10 (African Cichlid ×4, Brackish ×1, Anemone/Clownfish ×3, Blackwater ×2)
+- **Style tags corrected:** 10 (African Cichlid Ã—4, Brackish Ã—1, Anemone/Clownfish Ã—3, Blackwater Ã—2)
 - **Broken references:** 0
 - **Self references:** 0
 - **Circular chains:** 0
@@ -1871,14 +1871,14 @@ Execute the Phase 13 expansion manifest — create 87 new entities, normalize ta
 
 | Group | Before | After | Status |
 |-------|--------|-------|--------|
-| FW Community | 60 | 119 | ✅ Strong |
-| FW Predator | 19 | 45 | ✅ Good |
-| Marine Fish | 30 | 54 | ✅ Good |
-| Marine Invertebrates | 20 | 56 | ✅ Strong |
-| Corals | 43 | 48 | ✅ Strong |
-| Plants | 53 | 62 | ✅ Strong |
-| Equipment | 38 | 46 | ✅ Good |
-| Problems | 32 | 43 | ✅ Good |
+| FW Community | 60 | 119 | âœ… Strong |
+| FW Predator | 19 | 45 | âœ… Good |
+| Marine Fish | 30 | 54 | âœ… Good |
+| Marine Invertebrates | 20 | 56 | âœ… Strong |
+| Corals | 43 | 48 | âœ… Strong |
+| Plants | 53 | 62 | âœ… Strong |
+| Equipment | 38 | 46 | âœ… Good |
+| Problems | 32 | 43 | âœ… Good |
 
 ### Style Coverage
 
@@ -1895,11 +1895,11 @@ Execute the Phase 13 expansion manifest — create 87 new entities, normalize ta
 
 | Check | Result |
 |-------|--------|
-| TypeScript | ✅ PASS |
-| Lint | ✅ PASS |
-| Tests | ✅ 238/239 |
-| Build | ✅ 465 pages |
-| Data Integrity | ✅ 0 broken refs, 0 self refs, 0 circular chains |
+| TypeScript | âœ… PASS |
+| Lint | âœ… PASS |
+| Tests | âœ… 238/239 |
+| Build | âœ… 465 pages |
+| Data Integrity | âœ… 0 broken refs, 0 self refs, 0 circular chains |
 
 ### Deliverables
 
@@ -1921,31 +1921,31 @@ Execute the Phase 13 expansion manifest — create 87 new entities, normalize ta
 ### Ready for Phase 15
 
 All handoff conditions PASS:
-- Taxonomy Integrity ✅
-- Duplicate Integrity ✅
-- Popular Line Coverage ✅
-- Predator Coverage ✅
-- Marine Coverage ✅
-- Coral Coverage ✅
-- Plant Coverage ✅
-- Invertebrate Coverage ✅
-- Equipment Coverage ✅
-- Problem Coverage ✅
-- Data Quality ✅
-- Relationships ✅
-- Search ✅
-- Tests/Lint/TypeScript/Build ✅
-- Checkpoint ✅
-- Current State ✅
+- Taxonomy Integrity âœ…
+- Duplicate Integrity âœ…
+- Popular Line Coverage âœ…
+- Predator Coverage âœ…
+- Marine Coverage âœ…
+- Coral Coverage âœ…
+- Plant Coverage âœ…
+- Invertebrate Coverage âœ…
+- Equipment Coverage âœ…
+- Problem Coverage âœ…
+- Data Quality âœ…
+- Relationships âœ…
+- Search âœ…
+- Tests/Lint/TypeScript/Build âœ…
+- Checkpoint âœ…
+- Current State âœ…
 
 ---
 
-## 41. DATABASE PHASE 15 — V1 FINAL QA & FREEZE
+## 41. DATABASE PHASE 15 â€” V1 FINAL QA & FREEZE
 
 ### Purpose
 Final QA, integrity validation, coverage validation, and freeze of AquaMind Database V1.
 
-### Status: ✅ PASS — V1 FROZEN
+### Status: âœ… PASS â€” V1 FROZEN
 
 ### Final Inventory
 
@@ -1962,7 +1962,7 @@ Final QA, integrity validation, coverage validation, and freeze of AquaMind Data
 | **Total (DB entities)** | **483** |
 
 ### Taxonomy Model
-- **parentSpecies:** 5 links (3 goldfish morphs → Common Goldfish, 2 Java Fern cultivars → Java Fern)
+- **parentSpecies:** 5 links (3 goldfish morphs â†’ Common Goldfish, 2 Java Fern cultivars â†’ Java Fern)
 - **Aliases:** 66+ across all types
 - **LocalNames:** 9+ Vietnamese trade names
 - **Group classification:** 20 fish groups, 11 plant groups, 10 coral groups, 7 invertebrate groups
@@ -1972,7 +1972,7 @@ Final QA, integrity validation, coverage validation, and freeze of AquaMind Data
 - GROQ queries: name, scientificName, aliases, localNames
 - Client-side ranking: exact > scientific > alias > local name > partial
 - Deduplication by _id
-- Benchmark: 77.8% (failures by design — problems/style not searchable)
+- Benchmark: 77.8% (failures by design â€” problems/style not searchable)
 
 ### Relationship Architecture
 - compatibleSpecies, compatiblePlants, compatibleInvertebrates
@@ -1984,51 +1984,51 @@ Final QA, integrity validation, coverage validation, and freeze of AquaMind Data
 
 | SPEC | Status |
 |------|--------|
-| SPEC-00 Baseline Lock | ✅ PASS |
-| SPEC-01 Schema Integrity | ✅ PASS |
-| SPEC-02 Identity & Taxonomy | ✅ PASS |
-| SPEC-03 Duplicate Integrity | ✅ PASS |
-| SPEC-04 parentSpecies Integrity | ✅ PASS |
-| SPEC-05 Name/Alias Integrity | ✅ PASS (3 errors fixed) |
-| SPEC-06 Data Completeness | ✅ PASS |
-| SPEC-07 Numeric Integrity | ✅ PASS |
-| SPEC-08 Style Coverage | ✅ PASS |
-| SPEC-09 Domain Coverage | ✅ PASS |
-| SPEC-10 Relationship Integrity | ✅ PASS |
-| SPEC-11 Search QA | ✅ PASS |
-| SPEC-12 Filter/Finder/Compare | ✅ PASS |
-| SPEC-13 Route/SEO | ✅ PASS |
-| SPEC-14 Sanity Integrity | ✅ PASS |
-| SPEC-15 TypeScript/Lint/Test/Build | ✅ PASS |
-| SPEC-16 Discovery Journey | ✅ PASS |
-| SPEC-17 Final Scorecard | ✅ CREATED |
-| SPEC-18 V1 Freeze Decision | ✅ V1 READY TO FREEZE |
-| SPEC-19 Maintenance Mode | ✅ DEFINED |
-| SPEC-20 Final Checkpoint | ✅ CREATED |
-| SPEC-21 Current State | ✅ UPDATED |
+| SPEC-00 Baseline Lock | âœ… PASS |
+| SPEC-01 Schema Integrity | âœ… PASS |
+| SPEC-02 Identity & Taxonomy | âœ… PASS |
+| SPEC-03 Duplicate Integrity | âœ… PASS |
+| SPEC-04 parentSpecies Integrity | âœ… PASS |
+| SPEC-05 Name/Alias Integrity | âœ… PASS (3 errors fixed) |
+| SPEC-06 Data Completeness | âœ… PASS |
+| SPEC-07 Numeric Integrity | âœ… PASS |
+| SPEC-08 Style Coverage | âœ… PASS |
+| SPEC-09 Domain Coverage | âœ… PASS |
+| SPEC-10 Relationship Integrity | âœ… PASS |
+| SPEC-11 Search QA | âœ… PASS |
+| SPEC-12 Filter/Finder/Compare | âœ… PASS |
+| SPEC-13 Route/SEO | âœ… PASS |
+| SPEC-14 Sanity Integrity | âœ… PASS |
+| SPEC-15 TypeScript/Lint/Test/Build | âœ… PASS |
+| SPEC-16 Discovery Journey | âœ… PASS |
+| SPEC-17 Final Scorecard | âœ… CREATED |
+| SPEC-18 V1 Freeze Decision | âœ… V1 READY TO FREEZE |
+| SPEC-19 Maintenance Mode | âœ… DEFINED |
+| SPEC-20 Final Checkpoint | âœ… CREATED |
+| SPEC-21 Current State | âœ… UPDATED |
 
 ### Regression
 
 | Check | Result |
 |-------|--------|
-| TypeScript | ✅ PASS |
-| Lint | ✅ PASS |
-| Tests | ✅ 221/222 (1 pre-existing) |
-| Build | ✅ 465 pages |
-| Data Integrity | ✅ 0 broken refs |
+| TypeScript | âœ… PASS |
+| Lint | âœ… PASS |
+| Tests | âœ… 221/222 (1 pre-existing) |
+| Build | âœ… 465 pages |
+| Data Integrity | âœ… 0 broken refs |
 
 ### Coverage Summary
 
 | Domain | Status |
 |--------|--------|
-| FW Community | ✅ COVERED |
-| FW Predator | ✅ COVERED |
-| Marine Fish | ✅ COVERED |
-| Marine Invertebrates | ✅ COVERED |
-| Corals (Soft/LPS/SPS/NPS) | ✅ COVERED |
-| Plants | ✅ COVERED |
-| Equipment | ✅ COVERED |
-| Problems | ✅ COVERED |
+| FW Community | âœ… COVERED |
+| FW Predator | âœ… COVERED |
+| Marine Fish | âœ… COVERED |
+| Marine Invertebrates | âœ… COVERED |
+| Corals (Soft/LPS/SPS/NPS) | âœ… COVERED |
+| Plants | âœ… COVERED |
+| Equipment | âœ… COVERED |
+| Problems | âœ… COVERED |
 
 ### Known Non-Blocking Issues
 - 1 pre-existing test failure (compare.test.ts expects 4 types, project has 5)
@@ -2046,21 +2046,21 @@ Final QA, integrity validation, coverage validation, and freeze of AquaMind Data
 
 ### Maintenance Rules
 Future updates classified as:
-- **PATCH** — factual correction
-- **ENRICHMENT** — verified missing information
-- **ALIAS UPDATE** — verified search terminology
-- **TAXONOMY UPDATE** — identity/parent correction
-- **NEW ENTITY** — justified coverage need (requires review)
-- **STRUCTURAL CHANGE** — requires a new database phase
+- **PATCH** â€” factual correction
+- **ENRICHMENT** â€” verified missing information
+- **ALIAS UPDATE** â€” verified search terminology
+- **TAXONOMY UPDATE** â€” identity/parent correction
+- **NEW ENTITY** â€” justified coverage need (requires review)
+- **STRUCTURAL CHANGE** â€” requires a new database phase
 
 ### Deliverables
-- `report/DATABASE_V1_FREEZE.md` — V1 freeze certificate
-- `report/DATABASE_PHASE_15_FINAL_QA_CHECKPOINT.md` — Full checkpoint
-- `report/DATABASE_PHASE_15_FINAL_SCORECARD.md` — Quality metrics
-- `report/DATABASE_PHASE_15_SEARCH_BENCHMARK.md` — Search QA
-- `report/DATABASE_PHASE_15_FILTER_FINDER_QA.md` — Filter/Finder QA
-- `report/DATABASE_PHASE_15_ROUTE_SEO_QA.md` — Route/SEO QA
-- `report/DATABASE_PHASE_15_SANITY_INTEGRITY.md` — Sanity integrity
+- `report/DATABASE_V1_FREEZE.md` â€” V1 freeze certificate
+- `report/DATABASE_PHASE_15_FINAL_QA_CHECKPOINT.md` â€” Full checkpoint
+- `report/DATABASE_PHASE_15_FINAL_SCORECARD.md` â€” Quality metrics
+- `report/DATABASE_PHASE_15_SEARCH_BENCHMARK.md` â€” Search QA
+- `report/DATABASE_PHASE_15_FILTER_FINDER_QA.md` â€” Filter/Finder QA
+- `report/DATABASE_PHASE_15_ROUTE_SEO_QA.md` â€” Route/SEO QA
+- `report/DATABASE_PHASE_15_SANITY_INTEGRITY.md` â€” Sanity integrity
 
 ### V1 FREEZE DATE: 2026-09-21
 
@@ -2072,20 +2072,20 @@ Future updates classified as:
 
 ---
 
-## 42. WEB NATIVE TABLE BLOCK PHASE 01 — SANITY PORTABLE TEXT NATIVE TABLE
+## 42. WEB NATIVE TABLE BLOCK PHASE 01 â€” SANITY PORTABLE TEXT NATIVE TABLE
 
-**Status:** ✅ COMPLETE (2026-09-27)
+**Status:** âœ… COMPLETE (2026-09-27)
 
 ### Summary
 
 A reusable native **Table** block now exists in Sanity Portable Text and renders as a
 responsive, accessible, semantic HTML `<table>` in the article frontend. Infrastructure
-only — no database expansion, no articles created/migrated, no other Portable Text block
+only â€” no database expansion, no articles created/migrated, no other Portable Text block
 modified.
 
 ### Native Table block
 
-- **Schema:** `sanity/schemaTypes/table.ts` — `caption`, `hasHeader` (default true),
+- **Schema:** `sanity/schemaTypes/table.ts` â€” `caption`, `hasHeader` (default true),
   `columns[{label}]`, `rows[{cells[{value}]}]`; plain-text cells; positional mapping.
 - **Studio:** standard array editor (add/remove column & row, edit headers/cells/caption,
   header toggle). TSV paste deferred (custom-editor effort; allowed by SPEC-02).
@@ -2106,12 +2106,12 @@ long-term workflow. See `report/WEB_NATIVE_TABLE_BLOCK_PHASE_01_DOCUMENTATION.md
 
 | Check | Result |
 |-------|--------|
-| Tests | ✅ 253/254 (1 pre-existing `compare.test.ts`) |
-| New tests | ✅ 15/15 (`tests/responsive-table.test.tsx`) |
-| ESLint | ✅ PASS (6 pre-existing warnings) |
-| TypeScript | ✅ PASS |
-| Production Build | ✅ PASS (563/563 pages) |
-| Security audit | ✅ PASS |
+| Tests | âœ… 253/254 (1 pre-existing `compare.test.ts`) |
+| New tests | âœ… 15/15 (`tests/responsive-table.test.tsx`) |
+| ESLint | âœ… PASS (6 pre-existing warnings) |
+| TypeScript | âœ… PASS |
+| Production Build | âœ… PASS (563/563 pages) |
+| Security audit | âœ… PASS |
 
 ### Deferred
 
@@ -2128,3 +2128,462 @@ long-term workflow. See `report/WEB_NATIVE_TABLE_BLOCK_PHASE_01_DOCUMENTATION.md
 
 *Native Table block live in Sanity Portable Text + Next.js renderer. All verification PASS
 (253/254 tests, one pre-existing failure; lint, types, and 563-page build green).*
+
+
+---
+
+## SEO Search Intent & Indexing Audit â€” Phase 01 (2026-11-15)
+
+**Status:** COMPLETE â€” read-only audit. No remediation implemented.
+
+- **Audit completed:** 2026-11-15. Mode: READ-ONLY. No code, content, Sanity, schema, metadata, sitemap, robots, redirect, deployment, GSC or git changes.
+- **SPEC status:** SPEC-00 through SPEC-14 all PASS. Two sub-analyses are `NOT AVAILABLE` because the supplied GSC exports lack the required dimensions (URL-level coverage lists; query-page pairs).
+- **Source audited:** clean checkout `tmp/core-impl-worktree` at `bff3584` (= production deployment `5e7k5CkmqVY32aWBGTXf6dHbghT4`).
+- **Query anomaly:** 398 `vs` queries / 4,480 impressions / 0 clicks. 394 (4,476 impressions, 99.9%) are cross-intent comparisons (e.g. `aquarium filter vs kayak`). The filters post has 1,565 body words, exactly 2 `vs` tokens (one H2) and zero unrelated terms. Cause is LIKELY external comparison-query interpretation, NOT on-page content; query-page mapping still NOT CONFIRMED. No spam/hack/penalty evidence.
+- **Indexing coverage:** 538 not-indexed URLs â€” 375 Discovered, 138 redirect, 18 crawled-not-indexed, 5 noindex, 2 soft 404, 0 duplicate-canonical. Per-URL classification NOT AVAILABLE (aggregate counts only). Sitemap 575 URLs â†’ at most ~37 (6.4%) plausibly indexed (inference).
+- **Key confirmed defects:**
+  - 8 posts exist only as Sanity drafts but keep `publishedAt`; their URLs return HTTP 200 "Article not found" with `index, follow` and canonical to homepage (soft 404).
+  - One published post has slug `Slug neocaridina-shrimp-reproduction-cycle`; sitemap emits it with a literal space and the URL renders "Article not found".
+  - `/learn/<slug>` (4 live paths) missing from sitemap â€” sitemap queries `_type == "learn"`, documents are `_type == "collection"` (0 learn docs).
+  - Sitemap `lastmod` is generation time on 106 URLs (reads non-existent `updatedAt` field, falls back to `new Date()`).
+  - `/posts?page=N` is indexable, self-canonical and unbounded (`?page=99` â†’ 200).
+  - Post `generateMetadata` ignores `post.seo`; titles double-brand on `/wiki`, `/tools`, `/finder`, `/learn`, `/category/*`; `/studio` serves 200/index,follow with no active auth (`proxy.ts` is not middleware).
+- **Technical checks:** TypeScript exit 0, ESLint exit 0, 3 SEO test files / 16 tests passed. Build not run (would overwrite generated artifacts).
+- **No-change proof:** root repo HEAD `48148ac` with 472 pre-existing porcelain entries before and after (zero diff); audit checkout 0 entries before and after.
+- **Blockers / data gaps:** need GSC Page-indexing export with URL column, queryâ†”page exports for the filters URL, and Indexed page count.
+- **Report:** `report/SEO_SEARCH_INTENT_INDEXING_AUDIT_PHASE_01_REPORT.md`
+- **Checkpoint:** `report/SEO_SEARCH_INTENT_INDEXING_AUDIT_PHASE_01_CHECKPOINT.md`
+- **Remediation:** proposed only (R-T1â€¦R-T8, R-C1â€¦R-C3, R-S1â€¦R-S2, R-G1â€¦R-G4). Nothing implemented; Database V1 freeze unchanged.
+
+
+---
+
+## SEO Final Verification â€” Learn (2026-11-15)
+
+**Status:** COMPLETE â€” read-only. No remediation implemented.
+
+- **Scope:** all Learn routes on local production build `bff3584` (`http://localhost:3106`): `/learn` + 4 `/learn/<slug>` paths.
+- **Premise corrected:** Sanity has 4 `collection` docs and 0 `learn` docs, so the Learn set is 5 URLs (1 hub + 4 paths), not 6.
+- **Verified:** all 5 return 200 with unique titles/descriptions, self-canonicals and `index, follow`; one H1 each; content words: hub 149, paths 163â€“201 in DOM; all 15 step links return 200; 0 console errors.
+- **Rendering:** content is fully server-rendered at build (prerendered HTML 45,912â€“48,123 bytes). Raw `<main>` initially contains only the `app/loading.tsx` skeleton (sr-only "Loading..."); the real markup is in a hidden streamed segment and JavaScript only relocates it. No content is added by hydration. The skeleton-first pattern is app-wide, not Learn-specific.
+- **Sitemap:** 575 URLs, exactly 1 Learn URL; the 4 detail paths are live but missing (`app/sitemap.ts:118` queries `_type == "learn"` instead of `collection`).
+- **Priority effect:** R-T2 stays P1 (one-line sitemap fix). R-T8 re-scoped to verify-first / downgraded â€” Learn content does not need rewriting; check GSC URL Inspection before touching `app/loading.tsx`. `/wiki` remains a separate client-only directory case.
+- **Phase 01 correction:** the earlier "thin SSR" figure for `/learn` (271 words) was whole-body; main content is 149â€“202 words and present in HTML.
+- **Report:** `report/SEO_FINAL_VERIFICATION_LEARN.md`
+- **No-change proof:** audit checkout `bff3584` clean (0 entries); only report files added in the root repo.
+
+---
+
+## SEO Remediation Phase 02 (2026-11-15)
+
+**Status:** IMPLEMENTED + LOCALLY VERIFIED â€” not deployed, not committed.
+
+- **Baseline:** `bff3584`. Implementation in `tmp/core-impl-worktree` (44 modified + 7 new files, uncommitted).
+- **SPEC status:** SPEC-00..SPEC-09 PASS; SPEC-01 PASS with an approved deviation (HTTP 200 + `noindex` instead of a true 404, because Next.js streaming through `app/loading.tsx` commits the 200; removing the boundary breaks the build for `/tools/aquarium-calculator`).
+- **Posts:** unknown and draft-only slugs now render the 404 UI with `noindex, follow` and canonical `/posts` (previously `index, follow` + homepage canonical). Draft Sanity documents untouched.
+- **Sitemap:** `learn` â†’ `collection` query fix adds the 4 Learn paths (575 â†’ 579 URLs); `lastmod` now uses `_updatedAt` â†’ `publishedAt` â†’ omitted (523 real, 56 omitted, 0 invalid, 0 duplicates).
+- **Pagination:** pages â‰¥2 are `noindex, follow` with canonical `/posts`; out-of-range (`?page=99`) renders the 404 UI instead of a full listing; invalid values normalize to page 1. Policy documented in `lib/pagination.ts`.
+- **Post SEO metadata:** authored `seo.metaTitle` / `seo.metaDescription` / `seo.ogImage` are now honored with title/excerpt/mainImage fallbacks (`lib/seo/post-metadata.ts`).
+- **Titles:** 63 hardcoded `â€” AquaMind` suffixes removed across 26 page files; brand appears once via the root template; homepage keeps an explicit single brand.
+- **Slug validation:** `lib/slug.ts` + `Rule.custom` in all 12 slug schemas. Existing malformed published slug `Slug neocaridina-shrimp-reproduction-cycle` remains unchanged (needs editorial approval) and is still emitted in the sitemap.
+- **Verification:** production build PASS; TypeScript 0 errors; ESLint 0 errors; 472 tests (467 pass, 5 pre-existing failures + 1 pre-existing suite failure unchanged); 26 new SEO tests pass.
+- **Reports:** `report/SEO_REMEDIATION_PHASE_02_REPORT.md`, `report/SEO_REMEDIATION_PHASE_02_CHECKPOINT.md`.
+- **Out of scope / deferred:** true 404 status, malformed slug + redirect, `/studio` auth, `/wiki` SSR directory, Learn GSC URL Inspection, `vs` query research, deployment.
+
+---
+
+## SEO Remediation Phase 02 â€” Pre-Preview Patch (2026-11-15)
+
+**Status:** APPLIED + LOCALLY VERIFIED â€” not committed, not deployed.
+
+- **Scope:** follow-ups from the Phase 02 code review (CR-02, CR-03/04, CR-06, CR-07, CR-08, optional CR-12).
+- **Sitemap:** post URLs now filtered by `isValidSlugValue`; 579 -> 578 URLs, 0 whitespace/invalid `<loc>`; malformed `Slug neocaridina-...` document excluded without touching Sanity.
+- **Pagination:** one shared `parseRequestedPage` used by metadata and rendering; `?page=99` no longer shows a "Page 99" title (falls back to `All Articles`, `noindex`, canonical `/posts`); pages 2-4 policy unchanged.
+- **Tests:** route-level `tests/seo-routes.test.ts` (11) + `scripts/verify-rendered-seo.cjs` (43 rendered checks, all pass); broad title scan replaced by rendered title assertions for 7 routes.
+- **BOM:** removed from `app/posts/PostsPageClient.tsx`; homepage title aligned to `| AquaMind Blog`.
+- **Verification:** TypeScript/ESLint clean, production build success, 487 tests (482 pass; the same 5 pre-existing failures + 1 pre-existing suite failure), `npm run verify:seo` all pass.
+- **Worktree:** HEAD `bff3584`, 45 modified + 8 untracked, uncommitted.
+- **Still open:** HTTP 200 soft-404 (framework), pagination canonical policy, slug-rule duplication (deferred), malformed slug data fix (needs approval), `/studio`, `/wiki`, GSC inspection, deployment.
+- **Report:** `report/SEO_REMEDIATION_PHASE_02_PREVIEW_PATCH_REPORT.md`.
+
+---
+
+## Preview Deployment Attempt (2026-11-15) â€” BLOCKED
+
+- **SPEC-00 readiness:** PASS. Worktree `bff3584`, 45 modified + 8 untracked, build `Cb01lmJ1kJUApYNoKipJk`, env keys present, no Vercel link/config.
+- **SPEC-01 deploy:** BLOCKED. Vercel CLI is logged out; `--temporary` is rejected without login; no `VERCEL_TOKEN` in the environment.
+- **SPEC-02â€“06:** not run (no preview URL). Local equivalents remain green: 487 tests (5 pre-existing failures), 43/43 rendered SEO checks, sitemap 578 URLs / 0 whitespace / 5 Learn URLs.
+- **No changes:** no deployment (preview or production), no commit, no push; worktree unchanged.
+- **Unblock:** provide a Vercel token or run `vercel login` + `vercel link`, then deploy with `npx vercel deploy --yes`; set `SEO_BASE_URL` and run `npm run verify:seo` against the preview.
+- **Report:** `report/SEO_REMEDIATION_PHASE_02_PREVIEW_DEPLOY_REPORT.md`.
+
+---
+
+## Brand â€” Restore 3D Logo in Header/Footer (2026-11-16)
+
+- **Header/footer:** switched back from the flat `LogoMark` to the original 3D wave artwork via `public/logo-3d.png` (source 1,142,775 bytes; served through `next/image`, ~5 KB at display size).
+- **Kept modern icons:** flat vector favicon (`app/icon.svg`), `apple-icon.png`, and the three PWA icons from `bff3584` remain unchanged so tab/PWA marks stay sharp.
+- **Removed:** `app/components/LogoMark.tsx` (no longer referenced).
+- **Files:** `app/components/navbar.tsx`, `app/components/footer.tsx`, `public/logo-3d.png` (new), `app/components/LogoMark.tsx` (deleted).
+- **Verified:** TypeScript/ESLint clean, production build success, header logo renders at 36Ã—36 and footer at 32Ã—32 (Playwright, `tmp/logo-home-top.png`, `tmp/logo-footer-clean.png`).
+- **Not deployed:** production still serves the flat logo until the worktree is deployed.
+
+---
+
+## Production Deployment Attempt (2026-11-16) â€” BLOCKED
+
+- **Authorization:** deploy Phase 02 + Pre-Preview Patch to Vercel Production.
+- **Result:** no deployment. SPEC-00 blocked by Vercel CLI being logged out (no `VERCEL_TOKEN`), and by a scope delta (3D logo restoration) not covered by the approved patch report.
+- **Readiness:** TypeScript/ESLint clean, production build `xvcfcd5tw3aVfDoiMWHRm`, targeted SEO tests 41/41, `verify:seo` 43/43.
+- **Delta:** 48 modified + 9 untracked vs 45 + 8 in the patch report â€” `navbar.tsx`, `footer.tsx`, `LogoMark.tsx` (deleted), `public/logo-3d.png`.
+- **State:** HEAD `bff3584`, worktree uncommitted; existing production deployment untouched.
+- **Unblock:** provide a Vercel token or run `vercel login` + `vercel link`; confirm whether the logo restoration ships in this release; then `npx vercel deploy --prod --yes` and run the verification matrix.
+- **Report:** `report/SEO_REMEDIATION_PHASE_02_PRODUCTION_DEPLOY_REPORT.md`.
+
+---
+
+## Production Release â€” SEO Phase 02 (2026-11-16)
+
+**Status:** PRODUCTION DEPLOYED AND VERIFIED.
+
+- **Commit:** `56d3bde6e0fe0833dc134c3f62a62084e8907eec` â€” `fix(seo): complete phase 02 remediation and restore 3d branding` (57 files, parent `bff3584`).
+- **Push:** `bff3584..56d3bde HEAD -> main` (fast-forward, no force); remote `main` = `56d3bde`.
+- **Vercel:** GitHub deployment `7816002245`, Production, status success (2026-11-16T05:05:05Z). Alias `https://www.aquamind.life`.
+- **Sitemap:** 578 URLs, 0 duplicates, 0 whitespace/invalid, 5 Learn URLs, 35 post URLs; malformed Neocaridina slug excluded.
+- **Routing:** valid post 200 self-canonical; unknown/draft 200 + 404 UI + `noindex` + canonical `/posts` (CR-01 accepted).
+- **Pagination:** page 1 index; page 2 `noindex` + canonical `/posts`; page 99 404 UI, title without page number; invalid params â†’ page 1.
+- **Metadata:** authored post SEO title/description rendered; OG/Twitter aligned; homepage brand once.
+- **Branding:** 3D logo restored in navbar/footer; flat favicon/PWA icons retained.
+- **Verification:** `verify:seo` 43/43 against production; 0 console errors on checked routes.
+- **Known:** CR-01, CR-05, CR-09, CR-10 accepted; 5 pre-existing test failures + 1 pre-existing suite failure unchanged.
+- **Report:** `report/SEO_REMEDIATION_PHASE_02_PRODUCTION_DEPLOY_REPORT.md`.
+
+---
+
+## WEB-03D â€” Relationship Components (2026-11-17)
+
+**Status:** PASS â€” implemented in `tmp/core-impl-worktree`, uncommitted. No deployment.
+
+- **Article page consolidation:** 4 relationship blocks â†’ **3**: Related reading (explicit `post.relatedPosts` â†’ category fallback + learning-path membership), Explore the database (Related entities + Troubleshoot), Next steps (tools + knowledge hubs).
+- **Selectors wired:** `selectRelatedArticles`, `selectRelatedEntities`, `selectRelatedProblems`, `selectRelatedTools`, `selectLearningPaths` via new pure orchestrator `lib/article-relationships.ts`.
+- **Provenance:** `post.relatedPosts` projected with `publishedAt` in `getPostBySlug`; new read-only queries for tools referencing a post and learning-path membership (`lib/relationship-data.ts`).
+- **Tool fallback:** static/keyword fallback restricted to the three verified routes without a Sanity tool document (`/tools/aquarium-calculator`, `/tools/compatibility-checker`, `/tools/diagnostic`).
+- **Dedupe:** single destination set with priority entities â†’ problems â†’ tools â†’ articles â†’ paths â†’ hubs; 0 duplicates on inspected pages.
+- **Removed:** legacy `RelatedPosts`, `RelatedDatabase`, `RelatedResources` components (replaced by the three new blocks).
+- **Validation:** 47/47 focused tests; full suite 534 tests (529 pass, same 5 pre-existing failures + 1 suite); tsc/lint/build pass; production-build pages render 3 blocks, mobile 390 px no overflow.
+- **Deferred:** WEB-03E category URLs, WEB-03F Toolâ†’Problem/toolâ†’guide UI, WEB-03I broken links + breadcrumb accessibility.
+- **Reports:** `report/AQUAMIND_WEB_03D_RELATIONSHIP_COMPONENTS.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+
+---
+
+## WEB-03E â€” Hub Connectivity (2026-11-17)
+
+**Status:** PASS â€” implemented in `tmp/core-impl-worktree`, uncommitted. No deployment.
+
+- **Homepage categories:** 40 `?category=` links (30 empty categories) â†’ **10 `/category/<slug>` links**, 0 query-style links.
+- **Article category chips:** `/posts?category=` â†’ `/category/<slug>`; invalid/missing slug renders a non-link label.
+- **Data:** new `getCategoriesWithCounts()` single aggregated query (published posts only), no N+1 or hardcoded lists.
+- **Preserved:** `/category/<slug>` routes 200 with self-canonical; empty categories remain `noindex`; sitemap 10 categories matching homepage, no query URLs; legacy `/posts?category=` still 200 (no redirects added).
+- **Validation:** 14/14 focused tests, full suite 548 tests (543 pass, same 5 pre-existing failures + 1 suite), tsc/lint/build pass, mobile 390 px no overflow.
+- **Deferred:** redirects from legacy query URLs, unknown-category soft-404 behaviour (pre-existing), category hierarchy UI.
+- **Reports:** `report/AQUAMIND_WEB_03E_HUB_CONNECTIVITY.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+
+---
+
+## WEB-03F â€” Problem / Tool Loop (2026-11-17)
+
+**Status:** PASS â€” implemented in `tmp/core-impl-worktree`, uncommitted. No deployment.
+
+- **Tool â†’ Problem:** derived only from published `problem.relatedTools` reverse references; title-sorted, deduped, capped at 5. Verified counts: water-change 10 â†’ 5 rendered, lighting 3, dosing 2, stocking 1.
+- **Tool â†’ Guide:** `tool.relatedPosts` for Sanity-backed tools (capped at 3). Sanity-backed tools with empty `relatedPosts` render no guide module â€” no static fallback and no merge.
+- **Static fallback:** `TOOL_LEARN_LINKS` used only for the 3 routes without a Sanity tool document (`/tools/aquarium-calculator`, `/tools/compatibility-checker`, `/tools/diagnostic`), labelled "Related resources".
+- **Modules:** "Troubleshoot related problems" + "Related guides" in one `aria-label="Tool relationships"` section; empty modules render nothing; cross-module href dedupe; legacy "Learn more" heading removed.
+- **Implementation:** `lib/tool-relationships.ts` (pure), `ToolRelationships` (server data wrapper), `ToolRelationshipGroups` (presentation), async `CalculatorLayout` with optional `toolSlug`; 8 calculator pages + `/setup-planner` + `/tools/diagnostic` wired; read-only `getToolBySlug` / `getProblemsForTool` queries.
+- **Validation:** 16/16 focused tests, full suite 564 tests (559 pass, same 5 pre-existing failures + 1 suite), tsc/lint/build pass, 12 tool routes 200 with 0 bad hrefs / 0 duplicates / 0 page errors, mobile 390 px no overflow.
+- **Deferred:** Problem â†’ Entity/Parameter, WEB-03G entity connectivity, WEB-03H orphan detection, WEB-03I QA.
+- **Reports:** `report/AQUAMIND_WEB_03F_PROBLEM_TOOL_LOOP.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+---
+
+## WEB-03G â€” Entity Connectivity (2026-11-18)
+
+**Status:** PASS â€” 38 approved editorial relationships applied and verified; A1-06 skipped for a malformed target slug. No code changes, no schema/URL/SEO/publication changes, no deployment.
+
+- **Entity â†’ Article (before):** species 38/218, plants 26/62, corals **0/48**, invertebrates 3/56, equipment 21/46. **After apply:** species 40/218, plants 37/62, invertebrates 9/56; corals remain 0/48 because the 37-post corpus has no coral/reef/marine article.
+- **Entity â†’ Problem (before/after):** equipment **3/46 â†’ 9/46**; species 131/218, plants 52/62, corals 36/48, invertebrates 42/56.
+- **Entity â†” Entity:** all authored compatibility/equipment/predator-prey references are valid; 0 broken, draft, wrong-type, self or duplicate targets across 3,289 resolved references.
+- **Inspiration:** `relatedPosts` 9/10; `plants` **0/10 â†’ 2/10**; `equipment` remains 0/10. Body links: **0 â†’ 2/430**.
+- **Applied:** 22 `relatedPosts`, 11 `relatedProblems`, 3 Inspiration `plants`, 2 Portable Text link annotations â€” 38 rows across 31 documents in 32 patch commits. Post-write verification passed 38/38 with existing reference order, unmodified fields and visible text preserved.
+- **A1-06:** **SKIPPED â€” MALFORMED TARGET SLUG**. Post `29185395-aafd-44b6-bb37-3f489d604a56` has slug `Slug neocaridina-shrimp-reproduction-cycle`, not the approved slug; no substitute target and no slug edit.
+- **UI verification:** 22 affected routes returned 200 with expected links, 0 bad hrefs, 0 relation duplicates, 0 page errors; both body anchors render; 390 px no overflow; WEB-03C/D/E/F behavior intact.
+- **Checks:** tsc/lint/build pass; full suite 564 tests / 559 pass, same 5 pre-existing failures + 1 suite failure; no delta vs WEB-03F.
+- **Boundary:** no schema, article body text, publication, redirect, canonical/robots/sitemap/metadata or URL change; no commit, push, deploy or production release. Worktree remains 37 entries at HEAD `56d3bde`.
+- **Deferred:** coral article gap, remaining article/problem gaps, WEB-03H, WEB-03I.
+- **Reports:** `report/AQUAMIND_WEB_03G_ENTITY_CONNECTIVITY.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+.
+---
+
+## WEB-03H â€” Orphan Detection & Link Opportunity Audit (2026-11-18)
+
+**Status:** PASS â€” read-only audit completed in `tmp/core-impl-worktree`. No Sanity writes, code changes, URL/SEO changes or deployment.
+
+- **Inventory:** 597 resources across 14 families (566 indexable, 31 excluded); 589 rendered pages crawled; all 566 indexable routes HTTP 200.
+- **Classification:** 221 connected, **255 hub/index discoverable**, **90 weakly connected**, **0 true orphans**, **0 sitemap-only**; excluded: 1 malformed post + 30 empty noindex categories.
+- **Key patterns:** 145/218 species and 29/48 corals are index-only; all 10 Inspiration records are hub-only; corals have **0 stored inbound data refs** and 0 related article links; 5 style hubs have exactly one inspiration source.
+- **Discovery gaps:** sitemap 579 URLs; 558/566 resources included; the `/collections` index and its 8 valid child pages are absent from the sitemap though reachable through the hub. `/styles` itself returns 404, so style hubs rely on the `/inspiration` index.
+- **Broken links:** 3 internal hrefs on `/posts/why-is-my-aquarium-nitrate-always-high` (`/posts/www.aquamind.life/posts/...`) return 404; `/styles` returns 404. Four duplicate link instances across 3 routes; 0 query-only links.
+- **Validation:** 14/14 family samples confirmed sourceâ†’target hrefs; stored inbound 3,414 refs / 195 resources with 0 unresolved targets; fragment-only 1,405, external 167; no true-orphan sample was needed.
+- **Boundaries:** no Sanity write, schema/code/URL/redirect/canonical/robots/sitemap/metadata/content change, commit, push or deployment. Worktree remains 37 entries at HEAD `56d3bde`.
+- **Deferred:** remediation of broken links, collection sitemap entries, coral content gap and weak-link opportunities; WEB-03I not started.
+- **Reports:** `report/AQUAMIND_WEB_03H_ORPHAN_DETECTION.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+---
+
+## WEB-03I â€” Final QA (2026-11-18)
+
+**Status:** PASS WITH FINDINGS â€” read-only final QA. No code, tests, config, route, sitemap, metadata or Sanity changes; no commit/push/deploy.
+
+- **Preflight:** worktree HEAD `56d3bde` = `origin/main`; 37 entries preserved; WEB-03Aâ€“03H all PASS; root checkout untouched.
+- **Regression:** focused relationship tests 77/77; tsc/lint/build pass. Stable full suite **564 tests / 559 pass**, same five known failures + `search.test.ts` suite error. First parallel run hit a forks-worker timeout and security-audit timeout; targeted rerun 15/15 and `--maxWorkers=2` restored baseline.
+- **Crawl parity:** 597 resources, 566 indexable, 221 connected, 255 hub/index, 90 weak, 0 true orphans, 0 sitemap-only, 31 excluded; 589 pages; all 566 indexable 200; sitemap 579; 558/566 resources included; 3 broken links, 4 duplicates; 3,414 stored refs / 0 unresolved.
+- **QA findings:** three malformed Sanity markDefs on the nitrate article (404 targets); `/collections` + 8 children indexable but absent from sitemap; `/styles` 404 while style detail routes 200/indexed; four cross-module duplicate links; breadcrumb home icon lacks accessible name; relationship metadata contrast failures; coral content gap and 90 weak resources remain editorial.
+- **Disposition:** 13-item remediation register separated into code-only, Sanity/content, sitemap/URL, editorial and pre-existing test-debt approval paths. No remediation executed; no WEB-03I fix applied.
+- **Boundaries:** read-only; no Sanity write, schema/content/URL/redirect/canonical/robots/sitemap/metadata change, commit, push or deploy. Worktree remains 37 entries at HEAD `56d3bde`.
+- **Next:** separate approvals required for each remediation category; do not auto-start remediation.
+- **Reports:** `report/AQUAMIND_WEB_03I_FINAL_QA.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+---
+
+## WEB-03I Batch 1 â€” Nitrate links + breadcrumb a11y (2026-11-18)
+
+**Status:** PASS â€” breadcrumb code fix complete; approved 3-row Sanity href patch applied and verified.
+
+- **Breadcrumb fix:** `app/components/Breadcrumb.tsx` home link now has `aria-label="Home"`; new `tests/breadcrumb-component.test.tsx` verifies the accessible name. Focused test **1/1 pass**.
+- **Sanity patch applied:** post `eb448f6d-5721-47bc-ad91-ae72eb0f2785`; preflight `_rev iFLxaooKU28Qx1ZcCIKLOe` matched, patch used `ifRevisionId`, new `_rev l1ZTnnTQaeW4iYMqld6zxP`. Only the three approved `markDef.href` values changed.
+- **Post-write verification:** all three exact `https://` hrefs present; visible text, block keys/order, markDef keys/order and `publishedAt` unchanged; no draft created; no other field changed; all three destinations HTTP **200**.
+- **Accessibility verification:** axe `link-name` cleared on 8 representative routes; home accessible name `Home`; no empty links, duplicate IDs or invalid ARIA refs; keyboard focus visible; 390 px no overflow.
+- **Checks:** tsc/lint/build pass; full suite **565 tests / 560 pass** (46 files), same 5 known failures + `search.test.ts` suite error; +1 test/pass vs WEB-03I baseline.
+- **Boundary:** only Breadcrumb + new test changed; no schema/renderer/URL/sitemap/metadata/content beyond the 3 approved hrefs; no publication; no commit/push/deploy. Worktree **39 entries**, HEAD `56d3bde`.
+- **Next:** Batch 1 complete; any Batch 2 remediation needs separate approval.
+- **Report:** `report/AQUAMIND_WEB_03I_BATCH_1_REMEDIATION.md`, `report/AQUAMIND_WEB_03_CHECKPOINT.md`.
+.
+---
+
+## WEB-03I Consolidated Remediation (2026-11-19)
+
+**Status:** PASS WITH FINDINGS â€” safe duplicate-link and accessibility fixes complete; policy/editorial decisions remain.
+
+- **Duplicate links:** fixed genuine repeats at `/hubs/planted-tank` (low-tech collection) and `/tools/diagnostic` (diagnose fallback). Kept `/start-here` and `/hubs/aquarium-problems` repeats as intentional cross-module CTAs.
+- **Accessibility:** breadcrumb Home name retained; footer newsletter button named; author/footer headings corrected to H3; article metadata, footer, cookie, hub and collection contrast fixed; cookie link underlined; decorative logos/thumbnails use empty alt. Axe reports **0 violations** on the 8-route representative set.
+- **Tests:** focused suite **88/88 pass**; tsc/lint/build pass. Full suite **568 tests / 563 pass** (48 files), same 5 known failures + `search.test.ts` suite error; +3 tests/pass vs Batch 1.
+- **Crawl:** **0 broken internal links**; 597 resources, 566 indexable, 221 connected, 254 hub/index, 91 weak, 0 true orphans, 0 sitemap-only, 31 excluded; sitemap unchanged 579 URLs / 558 resources. `/posts/cloudy-aquarium-water` moved hub-index â†’ weak because the corrected nitrate link now gives it a contextual source. Absolute canonical links are now normalized as internal in the audit.
+- **Policy pending:** `/collections` + 8 children remain absent from sitemap; `/styles` index remains 404; coral/weak-link editorial work and malformed Neocaridina slug remain unchanged.
+- **Boundary:** no Sanity write, schema/content/URL/robots/canonical/sitemap change, commit, push or deploy. Worktree **53 entries**, HEAD `56d3bde`; root checkout untouched.
+- **Report:** `report/AQUAMIND_WEB_03I_CONSOLIDATED_REMEDIATION.md`, linked from `report/AQUAMIND_WEB_03I_FINAL_QA.md`.
+---
+
+## WEB-03I Policy Follow-up â€” Collections Sitemap + Styles Index (2026-11-20)
+
+**Status:** PASS WITH FINDINGS â€” both approved policies implemented and verified.
+
+- **Collections sitemap:** added `/collections` and the 8 published setup collection routes derived from `SETUP_COLLECTION_SLUGS`. Sitemap grew **579 â†’ 588 URLs**; **566/566** indexable resources now included. `fowlr` remains excluded; no collection route or content changed.
+- **Styles index:** created server-rendered `/styles` with one H1, concise intro, eight source-backed style cards and exactly 8 links to existing detail routes. Self-canonical, `index,follow`. `/inspiration` now links to `/styles`.
+- **`/styles` sitemap:** intentionally **not** added because the approval covered collections only; separate SEO decision remains.
+- **Validation:** focused policy tests **23/23 pass**; tsc/lint/build pass; full suite **571 tests / 566 pass** (49 files), same 5 known failures + `search.test.ts` error. 9 collection routes and 8 style detail routes all 200/self-canonical/indexable; sitemap 588 with no duplicates/query URLs; mobile 390 px no overflow; `/styles` focus visible; axe `/styles` + collection/representative style routes show no new violations.
+- **Pre-existing finding:** `/styles/iwagumi` and `/styles/reef` retain one â€œStyle guideâ€ contrast node each; detail pages were not modified.
+- **Boundary:** no Sanity/schema/content/URL-policy change, commit, push or deploy. Worktree **59 entries**, HEAD `56d3bde`; root checkout untouched.
+- **Report:** `report/AQUAMIND_WEB_03I_POLICY_FOLLOWUP.md`.
+---
+
+## DATABASE COVERAGE & DISCOVERY â€” Phase 1 Audit (2026-11-20)
+
+**Status:** PARTIAL â€” comprehensive read-only audit complete; required content-production workflow file and full bilingual editorial mapping remain unavailable.
+
+- **Baseline:** worktree `tmp/core-impl-worktree` at `b4a467b` (= `origin/main`), clean before/after; root checkout untouched; no code/Sanity/schema/content/commit/push/deploy changes.
+- **Coverage:** 430 database entities, 43 problems, 37 posts, 10 inspiration, 9 tool docs/13 routes, 4 learning paths, 8 setup collections, 40 categories; 14 drafts excluded; 566/566 indexable resources in sitemap; 0 true orphans.
+- **Workbook:** 29 sheets / **1,004 topics**, but index declares only 6 groups / 343 topics; 311 article-only/out-of-scope, 272 entity-oriented gaps, 202 existing structured matches, 106 problem/editorial gaps, 85 editorial gaps; no exact duplicates.
+- **P1 gaps:** problem triage/action fields 0/43; native Vietnam discovery 0 results (5 origin mentions, no region/search); filtered listing URLs trigger React #418 hydration error; search excludes problems/inspiration/collections; corals 0/48 related articles.
+- **P2 gaps:** equipment waterType/brand 0%, tank/flow data sparse; region filters 0 data; predator semantics split; legacy problem categories; inspiration equipment 0/10; listing a11y contrast/heading-order; no marine/FOWLR hub.
+- **Checks:** tsc/lint pass; full suite **571 tests / 566 pass**, same 5 known failures + `search.test.ts`; 566/566 routes 200; mobile 390 no overflow; axe detail/collection clean, listing contrast/heading findings recorded.
+- **Decision:** no schema change needed for first Phase 2 batch; recommend Batch A discovery integrity (server filtering/hydration, search coverage, native UX, listing a11y) after approval.
+- **Reports:** `report/AQUAMIND_DATABASE_COVERAGE_PHASE_1.md`, `report/AQUAMIND_DATABASE_DISCOVERY_UX_AUDIT.md`, `report/AQUAMIND_DATABASE_TAXONOMY_AND_SCHEMA_REVIEW.md`, `report/AQUAMIND_CONTENT_PLAN_RECONCILIATION.md`, `report/AQUAMIND_DATABASE_PHASE_1_IMPLEMENTATION_ROADMAP.md`, `report/AQUAMIND_DATABASE_COVERAGE_CHECKPOINT.md`.
+
+## DATABASE PHASE 2 - Discovery Integrity Implementation (2026-11-20)
+
+**Status:** PASS - approved Phase 2 application-code, test, and report scope complete; changes uncommitted in `tmp/core-impl-worktree`; no Sanity/schema/content/commit/push/deploy changes.
+
+- **Baseline:** `b4a467b` (= `origin/main`) in `tmp/core-impl-worktree`; root checkout `48148ac` dirty and untouched.
+- **Filtered listings:** server `searchParams` seed `DatabaseGrid` via `initialQuery`, eliminating React #418. URL is authoritative; `popstate` restores state; filter changes push history and text search replaces it. Direct load, reset, reload, Back, and Forward all restore correct cards and selected controls.
+- **Verified filtered counts:** 81 Beginner fish, 22 LPS corals, 15 low-tech plants, 19 freshwater shrimp, 4 filters, 17 fish problems; zero console/page errors on all six routes.
+- **Search:** Problems, Inspiration, and Collections added; `origin`/`region` searchable; collection results route to `/learn/[slug]` or `/collections/[slug]`; drafts and unpublished posts excluded. Runtime: `ammonia` returns High Ammonia Poisoning; `vietnam` returns 5 species; `nano marine`, `beginner reef`, and `reef nano` resolve collection/inspiration results.
+- **Native Vietnam:** `/species` callout links to `/search?q=Vietnam&type=species` and explicitly labels the match as origin/distribution text, not a verified native-range filter. No data inferred; verified `region` filters remain distinct.
+- **Accessibility:** listing kickers, links, units, comparison headers, card heading level, and problems CTA corrected. axe-core: 0 violations on `/species`, `/plants?co2=None&light=Low`, `/invertebrates?waterType=freshwater&group=shrimp`, `/equipment?category=Filter`, `/corals?coralType=lps`, `/problems?category=fish`, `/species/betta-splendens`, `/collections/nano-marine`.
+- **SEO:** clean listings `index, follow` self-canonical; filtered listings `noindex, follow` canonical to base; campaign URLs stay indexable; sitemap 588 URLs with 0 query URLs.
+- **Checks:** tsc exit 0; lint exit 0; build exit 0; full suite **585 tests / 580 pass**, same five known failures + `search.test.ts` suite error as the 571/566 baseline; mobile 390 px no overflow.
+- **Reports:** `report/AQUAMIND_DATABASE_PHASE_2_IMPLEMENTATION.md`, `report/AQUAMIND_DATABASE_COVERAGE_CHECKPOINT.md`.
+
+## GSC P1 CONSOLIDATED CLEANUP (2026-11-24)
+
+**Status:** PASS for local implementation and verification. Code is not deployed; no commit/push/deploy.
+
+- **Query URLs:** clean `/posts` remains `index, follow` self-canonical. Non-empty `category`, `group`, or `search` query variants now render `noindex, follow` with canonical `/posts`; encoded and decoded category values are covered.
+- **Legacy plant:** `/plants/java-moss` now permanently redirects to the verified Sanity record `/plants/taxiphyllum-barbieri` (â€œJava Mossâ€, slug `taxiphyllum-barbieri`).
+- **Legacy coral:** `/corals/acan-lords` now permanently redirects to the verified Sanity record `/corals/acan-lord` (â€œAcan Lordâ€, slug `acan-lord`).
+- **Inbound validation:** exact query-string inbound links are **0**; clean `/posts` pathname inbound source pages are **588**. The previous 588 figure was pathname-only, not exact-query links.
+- **Sitemap:** 589 URLs, 0 query URLs, unchanged.
+- **Checks:** tsc/lint/build exit 0; focused tests 37 pass; full suite **622 tests / 617 pass**, same five baseline failures + `search.test.ts` suite error.
+- **Reports:** `report/gsc-2026-11-23-p1-cleanup/GSC_P1_CLEANUP_REPORT.md`, `CHECKPOINT.md`, `verification.json`, `url-verification.csv`, `inbound-count-validation.json`, `git-state-before-after.md`.
+- **Safety:** no Sanity/schema/content changes, no commit/push/deploy, root checkout untouched; pre-existing worktree changes preserved.
+
+### GSC P1 Release â€” 2026-11-24
+
+**Status:** **DEPLOYED & VERIFIED**
+
+- **Commit:** `c4a54a28927f1e9bcb2c4e009d6a4584570725a6` â€” `fix(seo): complete GSC P1 cleanup`
+- **Files:** exactly four approved P1 paths: `app/posts/page.tsx`, `next.config.js`, `tests/seo-routes.test.ts`, `tests/gsc-p1-redirects.test.ts`.
+- **Git:** release branch `gsc-p1-release-2026-11-24`; parent/base `01e8679`; pushed to `origin/main` fast-forward; no force push.
+- **Vercel Production:** deployment ID `8023211061`, state success, source SHA `c4a54a2`; alias `https://www.aquamind.life` verified updated.
+- **Live behavior:** clean `/posts` indexable; all query variants `noindex, follow` canonical `/posts`; `/plants/java-moss` 308 -> `/plants/taxiphyllum-barbieri`; `/corals/acan-lords` 308 -> `/corals/acan-lord`; unknown slugs 404; sitemap 589 URLs, 0 query URLs; robots valid.
+- **Preserved:** Phase 3, Problem Editorial Triage, reports, package, dependencies, and unrelated source changes were not committed/deployed. Worktree still contains pre-existing unrelated changes; root checkout untouched.
+- **Reports:** `report/gsc-2026-11-24-p1-release/GSC_P1_RELEASE_REPORT.md`, `production-url-verification.csv`, `production-verification.json`, `git-release-evidence.md`, `deployment-evidence.md`, `CHECKPOINT.md`.
+
+## GSC DISCOVERED NOT INDEXED AUDIT (2026-11-24)
+
+**Status:** **PASS** â€” read-only audit of 374 / 374 GSC `Discovered â€” currently not indexed` URLs.
+
+- **Scope:** 374 unique discovered URLs; all 374 in the current 589-URL sitemap; all 374 HTTP 200, final URL unchanged, self-canonical, indexable; 0 `X-Robots-Tag`; 364 explicit `index, follow` + 10 category archives with meta robots absent (default indexable).
+- **Inbound:** 189 URLs have exactly one exact inbound link (identical set to the 2026-11-23 triage); 0 zero-inbound; exact inbound equals pathname inbound for all 374. The single link is usually only the family hub.
+- **Priority:** P0 0, P1 38, P2 197, P3 139.
+- **Actions:** KEEP_INDEX_TARGET 282, IMPROVE_CONTENT 78, MERGE_CANDIDATE 11, NOINDEX_CANDIDATE 3, NEEDS_MANUAL_REVIEW 0.
+- **Key findings:** no technical blocker; weak contextual linking; 11 merge candidates including four coral same-species pairs and an Ich/White Spot problem duplicate; all 25 problem pages at 5/11 sections with treatment unverified; equipment spec-thin (median 125 content words); all 181 species pages show a draft difficulty label; category/inspiration pages are thin.
+- **Deliverables:** `report/gsc-2026-11-24-discovered-not-indexed-audit/DISCOVERED_NOT_INDEXED_AUDIT.md`, `url-level-action-plan.csv` (374 rows), `cluster-summary.csv`, `internal-link-opportunities.csv` (147), `duplication-and-cannibalization.csv` (33), `priority-backlog.csv` (30), `CHECKPOINT.md`, `evidence/` (production revalidation, link graph, content metrics, duplication/template similarity, sitemap/robots, 13 page snapshots, content-plan map, priority model, validation).
+- **Validation:** `evidence/validation-report.json` â€” overall PASS, no fatal issues; 374 unique rows, no blank required fields, cluster sums = 374, all internal-link targets in scope and not merge/noindex.
+- **Safety:** no source, Sanity, schema, content, redirect, canonical, noindex, sitemap, Git or deployment change. Root checkout still `48148ac` with only the 36 new audit files added under `report/`; worktree still `c4a54a2` with its 68 pre-existing entries.
+- **Next task:** separately authorized Wave 1 remediation (consolidate duplicates, complete problem pages, expand thin profiles, add contextual links); no bulk indexing request.
+
+## GSC WAVE 1 MASTER IMPLEMENTATION (2026-11-25/26)
+
+**Status:** **PARTIAL** - safe gated implementation complete; content/Sanity/redirect activation remains gated; no deployment.
+
+- **Code:** added `lib/wave1-redirects.json` and `lib/wave1-redirects.ts`; wired `next.config.js` and `app/sitemap.ts`; added `tests/wave1-redirects.test.ts`. All 11 Wave 1 groups are disabled; no Wave 1 redirect is active.
+- **Content/Sanity/links:** 0 of 70 migration rows applied; 0 of 43 Sanity field changes written; 0 of 64 secondary-link updates performed. Exact approval packages are prepared.
+- **Local verification:** 22/22 URLs HTTP 200, self-canonical, no Wave 1 redirect; sitemap 589 URLs with all 22 present while gated; P1 redirects preserved; unknown route 404.
+- **Tests/build:** tsc exit 0; lint exit 0; focused 44/44 pass; build exit 0. Full suite has known baseline failures plus an environmental security-audit timeout that passes alone with extended timeout.
+- **Reports:** `report/gsc-wave-1-master-implementation/WAVE_1_MASTER_IMPLEMENTATION_REPORT.md`, `implementation-change-matrix.csv`, `content-migration-execution-matrix.csv`, `sanity-mutation-approval-package.csv`, `redirect-canonical-verification.csv`, `internal-link-verification.csv`, `test-and-build-results.md`, `CHECKPOINT.md`, `evidence/`.
+- **Safety:** no Sanity write, content publish, redirect activation, canonical/sitemap removal, internal-link update, commit, push, merge or deploy; pre-existing worktree changes preserved.
+- **Next:** human specialist/editorial approvals and explicit mutation approval, then a separately authorized activation/release task.
+
+## GSC WAVE 1 ACTUAL REMEDIATION (2026-11-26)
+
+**Status:** **COMPLETED LOCALLY** â€” W1-09/W1-10 Sanity content published; code/redirect release pending; no deployment.
+
+- **Scope:** only W1-09 Aquasoil and W1-10 Cherry Shrimp, the two groups marked `READY_FOR_APPROVAL`. W1-01..W1-08 and W1-11 were not mutated; all nine remain gated, 200/self-canonical and in the sitemap.
+- **Content published to Sanity production:** W1-09 aliases/excerpt/high-tech pros; W1-10 trade-name continuity, earlier source history, four related posts and migrated secondary post refs. Two blocked W1-10 rows (`aliases`, `reviewStatus`) were deliberately skipped.
+- **Mutations:** 29 / 29 applied, 0 failed (3 content document mutations + 26 species reference updates). Before/after snapshots and revision IDs are in `report/gsc-wave-1-actual-remediation/evidence/`.
+- **Links:** 32 / 32 W1-10 sources verified plus 1 W1-09 source. 26 species refs updated (20 replacements, 5 duplicate removals, 1 predator-prey replacement); 4 collections, 1 post and 1 listing render the canonical record. Reference integrity: 35 species point to the primary, 0 duplicate primary refs, 0 secondary refs.
+- **Redirects/sitemap (local code):** W1-09/W1-10 secondaries return **301** to their primaries; primaries 200/self-canonical/no noindex; sitemap **587 URLs**, two primaries included and two secondaries excluded; 9 held secondaries remain 200/self-canonical/in sitemap; P1 308 redirects preserved; unknown route 404.
+- **Tests/build:** tsc exit 0; lint exit 0; focused Wave 1 tests 11/11; clean build exit 0. Full suite 628 passed / 5 failed, all five the documented baseline (`search` suite import, compare, compatibility, phase9-ux Ã—2, spec10n); no new failure.
+- **Git:** worktree 73 â†’ 74 entries; original 73 preserved; no commit/push/merge/deploy/reset/clean/stash. Release recommendation is limited to `lib/database.ts`, `lib/wave1-redirects.json`, `lib/wave1-redirects.ts`, `next.config.js`, `app/sitemap.ts`, `tests/wave1-redirects.test.ts`.
+- **Reports:** `report/gsc-wave-1-actual-remediation/WAVE_1_ACTUAL_REMEDIATION_REPORT.md`, `CHECKPOINT.md`, `content-migration-applied.json`/`.csv`, and `evidence/`.
+- **Next:** separately authorised release task to commit/push/deploy the source files and verify production redirects/sitemap. Production indexing is not guaranteed.
+
+## GSC WAVE 1 RELEASE & PRODUCTION QA (2026-11-26)
+
+**Status:** **RELEASED & VERIFIED IN PRODUCTION**
+
+- **Commit:** `2af845c98b610daa340cd02fbb86e0c61db1ed25` â€” `fix(seo): release Wave 1 aquasoil and shrimp redirects`.
+- **Release branch/main:** `release/wave1-2026-11-26`; `main` fast-forwarded `d11640e..2af845c`; no force push.
+- **Files:** exactly six allowlisted files â€” `app/sitemap.ts`, `lib/database.ts`, `lib/wave1-redirects.json`, `lib/wave1-redirects.ts`, `next.config.js`, `tests/wave1-redirects.test.ts`; +459 / -3.
+- **Deployment:** Vercel Preview `8076982080` success; **Production `8077004762` success**; alias `https://www.aquamind.life`; production source SHA `2af845c`.
+- **Live redirects:** `/equipment/aquasoil-substrate` **301** â†’ `/equipment/aquarium-soil-substrate`; `/invertebrates/neocaridina-davidi-cherry` **301** â†’ `/invertebrates/neocaridina-davidi`.
+- **Live canonicals/content:** both primaries 200/self-canonical/no noindex; W1-09 new excerpt/high-tech pros and W1-10 trade-name/source-history content present.
+- **Live sitemap:** 588 URLs; both primaries present, both secondaries absent, `/tools/reef-dosing` preserved.
+- **Live links:** 33/33 source pages PASS (32 W1-10 + 1 W1-09); 22/22 Wave 1 URLs PASS; 9 held secondaries remain 200/self-canonical/in sitemap; P1 308 redirects and 404 behavior intact.
+- **Tests/build:** tsc 0; lint 0; focused 11/11; clean build 0; full suite 650 passed / 5 known baseline failures, no new failure.
+- **Git safety:** active worktree stayed at `c4a54a2` with its 74 pre-existing entries untouched; clean release worktree built from current `main`; no unrelated file staged/committed/deployed.
+- **Reports:** `report/gsc-wave-1-release-2026-11-26/WAVE_1_RELEASE_REPORT.md`, `CHECKPOINT.md`, and `evidence/`.
+- **Indexing:** Google recrawl/indexing is not guaranteed; the technical remediation is live and eligible for recrawl.
+
+## SEO REGRESSION MONITORING (2026-11-26)
+
+**Status:** **RELEASED & VERIFIED IN PRODUCTION** â€” merged in `7febefb`; CI `fast` job success; production smoke 84/84 pass.
+
+- **Base:** `origin/main` `2af845c98b610daa340cd02fbb86e0c61db1ed25`; branch `feat/seo-regression-monitoring-2026-11-26` in `tmp/seo-monitoring-worktree`.
+- **Fast suite:** `npm run seo:check` â€” 5 files / 44 tests pass. Covers sitemap invariants, redirect map/chains/loops, canonical/robots/metadata, static canonical-host scan, and link-parser normalization.
+- **Link checker:** `scripts/seo/check-internal-links.mjs` â€” bounded `inventory`, `smoke` and `sitemap-sample` modes, retries, dedupe, first-party filtering, JSON diagnostics. Local run: 16 sources / 400 targets / 0 failures. Production smoke: 7 sources / 96 targets / 0 failures.
+- **Production smoke:** `scripts/seo/production-smoke.mjs` â€” 84 checks / 0 failures; sitemap 588 URLs; representative canonicals indexable/self-canonical with exactly one canonical; search and filtered listings noindex; W1 301s and P1 308s correct; unknown URL 404 and noindex; no broken links.
+- **CI:** `.github/workflows/seo-regression.yml` â€” fast job on push/PR; scheduled/manual production smoke with JSON artifact. Not executed on GitHub until a human release.
+- **Commands:** `npm run seo:check`; after `npm run build && npx next start -p 3100`, `npm run seo:links`; opt-in production `npm run seo:smoke`.
+- **Tests/build:** tsc 0; lint 0; build 0; full suite 662 passed / 5 known baseline failures, no new failure.
+- **Git safety:** active worktree 74 entries untouched; release worktree clean; SEO worktree 5 entries; no commit/push/deploy/reset/clean/stash.
+- **Reports:** `report/seo-regression-monitoring-2026-11-26/SEO_REGRESSION_MONITORING_REPORT.md`, `CHECKPOINT.md`, and `evidence/`.
+
+## CORE WEB VITALS PERFORMANCE (2026-11-26)
+
+**Status:** **RELEASED IN PRODUCTION** â€” merged in `5ab4e66`; footer CLS fixed; residual font-swap CLS and mobile LCP/TBT; no field data.
+
+- **Commit/push:** `5d7ea8f` â€” `fix: prevent footer layout shift`; pushed to `origin/feat/core-web-vitals-2026-11-26` (no force). Vercel Preview deployment `8090420633` built for the exact SHA and reports `success`.
+- **Preview:** `https://aqua-mind-blog-45jw0ogtl-xing-zhuang-s-projects.vercel.app` â€” all six routes return 302 to Vercel SSO (`vercel.com/login`); no bypass token/`VERCEL_TOKEN`/CLI auth is available, so Preview Lighthouse and preview SEO smoke could not run. See `PREVIEW_VALIDATION.md`.
+- **Base/worktree:** `origin/main` `2af845c`; branch `feat/core-web-vitals-2026-11-26` in `tmp/core-web-vitals-worktree` (clean).
+- **Change:** one line in `app/layout.tsx` â€” `<main>` now has `min-h-[calc(100vh-4rem)]` so the footer starts below the fold while streamed content arrives.
+- **Validated result:** CLS reduced from 0.088â€“0.947 to **0.000â€“0.001** across home, post, category, search, tool and listing routes on mobile and desktop. Mobile Lighthouse scores improved on 5/6 routes; LCP improved on home/post/category/tool and was mixed on search/posts; desktop scores improved on home/post/search/posts. TBT is lab-only, not INP.
+- **Key evidence:** Lighthouse layout-shifts identified the footer; a CDP layout-shift observer confirmed the footer moved as streamed content arrived, with and without cookie consent. Rejected experiments (font `optional`, eager listing images) were reverted.
+- **Residual:** the cookie-consent paragraph remains the search LCP element; changing consent presentation needs product/legal approval. The existing `verify:seo` script has 6 stale 404 expectations, unrelated to this change.
+- **Checks:** tsc 0; lint 0; build 0; focused SEO 32/32; full suite **650 passed / 5 failed test cases (655 total)** plus `tests/search.test.ts` failing at import with 0 tests. No CWV-related failure.
+- **Git safety:** active worktree 74 entries untouched; SEO worktree 5 entries untouched; release worktree clean; CWV worktree clean after commit; commit/push to the feature branch only; no merge, no production deploy, no reset/clean/stash.
+- **Reports:** `report/core-web-vitals-performance-2026-11-26/BASELINE.md`, `FINDINGS.md`, `IMPLEMENTATION_REPORT.md`, `BEFORE_AFTER.md`, `PREVIEW_VALIDATION.md`, `CHECKPOINT.md`, `before-after-summary.csv/json`, and `evidence/`.
+
+## SANITY IMAGE CDN / VERCEL IMAGE QUOTA (2026-11-27)
+
+**Status:** **RELEASED IN PRODUCTION** â€” merged in `ace3fbb`; 0 Ã— 402, 0 Sanity requests through `/_next/image`.
+
+- **Problem:** Vercel Image Optimization quota exceeded (dashboard 7.8K / 5K). Fresh `/_next/image` transformations of Sanity images return 402; cached variants still return 200.
+- **Fix:** the 20 Sanity-backed images in 16 files now use `SanityImage`, which builds an exact `srcSet` from `getSanityWidths` and renders a native `<img>`; `sanityImageLoader` rewrites to `cdn.sanity.io` with `w`/`q`/`auto=format`, preserves `rect`/`fm`, and caps at the rect/source width. Every `Nw` descriptor matches the returned width; fixed images use 1x/2x/3x. `alt` is explicit; `next.config.js` is unchanged; local logos keep the default loader.
+- **Commit/push:** `0b5ede6` (CDN routing) + `ace3fbb` (honest srcSet + explicit alt) on `fix/sanity-image-cdn-2026-11-27`; Vercel Preview deployment `8105562813`, SHA `ace3fbb`, success at `https://aqua-mind-blog-93b4kjvu0-xing-zhuang-s-projects.vercel.app`.
+- **Verified locally:** 0 Sanity requests through `/_next/image`; TDS hero descriptors `320w`â€“`1536w` all equal measured width; avatar `28/56/84w`; listing cards `320/470w` and `320/480/603w`; 0 mismatches; priority hero preload link present.
+- **Preview verified:** deployment `8105562813`; TDS post, `/posts` and `/species` issued only direct Sanity requests (12/2/3 requests, all `200`, **0 Ã— 402**, 0 via `/_next/image`); descriptor checks 0 mismatches; only local logo uses `/_next/image`.
+- **Checks:** focused tests 16/16; tsc 0; lint 0; build 0; branch full suite **666 passed / 5 failed (671)**; base `2af845c` **650 passed / 5 failed (655)** with the same failures plus `tests/search.test.ts` import error. Evidence in `report/sanity-image-cdn-2026-11-27/evidence/`.
+- **Reports:** `report/sanity-image-cdn-2026-11-27/IMAGE_OPTIMIZATION_CDN_FIX_REPORT.md` and `evidence/`.
+
+## PRODUCTION RELEASE 2026-11-28 (Sanity CDN + CWV + SEO monitoring)
+
+**Status:** **RELEASED & PRODUCTION HEALTHY; CWV VALIDATION PARTIAL; SEO MONITORING CI ACTIVE**
+
+- **Final `origin/main`:** `7febefb79865ab9a6e3d8de76e732a143fc11ec4`; production alias `https://www.aquamind.life`.
+- **Stage A â€” Sanity CDN:** `ace3fbb`, production deployment `8117638157` (success). Production shows 0 Sanity requests through `/_next/image`, 0 Ã— 402, hero images 200; only local logo uses `/_next/image`.
+- **Stage B â€” CWV:** `5ab4e66`, deployment `8118068102` (success). Production DOM has `min-h-[calc(100vh-4rem)]`; footer CLS gone in all Lighthouse runs. Mobile medians (5 runs) still show LCP > 2.5 s on most routes and high TBT; desktop is healthy. Residual post CLS 0.145 in 2/5 mobile runs is a web-font swap on the article excerpt, not the footer or image change.
+- **Stage C â€” SEO monitoring:** `7febefb`, deployment `8120699130` (success). Workflow `SEO regression` run `46078253898`: `fast` job success, `production-smoke` skipped by design (schedule/dispatch only). Local production smoke: 84 checks / 0 failures, sitemap 589 URLs, 96/96 links.
+- **CI/schedule:** push main, PR, daily `03:17 UTC`, manual dispatch. The scheduled production-smoke run has not yet been observed; manual dispatch was not possible without GitHub auth.
+- **Field CWV:** unavailable (PSI unkeyed quota exhausted; no CrUX key / GSC API / Vercel Speed Insights access). No field values claimed.
+- **Remaining:** post font-swap CLS (remove unused Playfair / `display: optional` â€” needs design approval); mobile LCP/TBT profiling; search LCP is the cookie-consent paragraph (product/legal); confirm first scheduled SEO smoke run.
+- **Safety:** no force-push/reset/clean/stash; active worktree 74 entries untouched; SEO/CWV/Sanity/wave1/release worktrees clean; no Sanity writes; no dependency or Vercel configuration changes.
+- **Reports:** `report/production-release-2026-11-28/FINAL_RELEASE_REPORT.md`, `report/production-cwv-validation-2026-11-28/PRODUCTION_CWV_VALIDATION_REPORT.md`, `report/seo-regression-monitoring-production-2026-11-28/SEO_REGRESSION_MONITORING_PRODUCTION_REPORT.md`, and `evidence/`.
+
+## POST FONT CLS + MOBILE PERFORMANCE (2026-11-28)
+
+**Status:** **DEPLOYED TO PRODUCTION** â€” post font CLS fixed; Arial-fallback tradeoff documented; Preview Lighthouse remained blocked by SSO
+
+- **Branch/commit:** `fix/post-font-cls-mobile-perf-2026-11-28` / `e4234d1` (single file `app/layout.tsx`), fast-forwarded into `main`; `origin/main` = `e4234d1cb8713ad503a7a29439df1ff439196ab4`.
+- **Production:** deployment `8139297346`, state success, `https://aqua-mind-blog-928000fgq-xing-zhuang-s-projects.vercel.app` (alias `https://www.aquamind.life`). Preview `8125797933` remains SSO-blocked for Lighthouse.
+- **Deployed fix:** Playfair removed + `Inter({ display: "optional" })`. Production HTML: 1 Inter font preload, 0 Playfair references; CSS `font-display: optional`; post CLS **0 in 5/5 production runs**, median **89 / 3,039 ms / 0 / 255 ms** (previous production: 58 / 3,927 ms / 0.145 / 1,179 ms).
+- **Tradeoff:** CDP `CSS.getPlatformFontsForNode` shows the excerpt rendering with **Arial fallback** on throttled mobile (instead of Inter). If brand typography must always be Inter, roll back `e4234d1`.
+- **`/posts` diagnosis:** LCP image is lazy because `PostCard` does not pass `priority` to `SanityImage`; request starts ~3.0 s (load delay 46%). Passing priority moved the request to ~0.64 s, but an interleaved 5Ã—5 A/B showed no material median change (LCP 4,061â†’4,046 ms; TBT 551â†’507 ms; CLS 0). The experiment was reverted; no `/posts` code change shipped.
+- **Search LCP:** still the cookie-consent paragraph; compact/deferred consent options documented, no behavior/copy change (needs product/legal approval).
+- **SEO workflow:** push run `46218108066` success; the scheduled 03:17 UTC production-smoke run had not appeared, and no GitHub auth is available for `workflow_dispatch`. Manual UI step documented.
+- **Checks:** focused 16/16; tsc 0; lint 0; build 0; full suite 678 passed / 5 failed (683) â€” same baseline failures + `search.test.ts` import error.
+- **Safety:** production deployed `e4234d1`; unrelated worktrees untouched; Sanity CDN direct URLs preserved; no consent/content changes.
+- **Report:** `report/post-font-cls-mobile-performance-2026-11-28/POST_FONT_CLS_MOBILE_PERFORMANCE_REPORT.md` and `evidence/`.
+
+## AQUARIUM UTILITY SUITE (2026-11-29)
+
+**Status:** **DEPLOYED TO PRODUCTION** — utility suite live; Preview itself remained SSO-blocked
+
+- **Branch/commit:** `feat/aquarium-utility-suite-2026-11-29` / `8a33201`, based on production `e4234d1`; Preview deployment `8140551736` (`https://aqua-mind-blog-nsh2iras3-xing-zhuang-s-projects.vercel.app`) success, but 302 â†’ Vercel SSO.
+- **Production:** deployment `8140717742`, state success, SHA `8a33201` — `https://aqua-mind-blog-o3inmhf2p-xing-zhuang-s-projects.vercel.app` (alias `https://www.aquamind.life`); post-deploy smoke passed.
+- **Routes:** `/problems/diagnose` (Aquarium SOS, extends existing route), `/tools/compatibility-checker` (new evidence-based engine/UI), `/tools/aquarium-water-test-interpreter` (new), `/tools/aquarium-setup-cost-calculator` (new). New routes added to tools hub and sitemap (591 local / 594 live).
+- **Compatibility:** published Sanity species only; care fields + curated `compatibleSpecies`/`incompatibleSpecies`/`predatorPrey`/reef fields; unknown is never a pass; tank volume/footprint; 2â€“8 species; coverage per species. No schema migration.
+- **Water:** system/stage context, species ranges without averaging, C/F + nitrogen-basis conversions, salinity units, freshwater-only NH3 estimate (Emerson), saltwater/brackish guard, per-parameter reasons/next checks.
+- **SOS:** 20+ deterministic rules, urgent-first flow, immediate safe-first guidance, confidence labels, safe actions/do-not-do/sources; canonical problem links only on title match; no medication/dosing.
+- **Budget:** US/USD dated catalog (2026-11-29), observations with retailer/URL/date/sale flag, sale excluded from regular median, limited/estimate labels, owned items, overrides, kit double-count prevention, low/median/high, recurring + electricity (`watts Ã— hours Ã— duty / 1000`), marine coverage labelled limited.
+- **Validation:** new tests 111/111 (compat 24, water 28, SOS 26, budget 28, UI 5); tsc 0; lint 0; build 0; SEO 44/44; full suite 789 passed / 5 failed (794) â€” same baseline failures + `search.test.ts` import error. Browser smoke at `localhost:3001` (dev + production build), mobile overflow checks at 320â€“1440 all clean.
+- **Limitations:** Preview measurement blocked by SSO; no Playwright dependency (browser/CDP smoke); price data is a dated US snapshot; SOS is a screening aid, not a veterinarian diagnosis; no analytics provider.
+- **Safety:** no production merge/deploy; unrelated worktrees untouched; no Sanity schema/content change; no new dependencies.
+- **Reports:** `report/aquarium-utility-suite/PHASE_0_AUDIT.md`, `IMPLEMENTATION_REPORT.md`, `QA_MATRIX.md`, and `evidence/`.
+

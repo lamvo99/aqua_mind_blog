@@ -1,0 +1,30 @@
+﻿claim_id,queue_item_id,group_id,claim,source_ids,exact_support,evidence_quality,notes
+CLM-01,SR-01,W1-01,Ichthyophthirius multifiliis is a freshwater parasite.,SRC-01; SRC-02,"Merck: ""All freshwater fish are susceptible""; UF/IFAS: freshwater disease.",HIGH,
+CLM-02,SR-01,W1-01,Cryptocaryon irritans is the similar marine parasite and is distinct from freshwater Ich.,SRC-01,"Merck: ""a similar appearing parasite, Cryptocaryon irritans, is seen in marine species.""",HIGH,
+CLM-03,SR-01,W1-01,"The richer page stores waterType=""both"" while naming the freshwater parasite.",SITE-SANITY,Sanity excerpt/causes; production text.,HIGH,"Inconsistency, not a biological claim."
+CLM-04,SR-02,W1-01,"General treatment categories include copper sulfate, formalin and salinity; repeated timing matters.",SRC-01; SRC-02,Merck/UF/IFAS general guidance.,HIGH for categories; not a page-specific protocol,Do not publish dose/duration/temperature.
+CLM-05,SR-02,W1-01,No qualified aquatic veterinarian reviewed the AquaMind page.,SITE-SANITY; SITE-PRODUCTION,"No reviewer field; page shows ""Treatment not yet verified"".",HIGH,"Absence of review, not a claim that treatment is ineffective."
+CLM-06,SR-03,W1-02..W1-05,reefCompatibility=true has no defined meaning because reefSafetyMeaning is empty.,SITE-SANITY; SITE-PRODUCTION,"Four coral pairs have the boolean and empty meaning; production shows ""Legacy flag"".",HIGH,Site semantics; external reef sources cannot define the field.
+CLM-07,SR-04,W1-06,Poecilia sphenops max length is 7.5 cm SL; common length 4.0 cm TL.,SRC-04,FishBase summary.,HIGH,SL vs TL basis.
+CLM-08,SR-04,W1-06,"Seriously Fish gives 80 mm SL, ~81 L (90×30 cm), 21–28 °C, pH 7.0–8.5, GH 15–30.",SRC-05,Seriously Fish quick facts and aquarium size.,HIGH,Husbandry reference.
+CLM-09,SR-04,W1-06,The page values 10 cm/60 L/22 °C/GH blank are not supported by FishBase/Seriously Fish.,SITE-SANITY; SRC-04; SRC-05,Comparison of page values to sources.,HIGH,12 cm TL remains a basis question; 10 cm/60 L are clearly unsupported.
+CLM-10,SR-05,W1-07,"Seriously Fish gives 40 mm SL, 120×30 cm (~108 L), 20–28 °C, pH 5.0–7.5, GH 1–12.",SRC-06,Seriously Fish quick facts.,HIGH,Husbandry reference.
+CLM-11,SR-05,W1-07,"BMLEH gives 80 cm tank, 23–29 °C, cover, schooling for G. sternicla.",SRC-07,BMLEH table.,HIGH,Older government guidance.
+CLM-12,SR-05,W1-07,"Fishipedia gives ~100 L, 23–27 °C, pH 6.8–7.2, 4 cm average/6 cm max.",SRC-08,Fishipedia sheet.,MEDIUM,Specialist/hobby reference; source disagreement.
+CLM-13,SR-05,W1-07,"Sources disagree on tank 80 vs ~108 L, size 4 vs 6.5 cm, temp 20–28 vs 23–29, GH 1–12 vs 4–15.",SRC-06; SRC-07; SRC-08,Cross-source comparison.,MEDIUM,Do not force a single value without reviewer.
+CLM-14,SR-06,W1-08,"Seriously Fish gives 150 mm SL, 100×40 cm (~200 L), 24–30 °C, pH 6.0–7.4, GH 0–15.",SRC-09,Seriously Fish quick facts.,HIGH,Group tank recommendation.
+CLM-15,SR-06,W1-08,"Practical Fishkeeping gives 120×40×50 cm, 24–30 °C, pH 6–7.5, GH 0–15; aggressive when breeding.",SRC-10,Practical Fishkeeping fact file.,HIGH,Practical minimum.
+CLM-16,SR-06,W1-08,100 L and 120 L are below the Seriously Fish 200 L group recommendation; temp 24–30 and GH up to 15 are better supported than 28 °C/10–12.,SRC-09; SRC-10,Cross-source comparison.,HIGH for tank/temp/GH; MEDIUM for difficulty,Difficulty/temperament editorial.
+CLM-17,SR-07,W1-08,Marble is a colour morph of Pterophyllum scalare; both pages are full care guides.,SITE-SANITY; SITE-PRODUCTION; SRC-09,Sanity scientificName/aliases; content comparison.,HIGH,Morph policy is editorial.
+CLM-18,SR-08,W1-09,The current Aquasoil record has no brand or model and describes a generic active substrate.,SITE-SANITY,Sanity brand/model null; excerpt generic.,HIGH,"Current record, not the entire market."
+CLM-19,SR-08,W1-09,"ADA markets ""Aqua Soil"" as a brand product line (Amazonia).",SRC-12,ADA product page.,HIGH,Manufacturer claim.
+CLM-20,SR-08,W1-09,"Tropica markets ""Aquarium Soil"" as an active substrate that lowers pH.",SRC-13,Tropica product page.,HIGH,Manufacturer claim.
+CLM-21,SR-09,W1-10,"The trade-form page explicitly says it is the same species and ""not a separate species"".",SITE-SANITY,Sanity excerpt.,HIGH,Direct statement.
+CLM-22,SR-09,W1-10,Neocaridina davidi is accepted (GBIF usageKey 11689892).,SRC-14,GBIF match.,HIGH,Taxonomy only.
+CLM-23,SR-10,W1-11,Vittina natalensis is accepted; Neritina natalensis is an unaccepted synonym.,SRC-15; SRC-16,WoRMS/GBIF.,HIGH,Taxonomy only.
+CLM-24,SR-10,W1-11,IUCN lists Neritina natalensis as Near Threatened (2010; last assessed 2009; needs updating).,SRC-17,IUCN Red List page.,HIGH,Not a current 2026 reassessment.
+CLM-25,SR-10,W1-11,The generic Nerite page has 21 exact inbound links; the accepted-name page has 16.,SITE-PRODUCTION,Current crawl.,HIGH,Server-rendered; no external backlink data.
+CLM-26,SR-10,W1-11,Temperature 20 vs 22 °C and GH 6–20 are not supported by an authoritative husbandry source in this review.,SITE-SANITY; SRC-15; SRC-16,No authoritative husbandry source found; Wikipedia 22–26 is not a specialist review.,LOW–MEDIUM,"Hold, do not publish."
+CLM-27,SR-11,W1-03,Caulastrea furcata is an incorrect subsequent spelling; accepted Caulastraea furcata.,SRC-18,WoRMS record.,HIGH,Taxonomy.
+CLM-28,SR-11,W1-04,Favia favus is a superseded combination; accepted Dipsastraea favus.,SRC-19,WoRMS record.,HIGH,Taxonomy.
+CLM-29,SR-12,ALL,No GSC query/impression/click data is available.,SITE-GSC,Prior export contains issue/crawl fields only; lastCrawl sentinel.,N/A,Insufficient evidence for demand.

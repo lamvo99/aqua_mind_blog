@@ -1,0 +1,70 @@
+URL: https://www.aquamind.life/invertebrates/neritina-natalensis
+Title: Nerite Snail — Invertebrate Profile | AquaMind Blog
+H1: Nerite Snail
+Canonical: https://www.aquamind.life/invertebrates/neritina-natalensis
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 342
+
+HEADINGS
+Care Parameters
+Overview
+Water Parameters
+Breeding
+Common Problems
+Related articles
+Continue learning
+Related resources
+
+TEXT
+Home Database Invertebrates Nerite Snail Back to Invertebrates
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Nerite Snail
+Neritina natalensis
+The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.
+Care Parameters
+Water type
+Freshwater
+Adult size
+2.5 cm
+Temperature
+20–28°C
+pH
+7–8.5
+Diet
+Herbivore
+Group
+snail
+Temperament
+Peaceful
+Difficulty
+Beginner
+Overview
+GBIF treats Neritina natalensis as a synonym of Vittina natalensis, which is added as an alias; the stored scientific name is not overwritten. Wikipedia describes an East African coastal-plain species, about 2.5 cm in the aquarium, popular for algae eating. It is Near Threatened in the IUCN assessment cited there.
+Water Parameters
+Wikipedia gives a 22–26 °C preference and the Aquarium Co-Op guide says pH should be above 7.0 with sufficient minerals. The stored 20–28 °C and pH 7–8.5 are broader and are retained as partially supported. No GH or KH target is added.
+Breeding
+The species returns to brackish or salt water to reproduce, so it does not sustain a freshwater population. That is a life-cycle limitation, not a recommendation to add salt to a freshwater display.
+Common Problems
+3
+F
+Fin Rot
+Fins look frayed, ragged or are visibly shrinking with white or red edges.
+fish
+W
+White Spot Disease (Ich)
+Tiny white salt-like grains on the body and fins of fish.
+fish
+F
+Fish Hiding or Chronic Stress
+Fish hide constantly, refuse food and fade in color.
+Related articles
+20–30L Nano Aquarium: The Perfect Choice for Beginners? Small tank, big questions: is a 20–30L nano aquarium actually the perfect beginner choice? The honest pros, cons, and how to set one up that survives. Jul 30, 2026
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common invertebrate problems
+Tool Stocking calculator
+Tool Compatibility checker

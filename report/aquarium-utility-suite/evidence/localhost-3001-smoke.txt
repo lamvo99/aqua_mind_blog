@@ -1,0 +1,9 @@
+﻿/tools/compatibility-checker -> 200
+/tools/aquarium-water-test-interpreter -> 200
+/tools/aquarium-setup-cost-calculator -> 200
+/problems/diagnose -> 200
+/tools -> 200
+/sitemap.xml -> 200
+sitemap total URLs: 591
+sitemap water interpreter: 1
+sitemap setup cost: 1

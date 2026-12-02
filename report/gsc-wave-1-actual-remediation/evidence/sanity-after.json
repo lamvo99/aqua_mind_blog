@@ -1,0 +1,958 @@
+{
+  "capturedAt": "2026-11-26T02:40:42.778Z",
+  "dataset": "production",
+  "documents": [
+    {
+      "_createdAt": "2026-09-16T07:14:59Z",
+      "_id": "5oQB2MZ7gmZXjdwFqSs4kl",
+      "_rev": "SX9zd7vNby3Sw1BdAtS1te",
+      "_system": {
+        "base": {
+          "id": "5oQB2MZ7gmZXjdwFqSs4kl",
+          "rev": "u0O6BryJjvJsFyX7dSMerv"
+        }
+      },
+      "_type": "invertebrate",
+      "_updatedAt": "2026-11-26T02:39:16Z",
+      "aliases": [
+        "Neocaridina",
+        "Cherry Shrimp",
+        "Red Cherry Shrimp"
+      ],
+      "aquariumStyle": [
+        "Community",
+        "Shrimp",
+        "Planted"
+      ],
+      "diet": "Omnivore",
+      "difficulty": "Beginner",
+      "excerpt": "Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.",
+      "group": "shrimp",
+      "knowledgeBody": {
+        "_type": "invertebrateKnowledgeBody",
+        "compatibility": [
+          {
+            "_key": "spec28-cherry-compatibility",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-cherry-compatibility-s",
+                "_type": "span",
+                "marks": [],
+                "text": "The stored Peaceful temperament is supported. Larger fish can still eat the shrimp; no universal community guarantee is made."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "dietAndFeeding": [
+          {
+            "_key": "spec28-cherry-diet",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-cherry-diet-s",
+                "_type": "span",
+                "marks": [],
+                "text": "Wikipedia and the Aquarium Co-Op guide describe an omnivore grazing algae, biofilm and prepared food. The stored Omnivore diet is supported. No feeding dose is asserted."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "overview": [
+          {
+            "_key": "spec28-cherry-overview",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-cherry-overview-s",
+                "_type": "span",
+                "marks": [],
+                "text": "GBIF and Wikipedia accept Neocaridina davidi, and the red morph is the origin of the “cherry shrimp” name. The record is a colour/trade form, not a separate species; species-level care is applied."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "waterParameters": [
+          {
+            "_key": "spec28-cherry-water",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-cherry-water-s",
+                "_type": "span",
+                "marks": [],
+                "text": "Aligned to the canonical Neocaridina davidi species baseline: pH 6.5–8 and 20–28 °C. Earlier trade-form source values (pH 6.5–7.5, 18–26 °C) are retained as source history; they are not a separate care requirement."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ]
+      },
+      "mainImage": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-47ea8a3f3d2ab2d656fbd3c72e34286562b46f2b-547x365-jpg",
+          "_type": "reference"
+        }
+      },
+      "name": "Cherry Shrimp (Red Trade Form)",
+      "phMax": 8,
+      "phMin": 6.5,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "region": "East Asia",
+      "relatedPosts": [],
+      "relatedProblems": [
+        {
+          "_id": "BruaGKYCGDRQjkiQDnlsx5",
+          "slug": "fin-rot",
+          "title": "Fin Rot"
+        },
+        {
+          "_id": "problem-cloudy-water",
+          "slug": "cloudy-water",
+          "title": "Cloudy Water"
+        },
+        {
+          "_id": "problem-fish-hiding",
+          "slug": "fish-hiding",
+          "title": "Fish Hiding or Chronic Stress"
+        }
+      ],
+      "scientificName": "Neocaridina davidi",
+      "sizeCm": 3,
+      "slug": {
+        "_type": "slug",
+        "current": "neocaridina-davidi-cherry"
+      },
+      "tempMaxC": 28,
+      "tempMinC": 20,
+      "temperament": "Peaceful",
+      "waterType": "freshwater"
+    },
+    {
+      "_createdAt": "2026-09-16T07:12:33Z",
+      "_id": "IlX7xILobrukz7d5JnvloE",
+      "_rev": "SX9zd7vNby3Sw1BdAtS11u",
+      "_type": "equipment",
+      "_updatedAt": "2026-11-26T02:39:12Z",
+      "aliases": [
+        "Aquasoil",
+        "Aqua Soil"
+      ],
+      "aquariumStyle": [
+        "Planted",
+        "Aquascaping"
+      ],
+      "category": "Substrate",
+      "cons": [
+        "Depletes over 1-2 years",
+        "Initial cloudiness",
+        "Can spike ammonia initially"
+      ],
+      "excerpt": "Active buffering substrates such as ADA Aqua Soil, Tropica Aquarium Soil, or Controsoil lower pH and provide nutrients for planted tanks. Choose by tank size, buffering strength and grain size.",
+      "name": "Aquarium Soil Substrate",
+      "powerW": 0,
+      "pros": [
+        "Buffers water to ideal pH",
+        "Provides plant nutrients",
+        "Natural appearance",
+        "Suitable for high-tech aquascaping"
+      ],
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "relatedPosts": null,
+      "relatedProblems": null,
+      "slug": {
+        "_type": "slug",
+        "current": "aquarium-soil-substrate"
+      },
+      "tankSizeMaxL": 500,
+      "tankSizeMinL": 20
+    },
+    {
+      "_createdAt": "2026-08-11T08:55:40Z",
+      "_id": "invertebrate-neocaridina-davidi",
+      "_rev": "QrIEUoYy3d5CBif391K47P",
+      "_system": {
+        "base": {
+          "id": "invertebrate-neocaridina-davidi",
+          "rev": "G6zzfp6s5dlbun6AVzPPGP"
+        }
+      },
+      "_type": "invertebrate",
+      "_updatedAt": "2026-11-26T02:39:14Z",
+      "aliases": [
+        "Red Cherry Shrimp",
+        "RCS",
+        "Cherry Red Shrimp",
+        "Cherry Shrimp",
+        "Caridina davidi"
+      ],
+      "aquariumStyle": [
+        "Community",
+        "Shrimp",
+        "Planted"
+      ],
+      "diet": "Omnivore",
+      "difficulty": "Beginner",
+      "excerpt": "A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.",
+      "group": "shrimp",
+      "knowledgeBody": {
+        "_type": "invertebrateKnowledgeBody",
+        "compatibility": [
+          {
+            "_key": "spec28-neocaridina-compatibility",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-compatibility-s",
+                "_type": "span",
+                "marks": [],
+                "text": "The stored Peaceful temperament matches the hobby sources. Small shrimp can still be eaten by larger fish, so “peaceful” is not a universal community guarantee. No copper or medication protocol is given here."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "dietAndFeeding": [
+          {
+            "_key": "spec28-neocaridina-diet",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-diet-s",
+                "_type": "span",
+                "marks": [],
+                "text": "Wikipedia and the Aquarium Co-Op guide describe an omnivore that grazes algae, "
+              },
+              {
+                "_key": "spec28-neocaridina-diet-s-E-01-anchor",
+                "_type": "span",
+                "marks": [
+                  "w03g-e-01-link"
+                ],
+                "text": "biofilm"
+              },
+              {
+                "_key": "spec28-neocaridina-diet-s-E-01-after",
+                "_type": "span",
+                "marks": [],
+                "text": ", leftover fish food and shrimp food. The stored Omnivore diet is supported; no feeding schedule or dose is asserted."
+              }
+            ],
+            "markDefs": [
+              {
+                "_key": "w03g-e-01-link",
+                "_type": "link",
+                "href": "/posts/what-is-biofilm-and-why-do-shrimp-need-it"
+              }
+            ],
+            "style": "normal"
+          }
+        ],
+        "overview": [
+          {
+            "_key": "spec28-neocaridina-overview",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-overview-s",
+                "_type": "span",
+                "marks": [],
+                "text": "GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "w1w10-overview-trade",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "w1w10-overview-trade-span",
+                "_type": "span",
+                "marks": [],
+                "text": "The red \"Cherry Shrimp\" trade form is one of these colour morphs, not a separate species; the species-level care on this page applies to it."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "waterParameters": [
+          {
+            "_key": "spec28-neocaridina-water",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "spec28-neocaridina-water-s",
+                "_type": "span",
+                "marks": [],
+                "text": "LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "w1w10-water-history",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "w1w10-water-history-span",
+                "_type": "span",
+                "marks": [],
+                "text": "Earlier trade-form sources listed pH 6.5–7.5 and 18–26 °C. Those values are retained as source history only; the species-level ranges above remain the care reference."
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          }
+        ]
+      },
+      "localNames": [
+        "Tôm Cherry"
+      ],
+      "mainImage": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-eddb56a560a2d5b5cbc3aa5b66c04ebce336620d-600x315-jpg",
+          "_type": "reference"
+        }
+      },
+      "name": "Red Cherry Shrimp",
+      "phMax": 8,
+      "phMin": 6.5,
+      "publishedAt": "2026-08-11T00:00:00Z",
+      "region": "East Asia",
+      "relatedPosts": [
+        {
+          "_id": "6fec430c-cb66-4dbc-85e1-fb719c71c405",
+          "slug": "how-to-set-up-a-neocaridina-shrimp-tank",
+          "title": "How to Set Up a Neocaridina Shrimp Tank From Scratch"
+        },
+        {
+          "_id": "b712d132-61bb-41e9-bb5d-cec62964eb0f",
+          "slug": "how-to-cycle-a-shrimp-tank",
+          "title": "How to Cycle a Shrimp Tank Before Adding Shrimp"
+        },
+        {
+          "_id": "358ae9b7-d28e-486f-8395-91b8eea2592f",
+          "slug": "the-easiest-aquarium-fish-for-beginners",
+          "title": "The Easiest Aquarium Fish for Beginners"
+        },
+        {
+          "_id": "d07f41f4-58e1-4794-aaa1-2c6873e1b866",
+          "slug": "20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+          "title": "20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+        }
+      ],
+      "relatedProblems": [
+        {
+          "_id": "BruaGKYCGDRQjkiQDnlszk",
+          "slug": "old-tank-syndrome",
+          "title": "Old Tank Syndrome"
+        },
+        {
+          "_id": "problem-fish-hiding",
+          "slug": "fish-hiding",
+          "title": "Fish Hiding or Chronic Stress"
+        },
+        {
+          "_id": "problem-fish-gasping-surface",
+          "slug": "fish-gasping-surface",
+          "title": "Fish Gasping at Surface"
+        }
+      ],
+      "scientificName": "Neocaridina davidi",
+      "sizeCm": 3,
+      "slug": {
+        "_type": "slug",
+        "current": "neocaridina-davidi"
+      },
+      "suitableEquipment": [
+        {
+          "_key": "rel155bc1f309",
+          "_ref": "equipment-sponge-filter",
+          "_type": "reference"
+        }
+      ],
+      "tempMaxC": 28,
+      "tempMinC": 20,
+      "temperament": "Peaceful",
+      "waterType": "freshwater"
+    }
+  ],
+  "referencesToSecondary": [],
+  "referencesToPrimary": [
+    {
+      "_id": "7kdig6Bk6SZq4GZkXcVXjK",
+      "_type": "species",
+      "name": "Oscar",
+      "slug": "oscar",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9Ci1Vw",
+      "_type": "species",
+      "name": "Sterbai Corydoras",
+      "slug": "corydoras-sterbai",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9CuG2u",
+      "_type": "species",
+      "name": "Leopard Frog Pleco",
+      "slug": "peckoltia-compta",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9CuWy8",
+      "_type": "species",
+      "name": "Licorice Gourami",
+      "slug": "parosphromenus-linkei",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9DJbye",
+      "_type": "species",
+      "name": "Betta Macrostoma",
+      "slug": "betta-macrostoma",
+      "title": null
+    },
+    {
+      "_id": "I9bI8W8ZWcEwyIzM9DJePc",
+      "_type": "species",
+      "name": "Threadfin Rainbowfish",
+      "slug": "iriatherina-werneri",
+      "title": null
+    },
+    {
+      "_id": "IlX7xILobrukz7d5JnfjuY",
+      "_type": "species",
+      "name": "Three Stripe Dwarf Cichlid",
+      "slug": "apistogramma-trifasciata",
+      "title": null
+    },
+    {
+      "_id": "IlX7xILobrukz7d5Jng1HC",
+      "_type": "species",
+      "name": "Pygmy Rasbora",
+      "slug": "boraras-maculatus",
+      "title": null
+    },
+    {
+      "_id": "IlX7xILobrukz7d5JngE2Q",
+      "_type": "invertebrate",
+      "name": "Blue Diamond Shrimp",
+      "slug": "neocaridina-blue-diamond",
+      "title": null
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A6hq84",
+      "_type": "species",
+      "name": "Neon Blue Rasbora",
+      "slug": "sundadanio-axelrodi",
+      "title": null
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A6i7Sb",
+      "_type": "species",
+      "name": "Sri Lanka Gourami",
+      "slug": "malpulutta-kretseri",
+      "title": null
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A6iAOg",
+      "_type": "invertebrate",
+      "name": "Golden Back Yellow Shrimp",
+      "slug": "neocaridina-golden-back-yellow",
+      "title": null
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A79QpK",
+      "_type": "species",
+      "name": "Rainbow Shark",
+      "slug": "epalzeorhynchos-frenatum",
+      "title": null
+    },
+    {
+      "_id": "J1Tx0fWCuGNPno99A79RMf",
+      "_type": "species",
+      "name": "Yoyo Loach",
+      "slug": "botia-almorhae",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTCJT",
+      "_type": "species",
+      "name": "Pygmy Corydoras",
+      "slug": "corydoras-pygmaeus",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTCP9",
+      "_type": "species",
+      "name": "Kubotai Rasbora",
+      "slug": "microdevario-kubotai",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTCXf",
+      "_type": "species",
+      "name": "German Blue Ram",
+      "slug": "mikrogeophagus-ramirezi",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTESt",
+      "_type": "species",
+      "name": "Emerald Betta",
+      "slug": "betta-smaragdina",
+      "title": null
+    },
+    {
+      "_id": "ofTl1CTOUWuLwM28PxTEVj",
+      "_type": "species",
+      "name": "Clown Pleco",
+      "slug": "panaqolus-maccus",
+      "title": null
+    },
+    {
+      "_id": "sebdKYryWZgYP2rm3noHTq",
+      "_type": "species",
+      "name": "Bucktooth Parrot",
+      "slug": "bucktooth-parrot",
+      "title": null
+    },
+    {
+      "_id": "species-aphyosemion-australe",
+      "_type": "species",
+      "name": "Lyretail Killifish",
+      "slug": "aphyosemion-australe",
+      "title": null
+    },
+    {
+      "_id": "species-botia-striata",
+      "_type": "species",
+      "name": "Zebra Loach",
+      "slug": "botia-striata",
+      "title": null
+    },
+    {
+      "_id": "species-corydoras-aeneus",
+      "_type": "species",
+      "name": "Bronze Corydoras",
+      "slug": "corydoras-aeneus",
+      "title": null
+    },
+    {
+      "_id": "species-corydoras-panda",
+      "_type": "species",
+      "name": "Panda Corydoras",
+      "slug": "corydoras-panda",
+      "title": null
+    },
+    {
+      "_id": "species-corydoras-trilineatus",
+      "_type": "species",
+      "name": "Three-Lined Corydoras",
+      "slug": "corydoras-trilineatus",
+      "title": null
+    },
+    {
+      "_id": "species-hyphessobrycon-pulchripinnis",
+      "_type": "species",
+      "name": "Lemon Tetra",
+      "slug": "hyphessobrycon-pulchripinnis",
+      "title": null
+    },
+    {
+      "_id": "species-melanotaenia-boesemani",
+      "_type": "species",
+      "name": "Boesemani Rainbowfish",
+      "slug": "melanotaenia-boesemani",
+      "title": null
+    },
+    {
+      "_id": "species-otocinclus-affinis",
+      "_type": "species",
+      "name": "Otocinclus Catfish",
+      "slug": "otocinclus-affinis",
+      "title": null
+    },
+    {
+      "_id": "species-pangio-kuhlii",
+      "_type": "species",
+      "name": "Kuhli Loach",
+      "slug": "pangio-kuhlii",
+      "title": null
+    },
+    {
+      "_id": "species-paracheirodon-innesi",
+      "_type": "species",
+      "name": "Neon Tetra",
+      "slug": "paracheirodon-innesi",
+      "title": null
+    },
+    {
+      "_id": "species-pethia-padamya",
+      "_type": "species",
+      "name": "Odessa Barb",
+      "slug": "pethia-padamya",
+      "title": null
+    },
+    {
+      "_id": "species-poecilia-reticulata",
+      "_type": "species",
+      "name": "Guppy",
+      "slug": "poecilia-reticulata",
+      "title": null
+    },
+    {
+      "_id": "species-poecilia-sphenops",
+      "_type": "species",
+      "name": "Short-finned Molly",
+      "slug": "poecilia-sphenops",
+      "title": null
+    },
+    {
+      "_id": "species-poecilia-wingei",
+      "_type": "species",
+      "name": "Endler's Livebearer",
+      "slug": "poecilia-wingei",
+      "title": null
+    },
+    {
+      "_id": "species-trichopodus-leerii",
+      "_type": "species",
+      "name": "Pearl Gourami",
+      "slug": "trichopodus-leerii",
+      "title": null
+    },
+    {
+      "_id": "species-trichopsis-pumila",
+      "_type": "species",
+      "name": "Sparkling Gourami",
+      "slug": "trichopsis-pumila",
+      "title": null
+    },
+    {
+      "_id": "species-xiphophorus-maculatus",
+      "_type": "species",
+      "name": "Southern Platy",
+      "slug": "xiphophorus-maculatus",
+      "title": null
+    }
+  ],
+  "postLinkSources": {
+    "20-30l-nano-aquarium-the-perfect-choice-for-beginners": {
+      "post": {
+        "_id": "d07f41f4-58e1-4794-aaa1-2c6873e1b866",
+        "slug": "20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+        "title": "20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+      },
+      "sources": [
+        {
+          "_id": "equipment-sponge-filter",
+          "_type": "equipment",
+          "name": "Sponge Filter",
+          "slug": "sponge-filter"
+        },
+        {
+          "_id": "invertebrate-caridina-multidentata",
+          "_type": "invertebrate",
+          "name": "Amano Shrimp",
+          "slug": "caridina-multidentata"
+        },
+        {
+          "_id": "5oQB2MZ7gmZXjdwFqSs8fJ",
+          "_type": "invertebrate",
+          "name": "Nerite Snail",
+          "slug": "neritina-natalensis"
+        },
+        {
+          "_id": "invertebrate-neocaridina-davidi",
+          "_type": "invertebrate",
+          "name": "Red Cherry Shrimp",
+          "slug": "neocaridina-davidi"
+        },
+        {
+          "_id": "BruaGKYCGDRQjkiQDnlBjA",
+          "_type": "plant",
+          "name": "Anubias nana Petite",
+          "slug": "anubias-nana-petite"
+        },
+        {
+          "_id": "plant-bucephalandra",
+          "_type": "plant",
+          "name": "Bucephalandra",
+          "slug": "bucephalandra"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTLTD",
+          "_type": "plant",
+          "name": "Cryptocoryne beckettii",
+          "slug": "cryptocoryne-beckettii"
+        },
+        {
+          "_id": "I9bI8W8ZWcEwyIzM9DXPL6",
+          "_type": "plant",
+          "name": "Duckweed",
+          "slug": "lemna-minor"
+        },
+        {
+          "_id": "plant-dwarf-hairgrass",
+          "_type": "plant",
+          "name": "Dwarf Hairgrass",
+          "slug": "dwarf-hairgrass"
+        },
+        {
+          "_id": "plant-dwarf-sagittaria",
+          "_type": "plant",
+          "name": "Dwarf Sagittaria",
+          "slug": "dwarf-sagittaria"
+        },
+        {
+          "_id": "I9bI8W8ZWcEwyIzM9DFYK8",
+          "_type": "plant",
+          "name": "Frogbit",
+          "slug": "limnobium-laevigatum"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTLW3",
+          "_type": "plant",
+          "name": "Hydrocotyle tripartita",
+          "slug": "hydrocotyle-tripartita"
+        },
+        {
+          "_id": "J1Tx0fWCuGNPno99A7KvLg",
+          "_type": "plant",
+          "name": "Java Moss",
+          "slug": "taxiphyllum-barbieri"
+        },
+        {
+          "_id": "plant-marsilea-hirsuta",
+          "_type": "plant",
+          "name": "Marsilea hirsuta",
+          "slug": "marsilea-hirsuta"
+        },
+        {
+          "_id": "plant-monte-carlo",
+          "_type": "plant",
+          "name": "Monte Carlo",
+          "slug": "monte-carlo"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTLYt",
+          "_type": "plant",
+          "name": "Pygmy Chain Sword",
+          "slug": "pygmy-chain-sword"
+        },
+        {
+          "_id": "WeSCIjvgoYC0LmYF97LSPP",
+          "_type": "plant",
+          "name": "Staurogyne repens",
+          "slug": "staurogyne-repens"
+        },
+        {
+          "_id": "species-danio-margaritatus",
+          "_type": "species",
+          "name": "Celestial Pearl Danio",
+          "slug": "danio-margaritatus"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCRz",
+          "_type": "species",
+          "name": "Chili Rasbora",
+          "slug": "boraras-brigittae"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTEVj",
+          "_type": "species",
+          "name": "Clown Pleco",
+          "slug": "panaqolus-maccus"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCaV",
+          "_type": "species",
+          "name": "Golden Pencilfish",
+          "slug": "nannostomus-beckfordi"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCP9",
+          "_type": "species",
+          "name": "Kubotai Rasbora",
+          "slug": "microdevario-kubotai"
+        },
+        {
+          "_id": "species-pangio-kuhlii",
+          "_type": "species",
+          "name": "Kuhli Loach",
+          "slug": "pangio-kuhlii"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCJT",
+          "_type": "species",
+          "name": "Pygmy Corydoras",
+          "slug": "corydoras-pygmaeus"
+        },
+        {
+          "_id": "species-betta-splendens",
+          "_type": "species",
+          "name": "Siamese Fighting Fish",
+          "slug": "betta-splendens"
+        }
+      ]
+    },
+    "the-easiest-aquarium-fish-for-beginners": {
+      "post": {
+        "_id": "358ae9b7-d28e-486f-8395-91b8eea2592f",
+        "slug": "the-easiest-aquarium-fish-for-beginners",
+        "title": "The Easiest Aquarium Fish for Beginners"
+      },
+      "sources": [
+        {
+          "_id": "invertebrate-neocaridina-davidi",
+          "_type": "invertebrate",
+          "name": "Red Cherry Shrimp",
+          "slug": "neocaridina-davidi"
+        },
+        {
+          "_id": "problem-fish-hiding",
+          "_type": "problem",
+          "name": "Fish Hiding or Chronic Stress",
+          "slug": "fish-hiding"
+        },
+        {
+          "_id": "species-gymnocorymbus-ternetzi",
+          "_type": "species",
+          "name": "Black Skirt Tetra",
+          "slug": "gymnocorymbus-ternetzi"
+        },
+        {
+          "_id": "species-corydoras-aeneus",
+          "_type": "species",
+          "name": "Bronze Corydoras",
+          "slug": "corydoras-aeneus"
+        },
+        {
+          "_id": "species-paracheirodon-axelrodi",
+          "_type": "species",
+          "name": "Cardinal Tetra",
+          "slug": "paracheirodon-axelrodi"
+        },
+        {
+          "_id": "species-puntius-titteya",
+          "_type": "species",
+          "name": "Cherry Barb",
+          "slug": "puntius-titteya"
+        },
+        {
+          "_id": "species-symphysodon-aequifasciatus",
+          "_type": "species",
+          "name": "Discus",
+          "slug": "symphysodon-aequifasciatus"
+        },
+        {
+          "_id": "species-trichogaster-lalius",
+          "_type": "species",
+          "name": "Dwarf Gourami",
+          "slug": "trichogaster-lalius"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTESt",
+          "_type": "species",
+          "name": "Emerald Betta",
+          "slug": "betta-smaragdina"
+        },
+        {
+          "_id": "species-poecilia-reticulata",
+          "_type": "species",
+          "name": "Guppy",
+          "slug": "poecilia-reticulata"
+        },
+        {
+          "_id": "species-trigonostigma-heteromorpha",
+          "_type": "species",
+          "name": "Harlequin Rasbora",
+          "slug": "trigonostigma-heteromorpha"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCMJ",
+          "_type": "species",
+          "name": "Honey Gourami",
+          "slug": "trichogaster-chuna"
+        },
+        {
+          "_id": "species-paracheirodon-innesi",
+          "_type": "species",
+          "name": "Neon Tetra",
+          "slug": "paracheirodon-innesi"
+        },
+        {
+          "_id": "species-otocinclus-affinis",
+          "_type": "species",
+          "name": "Otocinclus Catfish",
+          "slug": "otocinclus-affinis"
+        },
+        {
+          "_id": "species-corydoras-panda",
+          "_type": "species",
+          "name": "Panda Corydoras",
+          "slug": "corydoras-panda"
+        },
+        {
+          "_id": "species-corydoras-paleatus",
+          "_type": "species",
+          "name": "Peppered Corydoras",
+          "slug": "corydoras-paleatus"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCJT",
+          "_type": "species",
+          "name": "Pygmy Corydoras",
+          "slug": "corydoras-pygmaeus"
+        },
+        {
+          "_id": "ofTl1CTOUWuLwM28PxTCdL",
+          "_type": "species",
+          "name": "Rummynose Tetra",
+          "slug": "hemigrammus-rhodostomus"
+        },
+        {
+          "_id": "species-betta-splendens",
+          "_type": "species",
+          "name": "Siamese Fighting Fish",
+          "slug": "betta-splendens"
+        },
+        {
+          "_id": "species-xiphophorus-maculatus",
+          "_type": "species",
+          "name": "Southern Platy",
+          "slug": "xiphophorus-maculatus"
+        },
+        {
+          "_id": "species-xiphophorus-hellerii",
+          "_type": "species",
+          "name": "Swordtail",
+          "slug": "xiphophorus-hellerii"
+        },
+        {
+          "_id": "species-danio-rerio",
+          "_type": "species",
+          "name": "Zebrafish",
+          "slug": "danio-rerio"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+URL: https://www.aquamind.life/invertebrates/neocaridina-davidi
+Title: Red Cherry Shrimp — Invertebrate Profile | AquaMind Blog
+H1: Red Cherry Shrimp
+Canonical: https://www.aquamind.life/invertebrates/neocaridina-davidi
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 454
+
+HEADINGS
+Care Parameters
+Overview
+Water Parameters
+Compatibility
+DietAndFeeding
+Suitable Equipment
+Common Problems
+Related articles
+Continue learning
+Related resources
+
+TEXT
+Home Database Invertebrates Red Cherry Shrimp Back to Invertebrates
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Red Cherry Shrimp
+Neocaridina davidi
+A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.
+Care Parameters
+Water type
+Freshwater
+Adult size
+3 cm
+Temperature
+20–28°C
+pH
+6.5–8
+Diet
+Omnivore
+Group
+shrimp
+Temperament
+Peaceful
+Difficulty
+Beginner
+Overview
+GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock.
+Water Parameters
+LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances.
+Compatibility
+The stored Peaceful temperament matches the hobby sources. Small shrimp can still be eaten by larger fish, so “peaceful” is not a universal community guarantee. No copper or medication protocol is given here.
+DietAndFeeding
+Wikipedia and the Aquarium Co-Op guide describe an omnivore that grazes algae, biofilm , leftover fish food and shrimp food. The stored Omnivore diet is supported; no feeding schedule or dose is asserted.
+Suitable Equipment
+1
+Sponge Filter
+Common Problems
+3
+O
+Old Tank Syndrome
+Water quality slowly worsens over months or years despite regular small water changes.
+water
+F
+Fish Hiding or Chronic Stress
+Fish hide constantly, refuse food and fade in color.
+F
+Fish Gasping at Surface
+Fish hover at the surface, breathing rapidly. A possible oxygen emergency.
+Related articles
+How to Set Up a Neocaridina Shrimp Tank From Scratch Learn how to set up a Neocaridina shrimp tank from scratch, including equipment, substrate, plants, cycling, water conditions, acclimation, and long-term maintenance. Oct 7, 2026 How to Cycle a Shrimp Tank Before Adding Shrimp Learn how to cycle a shrimp tank before adding shrimp, how the nitrogen cycle works, how to test for a completed cycle, and how to know when your tank is ready. Oct 18, 2026
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common invertebrate problems
+Tool Stocking calculator
+Tool Compatibility checker

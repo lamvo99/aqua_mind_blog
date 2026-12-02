@@ -1,0 +1,71 @@
+URL: https://www.aquamind.life/species/poecilia-sphenops-molly
+Title: Molly: Care, Tank Size & Water Parameters
+H1: Molly
+Canonical: https://www.aquamind.life/species/poecilia-sphenops-molly
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 410
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Practical Verdict
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Molly Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Molly
+Poecilia sphenops
+A hardy livebearer available in many colors. Tolerates a wide range of water conditions. Breeds readily in captivity.
+Care Parameters
+Adult size
+10 cm
+Min tank
+60 L
+Temperature
+22–28°C
+pH
+7–8.5
+Diet
+Omnivore
+Temperament
+Peaceful
+Difficulty
+Beginner
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Beginner ; this is a qualification, not a rewritten enum.
+This Beginner rating should be read against the stored adult size of 10 cm, minimum volume of 60 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.
+Overview
+Molly (Poecilia sphenops) is a freshwater species. The stored record gives a Beginner care level, an adult size of about 10 cm, and a minimum aquarium volume of 60 L.
+Adult Size & Growth
+The database lists an adult size of about 10 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Peaceful.
+Tank Requirements
+Minimum recorded volume is 60 L. Recorded aquarium styles: Community, Betta / Nano. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 22 °C–28 °C; pH 7–8.5. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Omnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Peaceful. Adult size: about 10 cm. Water type: freshwater. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Practical Verdict
+Molly (Poecilia sphenops) is recorded as a Beginner freshwater species reaching about 10 cm, with a minimum volume of 60 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 22 °C–28 °C, pH 7–8.5. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker

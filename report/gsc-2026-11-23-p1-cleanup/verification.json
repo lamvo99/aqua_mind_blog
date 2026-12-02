@@ -1,0 +1,473 @@
+{
+  "generatedAt": "2026-11-24T02:38:03.547Z",
+  "environment": "local production build (http://localhost:3106); live production is still prior deployment",
+  "local": {
+    "base": "http://localhost:3106",
+    "generatedAt": "2026-11-24T02:38:03.547Z",
+    "sitemapCount": 589,
+    "sitemapQueryUrls": 0,
+    "results": [
+      {
+        "url": "http://localhost:3106/posts",
+        "finalUrl": "http://localhost:3106/posts",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "index, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "All Articles",
+        "cleanPath": "/posts",
+        "query": "",
+        "sitemapMembership": true,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?search=%7Bsearch_term_string%7D",
+        "finalUrl": "http://localhost:3106/posts?search=%7Bsearch_term_string%7D",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?search=%7Bsearch_term_string%7D",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "All Articles",
+        "cleanPath": "/posts",
+        "query": "?search=%7Bsearch_term_string%7D",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?category=c%C3%A1%20c%E1%BA%A3nh",
+        "finalUrl": "http://localhost:3106/posts?category=c%C3%A1%20c%E1%BA%A3nh",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?category=c%C3%A1%20c%E1%BA%A3nh",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "",
+        "cleanPath": "/posts",
+        "query": "?category=c%C3%A1%20c%E1%BA%A3nh",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+        "finalUrl": "http://localhost:3106/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "",
+        "cleanPath": "/posts",
+        "query": "?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+        "finalUrl": "http://localhost:3106/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "",
+        "cleanPath": "/posts",
+        "query": "?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?search=tetra",
+        "finalUrl": "http://localhost:3106/posts?search=tetra",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?search=tetra",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "All Articles",
+        "cleanPath": "/posts",
+        "query": "?search=tetra",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts?category=cá cảnh",
+        "finalUrl": "http://localhost:3106/posts?category=cá cảnh",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/posts?category=cá cảnh",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/posts",
+        "robots": "noindex, follow",
+        "xRobots": "",
+        "title": "All Articles | AquaMind Blog",
+        "h1": "",
+        "cleanPath": "/posts",
+        "query": "?category=cá cảnh",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/plants/java-moss",
+        "finalUrl": "http://localhost:3106/plants/taxiphyllum-barbieri",
+        "status": 200,
+        "chain": [
+          {
+            "status": 308,
+            "url": "http://localhost:3106/plants/java-moss",
+            "location": "/plants/taxiphyllum-barbieri"
+          },
+          {
+            "status": 200,
+            "url": "http://localhost:3106/plants/taxiphyllum-barbieri",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+        "robots": "index, follow",
+        "xRobots": "",
+        "title": "Java Moss — Plant Profile | AquaMind Blog",
+        "h1": "Java Moss",
+        "cleanPath": "/plants/java-moss",
+        "query": "",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/plants/taxiphyllum-barbieri",
+        "finalUrl": "http://localhost:3106/plants/taxiphyllum-barbieri",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/plants/taxiphyllum-barbieri",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+        "robots": "index, follow",
+        "xRobots": "",
+        "title": "Java Moss — Plant Profile | AquaMind Blog",
+        "h1": "Java Moss",
+        "cleanPath": "/plants/taxiphyllum-barbieri",
+        "query": "",
+        "sitemapMembership": true,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/corals/acan-lords",
+        "finalUrl": "http://localhost:3106/corals/acan-lord",
+        "status": 200,
+        "chain": [
+          {
+            "status": 308,
+            "url": "http://localhost:3106/corals/acan-lords",
+            "location": "/corals/acan-lord"
+          },
+          {
+            "status": 200,
+            "url": "http://localhost:3106/corals/acan-lord",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/corals/acan-lord",
+        "robots": "index, follow",
+        "xRobots": "",
+        "title": "Acan Lord — Coral Profile | AquaMind Blog",
+        "h1": "Acan Lord",
+        "cleanPath": "/corals/acan-lords",
+        "query": "",
+        "sitemapMembership": false,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/corals/acan-lord",
+        "finalUrl": "http://localhost:3106/corals/acan-lord",
+        "status": 200,
+        "chain": [
+          {
+            "status": 200,
+            "url": "http://localhost:3106/corals/acan-lord",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life/corals/acan-lord",
+        "robots": "index, follow",
+        "xRobots": "",
+        "title": "Acan Lord — Coral Profile | AquaMind Blog",
+        "h1": "Acan Lord",
+        "cleanPath": "/corals/acan-lord",
+        "query": "",
+        "sitemapMembership": true,
+        "sitemapPathMatch": true
+      },
+      {
+        "url": "http://localhost:3106/posts/__missing__",
+        "finalUrl": "http://localhost:3106/posts/__missing__",
+        "status": 404,
+        "chain": [
+          {
+            "status": 404,
+            "url": "http://localhost:3106/posts/__missing__",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life",
+        "robots": "noindex",
+        "xRobots": "",
+        "title": "AquaMind - Exploring the world of aquascaping and fishkeeping",
+        "h1": "404",
+        "cleanPath": "/posts/__missing__",
+        "query": "",
+        "sitemapMembership": false,
+        "sitemapPathMatch": false
+      },
+      {
+        "url": "http://localhost:3106/species/__missing__",
+        "finalUrl": "http://localhost:3106/species/__missing__",
+        "status": 404,
+        "chain": [
+          {
+            "status": 404,
+            "url": "http://localhost:3106/species/__missing__",
+            "location": ""
+          }
+        ],
+        "canonical": "https://www.aquamind.life",
+        "robots": "noindex",
+        "xRobots": "",
+        "title": "AquaMind - Exploring the world of aquascaping and fishkeeping",
+        "h1": "404",
+        "cleanPath": "/species/__missing__",
+        "query": "",
+        "sitemapMembership": false,
+        "sitemapPathMatch": false
+      }
+    ]
+  },
+  "liveProductionBaseline": {
+    "checkedAt": "2026-11-24",
+    "posts": {
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://www.aquamind.life/posts"
+    },
+    "postsQuery": {
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://www.aquamind.life/posts"
+    },
+    "plantsJavaMoss": {
+      "status": 404,
+      "robots": "noindex"
+    },
+    "coralsAcanLords": {
+      "status": 404,
+      "robots": "noindex"
+    },
+    "note": "The P1 code is not deployed; these are the pre-deploy live values."
+  },
+  "urlChecks": [
+    {
+      "url": "https://www.aquamind.life/posts",
+      "kind": "clean posts",
+      "expected": "200 index,follow self-canonical /posts; no query; in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "index, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": true,
+      "localSitemapPathMatch": true,
+      "localH1": "All Articles",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/posts?search=%7Bsearch_term_string%7D",
+      "kind": "GSC query",
+      "expected": "200 noindex,follow canonical /posts; not in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts?search=%7Bsearch_term_string%7D",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "noindex, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "All Articles",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/posts?category=c%C3%A1%20c%E1%BA%A3nh",
+      "kind": "GSC query",
+      "expected": "200 noindex,follow canonical /posts; not in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts?category=c%C3%A1%20c%E1%BA%A3nh",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "noindex, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+      "kind": "GSC query",
+      "expected": "200 noindex,follow canonical /posts; not in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "noindex, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+      "kind": "GSC query",
+      "expected": "200 noindex,follow canonical /posts; not in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "noindex, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "",
+      "result": "PASS"
+    },
+    {
+      "url": "https://aquamind.life/posts?search=%7Bsearch_term_string%7D",
+      "kind": "GSC query (apex)",
+      "expected": "Apex canonicalizes to www; path query has expected noindex after deploy; not in sitemap",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/posts?search=%7Bsearch_term_string%7D",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life/posts",
+      "localRobots": "noindex, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "All Articles",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/plants/java-moss",
+      "kind": "GSC missing route",
+      "expected": "308 permanent -> /plants/taxiphyllum-barbieri; final 200 indexable",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/plants/taxiphyllum-barbieri",
+      "localRedirectChain": [
+        "308 http://localhost:3106/plants/java-moss -> /plants/taxiphyllum-barbieri"
+      ],
+      "localCanonical": "https://www.aquamind.life/plants/taxiphyllum-barbieri",
+      "localRobots": "index, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "Java Moss",
+      "result": "PASS"
+    },
+    {
+      "url": "https://aquamind.life/corals/acan-lords",
+      "kind": "GSC redirect route",
+      "expected": "Apex->www then 308 path -> /corals/acan-lord; final 200 indexable",
+      "localStatus": 200,
+      "localFinalUrl": "http://localhost:3106/corals/acan-lord",
+      "localRedirectChain": [
+        "308 http://localhost:3106/corals/acan-lords -> /corals/acan-lord"
+      ],
+      "localCanonical": "https://www.aquamind.life/corals/acan-lord",
+      "localRobots": "index, follow",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": true,
+      "localH1": "Acan Lord",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/posts/__missing__",
+      "kind": "regression",
+      "expected": "404",
+      "localStatus": 404,
+      "localFinalUrl": "http://localhost:3106/posts/__missing__",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life",
+      "localRobots": "noindex",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": false,
+      "localH1": "404",
+      "result": "PASS"
+    },
+    {
+      "url": "https://www.aquamind.life/species/__missing__",
+      "kind": "regression",
+      "expected": "404",
+      "localStatus": 404,
+      "localFinalUrl": "http://localhost:3106/species/__missing__",
+      "localRedirectChain": [],
+      "localCanonical": "https://www.aquamind.life",
+      "localRobots": "noindex",
+      "localXRobots": "",
+      "localSitemapExactMembership": false,
+      "localSitemapPathMatch": false,
+      "localH1": "404",
+      "result": "PASS"
+    }
+  ]
+}

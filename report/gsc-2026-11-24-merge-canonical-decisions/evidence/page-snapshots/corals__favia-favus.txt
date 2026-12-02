@@ -1,0 +1,72 @@
+URL: https://www.aquamind.life/corals/favia-favus
+Title: Favia Brain Coral — Coral Profile | AquaMind Blog
+H1: Favia Brain Coral
+Canonical: https://www.aquamind.life/corals/favia-favus
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 258
+
+HEADINGS
+Care Parameters
+Overview
+Suitable Equipment
+Common Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Corals Favia Brain Coral Back to Corals
+Favia Brain Coral
+Favia favus
+A classic brain coral with a distinctive honeycomb pattern. Hardy LPS coral available in green, red, and purple. Night-feeding tentacles extend to capture food.
+Care Parameters
+Light
+Moderate
+Flow
+Low-Moderate
+Difficulty
+Beginner
+Placement
+Sand bed
+Type
+LPS
+Aggression
+Semi-aggressive
+Reef compatibility
+Legacy flag: Yes — meaning not established
+Temperature
+24–27°C
+The stored reef-compatibility field is a legacy boolean (Yes). No reefSafetyMeaning is recorded, so this is not a confirmed reef-safety conclusion. Do not read it as safe with every coral or invertebrate.
+Overview
+WoRMS treats Favia favus as a superseded combination of Dipsastraea favus (Forskål, 1775). The trade name is retained for search continuity and the accepted name is added as an alias. This record and “Honeycomb Brain Coral” share the same scientific name; they are duplicate topics until an editorial merge/redirect decision is made. Taxonomy does not establish care values.
+Suitable Equipment
+4
+R
+Refractometer
+Test Kit
+Air Pump
+Internal Filter
+P
+PAR Meter
+Test Kit
+Common Problems
+3
+F
+Filter Crash
+The biological filter fails after aggressive cleaning, media replacement or a long outage.
+equipment
+H
+High Ammonia Poisoning
+Elevated ammonia levels cause burns, redness and rapid breathing.
+water
+L
+Low Filter Flow
+The filter output weakens, reducing circulation and filtration.
+equipment
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common coral problems
+Tool Compatibility checker
+Tool Salt mixing calculator

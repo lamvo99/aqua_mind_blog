@@ -1,0 +1,255 @@
+﻿{
+    "checkedAt":  "2026-11-26T03:38:22.3057844Z",
+    "rows":  22,
+    "pass":  22,
+    "check":  0,
+    "activeGroups":  [
+                         "W1-09",
+                         "W1-10"
+                     ],
+    "sitemapCount":  587,
+    "results":  [
+                    {
+                        "group":  "W1-01",
+                        "role":  "primary",
+                        "path":  "/problems/white-spot-disease",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/problems/white-spot-disease",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-01",
+                        "role":  "secondary",
+                        "path":  "/problems/ich-white-spot-disease",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/problems/ich-white-spot-disease",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-02",
+                        "role":  "primary",
+                        "path":  "/corals/stylophora-pistillata",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/stylophora-pistillata",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-02",
+                        "role":  "secondary",
+                        "path":  "/corals/stylophora-pistillata-catspaw",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/stylophora-pistillata-catspaw",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-03",
+                        "role":  "primary",
+                        "path":  "/corals/candy-cane-coral",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/candy-cane-coral",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-03",
+                        "role":  "secondary",
+                        "path":  "/corals/caulastrea-furcata",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/caulastrea-furcata",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-04",
+                        "role":  "primary",
+                        "path":  "/corals/honeycomb-brain-coral",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/honeycomb-brain-coral",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-04",
+                        "role":  "secondary",
+                        "path":  "/corals/favia-favus",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/favia-favus",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-05",
+                        "role":  "primary",
+                        "path":  "/corals/cauliflower-coral",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/cauliflower-coral",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-05",
+                        "role":  "secondary",
+                        "path":  "/corals/pocillopora",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/corals/pocillopora",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-06",
+                        "role":  "primary",
+                        "path":  "/species/poecilia-sphenops-molly",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/poecilia-sphenops-molly",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-06",
+                        "role":  "secondary",
+                        "path":  "/species/poecilia-sphenops",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/poecilia-sphenops",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-07",
+                        "role":  "primary",
+                        "path":  "/species/gasteropelecus-sternicla",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/gasteropelecus-sternicla",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-07",
+                        "role":  "secondary",
+                        "path":  "/species/gasteropelecus-sternicla-hatchetfish",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-08",
+                        "role":  "primary",
+                        "path":  "/species/pterophyllum-scalare",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/pterophyllum-scalare",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-08",
+                        "role":  "secondary",
+                        "path":  "/species/pterophyllum-scalare-marble",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/species/pterophyllum-scalare-marble",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-09",
+                        "role":  "primary",
+                        "path":  "/equipment/aquarium-soil-substrate",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-09",
+                        "role":  "secondary",
+                        "path":  "/equipment/aquasoil-substrate",
+                        "status":  301,
+                        "location":  "http://localhost:3100/equipment/aquarium-soil-substrate",
+                        "canonical":  "",
+                        "sitemap_included":  false,
+                        "expected":  "301 to primary, excluded from sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-10",
+                        "role":  "primary",
+                        "path":  "/invertebrates/neocaridina-davidi",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-10",
+                        "role":  "secondary",
+                        "path":  "/invertebrates/neocaridina-davidi-cherry",
+                        "status":  301,
+                        "location":  "http://localhost:3100/invertebrates/neocaridina-davidi",
+                        "canonical":  "",
+                        "sitemap_included":  false,
+                        "expected":  "301 to primary, excluded from sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-11",
+                        "role":  "primary",
+                        "path":  "/invertebrates/vittina-natalensis",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/invertebrates/vittina-natalensis",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap",
+                        "result":  "PASS"
+                    },
+                    {
+                        "group":  "W1-11",
+                        "role":  "secondary",
+                        "path":  "/invertebrates/neritina-natalensis",
+                        "status":  200,
+                        "location":  "",
+                        "canonical":  "https://www.aquamind.life/invertebrates/neritina-natalensis",
+                        "sitemap_included":  true,
+                        "expected":  "200, self-canonical, in sitemap (held)",
+                        "result":  "PASS"
+                    }
+                ]
+}

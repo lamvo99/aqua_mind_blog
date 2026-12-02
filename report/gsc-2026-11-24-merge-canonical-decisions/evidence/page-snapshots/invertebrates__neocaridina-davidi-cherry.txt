@@ -1,0 +1,72 @@
+URL: https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry
+Title: Cherry Shrimp (Red Trade Form) — Invertebrate Profile | AquaMind Blog
+H1: Cherry Shrimp (Red Trade Form)
+Canonical: https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 361
+
+HEADINGS
+Care Parameters
+Overview
+Water Parameters
+Compatibility
+DietAndFeeding
+Common Problems
+Related articles
+Continue learning
+Related resources
+
+TEXT
+Home Database Invertebrates Cherry Shrimp (Red Trade Form) Back to Invertebrates
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Cherry Shrimp (Red Trade Form)
+Neocaridina davidi
+Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.
+Care Parameters
+Water type
+Freshwater
+Adult size
+3 cm
+Temperature
+20–28°C
+pH
+6.5–8
+Diet
+Omnivore
+Group
+shrimp
+Temperament
+Peaceful
+Difficulty
+Beginner
+Overview
+GBIF and Wikipedia accept Neocaridina davidi, and the red morph is the origin of the “cherry shrimp” name. The record is a colour/trade form, not a separate species; species-level care is applied.
+Water Parameters
+Aligned to the canonical Neocaridina davidi species baseline: pH 6.5–8 and 20–28 °C. Earlier trade-form source values (pH 6.5–7.5, 18–26 °C) are retained as source history; they are not a separate care requirement.
+Compatibility
+The stored Peaceful temperament is supported. Larger fish can still eat the shrimp; no universal community guarantee is made.
+DietAndFeeding
+Wikipedia and the Aquarium Co-Op guide describe an omnivore grazing algae, biofilm and prepared food. The stored Omnivore diet is supported. No feeding dose is asserted.
+Common Problems
+3
+F
+Fin Rot
+Fins look frayed, ragged or are visibly shrinking with white or red edges.
+fish
+C
+Cloudy Water
+Milky or hazy water that never fully clears.
+F
+Fish Hiding or Chronic Stress
+Fish hide constantly, refuse food and fade in color.
+Related articles
+The Easiest Aquarium Fish for Beginners Some fish forgive beginner mistakes; others punish them. Here are the species that survive the learning curve — and the ones to skip until you have experience. Jul 30, 2026 20–30L Nano Aquarium: The Perfect Choice for Beginners? Small tank, big questions: is a 20–30L nano aquarium actually the perfect beginner choice? The honest pros, cons, and how to set one up that survives. Jul 30, 2026
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common invertebrate problems
+Tool Stocking calculator
+Tool Compatibility checker

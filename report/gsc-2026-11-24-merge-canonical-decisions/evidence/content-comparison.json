@@ -1,0 +1,1330 @@
+{
+  "groups": [
+    {
+      "group_id": "W1-01",
+      "label": "Ich / White Spot",
+      "type": "problem",
+      "a": {
+        "slug": "ich-white-spot-disease",
+        "name": "Ich (White Spot Disease)",
+        "url": "https://www.aquamind.life/problems/ich-white-spot-disease",
+        "words": 334,
+        "sections": 6,
+        "headings": [
+          "Symptoms",
+          "What to check",
+          "Possible causes",
+          "What not to do",
+          "Treatment not yet verified",
+          "Continue learning"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Continue learning",
+          "Possible causes",
+          "Symptoms",
+          "Treatment not yet verified",
+          "What not to do",
+          "What to check"
+        ],
+        "unique_lines_count": 13,
+        "unique_lines_sample": [
+          "Home Problems Ich (White Spot Disease) All problems 🐠 Fish health Ich (White Spot Disease)",
+          "The most common fish disease — caused by Ichthyophthirius multifiliis, appearing as small white spots like salt grains. Highly contagious but treatable with temperature increase and medication.",
+          "Small white spots like grains of salt scattered over body, fins, and gills (E1).",
+          "Fish scratch against decor, clamp fins, and breathe rapidly.",
+          "Spots multiply as the parasite completes its life cycle in the water.",
+          "Check all fish for salt-grain spots — treat the whole tank, not only spotted fish.",
+          "Confirm freshwater vs marine system — the parasites differ and need different medication.",
+          "Stabilize temperature and improve water quality to support recovery.",
+          "Caused by Ichthyophthirius multifiliis (E1); marine white spot is a separate parasite (Cryptocaryon).",
+          "Introduced with new fish or contaminated water without quarantine.",
+          "Stress and temperature swings weaken resistance and speed the cycle.",
+          "Do not treat saltwater ich with freshwater ich medication — the organisms are different."
+        ],
+        "relations": []
+      },
+      "b": {
+        "slug": "white-spot-disease",
+        "name": "White Spot Disease (Ich)",
+        "url": "https://www.aquamind.life/problems/white-spot-disease",
+        "words": 247,
+        "sections": 7,
+        "headings": [
+          "Symptoms",
+          "What to check",
+          "Possible causes",
+          "What not to do",
+          "Treatment not yet verified",
+          "Recommended",
+          "Continue learning"
+        ],
+        "unique_headings": [
+          "Recommended"
+        ],
+        "shared_headings": [
+          "Continue learning",
+          "Possible causes",
+          "Symptoms",
+          "Treatment not yet verified",
+          "What not to do",
+          "What to check"
+        ],
+        "unique_lines_count": 14,
+        "unique_lines_sample": [
+          "Home Problems White Spot Disease (Ich) All problems 🐠 Fish health White Spot Disease (Ich)",
+          "Tiny white salt-like grains on the body and fins of fish.",
+          "White dots smaller than 1 mm on body and fins",
+          "Fish flashing against decor",
+          "Clamped fins and loss of appetite",
+          "Quarantine any new additions",
+          "Water temperature stability",
+          "Treatment duration (follow the full lifecycle)",
+          "Ich parasite (Ichthyophthirius multifiliis)",
+          "New fish introduced without quarantine",
+          "Do not stop treatment early when spots disappear",
+          "Do not mix incompatible treatments"
+        ],
+        "relations": [
+          "posts: How to Change Aquarium Water Without Stressing Fish"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "waterType",
+          "a": "both",
+          "b": null
+        }
+      ]
+    },
+    {
+      "group_id": "W1-02",
+      "label": "Stylophora / Cat's Paw",
+      "type": "coral",
+      "a": {
+        "slug": "stylophora-pistillata",
+        "name": "Stylophora Coral",
+        "url": "https://www.aquamind.life/corals/stylophora-pistillata",
+        "words": 398,
+        "sections": 15,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Placement",
+          "Lighting & PAR",
+          "Flow",
+          "Water Chemistry",
+          "Nutrition",
+          "Aggression & Spacing",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Aggression & Spacing",
+          "Common Problems",
+          "Flow",
+          "Placement",
+          "Related Problems",
+          "Suitable Equipment",
+          "Water Chemistry"
+        ],
+        "shared_headings": [
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Lighting & PAR",
+          "Nutrition",
+          "Overview",
+          "Practical Verdict",
+          "Related resources"
+        ],
+        "unique_lines_count": 16,
+        "unique_lines_sample": [
+          "Home Database Corals Stylophora Coral Back to Corals",
+          "A branching SPS coral with a distinctive fuzzy appearance from extended polyps. Hardy for an SPS coral, making it a good first Acropora-family species. Available in pink, purple, and brown.",
+          "Stylophora Coral (Stylophora pistillata) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow Moderate-High.",
+          "Recommended placement in the stored record: Top.",
+          "Recorded flow requirement: Moderate-High. Avoid treating the label as a guaranteed flow rate.",
+          "Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.",
+          "Aggression & Spacing",
+          "Aggression: Peaceful.",
+          "Reef compatibility flag: reef safe. The record links 3 problem records.",
+          "The record links 3 problem records. Use those linked pages for pest, bleaching, tissue-recession and troubleshooting guidance; this overview does not assert a diagnosis.",
+          "Stylophora Coral (Stylophora pistillata) is an SPS coral, recorded for Top placement with light High and flow Moderate-High. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements.",
+          "Cyanobacteria (Blue-Green Slime)"
+        ],
+        "relations": [
+          "problems: Cyanobacteria (Blue-Green Slime), Cloudy Water, High Ammonia Poisoning",
+          "equipment: PAR Meter, Master Test Kit, TDS Meter, Refractometer"
+        ]
+      },
+      "b": {
+        "slug": "stylophora-pistillata-catspaw",
+        "name": "Cat's Paw Coral",
+        "url": "https://www.aquamind.life/corals/stylophora-pistillata-catspaw",
+        "words": 235,
+        "sections": 8,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Lighting & PAR",
+          "Nutrition",
+          "Compatibility",
+          "Practical Verdict",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Lighting & PAR",
+          "Nutrition",
+          "Overview",
+          "Practical Verdict",
+          "Related resources"
+        ],
+        "unique_lines_count": 5,
+        "unique_lines_sample": [
+          "Home Database Corals Cat's Paw Coral Back to Corals",
+          "A branching SPS coral with rounded tips. Hardy and fast-growing for an SPS. Available in pink, purple, and green.",
+          "Cat's Paw Coral (Stylophora pistillata) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow not recorded.",
+          "Reef compatibility flag: reef safe.",
+          "Cat's Paw Coral (Stylophora pistillata) is an SPS coral, recorded for unspecified placement with light High and flow not recorded. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements."
+        ],
+        "relations": []
+      },
+      "fact_conflicts": [
+        {
+          "field": "tempMinC",
+          "a": 24,
+          "b": null
+        },
+        {
+          "field": "tempMaxC",
+          "a": 27,
+          "b": null
+        },
+        {
+          "field": "flow",
+          "a": "Moderate-High",
+          "b": null
+        },
+        {
+          "field": "placement",
+          "a": "Top",
+          "b": null
+        },
+        {
+          "field": "aggression",
+          "a": "Peaceful",
+          "b": null
+        }
+      ]
+    },
+    {
+      "group_id": "W1-03",
+      "label": "Caulastrea / Candy Cane",
+      "type": "coral",
+      "a": {
+        "slug": "caulastrea-furcata",
+        "name": "Trumpet Coral",
+        "url": "https://www.aquamind.life/corals/caulastrea-furcata",
+        "words": 268,
+        "sections": 6,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Suitable Equipment",
+          "Common Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Suitable Equipment"
+        ],
+        "unique_lines_count": 5,
+        "unique_lines_sample": [
+          "Home Database Corals Trumpet Coral Back to Corals",
+          "An LPS coral with trumpet-shaped polyps that extend feeding tentacles at night. Hardy and tolerant, making it suitable for beginners. Available in green, brown, and purple morphs.",
+          "WoRMS records “Caulastrea furcata” as an incorrect subsequent spelling of Caulastraea furcata (Dana, 1846). The trade and search name is retained, and the accepted spelling is added as an alias. This record and “Candy Cane Coral” share the same scientific name; they are duplicate topics until an editorial merge/redirect decision is made. Taxonomy does not establish lighting, flow, placement, aggression or feeding requirements.",
+          "The biological filter fails after aggressive cleaning, media replacement or a long outage.",
+          "Water quality slowly worsens over months or years despite regular small water changes."
+        ],
+        "relations": [
+          "problems: Filter Crash, High Ammonia Poisoning, Old Tank Syndrome",
+          "equipment: Wave Maker, Protein Skimmer, LED Aquarium Light, Internal Filter"
+        ]
+      },
+      "b": {
+        "slug": "candy-cane-coral",
+        "name": "Candy Cane Coral",
+        "url": "https://www.aquamind.life/corals/candy-cane-coral",
+        "words": 384,
+        "sections": 15,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Placement",
+          "Lighting & PAR",
+          "Flow",
+          "Water Chemistry",
+          "Nutrition",
+          "Aggression & Spacing",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Aggression & Spacing",
+          "Compatibility",
+          "Flow",
+          "Lighting & PAR",
+          "Nutrition",
+          "Placement",
+          "Practical Verdict",
+          "Related Problems",
+          "Water Chemistry"
+        ],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Suitable Equipment"
+        ],
+        "unique_lines_count": 16,
+        "unique_lines_sample": [
+          "Home Database Corals Candy Cane Coral Back to Corals",
+          "Distinctive fleshy polyps on a branching skeleton; great first LPS.",
+          "Candy Cane Coral (Caulastrea furcata) is recorded as an LPS coral. Difficulty is Beginner, light Low-Moderate, and flow Low-Moderate.",
+          "Recommended placement in the stored record: Sand bed.",
+          "Recorded light requirement: Low-Moderate. No PAR range is stored, so do not infer a PAR target from the light label alone.",
+          "Recorded flow requirement: Low-Moderate. Avoid treating the label as a guaranteed flow rate.",
+          "Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.",
+          "Photosynthetic: yes. The record does not provide a feeding schedule; use the stored feeding type plus the linked sources.",
+          "Aggression & Spacing",
+          "Aggression: Peaceful.",
+          "Reef compatibility flag: reef safe. The record links 3 problem records.",
+          "The record links 3 problem records. Use those linked pages for pest, bleaching, tissue-recession and troubleshooting guidance; this overview does not assert a diagnosis."
+        ],
+        "relations": [
+          "problems: Cyanobacteria (Blue-Green Slime), Cloudy Water, High Ammonia Poisoning",
+          "equipment: Water Test Strips, Refractometer, PAR Meter, Canister Filter"
+        ]
+      },
+      "fact_conflicts": []
+    },
+    {
+      "group_id": "W1-04",
+      "label": "Favia / Honeycomb Brain",
+      "type": "coral",
+      "a": {
+        "slug": "honeycomb-brain-coral",
+        "name": "Honeycomb Brain Coral",
+        "url": "https://www.aquamind.life/corals/honeycomb-brain-coral",
+        "words": 390,
+        "sections": 15,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Placement",
+          "Lighting & PAR",
+          "Flow",
+          "Water Chemistry",
+          "Nutrition",
+          "Aggression & Spacing",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Aggression & Spacing",
+          "Compatibility",
+          "Flow",
+          "Lighting & PAR",
+          "Nutrition",
+          "Placement",
+          "Practical Verdict",
+          "Related Problems",
+          "Water Chemistry"
+        ],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Suitable Equipment"
+        ],
+        "unique_lines_count": 19,
+        "unique_lines_sample": [
+          "Home Database Corals Honeycomb Brain Coral Back to Corals",
+          "Honeycomb Brain Coral",
+          "A hardy massive LPS with maze-like grooves; tolerant of less stable conditions.",
+          "Honeycomb Brain Coral (Favia favus) is recorded as an LPS coral. Difficulty is Beginner, light Moderate, and flow Low-Moderate.",
+          "Recommended placement in the stored record: Sand bed.",
+          "Recorded light requirement: Moderate. No PAR range is stored, so do not infer a PAR target from the light label alone.",
+          "Recorded flow requirement: Low-Moderate. Avoid treating the label as a guaranteed flow rate.",
+          "Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.",
+          "Photosynthetic: yes. The record does not provide a feeding schedule; use the stored feeding type plus the linked sources.",
+          "Aggression & Spacing",
+          "Aggression: Semi-aggressive.",
+          "Reef compatibility flag: reef safe. The record links 3 problem records."
+        ],
+        "relations": [
+          "problems: Cyanobacteria (Blue-Green Slime), Cloudy Water, Old Tank Syndrome",
+          "equipment: PAR Meter, Refractometer, Canister Filter, Aquarium Thermometer"
+        ]
+      },
+      "b": {
+        "slug": "favia-favus",
+        "name": "Favia Brain Coral",
+        "url": "https://www.aquamind.life/corals/favia-favus",
+        "words": 258,
+        "sections": 6,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Suitable Equipment",
+          "Common Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Suitable Equipment"
+        ],
+        "unique_lines_count": 7,
+        "unique_lines_sample": [
+          "Home Database Corals Favia Brain Coral Back to Corals",
+          "A classic brain coral with a distinctive honeycomb pattern. Hardy LPS coral available in green, red, and purple. Night-feeding tentacles extend to capture food.",
+          "WoRMS treats Favia favus as a superseded combination of Dipsastraea favus (Forskål, 1775). The trade name is retained for search continuity and the accepted name is added as an alias. This record and “Honeycomb Brain Coral” share the same scientific name; they are duplicate topics until an editorial merge/redirect decision is made. Taxonomy does not establish care values.",
+          "The biological filter fails after aggressive cleaning, media replacement or a long outage.",
+          "High Ammonia Poisoning",
+          "Elevated ammonia levels cause burns, redness and rapid breathing.",
+          "The filter output weakens, reducing circulation and filtration."
+        ],
+        "relations": [
+          "problems: Filter Crash, High Ammonia Poisoning, Low Filter Flow",
+          "equipment: Refractometer, Air Pump, Internal Filter, PAR Meter"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "waterType",
+          "a": "saltwater",
+          "b": null
+        }
+      ]
+    },
+    {
+      "group_id": "W1-05",
+      "label": "Pocillopora / Cauliflower",
+      "type": "coral",
+      "a": {
+        "slug": "cauliflower-coral",
+        "name": "Cauliflower Coral",
+        "url": "https://www.aquamind.life/corals/cauliflower-coral",
+        "words": 390,
+        "sections": 15,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Placement",
+          "Lighting & PAR",
+          "Flow",
+          "Water Chemistry",
+          "Nutrition",
+          "Aggression & Spacing",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Aggression & Spacing",
+          "Common Problems",
+          "Flow",
+          "Placement",
+          "Related Problems",
+          "Suitable Equipment",
+          "Water Chemistry"
+        ],
+        "shared_headings": [
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Lighting & PAR",
+          "Nutrition",
+          "Overview",
+          "Practical Verdict",
+          "Related resources"
+        ],
+        "unique_lines_count": 15,
+        "unique_lines_sample": [
+          "Home Database Corals Cauliflower Coral Back to Corals",
+          "A branching SPS that is hardy by acropora standards; brown bases with pink tips.",
+          "Cauliflower Coral (Pocillopora damicornis) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow High.",
+          "Recommended placement in the stored record: High rock.",
+          "Recorded flow requirement: High. Avoid treating the label as a guaranteed flow rate.",
+          "Stored water chemistry: temperature 24 °C–27 °C. These are the current record values, not an independently verified tolerance limit; confirm with calibrated test kits.",
+          "Aggression & Spacing",
+          "Aggression: Semi-aggressive.",
+          "Reef compatibility flag: reef safe. The record links 3 problem records.",
+          "The record links 3 problem records. Use those linked pages for pest, bleaching, tissue-recession and troubleshooting guidance; this overview does not assert a diagnosis.",
+          "Cauliflower Coral (Pocillopora damicornis) is an SPS coral, recorded for High rock placement with light High and flow High. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements.",
+          "Circulation Pump (Powerhead)"
+        ],
+        "relations": [
+          "problems: Filter Crash, Old Tank Syndrome, Low Filter Flow",
+          "equipment: Return Pump, Circulation Pump (Powerhead), Refractometer, Wave Maker"
+        ]
+      },
+      "b": {
+        "slug": "pocillopora",
+        "name": "Pocillopora",
+        "url": "https://www.aquamind.life/corals/pocillopora",
+        "words": 227,
+        "sections": 8,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Lighting & PAR",
+          "Nutrition",
+          "Compatibility",
+          "Practical Verdict",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Lighting & PAR",
+          "Nutrition",
+          "Overview",
+          "Practical Verdict",
+          "Related resources"
+        ],
+        "unique_lines_count": 5,
+        "unique_lines_sample": [
+          "Home Database Corals Pocillopora Back to Corals",
+          "A branching SPS coral also known as Cauliflower Coral. Relatively hardy for an SPS. Good for beginner SPS keepers.",
+          "Pocillopora (Pocillopora damicornis) is recorded as an SPS coral. Difficulty is Intermediate, light High, and flow not recorded.",
+          "Reef compatibility flag: reef safe.",
+          "Pocillopora (Pocillopora damicornis) is an SPS coral, recorded for unspecified placement with light High and flow not recorded. Use the stored chemistry and spacing values as the planning baseline, then confirm them against the linked sources before treating them as fixed requirements."
+        ],
+        "relations": []
+      },
+      "fact_conflicts": [
+        {
+          "field": "tempMinC",
+          "a": 24,
+          "b": null
+        },
+        {
+          "field": "tempMaxC",
+          "a": 27,
+          "b": null
+        },
+        {
+          "field": "flow",
+          "a": "High",
+          "b": null
+        },
+        {
+          "field": "placement",
+          "a": "High rock",
+          "b": null
+        },
+        {
+          "field": "aggression",
+          "a": "Semi-aggressive",
+          "b": null
+        },
+        {
+          "field": "waterType",
+          "a": null,
+          "b": "saltwater"
+        }
+      ]
+    },
+    {
+      "group_id": "W1-06",
+      "label": "Molly / Short-finned Molly",
+      "type": "species",
+      "a": {
+        "slug": "poecilia-sphenops-molly",
+        "name": "Molly",
+        "url": "https://www.aquamind.life/species/poecilia-sphenops-molly",
+        "words": 410,
+        "sections": 12,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Practical Verdict",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related resources",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 10,
+        "unique_lines_sample": [
+          "Home Database Fish Molly Back to Fish",
+          "A hardy livebearer available in many colors. Tolerates a wide range of water conditions. Breeds readily in captivity.",
+          "This Beginner rating should be read against the stored adult size of 10 cm, minimum volume of 60 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.",
+          "Molly (Poecilia sphenops) is a freshwater species. The stored record gives a Beginner care level, an adult size of about 10 cm, and a minimum aquarium volume of 60 L.",
+          "The database lists an adult size of about 10 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.",
+          "Temperament is recorded as Peaceful.",
+          "Minimum recorded volume is 60 L. Recorded aquarium styles: Community, Betta / Nano. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 22 °C–28 °C; pH 7–8.5. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Temperament: Peaceful. Adult size: about 10 cm. Water type: freshwater. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "Molly (Poecilia sphenops) is recorded as a Beginner freshwater species reaching about 10 cm, with a minimum volume of 60 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 22 °C–28 °C, pH 7–8.5. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements."
+        ],
+        "relations": []
+      },
+      "b": {
+        "slug": "poecilia-sphenops",
+        "name": "Short-finned Molly",
+        "url": "https://www.aquamind.life/species/poecilia-sphenops",
+        "words": 846,
+        "sections": 18,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Schooling",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Plants",
+          "Compatible Invertebrates",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Common Problems",
+          "Compatible Invertebrates",
+          "Related Problems",
+          "Schooling",
+          "Suitable Equipment",
+          "Suitable Plants"
+        ],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related resources",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 28,
+        "unique_lines_sample": [
+          "Home Database Fish Short-finned Molly Back to Fish",
+          "A versatile livebearer that tolerates hard, even brackish water. Males reach 8 cm while females can grow to 12 cm.",
+          "This Beginner rating should be read against the stored adult size of 12 cm, minimum volume of 81 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.",
+          "Best in groups with more females than males.",
+          "Short-finned Molly (Poecilia sphenops) is a freshwater species in the family Poeciliidae. The stored record gives a Beginner care level, an adult size of about 12 cm, and a minimum aquarium volume of 81 L. The recorded origin is Coastal rivers from Mexico to Venezuela.",
+          "The database lists an adult size of about 12 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.",
+          "Temperament is recorded as Peaceful. Best in groups with more females than males. Typical water zone: All levels.",
+          "Minimum recorded volume is 81 L. Recorded aquarium styles: Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 21 °C–28 °C; pH 7–8.5; GH 15 dGH–30 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Temperament: Peaceful. Adult size: about 12 cm. Water type: freshwater. Water zone: All levels. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.",
+          "Short-finned Molly (Poecilia sphenops) is recorded as a Beginner freshwater species reaching about 12 cm, with a minimum volume of 81 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 21 °C–28 °C, pH 7–8.5, GH 15 dGH–30 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements."
+        ],
+        "relations": [
+          "problems: Cloudy Water, Fish Gasping at Surface, Low Filter Flow, Fin Rot, Dropsy",
+          "equipment: Wave Maker, Hang-On-Back Filter, Sponge Filter, Protein Skimmer, CO₂ Cylinder"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "sizeCm",
+          "a": 10,
+          "b": 12
+        },
+        {
+          "field": "tankSizeMinL",
+          "a": 60,
+          "b": 81
+        },
+        {
+          "field": "tempMinC",
+          "a": 22,
+          "b": 21
+        },
+        {
+          "field": "ghMin",
+          "a": null,
+          "b": 15
+        },
+        {
+          "field": "ghMax",
+          "a": null,
+          "b": 30
+        }
+      ]
+    },
+    {
+      "group_id": "W1-07",
+      "label": "Hatchetfish / Silver Hatchetfish",
+      "type": "species",
+      "a": {
+        "slug": "gasteropelecus-sternicla-hatchetfish",
+        "name": "Hatchetfish",
+        "url": "https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish",
+        "words": 417,
+        "sections": 12,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Practical Verdict",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related resources",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 9,
+        "unique_lines_sample": [
+          "Home Database Fish Hatchetfish Back to Fish",
+          "A surface-dwelling fish with a distinctive hatchet-shaped body. Can leap from the water to catch insects. Needs a tight-fitting lid.",
+          "This Intermediate rating should be read against the stored adult size of 6.5 cm, minimum volume of 60 L, and recorded temperament is Peaceful. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.",
+          "Hatchetfish (Gasteropelecus sternicla) is a freshwater species. The stored record gives a Intermediate care level, an adult size of about 6.5 cm, and a minimum aquarium volume of 60 L.",
+          "Temperament is recorded as Peaceful.",
+          "Minimum recorded volume is 60 L. Recorded aquarium styles: Community, Planted. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 23 °C–28 °C; pH 6–7.5. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Temperament: Peaceful. Adult size: about 6.5 cm. Water type: freshwater. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "Hatchetfish (Gasteropelecus sternicla) is recorded as a Intermediate freshwater species reaching about 6.5 cm, with a minimum volume of 60 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 23 °C–28 °C, pH 6–7.5. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements."
+        ],
+        "relations": []
+      },
+      "b": {
+        "slug": "gasteropelecus-sternicla",
+        "name": "Silver Hatchetfish",
+        "url": "https://www.aquamind.life/species/gasteropelecus-sternicla",
+        "words": 923,
+        "sections": 19,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Schooling",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Plants",
+          "Compatible Invertebrates",
+          "Suitable Equipment",
+          "Related Problems",
+          "Related articles",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Common Problems",
+          "Compatible Invertebrates",
+          "Related Problems",
+          "Related articles",
+          "Schooling",
+          "Suitable Equipment",
+          "Suitable Plants"
+        ],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Compatibility",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related resources",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 30,
+        "unique_lines_sample": [
+          "Home Database Fish Silver Hatchetfish Back to Fish",
+          "Care profile for Silver Hatchetfish (Gasteropelecus sternicla): 6.5 cm adult size, 24–28°C, pH 6–7.5, intermediate difficulty.",
+          "This Intermediate rating should be read against the stored adult size of 6.5 cm, minimum volume of 80 L, and recorded temperament is Peaceful. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.",
+          "Group of 6 or more; cover the tank!",
+          "Silver Hatchetfish (Gasteropelecus sternicla) is a freshwater species in the family Gasteropelecidae, grouped as Characin. The stored record gives a Intermediate care level, an adult size of about 6.5 cm, and a minimum aquarium volume of 80 L. The recorded origin is Amazon basin, South America.",
+          "Temperament is recorded as Peaceful. Group of 6 or more; cover the tank! Typical water zone: Top.",
+          "Minimum recorded volume is 80 L. Recorded aquarium styles: Betta / Nano, Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 24 °C–28 °C; pH 6–7.5; GH 4 dGH–12 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Temperament: Peaceful. Adult size: about 6.5 cm. Water type: freshwater. Water zone: Top. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.",
+          "Silver Hatchetfish (Gasteropelecus sternicla) is recorded as a Intermediate freshwater species reaching about 6.5 cm, with a minimum volume of 80 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 24 °C–28 °C, pH 6–7.5, GH 4 dGH–12 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.",
+          "A delicate stem plant with thin, needle-like leaves that turn deep red under high light. Also known as Needle Leaf Ludwigia, it adds fine texture and vibrant color to aquascapes."
+        ],
+        "relations": [
+          "problems: Old Tank Syndrome, Temperature Shock, Low Filter Flow, White Spot Disease (Ich), Cloudy Water",
+          "posts: Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide",
+          "equipment: CO₂ Cylinder, Sponge Filter, Circulation Pump (Powerhead), CO₂ Regulator Kit, Canister Filter"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "tankSizeMinL",
+          "a": 60,
+          "b": 80
+        },
+        {
+          "field": "tempMinC",
+          "a": 23,
+          "b": 24
+        },
+        {
+          "field": "ghMin",
+          "a": null,
+          "b": 4
+        },
+        {
+          "field": "ghMax",
+          "a": null,
+          "b": 12
+        }
+      ]
+    },
+    {
+      "group_id": "W1-08",
+      "label": "Marble Angelfish / Angelfish",
+      "type": "species",
+      "a": {
+        "slug": "pterophyllum-scalare-marble",
+        "name": "Marble Angelfish",
+        "url": "https://www.aquamind.life/species/pterophyllum-scalare-marble",
+        "words": 919,
+        "sections": 19,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Schooling",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Predator & prey",
+          "Suitable Plants",
+          "Compatible Invertebrates",
+          "Suitable Equipment",
+          "Related Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Predator & prey"
+        ],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Common Problems",
+          "Compatibility",
+          "Compatible Invertebrates",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related Problems",
+          "Related resources",
+          "Schooling",
+          "Suitable Equipment",
+          "Suitable Plants",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 32,
+        "unique_lines_sample": [
+          "Home Database Fish Marble Angelfish Back to Fish",
+          "A selectively bred color variant of the freshwater angelfish with a striking marbled pattern of black, white, and silver. Classic centerpiece fish for community tanks.",
+          "Stored difficulty remains Beginner ; this is a qualification, not a rewritten enum.",
+          "This Beginner rating should be read against the stored adult size of 15 cm, minimum volume of 100 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.",
+          "Pairs or small groups.",
+          "Marble Angelfish (Pterophyllum scalare) is a freshwater species in the family Cichlidae, grouped as Cichlid. The stored record gives a Beginner care level, an adult size of about 15 cm, and a minimum aquarium volume of 100 L. The recorded origin is South America, Amazon River basin (cultivar).",
+          "Temperament is recorded as Peaceful. Pairs or small groups. Typical water zone: Middle.",
+          "Minimum recorded volume is 100 L. Recorded aquarium styles: Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 24 °C–28 °C; pH 6–7.5; GH 2 dGH–10 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Diet is recorded as Omnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.",
+          "Temperament: Peaceful. Adult size: about 15 cm. Water type: freshwater. Water zone: Middle. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "Marble Angelfish (Pterophyllum scalare) is recorded as a Beginner freshwater species reaching about 15 cm, with a minimum volume of 100 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 24 °C–28 °C, pH 6–7.5, GH 2 dGH–10 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements."
+        ],
+        "relations": [
+          "problems: Temperature Shock, Dropsy, Low Filter Flow, Fish Gasping at Surface, Cloudy Water",
+          "equipment: Air Pump, Return Pump, CO₂ Regulator Kit, Internal Filter, Sponge Filter"
+        ]
+      },
+      "b": {
+        "slug": "pterophyllum-scalare",
+        "name": "Angelfish",
+        "url": "https://www.aquamind.life/species/pterophyllum-scalare",
+        "words": 907,
+        "sections": 19,
+        "headings": [
+          "Care Parameters",
+          "Difficulty qualification",
+          "Schooling",
+          "Overview",
+          "Adult Size & Growth",
+          "Behavior",
+          "Tank Requirements",
+          "Water Parameters",
+          "Feeding",
+          "Compatibility",
+          "Common Problems",
+          "Practical Verdict",
+          "Suitable Plants",
+          "Compatible Invertebrates",
+          "Suitable Equipment",
+          "Related Problems",
+          "Related articles",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Related articles"
+        ],
+        "shared_headings": [
+          "Adult Size & Growth",
+          "Behavior",
+          "Care Parameters",
+          "Common Problems",
+          "Compatibility",
+          "Compatible Invertebrates",
+          "Continue learning",
+          "Difficulty qualification",
+          "Feeding",
+          "Overview",
+          "Practical Verdict",
+          "Related Problems",
+          "Related resources",
+          "Schooling",
+          "Suitable Equipment",
+          "Suitable Plants",
+          "Tank Requirements",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 26,
+        "unique_lines_sample": [
+          "Home Database Fish Angelfish Back to Fish",
+          "Graceful, tall-bodied cichlid. Semi-aggressive when breeding; pairs may defend territory.",
+          "Stored difficulty remains Intermediate ; this is a qualification, not a rewritten enum.",
+          "This Intermediate rating should be read against the stored adult size of 15 cm, minimum volume of 120 L, and recorded temperament is Semi-aggressive. Plan for stable water chemistry, appropriate tankmates and a mature filtration path; the rating assumes the stored requirements are met.",
+          "Keep in pairs or small groups.",
+          "Angelfish (Pterophyllum scalare) is a freshwater species in the family Cichlidae, grouped as Cichlid. The stored record gives a Intermediate care level, an adult size of about 15 cm, and a minimum aquarium volume of 120 L. The recorded origin is Amazon basin, Peru, Colombia, Brazil.",
+          "Temperament is recorded as Semi-aggressive. Keep in pairs or small groups. Typical water zone: Middle. The record flags predatory behaviour, so tankmate choice needs particular care.",
+          "Minimum recorded volume is 120 L. Recorded aquarium styles: Predator. These are stored requirements; confirm footprint and filtration with the linked equipment records.",
+          "Stored water baseline: temperature 24 °C–30 °C; pH 6–7.5; GH 2 dGH–12 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.",
+          "Diet is recorded as Carnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.",
+          "Temperament: Semi-aggressive. Adult size: about 15 cm. Water type: freshwater. Water zone: Middle. Predatory behaviour is flagged; avoid assuming community safety. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.",
+          "Angelfish (Pterophyllum scalare) is recorded as a Intermediate freshwater species reaching about 15 cm, with a minimum volume of 120 L. Its recorded temperament is Semi-aggressive, and the stored water baseline is temperature 24 °C–30 °C, pH 6–7.5, GH 2 dGH–12 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements."
+        ],
+        "relations": [
+          "problems: White Spot Disease (Ich), Dropsy, Old Tank Syndrome, Fin Rot, High Ammonia Poisoning",
+          "posts: Keeping Aquarium Fish: Where to Start? A Complete Beginner’s Guide, Setting Up a 40cm Aquarium for Beginners: Step by Step",
+          "equipment: Hang-On-Back Filter, Internal Filter, Aquarium Gravel, CO₂ Cylinder, Wave Maker"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "tankSizeMinL",
+          "a": 100,
+          "b": 120
+        },
+        {
+          "field": "tempMaxC",
+          "a": 28,
+          "b": 30
+        },
+        {
+          "field": "ghMax",
+          "a": 10,
+          "b": 12
+        },
+        {
+          "field": "difficulty",
+          "a": "Beginner",
+          "b": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group_id": "W1-09",
+      "label": "Aquasoil / Aquarium Soil",
+      "type": "equipment",
+      "a": {
+        "slug": "aquarium-soil-substrate",
+        "name": "Aquarium Soil Substrate",
+        "url": "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+        "words": 123,
+        "sections": 5,
+        "headings": [
+          "Specifications",
+          "Pros",
+          "Cons",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Cons",
+          "Pros"
+        ],
+        "shared_headings": [
+          "Continue learning",
+          "Related resources",
+          "Specifications"
+        ],
+        "unique_lines_count": 7,
+        "unique_lines_sample": [
+          "Home Database Equipment Aquarium Soil Substrate Back to Equipment ⚙️",
+          "Aquarium Soil Substrate",
+          "Active buffering substrates like ADA Amazonia, Tropica Soil, or Controsoil that lower pH and provide nutrients for planted tanks. Essential for soft-water plant setups.",
+          "Buffers water to ideal pH",
+          "Provides plant nutrients",
+          "Depletes over 1-2 years",
+          "Can spike ammonia initially"
+        ],
+        "relations": []
+      },
+      "b": {
+        "slug": "aquasoil-substrate",
+        "name": "Aquasoil Substrate",
+        "url": "https://www.aquamind.life/equipment/aquasoil-substrate",
+        "words": 85,
+        "sections": 3,
+        "headings": [
+          "Specifications",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Continue learning",
+          "Related resources",
+          "Specifications"
+        ],
+        "unique_lines_count": 2,
+        "unique_lines_sample": [
+          "Home Database Equipment Aquasoil Substrate Back to Equipment ⚙️",
+          "Active substrate that lowers pH and provides nutrients for planted tanks. Essential for high-tech aquascaping."
+        ],
+        "relations": []
+      },
+      "fact_conflicts": [
+        {
+          "field": "tankSizeMinL",
+          "a": 20,
+          "b": null
+        },
+        {
+          "field": "powerW",
+          "a": 0,
+          "b": null
+        },
+        {
+          "field": "tankSizeMaxL",
+          "a": 500,
+          "b": null
+        }
+      ]
+    },
+    {
+      "group_id": "W1-10",
+      "label": "Cherry Shrimp trade form / Red Cherry",
+      "type": "invertebrate",
+      "a": {
+        "slug": "neocaridina-davidi-cherry",
+        "name": "Cherry Shrimp (Red Trade Form)",
+        "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+        "words": 361,
+        "sections": 9,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Water Parameters",
+          "Compatibility",
+          "DietAndFeeding",
+          "Common Problems",
+          "Related articles",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Compatibility",
+          "Continue learning",
+          "DietAndFeeding",
+          "Overview",
+          "Related articles",
+          "Related resources",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 10,
+        "unique_lines_sample": [
+          "Home Database Invertebrates Cherry Shrimp (Red Trade Form) Back to Invertebrates",
+          "Cherry Shrimp (Red Trade Form)",
+          "Trade-name form of Neocaridina davidi, the same species as Red Cherry Shrimp. Kept for trade-name search continuity; species-level care applies. Not a separate species.",
+          "GBIF and Wikipedia accept Neocaridina davidi, and the red morph is the origin of the “cherry shrimp” name. The record is a colour/trade form, not a separate species; species-level care is applied.",
+          "Aligned to the canonical Neocaridina davidi species baseline: pH 6.5–8 and 20–28 °C. Earlier trade-form source values (pH 6.5–7.5, 18–26 °C) are retained as source history; they are not a separate care requirement.",
+          "The stored Peaceful temperament is supported. Larger fish can still eat the shrimp; no universal community guarantee is made.",
+          "Wikipedia and the Aquarium Co-Op guide describe an omnivore grazing algae, biofilm and prepared food. The stored Omnivore diet is supported. No feeding dose is asserted.",
+          "Fins look frayed, ragged or are visibly shrinking with white or red edges.",
+          "Milky or hazy water that never fully clears.",
+          "The Easiest Aquarium Fish for Beginners Some fish forgive beginner mistakes; others punish them. Here are the species that survive the learning curve — and the ones to skip until you have experience. Jul 30, 2026 20–30L Nano Aquarium: The Perfect Choice for Beginners? Small tank, big questions: is a 20–30L nano aquarium actually the perfect beginner choice? The honest pros, cons, and how to set one up that survives. Jul 30, 2026"
+        ],
+        "relations": [
+          "problems: Fin Rot, Cloudy Water, Fish Hiding or Chronic Stress",
+          "posts: The Easiest Aquarium Fish for Beginners, 20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+        ]
+      },
+      "b": {
+        "slug": "neocaridina-davidi",
+        "name": "Red Cherry Shrimp",
+        "url": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+        "words": 454,
+        "sections": 10,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Water Parameters",
+          "Compatibility",
+          "DietAndFeeding",
+          "Suitable Equipment",
+          "Common Problems",
+          "Related articles",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Suitable Equipment"
+        ],
+        "shared_headings": [
+          "Care Parameters",
+          "Common Problems",
+          "Compatibility",
+          "Continue learning",
+          "DietAndFeeding",
+          "Overview",
+          "Related articles",
+          "Related resources",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 10,
+        "unique_lines_sample": [
+          "Home Database Invertebrates Red Cherry Shrimp Back to Invertebrates",
+          "A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.",
+          "GBIF and Wikipedia accept Neocaridina davidi. Wikipedia places its native range in Taiwan, eastern China, the Korean Peninsula and Vietnam, and describes a 3–4 cm freshwater shrimp with a mottled brown wild type and many selectively bred colour morphs, including the red “cherry shrimp”. It has become invasive in some thermally polluted waterways through released captive stock.",
+          "LiveAquaria gives pH 6.6–7.0 and 60–80 °F (about 16–27 °C); the Aquarium Co-Op guide describes the species as widely adaptable. The stored pH 6.5–8 and temperature 20–28 °C are broader than the LiveAquaria values and are retained as partially supported rather than overwritten. These are commercial/hobby ranges, not measured tolerances.",
+          "The stored Peaceful temperament matches the hobby sources. Small shrimp can still be eaten by larger fish, so “peaceful” is not a universal community guarantee. No copper or medication protocol is given here.",
+          "Wikipedia and the Aquarium Co-Op guide describe an omnivore that grazes algae, biofilm , leftover fish food and shrimp food. The stored Omnivore diet is supported; no feeding schedule or dose is asserted.",
+          "Water quality slowly worsens over months or years despite regular small water changes.",
+          "Fish Gasping at Surface",
+          "Fish hover at the surface, breathing rapidly. A possible oxygen emergency.",
+          "How to Set Up a Neocaridina Shrimp Tank From Scratch Learn how to set up a Neocaridina shrimp tank from scratch, including equipment, substrate, plants, cycling, water conditions, acclimation, and long-term maintenance. Oct 7, 2026 How to Cycle a Shrimp Tank Before Adding Shrimp Learn how to cycle a shrimp tank before adding shrimp, how the nitrogen cycle works, how to test for a completed cycle, and how to know when your tank is ready. Oct 18, 2026"
+        ],
+        "relations": [
+          "problems: Old Tank Syndrome, Fish Hiding or Chronic Stress, Fish Gasping at Surface",
+          "posts: How to Set Up a Neocaridina Shrimp Tank From Scratch, How to Cycle a Shrimp Tank Before Adding Shrimp",
+          "equipment: Sponge Filter"
+        ]
+      },
+      "fact_conflicts": []
+    },
+    {
+      "group_id": "W1-11",
+      "label": "Neritina / Vittina",
+      "type": "invertebrate",
+      "a": {
+        "slug": "neritina-natalensis",
+        "name": "Nerite Snail",
+        "url": "https://www.aquamind.life/invertebrates/neritina-natalensis",
+        "words": 342,
+        "sections": 8,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Water Parameters",
+          "Breeding",
+          "Common Problems",
+          "Related articles",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [
+          "Related articles"
+        ],
+        "shared_headings": [
+          "Breeding",
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 9,
+        "unique_lines_sample": [
+          "Home Database Invertebrates Nerite Snail Back to Invertebrates",
+          "The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.",
+          "GBIF treats Neritina natalensis as a synonym of Vittina natalensis, which is added as an alias; the stored scientific name is not overwritten. Wikipedia describes an East African coastal-plain species, about 2.5 cm in the aquarium, popular for algae eating. It is Near Threatened in the IUCN assessment cited there.",
+          "Wikipedia gives a 22–26 °C preference and the Aquarium Co-Op guide says pH should be above 7.0 with sufficient minerals. The stored 20–28 °C and pH 7–8.5 are broader and are retained as partially supported. No GH or KH target is added.",
+          "The species returns to brackish or salt water to reproduce, so it does not sustain a freshwater population. That is a life-cycle limitation, not a recommendation to add salt to a freshwater display.",
+          "Fins look frayed, ragged or are visibly shrinking with white or red edges.",
+          "Fish Hiding or Chronic Stress",
+          "Fish hide constantly, refuse food and fade in color.",
+          "20–30L Nano Aquarium: The Perfect Choice for Beginners? Small tank, big questions: is a 20–30L nano aquarium actually the perfect beginner choice? The honest pros, cons, and how to set one up that survives. Jul 30, 2026"
+        ],
+        "relations": [
+          "problems: Fin Rot, White Spot Disease (Ich), Fish Hiding or Chronic Stress",
+          "posts: 20–30L Nano Aquarium: The Perfect Choice for Beginners?"
+        ]
+      },
+      "b": {
+        "slug": "vittina-natalensis",
+        "name": "Zebra Nerite Snail",
+        "url": "https://www.aquamind.life/invertebrates/vittina-natalensis",
+        "words": 309,
+        "sections": 7,
+        "headings": [
+          "Care Parameters",
+          "Overview",
+          "Water Parameters",
+          "Breeding",
+          "Common Problems",
+          "Continue learning",
+          "Related resources"
+        ],
+        "unique_headings": [],
+        "shared_headings": [
+          "Breeding",
+          "Care Parameters",
+          "Common Problems",
+          "Continue learning",
+          "Overview",
+          "Related resources",
+          "Water Parameters"
+        ],
+        "unique_lines_count": 8,
+        "unique_lines_sample": [
+          "Home Database Invertebrates Zebra Nerite Snail Back to Invertebrates",
+          "A striped, hard-working algae grazer that never overpopulates: its eggs are laid all over the glass but only hatch in brackish water, so they simply stay put. Prefers harder water (GH 6-20 dGH) with calcium for a healthy shell; watch for escapes, as it can climb out of open tanks.",
+          "GBIF accepts Vittina natalensis. Wikipedia describes an East African coastal-plain species, about 2.5 cm in the aquarium, with a striped shell sold as zebra or tiger nerite. A second record, `neritina-natalensis`, uses the synonym; both are retained and no merge or redirect is performed.",
+          "Wikipedia gives a 22–26 °C preference and the Aquarium Co-Op guide says pH above 7.0. The stored 20–28 °C and pH 7–8.5 are broader and are retained as partially supported. No GH or KH target is added.",
+          "Reproduction requires brackish or salt water, so the species does not sustain a freshwater population. The duplicate record and its inbound relationships are preserved pending separate approval.",
+          "Cyanobacteria (Blue-Green Slime)",
+          "Slimy blue-green or dark purple patches with a foul odor.",
+          "Sudden temperature swings after water changes, heater failure or power cuts stress fish."
+        ],
+        "relations": [
+          "problems: Cyanobacteria (Blue-Green Slime), Temperature Shock, White Spot Disease (Ich)"
+        ]
+      },
+      "fact_conflicts": [
+        {
+          "field": "tempMinC",
+          "a": 20,
+          "b": 22
+        }
+      ]
+    }
+  ]
+}

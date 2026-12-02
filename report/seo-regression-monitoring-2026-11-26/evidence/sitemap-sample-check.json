@@ -1,0 +1,573 @@
+{
+  "checkedAt": "2026-11-26T08:00:55.968Z",
+  "base": "https://www.aquamind.life",
+  "mode": "sitemap-sample",
+  "sources": [
+    {
+      "source": "https://www.aquamind.life/",
+      "status": 200,
+      "links": 39,
+      "error": null
+    },
+    {
+      "source": "https://www.aquamind.life/problems/velvet-disease-oodinium",
+      "status": 200,
+      "links": 20,
+      "error": null
+    },
+    {
+      "source": "https://www.aquamind.life/plants/alternanthera-reineckii",
+      "status": 200,
+      "links": 30,
+      "error": null
+    }
+  ],
+  "targets": [
+    {
+      "target": "https://www.aquamind.life/",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/learn",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/learn",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/start-here",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/start-here",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/tools",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/tools",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/inspiration",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/inspiration",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/finder",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/finder",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/about",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/about",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/database",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/database",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/wiki",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/wiki",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/species",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/species",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/plants",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/plants",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/problems",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/problems",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/privacy-policy",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/privacy-policy",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/corals",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/corals",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/terms-of-service",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/terms-of-service",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/invertebrates",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/invertebrates",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/equipment",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/equipment",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/cookie-policy",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/cookie-policy",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/",
+        "https://www.aquamind.life/problems/velvet-disease-oodinium",
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/your-first-30-days-with-an-aquarium-a-beginner-s-journal",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/your-first-30-days-with-an-aquarium-a-beginner-s-journal",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/aquarium-care",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/aquarium-care",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/aquarium-equipment",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/aquarium-equipment",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/aquatic-plants",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/aquatic-plants",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/beginner-guides",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/beginner-guides",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/freshwater-fish",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/freshwater-fish",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/equipment",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/equipment",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/maintenance",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/maintenance",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/pest-and-problems",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/pest-and-problems",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/shrimp",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/shrimp",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/category/science-and-research",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/category/science-and-research",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/collections",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/collections",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/aquarium-ph-buffering",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/aquarium-ph-buffering",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/tds-meter-aquarium-total-dissolved-solids",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/tds-meter-aquarium-total-dissolved-solids",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/aquarium-ph-understanding-adjusting-safely",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/aquarium-ph-understanding-adjusting-safely",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/gh-kh-aquarium-water-hardness",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/gh-kh-aquarium-water-hardness",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/ammonia-nitrite-nitrate-aquarium",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/ammonia-nitrite-nitrate-aquarium",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/posts/why-does-aquarium-tds-keep-increasing",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/posts/why-does-aquarium-tds-keep-increasing",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/equipment/sponge-filter",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/equipment/sponge-filter",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/hubs/aquarium-problems",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/hubs/aquarium-problems",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/problems/velvet-disease-oodinium"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/equipment/hang-on-back-filter",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/equipment/hang-on-back-filter",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/equipment/internal-filter",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/equipment/internal-filter",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/problems/hair-algae",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/problems/hair-algae",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/problems/staghorn-algae",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/problems/staghorn-algae",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/hubs/planted-tank",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/hubs/planted-tank",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/problems/plant-nutrient-deficiency",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/problems/plant-nutrient-deficiency",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/tools/lighting",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/tools/lighting",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    },
+    {
+      "target": "https://www.aquamind.life/tools/co2",
+      "status": 200,
+      "finalUrl": "https://www.aquamind.life/tools/co2",
+      "error": null,
+      "sources": [
+        "https://www.aquamind.life/plants/alternanthera-reineckii"
+      ],
+      "ok": true
+    }
+  ],
+  "summary": {
+    "sourceCount": 3,
+    "sourceFailures": 0,
+    "uniqueTargets": 50,
+    "passed": 50,
+    "failed": 0,
+    "truncated": true
+  }
+}

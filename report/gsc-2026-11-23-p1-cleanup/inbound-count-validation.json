@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-11-24T02:40:36.273Z",
+  "production": "https://www.aquamind.life",
+  "methodology": {
+    "sourceSet": "All 589 current sitemap URLs, server-rendered HTML only.",
+    "exactQuery": "href identity includes the query string and decoded/encoded category spelling.",
+    "normalizedPath": "href pathname only (/posts), ignoring all query strings.",
+    "limitation": "Client-only links, links added by JavaScript after hydration, and links from non-sitemap pages are not counted."
+  },
+  "sitemapCount": 589,
+  "pagesCrawled": 589,
+  "cleanPostsPathInbound": 588,
+  "cleanPostsSampleSources": [
+    "https://www.aquamind.life",
+    "https://www.aquamind.life/database",
+    "https://www.aquamind.life/wiki",
+    "https://www.aquamind.life/start-here",
+    "https://www.aquamind.life/species",
+    "https://www.aquamind.life/invertebrates",
+    "https://www.aquamind.life/plants",
+    "https://www.aquamind.life/corals",
+    "https://www.aquamind.life/equipment",
+    "https://www.aquamind.life/problems"
+  ],
+  "targets": {
+    "/posts?search=%7Bsearch_term_string%7D": {
+      "exactQueryInbound": 0,
+      "normalizedPathInbound": 588,
+      "exactSources": [],
+      "normalizedSampleSources": [
+        "https://www.aquamind.life",
+        "https://www.aquamind.life/database",
+        "https://www.aquamind.life/wiki",
+        "https://www.aquamind.life/start-here",
+        "https://www.aquamind.life/species",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/plants",
+        "https://www.aquamind.life/corals",
+        "https://www.aquamind.life/equipment",
+        "https://www.aquamind.life/problems"
+      ]
+    },
+    "/posts?category=c%C3%A1%20c%E1%BA%A3nh": {
+      "exactQueryInbound": 0,
+      "normalizedPathInbound": 588,
+      "exactSources": [],
+      "normalizedSampleSources": [
+        "https://www.aquamind.life",
+        "https://www.aquamind.life/database",
+        "https://www.aquamind.life/wiki",
+        "https://www.aquamind.life/start-here",
+        "https://www.aquamind.life/species",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/plants",
+        "https://www.aquamind.life/corals",
+        "https://www.aquamind.life/equipment",
+        "https://www.aquamind.life/problems"
+      ]
+    },
+    "/posts?category=thi%E1%BA%BFt%20b%E1%BB%8B": {
+      "exactQueryInbound": 0,
+      "normalizedPathInbound": 588,
+      "exactSources": [],
+      "normalizedSampleSources": [
+        "https://www.aquamind.life",
+        "https://www.aquamind.life/database",
+        "https://www.aquamind.life/wiki",
+        "https://www.aquamind.life/start-here",
+        "https://www.aquamind.life/species",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/plants",
+        "https://www.aquamind.life/corals",
+        "https://www.aquamind.life/equipment",
+        "https://www.aquamind.life/problems"
+      ]
+    },
+    "/posts?category=c%C3%A2y%20thu%E1%BB%B7%20sinh": {
+      "exactQueryInbound": 0,
+      "normalizedPathInbound": 588,
+      "exactSources": [],
+      "normalizedSampleSources": [
+        "https://www.aquamind.life",
+        "https://www.aquamind.life/database",
+        "https://www.aquamind.life/wiki",
+        "https://www.aquamind.life/start-here",
+        "https://www.aquamind.life/species",
+        "https://www.aquamind.life/invertebrates",
+        "https://www.aquamind.life/plants",
+        "https://www.aquamind.life/corals",
+        "https://www.aquamind.life/equipment",
+        "https://www.aquamind.life/problems"
+      ]
+    }
+  }
+}

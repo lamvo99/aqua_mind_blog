@@ -1,0 +1,323 @@
+{
+  "checkedAt": "2026-11-24T18:30:48.848Z",
+  "base": "http://localhost:3100",
+  "ready": true,
+  "results": [
+    {
+      "group": "W1-01",
+      "role": "secondary",
+      "pathname": "/problems/ich-white-spot-disease",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/problems/ich-white-spot-disease",
+      "robots": "index, follow",
+      "title": "Ich (White Spot Disease) — Aquarium Problem | AquaMind Blog",
+      "h1": "Ich (White Spot Disease)"
+    },
+    {
+      "group": "W1-01",
+      "role": "primary",
+      "pathname": "/problems/white-spot-disease",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/problems/white-spot-disease",
+      "robots": "index, follow",
+      "title": "White Spot Disease (Ich) — Aquarium Problem | AquaMind Blog",
+      "h1": "White Spot Disease (Ich)"
+    },
+    {
+      "group": "W1-02",
+      "role": "secondary",
+      "pathname": "/corals/stylophora-pistillata-catspaw",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/stylophora-pistillata-catspaw",
+      "robots": "index, follow",
+      "title": "Cat's Paw Coral — Coral Profile | AquaMind Blog",
+      "h1": "Cat's Paw Coral"
+    },
+    {
+      "group": "W1-02",
+      "role": "primary",
+      "pathname": "/corals/stylophora-pistillata",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/stylophora-pistillata",
+      "robots": "index, follow",
+      "title": "Stylophora Coral — Coral Profile | AquaMind Blog",
+      "h1": "Stylophora Coral"
+    },
+    {
+      "group": "W1-03",
+      "role": "secondary",
+      "pathname": "/corals/caulastrea-furcata",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/caulastrea-furcata",
+      "robots": "index, follow",
+      "title": "Trumpet Coral — Coral Profile | AquaMind Blog",
+      "h1": "Trumpet Coral"
+    },
+    {
+      "group": "W1-03",
+      "role": "primary",
+      "pathname": "/corals/candy-cane-coral",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/candy-cane-coral",
+      "robots": "index, follow",
+      "title": "Candy Cane Coral — Coral Profile | AquaMind Blog",
+      "h1": "Candy Cane Coral"
+    },
+    {
+      "group": "W1-04",
+      "role": "secondary",
+      "pathname": "/corals/favia-favus",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/favia-favus",
+      "robots": "index, follow",
+      "title": "Favia Brain Coral — Coral Profile | AquaMind Blog",
+      "h1": "Favia Brain Coral"
+    },
+    {
+      "group": "W1-04",
+      "role": "primary",
+      "pathname": "/corals/honeycomb-brain-coral",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/honeycomb-brain-coral",
+      "robots": "index, follow",
+      "title": "Honeycomb Brain Coral — Coral Profile | AquaMind Blog",
+      "h1": "Honeycomb Brain Coral"
+    },
+    {
+      "group": "W1-05",
+      "role": "secondary",
+      "pathname": "/corals/pocillopora",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/pocillopora",
+      "robots": "index, follow",
+      "title": "Pocillopora — Coral Profile | AquaMind Blog",
+      "h1": "Pocillopora"
+    },
+    {
+      "group": "W1-05",
+      "role": "primary",
+      "pathname": "/corals/cauliflower-coral",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/corals/cauliflower-coral",
+      "robots": "index, follow",
+      "title": "Cauliflower Coral — Coral Profile | AquaMind Blog",
+      "h1": "Cauliflower Coral"
+    },
+    {
+      "group": "W1-06",
+      "role": "secondary",
+      "pathname": "/species/poecilia-sphenops",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/poecilia-sphenops",
+      "robots": "index, follow",
+      "title": "Short-finned Molly: Care, Tank Size & Water Parameters",
+      "h1": "Short-finned Molly"
+    },
+    {
+      "group": "W1-06",
+      "role": "primary",
+      "pathname": "/species/poecilia-sphenops-molly",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/poecilia-sphenops-molly",
+      "robots": "index, follow",
+      "title": "Molly: Care, Tank Size & Water Parameters",
+      "h1": "Molly"
+    },
+    {
+      "group": "W1-07",
+      "role": "secondary",
+      "pathname": "/species/gasteropelecus-sternicla-hatchetfish",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/gasteropelecus-sternicla-hatchetfish",
+      "robots": "index, follow",
+      "title": "Hatchetfish: Care, Tank Size & Water Parameters",
+      "h1": "Hatchetfish"
+    },
+    {
+      "group": "W1-07",
+      "role": "primary",
+      "pathname": "/species/gasteropelecus-sternicla",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/gasteropelecus-sternicla",
+      "robots": "index, follow",
+      "title": "Silver Hatchetfish: Care, Tank Size & Water Parameters",
+      "h1": "Silver Hatchetfish"
+    },
+    {
+      "group": "W1-08",
+      "role": "secondary",
+      "pathname": "/species/pterophyllum-scalare-marble",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/pterophyllum-scalare-marble",
+      "robots": "index, follow",
+      "title": "Marble Angelfish: Care, Tank Size & Water Parameters",
+      "h1": "Marble Angelfish"
+    },
+    {
+      "group": "W1-08",
+      "role": "primary",
+      "pathname": "/species/pterophyllum-scalare",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/species/pterophyllum-scalare",
+      "robots": "index, follow",
+      "title": "Angelfish: Care, Tank Size & Water Parameters",
+      "h1": "Angelfish"
+    },
+    {
+      "group": "W1-09",
+      "role": "secondary",
+      "pathname": "/equipment/aquasoil-substrate",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/equipment/aquasoil-substrate",
+      "robots": "index, follow",
+      "title": "Aquasoil Substrate — Equipment | AquaMind Blog",
+      "h1": "Aquasoil Substrate"
+    },
+    {
+      "group": "W1-09",
+      "role": "primary",
+      "pathname": "/equipment/aquarium-soil-substrate",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/equipment/aquarium-soil-substrate",
+      "robots": "index, follow",
+      "title": "Aquarium Soil Substrate — Equipment | AquaMind Blog",
+      "h1": "Aquarium Soil Substrate"
+    },
+    {
+      "group": "W1-10",
+      "role": "secondary",
+      "pathname": "/invertebrates/neocaridina-davidi-cherry",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/invertebrates/neocaridina-davidi-cherry",
+      "robots": "index, follow",
+      "title": "Cherry Shrimp (Red Trade Form) — Invertebrate Profile | AquaMind Blog",
+      "h1": "Cherry Shrimp (Red Trade Form)"
+    },
+    {
+      "group": "W1-10",
+      "role": "primary",
+      "pathname": "/invertebrates/neocaridina-davidi",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/invertebrates/neocaridina-davidi",
+      "robots": "index, follow",
+      "title": "Red Cherry Shrimp — Invertebrate Profile | AquaMind Blog",
+      "h1": "Red Cherry Shrimp"
+    },
+    {
+      "group": "W1-11",
+      "role": "secondary",
+      "pathname": "/invertebrates/neritina-natalensis",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/invertebrates/neritina-natalensis",
+      "robots": "index, follow",
+      "title": "Nerite Snail — Invertebrate Profile | AquaMind Blog",
+      "h1": "Nerite Snail"
+    },
+    {
+      "group": "W1-11",
+      "role": "primary",
+      "pathname": "/invertebrates/vittina-natalensis",
+      "status": 200,
+      "location": "",
+      "canonical": "https://www.aquamind.life/invertebrates/vittina-natalensis",
+      "robots": "index, follow",
+      "title": "Zebra Nerite Snail — Invertebrate Profile | AquaMind Blog",
+      "h1": "Zebra Nerite Snail"
+    }
+  ],
+  "p1": [
+    {
+      "pathname": "/tools/setup-planner",
+      "status": 308,
+      "location": "/setup-planner",
+      "canonical": "",
+      "robots": "",
+      "title": "",
+      "h1": ""
+    },
+    {
+      "pathname": "/plants/java-moss",
+      "status": 308,
+      "location": "/plants/taxiphyllum-barbieri",
+      "canonical": "",
+      "robots": "",
+      "title": "",
+      "h1": ""
+    },
+    {
+      "pathname": "/corals/acan-lords",
+      "status": 308,
+      "location": "/corals/acan-lord",
+      "canonical": "",
+      "robots": "",
+      "title": "",
+      "h1": ""
+    }
+  ],
+  "missing": {
+    "pathname": "/species/__missing__",
+    "status": 404,
+    "location": "",
+    "canonical": "https://www.aquamind.life",
+    "robots": "noindex",
+    "title": "AquaMind - Exploring the world of aquascaping and fishkeeping",
+    "h1": "404"
+  },
+  "sitemap": {
+    "count": 589,
+    "wave1Paths": [
+      "/problems/ich-white-spot-disease",
+      "/problems/white-spot-disease",
+      "/corals/stylophora-pistillata-catspaw",
+      "/corals/stylophora-pistillata",
+      "/corals/caulastrea-furcata",
+      "/corals/candy-cane-coral",
+      "/corals/favia-favus",
+      "/corals/honeycomb-brain-coral",
+      "/corals/pocillopora",
+      "/corals/cauliflower-coral",
+      "/species/poecilia-sphenops",
+      "/species/poecilia-sphenops-molly",
+      "/species/gasteropelecus-sternicla-hatchetfish",
+      "/species/gasteropelecus-sternicla",
+      "/species/pterophyllum-scalare-marble",
+      "/species/pterophyllum-scalare",
+      "/equipment/aquasoil-substrate",
+      "/equipment/aquarium-soil-substrate",
+      "/invertebrates/neocaridina-davidi-cherry",
+      "/invertebrates/neocaridina-davidi",
+      "/invertebrates/neritina-natalensis",
+      "/invertebrates/vittina-natalensis"
+    ],
+    "missingFromSitemap": []
+  },
+  "assertions": {
+    "allSecondaryStill200": true,
+    "allPrimary200": true,
+    "noWave1RedirectActive": true,
+    "p1RedirectsWork": true,
+    "missingRoute404": true,
+    "allWave1InSitemapWhileGated": true
+  }
+}

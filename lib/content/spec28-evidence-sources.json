@@ -1,0 +1,3591 @@
+{
+  "note": "SPEC24/27/28 evidence source records reused by the SPEC28 local overlay. No source was invented; each URL was fetched read-only on its accessedAt date.",
+  "sources": [
+    {
+      "sourceId": "S1",
+      "title": "WoRMS taxon page: Unomia stolonifera (Gohar, 1938)",
+      "author": "WoRMS / Flanders Marine Institute",
+      "publisher": "World Register of Marine Species",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1507007",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "taxonomy"
+      ],
+      "limitations": "Taxonomic authority only; it does not establish aquarium care values."
+    },
+    {
+      "sourceId": "S2",
+      "title": "USGS Nonindigenous Aquatic Species: Unomia stolonifera",
+      "author": "U.S. Geological Survey",
+      "publisher": "USGS",
+      "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=3893",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "updatedAt": "2024-11-22",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "taxonomy",
+        "pulsing",
+        "photosynthetic",
+        "growthRisk",
+        "reefSafety"
+      ],
+      "limitations": "Invasive-species and ecology source. It supports overgrowth/competition risk, not a general definition of reef-safe. Introduced-range cover is not an aquarium spread rate."
+    },
+    {
+      "sourceId": "S3",
+      "title": "Mezger et al. 2022 — The widely distributed soft coral Xenia umbellata exhibits high resistance against phosphate enrichment and temperature increase (Scientific Reports 12:22135)",
+      "author": "Mezger et al.",
+      "publisher": "Springer Nature / Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-022-26325-5",
+      "sourceType": "PEER_REVIEWED",
+      "publishedAt": "2022-12-22",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "pulsing",
+        "photosynthetic",
+        "temperatureTolerance",
+        "nitrate",
+        "phosphate",
+        "par",
+        "growthRate"
+      ],
+      "limitations": "Laboratory culture of Xenia umbellata; experimental conditions are not home-aquarium targets and are not directly generalisable to all Xenia species."
+    },
+    {
+      "sourceId": "S4",
+      "title": "Xenia Coral Care Guide (2026): Pulsing Soft Coral Setup, Flow, and Growth Control",
+      "author": "ReefBay",
+      "publisher": "ReefBay",
+      "url": "https://reefbay.com/guides/complete-xenia-coral-care-guide-the-pulsing-soft-coral",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "publishedAt": "2026-02-09",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "temperature",
+        "salinity",
+        "ph",
+        "alkalinity",
+        "calcium",
+        "magnesium",
+        "nitrate",
+        "phosphate",
+        "par",
+        "flow",
+        "placement",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobbyist/specialist guide; ranges are not experimentally verified and the SG reference temperature is not stated."
+    },
+    {
+      "sourceId": "S5",
+      "title": "Xenia Coral Care Guide",
+      "author": "MetaReef",
+      "publisher": "MetaReef",
+      "url": "https://metareef.com/corals/xenia",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "updatedAt": "2026-02-05",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "salinity",
+        "ph",
+        "alkalinity",
+        "calcium",
+        "par",
+        "flow",
+        "growthRisk",
+        "placement",
+        "difficulty"
+      ],
+      "limitations": "Hobbyist/specialist guide with conflicting PAR and pH ranges. It does not state a general reef-safe definition or a temperature/magnesium range."
+    },
+    {
+      "sourceId": "S6",
+      "title": "Xenia Coral Care Guide: Everything You Need to Know",
+      "author": "Tamara Marshall",
+      "publisher": "Manta Systems",
+      "url": "https://www.mantasystems.net/a/blog/post/xenia",
+      "sourceType": "HOBBYIST",
+      "publishedAt": "2025-04-04",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "temperature",
+        "salinity",
+        "ph",
+        "alkalinity",
+        "calcium",
+        "magnesium",
+        "nitrate",
+        "phosphate",
+        "par",
+        "flow",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobbyist guide; conflicting nitrate, phosphate and PAR ranges."
+    },
+    {
+      "sourceId": "S7",
+      "title": "Seriously Fish — Astronotus ocellatus (Oscar)",
+      "author": "Seriously Fish editorial team",
+      "publisher": "Seriously Fish",
+      "url": "https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "difficulty",
+        "adultSize",
+        "tankSize",
+        "lifespan"
+      ],
+      "limitations": "Specialist species profile; used only for difficulty, adult size and tank-size context."
+    },
+    {
+      "sourceId": "S8",
+      "title": "Fast Aquatics — Longfin Koi Care Guide: Tank Size and Diet",
+      "author": "Fast Aquatics",
+      "publisher": "Fast Aquatics",
+      "url": "https://fastaquatics.com/species/longfin-koi/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "difficulty",
+        "adultSize",
+        "pondSize"
+      ],
+      "limitations": "Specialist/hobbyist koi guide; corroborates pond-scale requirements, not primary science."
+    },
+    {
+      "sourceId": "S9",
+      "title": "Guidarium — Koi (Cyprinus rubrofuscus)",
+      "author": "Guidarium",
+      "publisher": "Guidarium",
+      "url": "https://guidarium.com/fishes/koi",
+      "sourceType": "HOBBYIST",
+      "updatedAt": "2026-04-28",
+      "accessedAt": "2026-11-01",
+      "supportedClaimKeys": [
+        "difficulty",
+        "adultSize",
+        "pondSize"
+      ],
+      "limitations": "Hobbyist koi guide. It supports adult size, minimum volume and indoor unsuitability; it is not an explicit beginner rating and is not primary science."
+    },
+    {
+      "sourceId": "S10",
+      "title": "Parasitic Diseases of Fish — Ichthyophthirius multifiliis",
+      "author": "Barbara D. Petty, Ruth Francis-Floyd, Roy P. E. Yanong",
+      "publisher": "Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish",
+      "sourceType": "VETERINARY_REFERENCE",
+      "updatedAt": "2026-06",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "waterType",
+        "transmission",
+        "symptoms",
+        "causes",
+        "diagnosis",
+        "whatToCheck",
+        "mortality",
+        "treatment",
+        "biosecurity"
+      ],
+      "limitations": "Veterinary clinical reference for ornamental and food fish. It names formalin/copper and repeated treatment but is not a product-specific dosing label; treatment must follow local regulation and product guidance."
+    },
+    {
+      "sourceId": "S11",
+      "title": "FishBase — Paracheirodon innesi (Neon tetra)",
+      "author": "Froese, R. & Pauly, D. (eds.)",
+      "publisher": "FishBase",
+      "url": "https://www.fishbase.se/summary/Paracheirodon-innesi.html",
+      "sourceType": "SCIENTIFIC_DATABASE",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "distribution",
+        "maxLength",
+        "temperature",
+        "ph",
+        "hardness",
+        "groupSize",
+        "iucn"
+      ],
+      "limitations": "Wild/biological summary. Max length is standard length (SL); aquarium size is often quoted as total length, so the two are not directly interchangeable. Ranges describe species/environment data, not a guaranteed aquarium target."
+    },
+    {
+      "sourceId": "S12",
+      "title": "FishBase — Osteogaster aenea (Bronze corydoras; synonym Corydoras aeneus)",
+      "author": "Froese, R. & Pauly, D. (eds.)",
+      "publisher": "FishBase",
+      "url": "https://www.fishbase.se/summary/Corydoras-aeneus.html",
+      "sourceType": "SCIENTIFIC_DATABASE",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "taxonomy",
+        "maxLength",
+        "temperature",
+        "ph",
+        "hardness",
+        "groupSize"
+      ],
+      "limitations": "FishBase currently indexes the species as Osteogaster aenea. Environmental ranges are species data, not a claim that every aquarium should use them; the stored record still uses the older name Corydoras aeneus."
+    },
+    {
+      "sourceId": "S13",
+      "title": "FishBase — Poecilia reticulata (Guppy)",
+      "author": "Froese, R. & Pauly, D. (eds.)",
+      "publisher": "FishBase",
+      "url": "https://www.fishbase.se/summary/Poecilia-reticulata.html",
+      "sourceType": "SCIENTIFIC_DATABASE",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "distribution",
+        "maxLength",
+        "temperature",
+        "ph",
+        "hardness",
+        "groupSize"
+      ],
+      "limitations": "Wild/biological summary; domestic strains differ in size and colour. Environmental ranges are species data, not a guaranteed aquarium target."
+    },
+    {
+      "sourceId": "S14",
+      "title": "Tropica — Anubias barteri var. barteri",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Anubiasbarterivar.barteri(101A)/4551",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "growthRate",
+        "light",
+        "co2",
+        "height",
+        "planting",
+        "herbivory"
+      ],
+      "limitations": "Commercial aquatic-plant producer documentation. It is authoritative for the cultivated plant and its practical planting guidance, but it is not a primary botanical study."
+    },
+    {
+      "sourceId": "S15",
+      "title": "Management of Aquarium Fish — Treatment Considerations",
+      "author": "Barbara D. Petty, Ruth Francis-Floyd, Roy P. E. Yanong",
+      "publisher": "Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+      "sourceType": "VETERINARY_REFERENCE",
+      "updatedAt": "2026-06",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "identity",
+        "causes",
+        "whatToCheck",
+        "treatment",
+        "systemCompatibility",
+        "copperToxicity",
+        "formalinAeration",
+        "biosecurity"
+      ],
+      "limitations": "Veterinary management reference. It describes formalin and copper as treatment classes and states copper is toxic to invertebrates/plants and disruptive to biofilters; it does not provide a universal aquarium dose or replace product labelling and aquatic-veterinary advice."
+    },
+    {
+      "sourceId": "S16",
+      "title": "World Register of Marine Species (WoRMS) — World List of Scleractinia / Octocorallia / Zoantharia",
+      "author": "Hoeksema, B. W.; Cairns, S.; Samimi-Namin, K.; McFadden, C. S.; Cordeiro, R.; Reimer, J. D.; Sinniger, F.",
+      "publisher": "WoRMS / Flanders Marine Institute",
+      "url": "https://www.marinespecies.org/",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "taxonomy",
+        "acceptedName",
+        "rank",
+        "family",
+        "status"
+      ],
+      "limitations": "Taxonomic authority only. It does not establish aquarium light, flow, placement, temperature, aggression, feeding or reef-safety requirements. AphiaIDs consulted for this batch: Acropora millepora 207023, Acropora hyacinthus 207044, Galaxea fascicularis 207366, Euphyllia divisa 289215 → Fimbriaphyllia divisa 1048074, Sarcophyton 205483, Dendrophyllia 135110, Palythoa 205785, Pocillopora damicornis 206953."
+    },
+    {
+      "sourceId": "S17",
+      "title": "Wikipedia — Dendrophyllia",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Dendrophyllia",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-02",
+      "supportedClaimKeys": [
+        "photosynthetic",
+        "azooxanthellate",
+        "depth"
+      ],
+      "limitations": "Tertiary encyclopedic summary, not a primary study. It states the genus is azooxanthellate, citing WoRMS/Cairns & Hoeksema. It does not establish aquarium feeding schedules, light intensity or care targets. Used only to correct the genus-level photosynthetic flag; the record’s own excerpt already described the coral as non-photosynthetic."
+    },
+    {
+      "sourceId": "S18",
+      "title": "SeaLifeBase — Plerogyra sinuosa (Rounded bubblegum coral)",
+      "author": "Froese, R. & Pauly, D. (eds.)",
+      "publisher": "SeaLifeBase",
+      "url": "https://www.sealifebase.se/summary/Plerogyra-sinuosa.html",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "naturalHabitat",
+        "depth",
+        "distribution"
+      ],
+      "limitations": "Natural-habitat database entry (drawing on Corals of the World). It reports reef-associated habitat and 0–40 m depth; it is not an aquarium husbandry source and does not establish light, flow, placement, feeding or compatibility requirements."
+    },
+    {
+      "sourceId": "S19",
+      "title": "GBIF Backbone Taxonomy — plant name matching",
+      "author": "GBIF Secretariat",
+      "publisher": "Global Biodiversity Information Facility",
+      "url": "https://api.gbif.org/v1/species/match",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "taxonomy",
+        "acceptedName",
+        "rank",
+        "family",
+        "status"
+      ],
+      "limitations": "Taxonomic backbone only; match results depend on the name supplied and can lag specialist revisions. It does not establish aquarium light, CO2, nutrient, substrate, growth or compatibility requirements."
+    },
+    {
+      "sourceId": "S20",
+      "title": "Tropica — Alternanthera reineckii 'Mini'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Alternantherareineckii'Mini'(023CTC)/4439",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "growthRate",
+        "height",
+        "light",
+        "co2",
+        "placement",
+        "trimming",
+        "origin"
+      ],
+      "limitations": "Commercial aquatic-plant cultivation profile for a named cultivar. It is not a controlled trial or independent taxonomy source. Its light/CO2 categories are commercial ratings, not PAR/CO2 targets."
+    },
+    {
+      "sourceId": "S21",
+      "title": "Tropica — Ludwigia palustris",
+      "author": "George Farmer / Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/articles/ludwigia-palustris/",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "growthRate",
+        "light",
+        "co2",
+        "placement",
+        "substrate",
+        "trimming",
+        "nutrients"
+      ],
+      "limitations": "Commercial cultivation article. It recommends strong light, CO2 and nutrient-rich substrate for best colour/growth; those are commercial recommendations, not universal requirements or measured targets."
+    },
+    {
+      "sourceId": "S22",
+      "title": "Tropica — Micranthemum callitrichoides 'Cuba'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Micranthemumcallitrichoides'Cuba'(048BTC)/4478",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "fertilizer",
+        "planting",
+        "trimming"
+      ],
+      "limitations": "Commercial cultivation profile. It states the plant needs good light, added CO2, circulation and fertilizer to thrive; these are commercial recommendations, not measured PAR/CO2 targets."
+    },
+    {
+      "sourceId": "S23",
+      "title": "Tropica — Microsorum pteropus (Java fern)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Microsorumpteropus(008)/4408",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "planting",
+        "rhizome",
+        "propagation",
+        "sporangia"
+      ],
+      "limitations": "Commercial cultivation profile. It describes rhizome attachment/rot and sporangia; it does not establish a PAR or CO2 target."
+    },
+    {
+      "sourceId": "S24",
+      "title": "Tropica — Micranthemum tweediei 'Monte Carlo'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Micranthemum-'Monte-Carlo'-(025-TC)/4442",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "growthRate",
+        "carpet"
+      ],
+      "limitations": "Commercial cultivation profile. Its \"medium\" light/CO2 ratings are commercial categories, not PAR/CO2 targets; it notes the plant can grow in shade but needs good light and CO2 to become compact."
+    },
+    {
+      "sourceId": "S25",
+      "title": "Tropica — Rotala rotundifolia",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Rotalarotundifolia(033)/4447",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "growthRate",
+        "trimming",
+        "synonym"
+      ],
+      "limitations": "Commercial cultivation profile. It says the plant is relatively undemanding but needs good light for red leaves, and lists low CO2; these are commercial ratings, not measured targets. It also repeats the trade synonym \"Rotala indica\", which is a separate accepted species — not adopted here."
+    },
+    {
+      "sourceId": "S26",
+      "title": "Tropica — Hygrophila difformis (Water Wisteria)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Hygrophiladifformis(051BDT)/4485",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "nutrients",
+        "planting",
+        "beginner"
+      ],
+      "limitations": "Commercial cultivation profile. It rates light and CO2 low and calls the plant beginner-friendly; these are commercial categories, not measured targets. It also carries a pesticide warning for bundled plants."
+    },
+    {
+      "sourceId": "S27",
+      "title": "Tropica — Eleocharis parvula (Dwarf Hairgrass)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Eleocharisparvula(132C)/4572",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "planting",
+        "carpet"
+      ],
+      "limitations": "Commercial cultivation profile. It lists low light and low CO2 and a cosmopolitan origin; growth rate is blank. These are commercial ratings, not measured targets."
+    },
+    {
+      "sourceId": "S28",
+      "title": "Tropica — Ceratophyllum demersum (Hornwort)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Ceratophyllumdemersum(021APOR)/4434",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "rootless",
+        "placement"
+      ],
+      "limitations": "Commercial cultivation profile. It notes the plant has no true roots and can be floated or planted; it lists low light/CO2. Growth rate is blank and these are commercial categories, not targets."
+    },
+    {
+      "sourceId": "S29",
+      "title": "Tropica — Alternanthera reineckii 'Rosanervig'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Alternantherareineckii'Rosanervig'(023D)/4440",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "growthRate",
+        "height",
+        "light",
+        "co2",
+        "placement",
+        "fertilizer",
+        "cultivar"
+      ],
+      "limitations": "Commercial cultivation profile for a named cultivar. It rates light and CO2 medium and recommends good light/fertilizer/CO2; these are commercial recommendations, not measured PAR/CO2/fertilizer targets."
+    },
+    {
+      "sourceId": "S30",
+      "title": "Tropica — Anubias barteri 'Petite'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Anubias'Petite'(101H)/4554",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "planting",
+        "rhizome"
+      ],
+      "limitations": "Commercial cultivation profile for a cultivar/mutation. It says the plant stays under 5 cm, is slow and low-light, and must not have its rhizome buried. These are commercial observations, not a species-wide guarantee."
+    },
+    {
+      "sourceId": "S31",
+      "title": "Tropica — Bacopa caroliniana",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Bacopacaroliniana(043)/4464",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "propagation",
+        "beginner"
+      ],
+      "limitations": "Commercial cultivation profile. It lists low light/CO2 and slow growth; these are commercial categories, not measured targets."
+    },
+    {
+      "sourceId": "S32",
+      "title": "Tropica — Egeria densa (Anacharis)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Egeriadensa(058BDT)/4506",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "nutrients",
+        "planting"
+      ],
+      "limitations": "Commercial cultivation profile. It lists low light/CO2 and a cosmopolitan origin; growth rate is blank. These are commercial categories, not measured targets."
+    },
+    {
+      "sourceId": "S33",
+      "title": "Tropica — Sagittaria subulata",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Sagittariasubulata(079)/4530",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "planting",
+        "heightVariability"
+      ],
+      "limitations": "Commercial cultivation profile. It lists low light and medium CO2 and warns the plant can suddenly reach 50 cm; growth rate is blank. These are commercial categories, not measured targets."
+    },
+    {
+      "sourceId": "S34",
+      "title": "Tropica — Helanthium tenellum 'Green' (formerly Echinodorus tenellus 'Green')",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Helanthiumtenellum'Green'(067ATC)/4757",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "cultivar",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "carpet"
+      ],
+      "limitations": "Commercial cultivation profile for the green cultivar, not the whole species. It lists low light/CO2 and slow growth; do not apply those values to every Helanthium tenellum form."
+    },
+    {
+      "sourceId": "S35",
+      "title": "TFH Magazine — Cryptocoryne wendtii",
+      "author": "David Manthei",
+      "publisher": "Tropical Fish Hobbyist Magazine",
+      "url": "https://www.tfhmagazine.com/articles/aquatic-plants/cryptocoryne-wendtii",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "light",
+        "co2",
+        "placement",
+        "propagation",
+        "cryptMelt"
+      ],
+      "limitations": "Specialist hobby article for the species. It says the plant tolerates low or high light and grows without CO2 but responds to injection; it is not a controlled study and gives no PAR/CO2 target."
+    },
+    {
+      "sourceId": "S36",
+      "title": "Tropica — Cryptocoryne beckettii 'Petchii'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Cryptocoryne-beckettii-'Petchii'-(108A)/4560",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2"
+      ],
+      "limitations": "Commercial cultivation profile for the ‘Petchii’ cultivar, not the whole species. It lists low light/CO2 and medium growth; these are commercial categories, not measured targets."
+    },
+    {
+      "sourceId": "S37",
+      "title": "Tropica — Cryptocoryne crispatula (var. balansae)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Cryptocorynecrispatula(125)/4567",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "height",
+        "growthRate",
+        "hardWater",
+        "acclimation"
+      ],
+      "limitations": "Commercial cultivation profile. It presents the plant as Cryptocoryne crispatula var. balansae, lists medium growth and no light/CO2 rating, and notes a hard-water limestone habitat. These are commercial/habitat notes, not measured targets."
+    },
+    {
+      "sourceId": "S38",
+      "title": "Tropica — Bucephalandra sp. 'Red'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Bucephalandrasp.'Red'(139A)/19682",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "light",
+        "rhizome",
+        "epiphyte"
+      ],
+      "limitations": "Commercial cultivation profile for one red cultivar, not the whole genus. It says the cultivar does best at lower light, is very easy, and the rhizome must not be covered; growth rate is blank."
+    },
+    {
+      "sourceId": "S39",
+      "title": "Tropica — Marsilea hirsuta",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Marsileahirsuta(010TC)/4428",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "leafForm",
+        "runners"
+      ],
+      "limitations": "Commercial cultivation profile. It describes variable leaf forms and low light/CO2; these are commercial categories and the height range depends on growth conditions."
+    },
+    {
+      "sourceId": "S40",
+      "title": "Tropica — Vallisneria spiralis 'Tiger'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Vallisneriaspiralis'Tiger'(055A)/4503",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "runners"
+      ],
+      "limitations": "Commercial cultivation profile for the ‘Tiger’ cultivar. It says the cultivar grows in virtually all light/water conditions and forms runners; growth rate is blank. Do not generalise every cultivar value to the species."
+    },
+    {
+      "sourceId": "S41",
+      "title": "Tropica — Aegagropila linnaei (Marimo ball)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Aegagropilalinnaei(000DMP)/19534",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "turning",
+        "division"
+      ],
+      "limitations": "Commercial profile of a decorative algae ball, not a vascular plant. It calls the plant Cladophora aegagropila and says it is a ball of algae, 3–10 cm, formed by wave movement and needing regular turning. The page text gives no light/CO2/growth rating, so those stored values remain unconfirmed."
+    },
+    {
+      "sourceId": "S42",
+      "title": "Tropica — Taxiphyllum barbieri 'Bogor Moss' (Java moss)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/4394/4394",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment",
+        "trimming"
+      ],
+      "limitations": "Commercial cultivation profile for the ‘Bogor Moss’ trade form. It lists low light, low CO2 and medium growth, and recommends tying the moss to décor until it grips. These are commercial categories, not measured targets, and the trade name Java moss must not be treated as a species identification."
+    },
+    {
+      "sourceId": "S43",
+      "title": "Tropica — Vesicularia montagnei 'Christmas Moss'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/4396/4396",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment",
+        "trimming"
+      ],
+      "limitations": "Commercial cultivation profile for the ‘Christmas Moss’ trade form. It gives South America/Brazil as origin, medium light, low CO2 and medium growth, and says it is more demanding and slower than ordinary Java moss. It is a commercial category, not a controlled comparison."
+    },
+    {
+      "sourceId": "S44",
+      "title": "Tropica — Echinodorus grisebachii 'Bleherae' (Amazon sword)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Echinodorusgrisebachii'Bleherae'(071BDT)/4513",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "light",
+        "co2",
+        "substrate",
+        "pruning"
+      ],
+      "limitations": "Commercial cultivation profile for the ‘Bleherae’ cultivar sold as Echinodorus bleheri and formerly as “Paniculatus”. It gives South America, 20–50 cm, low light/CO2, a nutritious substrate and a need for pruning; growth rate is blank. These cultivar values are not a species-wide guarantee."
+    },
+    {
+      "sourceId": "S45",
+      "title": "Tropica — Bolbitis heudelotii (African water fern)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Bolbitisheudelotii(006)/4406",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment",
+        "rhizome",
+        "propagation",
+        "water"
+      ],
+      "limitations": "Commercial cultivation profile. It gives West Africa, 15–40 cm, medium light, medium CO2 and slow growth, warns not to cover the rhizome, and notes that CO2 and soft, slightly acidic water improve growth. It is not a controlled study."
+    },
+    {
+      "sourceId": "S46",
+      "title": "Tropica — Cryptocoryne parva",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Cryptocoryneparva(106)/4558",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "placement",
+        "spacing",
+        "nutrients"
+      ],
+      "limitations": "Commercial cultivation profile. It describes the smallest Cryptocoryne (3-6 cm), from Sri Lanka, medium light, low CO2 and slow growth, needing more light than most Cryptocorynes and never being overshadowed. It recommends spacing plants a few centimetres apart and bottom nutrition capsules; no dose is given."
+    },
+    {
+      "sourceId": "S47",
+      "title": "Tropica — Rotala indica 'Bonsai'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Rotalaindica'Bonsai'(033ETC)/4451",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "trimming"
+      ],
+      "limitations": "Commercial profile for a cultivar/trade form. It calls the plant a compact, moderate-growing version of Bacopa caroliniana and gives Origin: Cultivar, so it does not define a natural species range. It lists slow growth, medium light and medium CO2; these are commercial categories, and the ‘Bonsai’ trade form must not be assumed to be typical wild Rotala indica."
+    },
+    {
+      "sourceId": "S48",
+      "title": "Tropica — Ludwigia palustris 'Super Red'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Ludwigiapalustris'SuperRed'(035B)/4453",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "propagation"
+      ],
+      "limitations": "Commercial profile for the ‘Super Red’ cultivar. It describes a cosmopolitan stem plant, 10–30 cm, medium growth, low light and low CO2, redder with light and added CO2. The record is stored at genus level (Ludwigia sp.), so the cultivar assignment must not be treated as a species-level identification."
+    },
+    {
+      "sourceId": "S49",
+      "title": "Tropica — Hydrocotyle tripartita",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Hydrocotyletripartita(039B)/4458",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "carpet",
+        "maintenance"
+      ],
+      "limitations": "Commercial profile. It says “Hydrocotyle sp. Japan” is a popular name for a variant of H. tripartita from South-East Asia, fast and compact, 5–10 cm, with mechanical pressing used to promote carpeting. Growth rate is blank; the “fast” wording is descriptive, not a measured rate."
+    },
+    {
+      "sourceId": "S50",
+      "title": "Tropica — Lilaeopsis brasiliensis",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Lilaeopsisbrasiliensis(040)/4459",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "planting",
+        "brackish"
+      ],
+      "limitations": "Commercial profile. It describes South American L. brasiliensis, 3–5 cm, slow growth, medium light/CO2, planted in small clumps and tolerant of low brackish salt. GBIF treats L. brasiliensis as a synonym of L. minor; the trade name is retained."
+    },
+    {
+      "sourceId": "S51",
+      "title": "Tropica — Crinum thaianum",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Crinumthaianum(093)/4537",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "bulb",
+        "planting",
+        "flower"
+      ],
+      "limitations": "Commercial profile. It describes a Thai bulbous plant with 60–200 cm leaves, medium growth, low light/CO2, and warns to leave the top two-thirds of the bulb visible to avoid rot. It gives no numeric temperature, pH or fertilizer dose."
+    },
+    {
+      "sourceId": "S52",
+      "title": "Tropica — Staurogyne repens",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Staurogynerepens(049G)/4481",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "trimming",
+        "propagation"
+      ],
+      "limitations": "Commercial profile. It describes a 5–10 cm South American foreground plant from the Rio Cristalino, medium growth, low light/CO2, and recommends cutting upright shoots so horizontal shoots colonize the substrate. It is a commercial observation, not a controlled trial."
+    },
+    {
+      "sourceId": "S53",
+      "title": "Catalogue of Life — name usage search (dataset 3LR)",
+      "author": "Catalogue of Life",
+      "publisher": "Catalogue of Life",
+      "url": "https://api.checklistbank.org/dataset/3LR/nameusage/search",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "taxonomy"
+      ],
+      "limitations": "Taxonomic backbone used only to check nomenclatural status and synonymy. Its treatment can differ from GBIF and from horticultural sources (for example, Vesicularia montagnei is accepted here but a synonym in GBIF). It is not husbandry evidence."
+    },
+    {
+      "sourceId": "S54",
+      "title": "Tropica — Ceratopteris thalictroides",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Ceratopteristhalictroides(005A)/4405",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "nutrients",
+        "emersedGrowth"
+      ],
+      "limitations": "Commercial profile. It describes a pantropical fern, 15–30 cm, growing fast with good light and consuming nutrients; CO2 may be necessary. The Origin field says Asia while the text says pantropical, so region scope is not a single continent. Growth rate is blank; no numeric PAR or CO2 value is given."
+    },
+    {
+      "sourceId": "S55",
+      "title": "Tropica — Glossostigma elatinoides",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Glossostigmaelatinoides(045ATC)/4470",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "planting"
+      ],
+      "limitations": "Commercial profile. It calls the plant difficult and demanding of a lot of light, 2–3 cm, planted in small clumps a few centimetres apart; CO2 and soft water promote growth. The Origin field says Australia while the text says New Zealand, so the region is reported with a scope caveat. Growth rate is blank."
+    },
+    {
+      "sourceId": "S56",
+      "title": "Tropica — Pogostemon helferi",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Pogostemonhelferi(053H)/4499",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "substrate",
+        "propagation"
+      ],
+      "limitations": "Commercial profile. It describes “Downoi” from the Thailand/Burma border, 5–10 cm, with curly leaves; good light and a nutrient-rich substrate produce side shoots with small roots and a foreground carpet. It gives no fertilizer dose or PAR value."
+    },
+    {
+      "sourceId": "S57",
+      "title": "Tropica — Taxiphyllum alternans 'Taiwan Moss'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Taxiphyllumalternans'TaiwanMoss'(003CTC)/19551",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment"
+      ],
+      "limitations": "Commercial profile for ‘Taiwan Moss’. It says the full identity is not yet established and studies may place it in Isopterygium, so the GBIF name is retained but not treated as fully settled. It lists low light/CO2 and medium growth and recommends attaching to branching wood or vertical rock."
+    },
+    {
+      "sourceId": "S58",
+      "title": "Tropica — Vesicularia ferriei 'Weeping Moss'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Vesiculariaferriei'WeepingMoss'(003BTC)/4399",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment",
+        "pruning"
+      ],
+      "limitations": "Commercial profile for ‘Weeping Moss’. It says the plant is believed to originate from China and was distributed by Oriental Aquarium Plants; the Origin field says Asia. It describes a 1–3 cm hanging moss, medium light, low CO2, and medium growth in the field but “fast growing” in the text, so the internal difference is kept visible."
+    },
+    {
+      "sourceId": "S59",
+      "title": "Tropica — Rotala macrandra 'Japan'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Rotalamacrandra(032TC)/4445",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "trimming",
+        "water"
+      ],
+      "limitations": "Commercial profile for Rotala macrandra ‘Japan’. It describes a very demanding cultivar requiring very good light, CO2 and soft water for red colour, and recommends cutting the longest stems 5–10 cm above the substrate and replanting. Cultivar values are not a species-wide guarantee."
+    },
+    {
+      "sourceId": "S60",
+      "title": "Tropica — Blyxa japonica",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Blyxajaponica(057TC)/22542",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "habitat",
+        "height",
+        "growthRate",
+        "light",
+        "co2"
+      ],
+      "limitations": "Commercial profile. It describes a grass-like 10–20 cm plant from nutrient-rich shallow pools, swamps and slow rivers in East and South-East Asia, medium light/CO2 and medium growth. It is not a controlled study and gives no numeric water parameters."
+    },
+    {
+      "sourceId": "S61",
+      "title": "Tropica — Alternanthera reineckii 'Pink'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Alternantherareineckii'Pink'(023)/4436",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "propagation"
+      ],
+      "limitations": "Commercial profile for the ‘Pink’ cultivar, not the whole species. It gives South America, 25–50 cm stems, medium light/CO2 and medium growth, and says good light turns the leaves red. These cultivar values must not be generalised to every Alternanthera reineckii form."
+    },
+    {
+      "sourceId": "S62",
+      "title": "Tropica — Limnophila sessiliflora (Ambulia)",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Limnophilasessiliflora(047)/4472",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "runners"
+      ],
+      "limitations": "Commercial profile. It describes a South-East Asian stem plant that used to be called “Ambulia”, grows fast to 40 cm, becomes leggy in poor light, and spreads by runners in good conditions. Growth rate is blank; the “fast” wording is descriptive, not a measured rate."
+    },
+    {
+      "sourceId": "S63",
+      "title": "Tropica — Limnobium laevigatum",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Limnobiumlaevigatum(063TC)/4761",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "nutrients",
+        "floating"
+      ],
+      "limitations": "Commercial profile. It describes a South American floating plant, 1–5 cm tall with 5–15 cm leaves, whose growth slows when water nutrients fall, making it a nutrient indicator. It lists medium growth, low light and low CO2. It gives no numeric nutrient concentration."
+    },
+    {
+      "sourceId": "S64",
+      "title": "Tropica — Ludwigia repens 'Rubin'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Ludwigiarepens'Rubin'(033D)/4450",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "pruning"
+      ],
+      "limitations": "Commercial profile for the ‘Rubin’ variety, not the whole species. It describes a North American variety, 20–50 cm, medium light/CO2 and medium growth; lower leaves can drop in insufficient light and regular pruning encourages bushiness. These variety values are not a species-wide guarantee."
+    },
+    {
+      "sourceId": "S65",
+      "title": "Tropica — Phyllanthus fluitans",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Phyllanthusfluitans(028TC)/22848",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "floating"
+      ],
+      "limitations": "Commercial profile. It describes a floating South American/American-tropics plant in Phyllanthaceae, with one heart-shaped water-repellent leaf per node and leaves that become browner under more intense light. It lists medium growth, low light and low CO2; no numeric PAR is given."
+    },
+    {
+      "sourceId": "S66",
+      "title": "Tropica — Rotala wallichii",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Rotalawallichii(032ATC)/18748",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "placement",
+        "pruning",
+        "water"
+      ],
+      "limitations": "Commercial profile. It describes a demanding stem plant that develops red tips in good light, works as background or midground, is easy to prune, and grows considerably better with CO2 in soft, slightly acidic water. It lists high light, high CO2 and medium growth; no numeric GH, pH or CO2 concentration is given."
+    },
+    {
+      "sourceId": "S67",
+      "title": "Tropica — Pogostemon stellatus",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Pogostemonstellatus(053G)/4498",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "nutrients",
+        "emersedGrowth"
+      ],
+      "limitations": "Commercial profile. It describes a difficult 20–60 cm stem plant from Asia and Australia needing intensive light and CO2; micronutrient shortage can cause pale leaves, and growth sometimes stops suddenly. Shop plants are often low, compact marshy/emersed forms. It lists high light, high CO2 and medium growth."
+    },
+    {
+      "sourceId": "S68",
+      "title": "Tropica — Rotala rotundifolia 'H'ra'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Rotalarotundifolia'H'ra'(032CTC)/19550",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "placement"
+      ],
+      "limitations": "Commercial profile for Rotala rotundifolia ‘H’ra’. It says the plant is probably a variation of R. rotundifolia and resembles Rotala sp. ‘Green’; it lists medium light/CO2, narrow leaves, creeping/overhanging growth, and orange midground/foreground carpets under high light, fertilization and CO2. Growth rate is blank."
+    },
+    {
+      "sourceId": "S69",
+      "title": "Wikipedia — Cabomba caroliniana",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Cabomba_caroliniana",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "height",
+        "morphology",
+        "invasive"
+      ],
+      "limitations": "Tertiary encyclopedia entry used only for taxonomy, native range and morphology. It gives no aquarium light, CO2 or growth-rate category and is not husbandry evidence."
+    },
+    {
+      "sourceId": "S70",
+      "title": "Wikipedia — Myriophyllum aquaticum",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Myriophyllum_aquaticum",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "morphology",
+        "emersedGrowth"
+      ],
+      "limitations": "Tertiary encyclopedia entry used only for taxonomy, native range and morphology (emergent stems, whorled leaves). It gives no aquarium light, CO2 or growth-rate category."
+    },
+    {
+      "sourceId": "S71",
+      "title": "Wikipedia — Sagittaria platyphylla",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Sagittaria_platyphylla",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "height",
+        "morphology",
+        "emersedGrowth"
+      ],
+      "limitations": "Tertiary encyclopedia entry used only for taxonomy, native range and morphology (submerged and emergent leaves, corms, stolons). It gives no aquarium care categories."
+    },
+    {
+      "sourceId": "S72",
+      "title": "Wikipedia — Pistia stratiotes",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Pistia_stratiotes",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "invasive"
+      ],
+      "limitations": "Tertiary encyclopedia entry used only for identity and distribution. It states the native range is uncertain and probably pantropical; it is not husbandry evidence."
+    },
+    {
+      "sourceId": "S73",
+      "title": "Glass Box Diaries — Lemna minor (Duckweed)",
+      "author": "Shaun",
+      "publisher": "Glass Box Diaries",
+      "url": "https://glassboxdiaries.com/plant/lemna-minor/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Hobby care guide based on low-tech aquarium experience, not a controlled study. It rates light low (brighter light spreads faster), CO2 not required, growth fast to very fast, and gives a 15–31 °C / pH 5.0–8.0 range."
+    },
+    {
+      "sourceId": "S74",
+      "title": "The 2HR Aquarist — How to grow Limnophila aromatica",
+      "author": "The 2HR Aquarist",
+      "publisher": "The 2HR Aquarist",
+      "url": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-limnophila-aromatica",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "light",
+        "placement",
+        "trimming",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Specialist hobby guide. It notes confusion between L. aromatica and L. hippuridoides, calls for sufficient light (medium onwards), basic fertilization and background use, and gives PAR values. Those PAR values are not converted into stored light categories."
+    },
+    {
+      "sourceId": "S75",
+      "title": "The 2HR Aquarist — How to grow Ludwigia arcuata",
+      "author": "The 2HR Aquarist",
+      "publisher": "The 2HR Aquarist",
+      "url": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-ludwigia-arcuata",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "light",
+        "co2",
+        "placement",
+        "trimming",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Specialist hobby guide. It says L. arcuata is native to the USA and often confused with L. brevipes, requires sufficient light, and that CO2 is necessary for coloration and dense growth. It reports PAR ranges; those are not converted into stored categories."
+    },
+    {
+      "sourceId": "S76",
+      "title": "Tropica — Taxiphyllum sp. 'Flame Moss'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Taxiphyllumsp.’FlameMoss’(003HTC)/4403",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment"
+      ],
+      "limitations": "Commercial profile for a genus-level trade form, not a resolved species. It describes 5–15 cm vertical shoots, low light, low CO2 and slow growth, and recommends attaching it to small stones or tree roots. It does not establish the species identity."
+    },
+    {
+      "sourceId": "S77",
+      "title": "Buce Plant — Flame Moss",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/flame-moss",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It lists low-to-medium light, optional CO2, slow-to-moderate growth, hardscape attachment and an 18–25 °C / pH 6.0–7.5 range for Taxiphyllum ‘Flame’."
+    },
+    {
+      "sourceId": "S78",
+      "title": "Buce Plant — Peacock Moss",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/peacock-moss",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "tradeName",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It identifies Taxiphyllum sp. ‘Peacock’ as a cultivated trade form from Southeast Asia, with low-to-medium light, optional CO2, slow-to-moderate growth and an 18–25 °C / pH 6.0–7.5 range. It does not resolve the species."
+    },
+    {
+      "sourceId": "S79",
+      "title": "Buce Plant — Pistia stratiotes (Water Lettuce)",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/pistia-stratiotes-water-lettuce",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It lists easy care, low-to-high light, CO2 not required, fast growth, water-surface placement and a 20–27 °C / pH 6.5–7.5 range. It does not give a native origin."
+    },
+    {
+      "sourceId": "S80",
+      "title": "Buce Plant — Sagittaria platyphylla",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/sagittaria-platyphylla",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "height",
+        "propagation"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It gives southeastern United States origin, 8–16 inch height, low-to-medium light, optional CO2, moderate growth, midground-to-background placement and runner/daughter-plantlet propagation."
+    },
+    {
+      "sourceId": "S81",
+      "title": "Buce Plant — Salvinia cucullata",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/salvinia-cucullata",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It lists low-to-high light, CO2 not required, fast growth, water-surface placement, a 20–27 °C / pH 6.5–7.5 range and a cosmopolitan/Southeast Asian origin."
+    },
+    {
+      "sourceId": "S82",
+      "title": "Tropica — Microsorum pteropus 'Narrow'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Microsorumpteropus'Narrow'(008A)/4414",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "origin",
+        "height",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment"
+      ],
+      "limitations": "Commercial profile for the ‘Narrow’ cultivar of a highly variable species, not the whole species. It lists low light, low CO2, slow growth, 10–20 cm leaves and attachment to roots/stones."
+    },
+    {
+      "sourceId": "S83",
+      "title": "Tropica — Microsorum pteropus 'Windeløv'",
+      "author": "Tropica Aquarium Plants A/S",
+      "publisher": "Tropica",
+      "url": "https://tropica.com/en/plants/plantdetails/Microsorumpteropus'Windeløv'(008B)/4418",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "cultivar",
+        "growthRate",
+        "light",
+        "co2",
+        "attachment",
+        "rhizome"
+      ],
+      "limitations": "Commercial profile for a patented cultivar named after Tropica’s founder, with Origin: Cultivar. It lists low light, low CO2, slow growth, 15–20 cm size, attachment to stone/root and a warning not to cover the rhizome."
+    },
+    {
+      "sourceId": "S84",
+      "title": "Buce Plant — Microsorum pteropus 'Narrow'",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/microsorum-pteropus-sp-narrow",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It gives the synonym Leptochilus pteropus, Indonesian/cultivated origin, low-to-medium light, CO2 not required but beneficial, slow-to-moderate growth and a 20–28 °C / pH 6.0–7.5 range."
+    },
+    {
+      "sourceId": "S85",
+      "title": "Buce Plant — Microsorum pteropus 'Windeløv'",
+      "author": "Buce Plant",
+      "publisher": "Buce Plant",
+      "url": "https://buceplant.com/products/microsorum-pteropus-java-fern-windelov-mat",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "light",
+        "co2",
+        "growthRate",
+        "placement",
+        "temperature",
+        "ph"
+      ],
+      "limitations": "Commercial quick-facts table explicitly labelled general guidelines. It gives the synonym Leptochilus pteropus, Indonesian/cultivated origin, low-to-medium light, CO2 not required but beneficial, slow-to-moderate growth and a 20–28 °C / pH 6.0–7.5 range."
+    },
+    {
+      "sourceId": "S86",
+      "title": "Wikipedia — Neocaridina davidi",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Neocaridina_davidi",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "sizeCm",
+        "diet",
+        "invasive"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, native range, adult size (3–4 cm), omnivory and invasive potential. It gives no aquarium temperature, pH or difficulty target."
+    },
+    {
+      "sourceId": "S87",
+      "title": "Wikipedia — Caridina multidentata",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Caridina_multidentata",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "temperature",
+        "lifeCycle"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, native range, 25–35 mm adult size, 18–28 °C temperature and the amphidromous life cycle. It gives no pH or difficulty target."
+    },
+    {
+      "sourceId": "S88",
+      "title": "Wikipedia — Vittina natalensis",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Vittina_natalensis",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "sizeCm",
+        "temperature",
+        "diet",
+        "breeding"
+      ],
+      "limitations": "Tertiary encyclopedia entry. It gives East African distribution, about 2.5 cm aquarium shell size, 22–26 °C preference, algae eating and brackish-water reproduction. It is not a controlled care study."
+    },
+    {
+      "sourceId": "S89",
+      "title": "Wikipedia — Pomacea bridgesii",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Pomacea_bridgesii",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "subspecies",
+        "origin",
+        "diet",
+        "tradeNameAmbiguity"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy and South American distribution. It notes the subspecies P. bridgesii diffusa and that the species formerly called P. bridgesii is now P. diffusa; this is a trade-name/identification ambiguity, not a resolved aquarium care source."
+    },
+    {
+      "sourceId": "S90",
+      "title": "Wikipedia — Melanoides tuberculata (red-rimmed melania)",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Melanoides_tuberculata",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "parasites",
+        "invasive",
+        "reproduction"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, native range, 20–36 mm typical shell length, algae/detritus feeding, parthenogenetic reproduction and the trematode-parasite list. It is not a medical or aquarium-treatment source."
+    },
+    {
+      "sourceId": "S91",
+      "title": "Wikipedia — Anentome helena",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Anentome_helena",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "sizeCm",
+        "diet",
+        "parasites"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Southeast Asian distribution, 18–32 mm size, carnivorous snail-eating behaviour and trematode intermediate-host status. It is not a care or treatment source."
+    },
+    {
+      "sourceId": "S92",
+      "title": "Wikipedia — Lysmata wurdemanni",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Lysmata_wurdemanni",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "reefSafety",
+        "taxonomyConflict"
+      ],
+      "limitations": "Tertiary encyclopedia entry. It records 7 cm size, western Atlantic distribution, cleaner behaviour and reef-safe status, and explains that many trade “peppermint shrimp” are now recognised as L. boggessi or other species; Aiptasia control is attributed mainly to L. boggessi."
+    },
+    {
+      "sourceId": "S93",
+      "title": "Aquarium Co-Op — Nerite Snail Care",
+      "author": "Aquarium Co-Op",
+      "publisher": "Aquarium Co-Op",
+      "url": "https://www.aquariumcoop.com/blogs/aquarium/nerite-snail-care",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "diet",
+        "ph",
+        "sizeCm",
+        "waterType",
+        "breeding"
+      ],
+      "limitations": "Hobby care guide based on retail and aquarist experience. It gives a 1.3–3.8 cm size range for traded nerites, pH above 7.0, algae eating and brackish-water breeding. It is not a species-specific controlled study."
+    },
+    {
+      "sourceId": "S94",
+      "title": "Aquarium Co-Op — Mystery Snails",
+      "author": "Aquarium Co-Op",
+      "publisher": "Aquarium Co-Op",
+      "url": "https://www.aquariumcoop.com/blogs/aquarium/mystery-snail",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament"
+      ],
+      "limitations": "Hobby care guide. It treats “mystery snail” as covering both Pomacea diffusa and P. bridgesii, gives about 5 cm diameter, 21–26 °C, pH at least 7.2, and describes scavenging on fish food, dead animals and dead leaves. It is not a taxonomic revision."
+    },
+    {
+      "sourceId": "S95",
+      "title": "Aquarium Co-Op — Amano Shrimp",
+      "author": "Aquarium Co-Op",
+      "publisher": "Aquarium Co-Op",
+      "url": "https://www.aquariumcoop.com/blogs/aquarium/amano-shrimp",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "waterType"
+      ],
+      "limitations": "Hobby care guide. It gives 18–28 °C, pH 6–8, omnivorous grazing, peaceful community behaviour and freshwater keeping. It notes the larvae require brackish/salt water, so captive breeding is limited."
+    },
+    {
+      "sourceId": "S96",
+      "title": "Aquarium Co-Op — Assassin Snail",
+      "author": "Aquarium Co-Op",
+      "publisher": "Aquarium Co-Op",
+      "url": "https://www.aquariumcoop.com/blogs/aquarium/assassin-snail",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament"
+      ],
+      "limitations": "Hobby care guide. It gives up to about 2.5 cm, 21–27 °C, pH 7.2–8.0, snail-eating behaviour and peaceful coexistence with non-prey animals. It differs from LiveAquaria on size, pH and difficulty."
+    },
+    {
+      "sourceId": "S97",
+      "title": "Aquarium Co-Op — Cherry Shrimp",
+      "author": "Aquarium Co-Op",
+      "publisher": "Aquarium Co-Op",
+      "url": "https://www.aquariumcoop.com/blogs/aquarium/keeping-and-breeding-cherry-shrimp-neocaridina-davidi",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "diet",
+        "temperament",
+        "waterType",
+        "breeding"
+      ],
+      "limitations": "Hobby care guide. It describes algae/shrimp-food/scavenger feeding, peaceful community behaviour and easy captive breeding. It does not give a numeric temperature or pH target in the extracted text."
+    },
+    {
+      "sourceId": "S98",
+      "title": "LiveAquaria — Peppermint Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/peppermint-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety"
+      ],
+      "limitations": "Commercial livestock quick-facts. It gives 2 in / ~5 cm, 72–78 °F, pH 8.1–8.4, carnivore, peaceful and reef-compatible. It does not resolve the L. wurdemanni species complex."
+    },
+    {
+      "sourceId": "S99",
+      "title": "LiveAquaria — Amano Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/japonica-amano-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament"
+      ],
+      "limitations": "Commercial livestock quick-facts. It gives 2 in / ~5 cm, 60–80 °F, pH 6.0–7.6, omnivore and peaceful. Its size conflicts with the 25–35 mm scientific description."
+    },
+    {
+      "sourceId": "S100",
+      "title": "LiveAquaria — Assassin Snail",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/assassin-snail",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts. It gives 3 in / ~7.6 cm, 68–74 °F, pH 6.5–7.5, omnivore, peaceful and moderate care. It conflicts with Aquarium Co-Op and Wikipedia on size, pH and diet."
+    },
+    {
+      "sourceId": "S101",
+      "title": "LiveAquaria — Red Cherry Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/red-cherry-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts. It gives 1.5 in / ~3.8 cm, 60–80 °F, pH 6.6–7.0, omnivore, peaceful and easy. Its pH range is narrower than the stored value."
+    },
+    {
+      "sourceId": "S102",
+      "title": "WoRMS — Lysmata wurdemanni",
+      "author": "World Register of Marine Species",
+      "publisher": "WoRMS",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158365",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-03",
+      "supportedClaimKeys": [
+        "identity",
+        "taxonomy",
+        "waterType"
+      ],
+      "limitations": "Taxonomic authority record used only for the accepted marine name and classification. It does not resolve which trade species is sold as “peppermint shrimp” and is not husbandry evidence."
+    },
+    {
+      "sourceId": "S103",
+      "title": "Wikipedia — Entacmaea quadricolor",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Entacmaea_quadricolor",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "symbiosis",
+        "growthForms"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific distribution, up to 30 cm size, zooxanthellae/filter feeding and anemonefish symbiosis. It gives no aquarium care level or numeric water targets."
+    },
+    {
+      "sourceId": "S104",
+      "title": "Wikipedia — Hymenocera picta",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Hymenocera_picta",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "taxonomyConflict"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific distribution, about 5 cm size, pair living and obligate starfish diet. It notes the possible split into H. picta and H. elegans; it gives no aquarium care level."
+    },
+    {
+      "sourceId": "S105",
+      "title": "Wikipedia — Tridacna maxima",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Tridacna_maxima",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "byssalAttachment",
+        "trade"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific distribution, up to about 20 cm shell size, byssal attachment and zooxanthellae. It gives no aquarium care level, lighting or calcium target."
+    },
+    {
+      "sourceId": "S106",
+      "title": "Wikipedia — Fromia nodosa",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Fromia_nodosa",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indian Ocean distribution, up to 10 cm size and omnivorous/detritivorous feeding. It warns that F. nodosa is difficult to distinguish from F. monilis and F. heffernani and gives no aquarium care level."
+    },
+    {
+      "sourceId": "S107",
+      "title": "Wikipedia — Holothuria",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Holothuria",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "habitat",
+        "diet"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus only. It describes soft-bodied detritivorous sea cucumbers but does not identify the record to species or give aquarium care values."
+    },
+    {
+      "sourceId": "S108",
+      "title": "Wikipedia — Procambarus clarkii",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Procambarus_clarkii",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "invasive",
+        "escapeRisk",
+        "morphology"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, native North American range, appearance and invasive/escape risk. It gives no aquarium temperature, pH, diet, temperament or difficulty target."
+    },
+    {
+      "sourceId": "S109",
+      "title": "Wikipedia — Parasesarma bidens",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Parasesarma_bidens",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "sizeCm"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for the accepted name, Indo-Pacific distribution and size (leg span up to 100 mm, carapace up to 51 mm). It gives no brackish-water or aquarium care values."
+    },
+    {
+      "sourceId": "S110",
+      "title": "Wikipedia — Tylomelania",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Tylomelania",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "genusScope",
+        "breeding"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus, not a single species. It places Tylomelania in Sulawesi and notes the many described species; care values are not species-specific."
+    },
+    {
+      "sourceId": "S111",
+      "title": "LiveAquaria — Harlequin Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/harlequin-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts. It gives moderate care, carnivore, max 1.5 in / ~3.8 cm, pH 8.1–8.4, reef-compatible, peaceful and 72–78 °F. It also notes confusion with the Hawaiian H. picta form."
+    },
+    {
+      "sourceId": "S112",
+      "title": "LiveAquaria — Sea Cucumber",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/sea-cucumber-expert-only",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "safety"
+      ],
+      "limitations": "Commercial livestock quick-facts for a generic “Sea Cucumber” (Holothuriidae), not a species-level identification. It lists Expert Only care, 1 ft maximum size, omnivore, pH 8.1–8.4, peaceful and “poisonous when stressed or dies”."
+    },
+    {
+      "sourceId": "S113",
+      "title": "Aquarium Source — Red Claw Crab",
+      "author": "Alison Yang",
+      "publisher": "Aquarium Source",
+      "url": "https://www.aquariumsource.com/red-claw-crab/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "waterType"
+      ],
+      "limitations": "Hobby care guide for Perisesarma bidens. It gives ~4 in size, 70–88 °F, pH 7.5–8.5, brackish specific gravity 1.005, omnivore, aggressive behaviour and “Difficult” care. It is not a controlled study."
+    },
+    {
+      "sourceId": "S114",
+      "title": "Saltwater Aquarium Blog — Maxima Clam Care Guide",
+      "author": "Saltwater Aquarium Blog",
+      "publisher": "Saltwater Aquarium Blog",
+      "url": "https://www.saltwateraquariumblog.com/maxima-clam-care-guide/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "diet",
+        "difficulty",
+        "reefSafety",
+        "tankSize"
+      ],
+      "limitations": "Hobby care guide. It gives 12 in wild / under 8 in captivity, moderate care, omnivore, reef-safe and a 55-gallon minimum. It gives no pH/temperature table in the extracted text."
+    },
+    {
+      "sourceId": "S115",
+      "title": "Reeflings — Tridacna maxima",
+      "author": "Reeflings",
+      "publisher": "Reeflings",
+      "url": "https://reeflings.com/species/tridacna-maxima",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "salinity",
+        "diet",
+        "difficulty",
+        "reefSafety",
+        "trade"
+      ],
+      "limitations": "Specialist reef profile. It gives 24–28 °C, pH 8.1–8.4, S.G. 1.022–1.025, intense lighting, planktivore/zooxanthellae, moderate-to-easy care, reef-safe and CITES Appendix II. Its “average size 40 cm” differs from other sources and is not used as a stored value."
+    },
+    {
+      "sourceId": "S116",
+      "title": "Aquarium Source — Bubble Tip Anemone",
+      "author": "Aquarium Source",
+      "publisher": "Aquarium Source",
+      "url": "https://www.aquariumsource.com/bubble-tip-anemone/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "temperature",
+        "ph",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide. It gives 72–82 °F, pH 8.1–8.4, dKH 8–12, S.G. 1.023–1.025 and a potential size around one foot. It describes the anemone as peaceful toward fish but it can sting adjacent corals; no universal reef-safety claim is made."
+    },
+    {
+      "sourceId": "S117",
+      "title": "Aquarium Breeder — Rabbit Snail",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/rabbit-snail-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "breeding"
+      ],
+      "limitations": "Hobby care guide for the genus Tylomelania. It gives up to 10–12 cm depending on species, 26–30 °C, pH 7.8–8.2 (tolerance 7.3–8.5), algae/omnivore diet, peaceful behaviour, easy keeping and live-bearing reproduction. Genus-level values are not species-specific."
+    },
+    {
+      "sourceId": "S118",
+      "title": "Fish Laboratory — Blue Crayfish",
+      "author": "Fish Laboratory",
+      "publisher": "Fish Laboratory",
+      "url": "https://fishlaboratory.com/fish/blue-crayfish/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide for “Blue Crayfish”, which its text associates with Procambarus alleni / Blue Florida Crayfish, not specifically Procambarus clarkii. Its care values are therefore not transferred to the P. clarkii record; they are used only to document the trade-name ambiguity."
+    },
+    {
+      "sourceId": "S119",
+      "title": "WoRMS — marine invertebrate taxon records",
+      "author": "World Register of Marine Species",
+      "publisher": "WoRMS",
+      "url": "https://www.marinespecies.org/rest/AphiaRecordsByName",
+      "sourceType": "AUTHORITATIVE_INSTITUTION",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "taxonomy",
+        "waterType"
+      ],
+      "limitations": "Taxonomic authority API used only for accepted marine names, families and marine/freshwater flags. It is not husbandry evidence and does not resolve trade-name or species-complex issues."
+    },
+    {
+      "sourceId": "S120",
+      "title": "Wikipedia — Caridina cantonensis",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Caridina_cantonensis",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "temperature",
+        "diet",
+        "lifespan",
+        "variants"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, native China/Hong Kong range, 21–26 °C preference, scavenging diet and many selectively bred variants. It gives no pH, size or care-difficulty target."
+    },
+    {
+      "sourceId": "S121",
+      "title": "Wikipedia — Atya gabonensis",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Atya_gabonensis",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "flow"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, West African range, 15 cm size, omnivorous filter feeding, non-aggressive behaviour and the need for moderate-to-strong current. It gives no numeric pH or temperature target."
+    },
+    {
+      "sourceId": "S122",
+      "title": "Wikipedia — Planorbarius corneus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Planorbarius_corneus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "lifespan",
+        "habitat"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, European native range, air-breathing freshwater habitat and captive lifespan. It gives no adult size, aquarium pH or care-difficulty target."
+    },
+    {
+      "sourceId": "S123",
+      "title": "Wikipedia — Lysmata amboinensis",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Lysmata_amboinensis",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "lifeCycle"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific reef range, 5–6 cm size, omnivorous cleaning diet and peaceful nature. It gives no numeric aquarium pH or temperature target."
+    },
+    {
+      "sourceId": "S124",
+      "title": "Wikipedia — Stenopus hispidus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Stenopus_hispidus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "morphology",
+        "behaviour"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, pan-tropical distribution and about 60 mm total length. It gives no aquarium diet, temperament, pH or difficulty target."
+    },
+    {
+      "sourceId": "S125",
+      "title": "Wikipedia — Mithraculus sculptus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Mithraculus_sculptus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "behaviour"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Caribbean/Gulf distribution and about 4 cm carapace length. It gives no aquarium diet, temperament, pH or difficulty target."
+    },
+    {
+      "sourceId": "S126",
+      "title": "Wikipedia — Mespilia globulus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Mespilia_globulus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "habitat"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific reef habitat and up to about 5 cm test diameter. It gives no aquarium diet, pH or difficulty target."
+    },
+    {
+      "sourceId": "S127",
+      "title": "Wikipedia — Sabellastarte magnifica",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Sabellastarte_magnifica",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "tube"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Caribbean sandy-reef habitat, about 10 cm body with a crown up to 15 cm, and filter feeding. It gives no aquarium pH, temperature or difficulty target."
+    },
+    {
+      "sourceId": "S128",
+      "title": "The Shrimp Farm — Crystal Red Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/5-crystal-red-shrimp.html",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Commercial care sheet for Crystal Red Shrimp (Caridina cantonensis). It gives 3 cm, 20–23 °C, pH 5.8–6.8, GH 4–6, KH 0–2, omnivore, peaceful and Intermediate-to-Advanced care. It is a vendor profile, not an independent study."
+    },
+    {
+      "sourceId": "S129",
+      "title": "The Shrimp Farm — Ramshorn Snails",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/freshwater-snail/ramshorn-snails.html",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Vendor care page for ramshorn snails. It gives room temperature around 65–75 °F (18–24 °C), low-demand care, opportunistic algae/leftover-food feeding and peaceful community behaviour. It does not give a species-level pH or adult size."
+    },
+    {
+      "sourceId": "S130",
+      "title": "Aquarium Source — Vampire Shrimp",
+      "author": "Aquarium Source",
+      "publisher": "Aquarium Source",
+      "url": "https://www.aquariumsource.com/vampire-shrimp/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament"
+      ],
+      "limitations": "Hobby care guide for Atya gabonensis. It gives 5–6 in size, 74–85 °F (23–29 °C), pH 6.5–7.8, 3–10 dKH and peaceful filter-feeding behaviour. It is not a controlled study."
+    },
+    {
+      "sourceId": "S131",
+      "title": "Aquarium Breeder — Vampire Shrimp",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/vampire-shrimp-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty",
+        "breeding"
+      ],
+      "limitations": "Hobby care guide for Atya gabonensis. It gives 12–15 cm, 22–28 °C, pH 6.8–7.2 (tolerance 6.0–8.0), GH 6–20, KH 2–15, detritivore/omnivore, peaceful, easy-medium keeping and very difficult breeding. It is not a controlled study."
+    },
+    {
+      "sourceId": "S132",
+      "title": "LiveAquaria — Scarlet Skunk Cleaner Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/scarlet-skunk-cleaner-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for Lysmata amboinensis. It gives easy care, carnivore, max 4 in / ~10 cm, pH 8.1–8.4, reef-compatible, peaceful and 72–78 °F. It is a vendor profile, not independent science."
+    },
+    {
+      "sourceId": "S133",
+      "title": "LiveAquaria — Banded Coral Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/banded-coral-shrimp-yellow",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for a yellow colour form of Stenopus hispidus. It gives easy care, carnivore, max 1.5 in / ~3.8 cm, pH 8.1–8.4, reef-compatible, peaceful and 72–78 °F. The colour-form scope and size conflict are documented."
+    },
+    {
+      "sourceId": "S134",
+      "title": "LiveAquaria — Emerald Crab",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/emerald-crab",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for Mithraculus sculptus. It gives easy care, omnivore, max 2.5 in / ~6.4 cm, pH 8.1–8.4, reef-compatible, semi-aggressive and 72–78 °F. It is a vendor profile."
+    },
+    {
+      "sourceId": "S135",
+      "title": "LiveAquaria — Tuxedo Urchin",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/tuxedo-urchin",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for Mespilia globulus. It gives easy care, herbivore, max 3 in / ~7.6 cm, pH 8.1–8.4, reef-compatible, peaceful and 72–78 °F. It is a vendor profile."
+    },
+    {
+      "sourceId": "S136",
+      "title": "LiveAquaria — Feather Duster",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/feather-duster",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty",
+        "flow"
+      ],
+      "limitations": "Commercial livestock quick-facts for a generic “Feather Duster” (Sabellidae), not necessarily Sabellastarte magnifica. It gives easy care, omnivore, up to 7 in radiole diameter, pH 8.1–8.4, reef-compatible, peaceful, 72–78 °F and medium waterflow. Species-level transfer is limited."
+    },
+    {
+      "sourceId": "S137",
+      "title": "The Shrimp Farm — Caridina babaulti",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/caridina-babaulti-shrimp-care/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby care guide. It notes that several shrimp sold as “Babaulti” may not be the same species and uses Caridina cf. babaulti; it gives pH 6.5–8.0, 64–83 °F (~18–28 °C), easy care, detritivore/omnivore feeding and shy behaviour. It is not a taxonomic revision."
+    },
+    {
+      "sourceId": "S138",
+      "title": "Wikipedia — Palaemon paludosus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Palaemon_paludosus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "synonym",
+        "origin",
+        "sizeCm",
+        "waterType",
+        "behaviour"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, southeastern US range, up to 2.5 cm length, freshwater/slightly brackish habitat and nocturnal behaviour. It gives no aquarium pH or diet category."
+    },
+    {
+      "sourceId": "S139",
+      "title": "The Shrimp Farm — Ghost Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-ghost-shrimp-palaemonetes-sp/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "gh",
+        "difficulty",
+        "temperament"
+      ],
+      "limitations": "Hobby care guide for Palaemon ghost shrimp. It gives pH 6.5–8.0, 65–82 °F (~18–28 °C), 3–15 dKH, easy care and North American origin. It notes that “ghost shrimp” is applied to several translucent species."
+    },
+    {
+      "sourceId": "S140",
+      "title": "Wikipedia — Limnopilos naiyanetri",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Limnopilos_naiyanetri",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "habitat",
+        "husbandryGap"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Thai endemism, 1 cm carapace/2.5 cm leg span and the statement that detailed husbandry information is scarce. It gives no aquarium temperature, pH or diet category."
+    },
+    {
+      "sourceId": "S141",
+      "title": "Aquarium Source — Thai Micro Crab",
+      "author": "Aquarium Source",
+      "publisher": "Aquarium Source",
+      "url": "https://www.aquariumsource.com/thai-micro-crab/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "temperature",
+        "ph",
+        "kh",
+        "diet",
+        "temperament",
+        "waterType",
+        "sensitivity"
+      ],
+      "limitations": "Hobby care guide. It gives 72–82 °F (~22–28 °C), pH 6.5–8.0, 6–15 dKH, freshwater, docile scavenging behaviour and sensitivity to ammonia/nitrate. It does not give a species-level adult size or difficulty rating."
+    },
+    {
+      "sourceId": "S142",
+      "title": "Wikipedia — Nassarius",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Nassarius",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "origin",
+        "diet",
+        "behaviour"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus only. It describes active scavengers that burrow in sand/mud and feed on carrion. It gives no species-level size, aquarium pH or care-difficulty target."
+    },
+    {
+      "sourceId": "S143",
+      "title": "LiveAquaria — Nassarius Snail",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/nassarius-snail",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for a generic Nassarius snail. It gives max 1/2 in (~1.3 cm), 72–78 °F, pH 8.1–8.4, carnivore, reef-compatible, peaceful and easy. It is not species-specific."
+    },
+    {
+      "sourceId": "S144",
+      "title": "Wikipedia — Trochus maculatus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Trochus_maculatus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "morphology"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, 25–65 mm shell size and Indo-Pacific top-shell morphology. It gives no aquarium diet, pH or temperature category."
+    },
+    {
+      "sourceId": "S145",
+      "title": "Aquarium Breeder — Trochus Snails",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/trochus-snails-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide for Trochus spp. It gives 2.5–5 cm, 23–26 °C, pH 8.1–8.4, 8–12 dKH, herbivore, peaceful and easy-medium care. It is genus-level and not species-specific, so its values are applied only as supporting context."
+    },
+    {
+      "sourceId": "S146",
+      "title": "Wikipedia — Lysmata debelius",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Lysmata_debelius",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific range, up to 3 cm size and cleaner-shrimp behaviour. It notes the closely related L. splendida and gives no aquarium pH or temperature target."
+    },
+    {
+      "sourceId": "S147",
+      "title": "LiveAquaria — Blood Red Fire Shrimp",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/blood-red-fire-shrimp",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for Lysmata debelius. It gives easy care, carnivore, max 2 in / ~5 cm, pH 8.1–8.4, reef-compatible, peaceful and 72–78 °F. It is a vendor profile."
+    },
+    {
+      "sourceId": "S148",
+      "title": "Wikipedia — Protoreaster nodosus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Protoreaster_nodosus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "habitat",
+        "diet"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific distribution, up to about 30 cm diameter and sandy/muddy habitat. It gives no aquarium pH, temperature or reef-safety rating."
+    },
+    {
+      "sourceId": "S149",
+      "title": "Aquarium Breeder — Chocolate Chip Starfish",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/chocolate-chip-starfish-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "temperature",
+        "ph",
+        "kh",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide. It gives 24–27 °C, pH 8.1–8.4, 8–12 dKH, mostly carnivore/omnivore diet, non-aggressive fish-only behaviour, “Reef Safe No” and easy-to-medium care. It is not a controlled study."
+    },
+    {
+      "sourceId": "S150",
+      "title": "Wikipedia — Heterocentrotus mamillatus",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Heterocentrotus_mamillatus",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "morphology"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Indo-Pacific range, test size and spine morphology. It gives no aquarium diet, pH or temperature category."
+    },
+    {
+      "sourceId": "S151",
+      "title": "Reeflings — Heterocentrotus mamillatus",
+      "author": "Reeflings",
+      "publisher": "Reeflings",
+      "url": "https://reeflings.com/species/heterocentrotus-mamillatus",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "salinity",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty",
+        "flow"
+      ],
+      "limitations": "Specialist reef profile. It gives 22–27 °C, pH 8.1–8.4, S.G. 1.023–1.025, about 10 cm, herbivore, reef-safe, peaceful, moderate-to-easy care and strong flow. It is not a controlled study."
+    },
+    {
+      "sourceId": "S152",
+      "title": "LiveAquaria — Pencil Urchin",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/pencil-urchin",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial quick-facts for a “Pencil Urchin” that its text associates with Eucidaris, not Heterocentrotus mamillatus. It gives moderate care, omnivore, 5 in, reef-compatible “No”, peaceful and 72–78 °F. Its care values are not transferred to H. mamillatus."
+    },
+    {
+      "sourceId": "S153",
+      "title": "The Shrimp Farm — Babaulti Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/caridina-babaulti-shrimp-care/",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Vendor care article for Caridina cf. babaulti. It gives pH 6.5–8.0, 64–83 °F (~18–28 °C), easy care, detritivore/omnivore feeding and shy behaviour. It is not a taxonomic authority."
+    },
+    {
+      "sourceId": "S154",
+      "title": "Wikipedia — Caridina dennerli",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Caridina_dennerli",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "habitat",
+        "diet"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Lake Matano endemism, up to 2.5 cm size, a recorded 27–31 °C and pH 7.4, and detritivorous feeding. It gives no aquarium care-difficulty rating."
+    },
+    {
+      "sourceId": "S155",
+      "title": "Wikipedia — Geosesarma dennerle",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Geosesarma_dennerle",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "habitat",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Java origin, 38–51 mm size and the warning that G. dennerle is one of several species sold as vampire crab and can resemble G. bicolor. It gives no aquarium pH or temperature target."
+    },
+    {
+      "sourceId": "S156",
+      "title": "Wikipedia — Cerithium",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Cerithium",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "morphology"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus only. It describes small-to-medium marine cerith snails; it gives no species-level care, size or water-parameter values."
+    },
+    {
+      "sourceId": "S157",
+      "title": "Wikipedia — Paguristes cadenati",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Paguristes_cadenati",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "morphology"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Caribbean distribution and about 3 cm adult length. It gives no aquarium pH, diet or care-difficulty target."
+    },
+    {
+      "sourceId": "S158",
+      "title": "Wikipedia — Phymanthus crucifer",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Phymanthus_crucifer",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "origin",
+        "sizeCm",
+        "morphology",
+        "nematocysts"
+      ],
+      "limitations": "Tertiary encyclopedia entry used for taxonomy, Caribbean origin, disk size up to about 15 cm and stinging nematocysts. It gives no aquarium pH, temperature or care-difficulty target."
+    },
+    {
+      "sourceId": "S159",
+      "title": "Wikipedia — Ophiocoma",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Ophiocoma",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "genusScope"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus only. It lists several Ophiocoma species and gives no species-level care, size or water-parameter values."
+    },
+    {
+      "sourceId": "S160",
+      "title": "The Shrimp Farm — Cardinal Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/cardinal-shrimp-care/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide. It gives 82–86 °F (~28–30 °C), pH 7.8–8.5, GH 6–8, KH 3–5, a very-hard difficulty rating and a cardinal-shrimp diet. It warns that high temperature and alkaline water make ammonia more toxic. It is not a controlled study."
+    },
+    {
+      "sourceId": "S161",
+      "title": "The Shrimp Farm — Bamboo Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/bamboo-shrimp-care/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby care guide. It gives pH 6.5–7.5, 71–82 °F (~22–28 °C), GH 6–10, KH 3–6, filter-feeding behaviour and Intermediate difficulty. It notes that “bamboo shrimp” can refer to Atyopsis moluccensis or A. spinipes."
+    },
+    {
+      "sourceId": "S162",
+      "title": "Aquarium Source — Vampire Crab",
+      "author": "Aquarium Source",
+      "publisher": "Aquarium Source",
+      "url": "https://www.aquariumsource.com/vampire-crab/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty",
+        "habitat"
+      ],
+      "limitations": "Hobby care guide for Geosesarma dennerle. It gives about 2 in leg span / 1 in carapace, 70–82 °F (~21–28 °C), pH 7.5–8.0, 0–10 dKH, easy care, omnivore and aggression toward other creatures. It is not a controlled study."
+    },
+    {
+      "sourceId": "S163",
+      "title": "LiveAquaria — Astraea Turbo Snail",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/astraea-turbo-snail",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial livestock quick-facts for Astraea tecta. It gives max 1 in / ~2.5 cm, pH 8.1–8.4, herbivore, reef-compatible, peaceful, easy and 72–78 °F. It is a vendor profile."
+    },
+    {
+      "sourceId": "S164",
+      "title": "LiveAquaria — Cerith Snail",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/cerith-snail",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Commercial quick-facts for a generic Cerithium snail. It gives max 1.5 in, pH 8.1–8.4, omnivore, reef-compatible, peaceful, easy and 72–78 °F. It is genus-level, not species-specific."
+    },
+    {
+      "sourceId": "S165",
+      "title": "The Underwater Gardener — Scarlet Reef Hermit Crab",
+      "author": "The Underwater Gardener",
+      "publisher": "The Underwater Gardener",
+      "url": "https://theunderwatergardener.com/scarlet-reef-hermit-crab-care/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "husbandry"
+      ],
+      "limitations": "Hobby care guide. It gives about 0.5–1.2 in body size, a film-algae/detritus/carrion diet, generally reef-safe behaviour with caution, and the need for spare shells. It is not a controlled study."
+    },
+    {
+      "sourceId": "S166",
+      "title": "Fancy Reef — Scarlet Reef Hermit Crab",
+      "author": "Fancy Reef",
+      "publisher": "Fancy Reef",
+      "url": "https://fancyreef.com/scarlet-reef-hermit-crabs-paguristes-cadenati/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "salinity",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobby care guide. It gives 1–1.5 in adult size, 76–80 °F (~24–27 °C), pH 8.1–8.4, S.G. 1.025, omnivore/scavenger, usually peaceful/opportunistic, easy care and reef-safe with caution. It is a vendor-style profile."
+    },
+    {
+      "sourceId": "S167",
+      "title": "LiveAquaria — Rock Flower Anemone",
+      "author": "LiveAquaria",
+      "publisher": "LiveAquaria",
+      "url": "https://www.liveaquaria.com/products/rock-flower-anemone-ultra",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty",
+        "lighting",
+        "flow"
+      ],
+      "limitations": "Commercial livestock quick-facts for Phymanthus crucifer. It gives moderate care, carnivore, max 8 in / ~20 cm, pH 8.1–8.4, “Reef Compatible: With Caution”, semi-aggressive, 72–78 °F, bottom placement, moderate lighting and medium flow. It is a vendor profile."
+    },
+    {
+      "sourceId": "S168",
+      "title": "Saltwater Aquarium Blog — Brittle Starfish",
+      "author": "Saltwater Aquarium Blog",
+      "publisher": "Saltwater Aquarium Blog",
+      "url": "https://www.saltwateraquariumblog.com/brittle-starfish-care-ophiuroidea/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "sizeCm",
+        "diet",
+        "temperament",
+        "reefSafety",
+        "difficulty"
+      ],
+      "limitations": "Hobby care guide for the whole Ophiuroidea group (over 2,000 species), not Ophiocoma specifically. It gives up to 14 in, omnivore, reef-safe, moderate care and a 50-gallon minimum. Group-level values are not species-specific."
+    },
+    {
+      "sourceId": "S169",
+      "title": "Aquarium Breeder — Blue Bolt Shrimp",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/blue-bolt-shrimp-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby care guide for the Blue Bolt colour/trade form. It gives 2.5–3 cm, 20–22 °C, pH 6.0–6.8, GH 3–6, KH 0–2, algae/omnivore, peaceful and “Medium” keeping. It discusses taxonomy problems within the Caridina colour complex; it is not a taxonomic authority."
+    },
+    {
+      "sourceId": "S170",
+      "title": "Aquarium Breeder — Bee Shrimp",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/bee-shrimp-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby care guide for the bee-shrimp colour complex (Red Bee, King Kong, Taiwan Bee and others). It gives 2.5–3 cm, 20–24 °C, pH 6.0–6.8, GH 3–6, KH 0–2, algae/omnivore, peaceful and “Medium” keeping. It is colour-form scope, not a species revision."
+    },
+    {
+      "sourceId": "S171",
+      "title": "AquaAnswers — Black King Kong Shrimp",
+      "author": "AquaAnswers",
+      "publisher": "AquaAnswers",
+      "url": "https://aquanswers.com/black-king-kong-the-royalty-of-freshwater-shrimp/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "gh",
+        "kh",
+        "diet",
+        "temperament"
+      ],
+      "limitations": "Hobby care guide for the Black King Kong colour form. It gives 68–74 °F (~20–23 °C), pH 5.5–6.5, GH 4–6, KH 0–1 and a biofilm/leaf-litter diet. It is colour-form scope and does not give a full species revision."
+    },
+    {
+      "sourceId": "S172",
+      "title": "Wikipedia — Caridina",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Caridina",
+      "sourceType": "ENCYCLOPEDIA",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "genusScope"
+      ],
+      "limitations": "Tertiary encyclopedia entry for the genus Caridina. It supports that Caridina is a freshwater shrimp genus, but it does not recognise “Caridina omnipos” or provide species-level care. Genus-level evidence is not a species identification."
+    },
+    {
+      "sourceId": "S173",
+      "title": "Aquarium Breeder — Blue Tiger Shrimp",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/blue-tiger-shrimp-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby care guide for the Blue Tiger trade form. It states the current scientific name Caridina mariae (until 2014 Caridina cf. cantonensis “Blue Tiger”), gives 2.5–3 cm, 19–24 °C, pH 7.2–7.4 (6.5–8.0), GH 6–8, KH 2–4, algae/omnivore, peaceful and “Moderate” keeping. It is a colour-form guide, not a taxonomic revision."
+    },
+    {
+      "sourceId": "S174",
+      "title": "The Shrimp Farm — Blue Tiger Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-blue-tiger-shrimp/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby caresheet; it calls the form Caridina mariae “Blue Tiger” (formerly Caridina cf. cantonensis “Blue Tiger”) and gives pH 6–7.5, 18.5–24 °C, GH 4–10, KH 2–6 and “Moderate” difficulty. It does not give an adult size."
+    },
+    {
+      "sourceId": "S175",
+      "title": "Aquarium Breeder — Snowball Shrimp",
+      "author": "Aquarium Breeder",
+      "publisher": "Aquarium Breeder",
+      "url": "https://aquariumbreeder.com/snowball-shrimp-detailed-guide-care-diet-and-breeding/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby guide; it calls the form Neocaridina zhangjiajiensis var. Snowball (White Pearl), gives 2.5–3 cm, 22–28 °C, pH 7.0–7.5 (6.0–8.0), GH 6–8, KH 2–4, algae/omnivore, peaceful and “Easy” keeping. It is a trade-form guide, not a revision."
+    },
+    {
+      "sourceId": "S176",
+      "title": "The Shrimp Farm — Snowball Shrimp",
+      "author": "The Shrimp Farm",
+      "publisher": "The Shrimp Farm",
+      "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-snowball-shrimp/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "temperature",
+        "ph",
+        "difficulty",
+        "taxonomyConfusion"
+      ],
+      "limitations": "Hobby caresheet; it calls the form Neocaridina zhangjiajiensis “Snowball”, gives pH 6.2–7.8, 65–85 °F (about 18–29 °C), GH 3–7, KH 1–8, “Easy” difficulty and origin Taiwan. It does not give an adult size."
+    },
+    {
+      "sourceId": "S177",
+      "title": "Fast Aquatics — Sand Sifting Starfish",
+      "author": "Fast Aquatics",
+      "publisher": "Fast Aquatics",
+      "url": "https://fastaquatics.com/species/sand-sifting-starfish/",
+      "sourceType": "MANUFACTURER",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Vendor care profile; Astropecten polyacanthus, care difficulty intermediate, 55-gallon minimum, carnivore, peaceful, reef-safe with caution, 75–82 °F (about 24–28 °C), pH 8.1–8.4 and SG 1.023–1.025. It does not give an adult size."
+    },
+    {
+      "sourceId": "S178",
+      "title": "Reeflings — Heteractis magnifica",
+      "author": "Reeflings",
+      "publisher": "Reeflings",
+      "url": "https://reeflings.com/species/heteractis-magnifica",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobby species profile; it uses Heteractis magnifica, 200 L minimum, 22–26 °C, pH 8.1–8.4, average size 1 m, care moderate–difficult, carnivore, semi-aggressive, reef-safe and a clownfish host. WoRMS treats the name as a synonym of Radianthus magnifica."
+    },
+    {
+      "sourceId": "S179",
+      "title": "Reeflings — Heteractis crispa",
+      "author": "Reeflings",
+      "publisher": "Reeflings",
+      "url": "https://reeflings.com/species/heteractis-crispa",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobby species profile; it uses Heteractis crispa, 200 L minimum, 22–26 °C, pH 8.1–8.4, average size 50 cm, care moderate–easy, carnivore, semi-aggressive and reef-safe. WoRMS treats the name as a synonym of Radianthus crispa."
+    },
+    {
+      "sourceId": "S180",
+      "title": "Reeflings — Lybia tessellata",
+      "author": "Reeflings",
+      "publisher": "Reeflings",
+      "url": "https://reeflings.com/species/lybia-tessellata",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobby species profile; Lybia tessellata, 40 L minimum, 24–27 °C, pH 8–8.5, average size 3 cm, care moderate–easy, omnivore, peaceful/shy, reef-safe and carries anemones. Hobby profile rather than a primary taxonomic source."
+    },
+    {
+      "sourceId": "S181",
+      "title": "Aquairi — Ancylocaris brevicarpalis",
+      "author": "Aquairi",
+      "publisher": "Aquairi",
+      "url": "https://aquairi.app/learn/en/periclimenes-brevicarpalis-care-guide",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Knowledge-base care guide; it uses Ancylocaris brevicarpalis (syn. Periclimenes brevicarpalis), 60 L minimum, 1–4 cm, 24–26 °C, pH 8.1–8.4, omnivore, peaceful and intermediate. It does not support the common name “Sexy Anemone Shrimp”, which is normally applied to Thor amboinensis."
+    },
+    {
+      "sourceId": "S182",
+      "title": "Fishstores.org — Turbo Snail Care Guide",
+      "author": "Fishstores.org",
+      "publisher": "Fishstores.org",
+      "url": "https://www.fishstores.org/guides/turbo-snail-care-guide/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "group",
+        "waterType",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty",
+        "reefSafety"
+      ],
+      "limitations": "Hobby care guide; it says the trade turbo is usually Turbo fluctuosus (also Turbo fluctuatus and Turbo castanea), gives 4–5 cm, 22–26 °C, pH 8.1–8.4, herbivore, peaceful and “Beginner”. The record stays at genus level because the common name covers several species."
+    },
+    {
+      "sourceId": "S183",
+      "title": "Fishkeeping World — Sand Sifting Starfish",
+      "author": "Fishkeeping World",
+      "publisher": "Fishkeeping World",
+      "url": "https://fishkeepingworld.com/sand-sifting-starfish/",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "accessedAt": "2026-11-04",
+      "supportedClaimKeys": [
+        "identity",
+        "sizeCm",
+        "temperature",
+        "ph",
+        "diet",
+        "temperament",
+        "difficulty"
+      ],
+      "limitations": "Hobby care article; Astropecten polyacanthus, care “Easy”, 10 in (about 25 cm), omnivore, peaceful, 72–78 °F (about 22–26 °C), pH 8.1–8.4 and a 75-gallon minimum. Secondary hobby source; its diet and difficulty labels disagree with the Fast Aquatics profile."
+    },
+    {
+      "sourceId": "S184",
+      "title": "Bacterial Diseases of Fish — Merck Veterinary Manual",
+      "author": "Barbara D. Petty, Ruth Francis-Floyd, Roy P. E. Yanong",
+      "publisher": "Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/bacterial-diseases-of-fish",
+      "sourceType": "VETERINARY_REFERENCE",
+      "publishedAt": "2022-05",
+      "updatedAt": "2024-09",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "waterType",
+        "symptoms",
+        "causes",
+        "whatToCheck"
+      ],
+      "limitations": "Professional veterinary reference. It supports Flavobacterium columnare/columnaris, bacterial predispositions, wet-mount diagnosis and sensitivity testing, but gives no consumer dose and is not a substitute for laboratory diagnosis or aquatic-veterinary advice."
+    },
+    {
+      "sourceId": "S185",
+      "title": "Disorders and Diseases of Fish — Merck Veterinary Manual (pet-owner edition)",
+      "author": "Ruth Francis-Floyd, Barbara D. Petty",
+      "publisher": "Merck Veterinary Manual",
+      "url": "https://www.merckvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish",
+      "sourceType": "VETERINARY_REFERENCE",
+      "publishedAt": "2020-02",
+      "updatedAt": "2026-04",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "waterType",
+        "symptoms",
+        "causes",
+        "whatToCheck"
+      ],
+      "limitations": "Pet-owner edition of the Merck fish chapter. It supports Aeromonas/dropsy/pinecone, ragged fins, eye disorders and Saprolegnia at a general level; it is less detailed than the professional pages and is not a primary diagnosis source."
+    },
+    {
+      "sourceId": "S186",
+      "title": "Swim Bladder Disease in Fish — PetMD",
+      "author": "Jessie Sanders, DVM, DABVP (Fish Practice); reviewed by Sean Perry, DVM",
+      "publisher": "PetMD",
+      "url": "https://www.petmd.com/fish/conditions/respiratory/swim-bladder-disorders-fish",
+      "sourceType": "SPECIALIST_REFERENCE",
+      "publishedAt": "2023-09-05",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "symptoms",
+        "causes"
+      ],
+      "limitations": "Vet-reviewed consumer article, not a veterinary manual. It supports buoyancy signs, poor water quality as a common cause, imaging diagnosis and cause-dependent treatment; it does not support a universal fasting protocol or a medication plan."
+    },
+    {
+      "sourceId": "S187",
+      "title": "Black Beard Algae — The 2Hr Aquarist",
+      "author": "The 2Hr Aquarist",
+      "publisher": "The 2Hr Aquarist",
+      "url": "https://www.2hraquarist.com/en-mk/blogs/algae-control/how-to-control-bba",
+      "sourceType": "HOBBYIST",
+      "publishedAt": "2025-01-27",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "symptoms",
+        "causes"
+      ],
+      "limitations": "Specialist hobby reference for planted tanks, not peer-reviewed and not clinical evidence. It supports BBA identification and CO2/organic-load triggers; its algicide/peroxide advice is not adopted and no livestock-safe concentration is asserted."
+    },
+    {
+      "sourceId": "S188",
+      "title": "Hematological and blood biochemical responses of Colossoma macropomum and Piaractus brachypomus subjected to sudden temperature reduction and thermal readjustment",
+      "author": "Souza RJF, Dos Santos Silva S, da Silva NCS, de Morais Carvalho Ananias I, Dos Santos FAC, de Sena Sousa A, Magalhães TB, de Oliveira CG, de Sales SCM, Luz RK",
+      "publisher": "Fish Physiology and Biochemistry",
+      "url": "https://doi.org/10.1007/s10695-025-01499-7",
+      "sourceType": "PEER_REVIEWED",
+      "publishedAt": "2025-04-24",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "causes"
+      ],
+      "limitations": "Species-specific laboratory study on Colossoma macropomum and Piaractus brachypomus (28.7 to 18.6 °C for 24 h, then readjustment). It supports physiological change after a sudden temperature drop but not a universal aquarium shock threshold, symptom cluster or treatment."
+    },
+    {
+      "sourceId": "S189",
+      "title": "Brown Algae in a New Tank — The 2Hr Aquarist",
+      "author": "The 2Hr Aquarist",
+      "publisher": "The 2Hr Aquarist",
+      "url": "https://www.2hraquarist.com/blogs/beginners-planted-tank-101/brown-algae-new-fish-tank",
+      "sourceType": "HOBBYIST",
+      "publishedAt": "2026-03-17",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "symptoms",
+        "causes"
+      ],
+      "limitations": "Specialist hobby reference for planted tanks, not peer-reviewed and not clinical evidence. It supports diatom identification and new-tank/light/nutrient context; it explicitly disputes silicate alone as the cause, so the stored silicate claim is only partial."
+    },
+    {
+      "sourceId": "S190",
+      "title": "How to Get Rid of Staghorn Algae — The 2Hr Aquarist",
+      "author": "The 2Hr Aquarist",
+      "publisher": "The 2Hr Aquarist",
+      "url": "https://www.2hraquarist.com/blogs/algae-control/how-to-get-rid-of-staghorn-algae",
+      "sourceType": "HOBBYIST",
+      "publishedAt": "2019-11-25",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "symptoms",
+        "causes"
+      ],
+      "limitations": "Specialist hobby reference, not peer-reviewed and not clinical evidence. It supports staghorn identification and plant-stress/CO2/organic-waste triggers; its algaecide protocol is not adopted."
+    },
+    {
+      "sourceId": "S191",
+      "title": "Dinoflagellates in Reef Tanks — TheSea.Org",
+      "author": "TheSea.Org",
+      "publisher": "TheSea.Org",
+      "url": "https://thesea.org/dinoflagellates-reef-tank",
+      "sourceType": "HOBBYIST",
+      "publishedAt": "2024-02-15",
+      "accessedAt": "2026-11-05",
+      "supportedClaimKeys": [
+        "identity",
+        "symptoms",
+        "causes"
+      ],
+      "limitations": "Specialist reef hobby reference, not peer-reviewed and not clinical evidence. It covers reef-tank genera Ostreopsis, Amphidinium, Coolia and Prorocentrum, slimy mats/bubbles and toxin risk; its control protocol is not adopted. It is not the fish-parasite Piscinoodinium/Amyloodinium entry."
+    }
+  ]
+}

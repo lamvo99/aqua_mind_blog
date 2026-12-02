@@ -1,0 +1,5 @@
+Console error check — production https://www.aquamind.life (2026-11-29)
+/tools/compatibility-checker: 0 errors
+/tools/aquarium-water-test-interpreter: 0 errors
+/tools/aquarium-setup-cost-calculator: 0 errors
+/problems/diagnose: 0 errors

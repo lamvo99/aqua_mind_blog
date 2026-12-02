@@ -1,0 +1,448 @@
+{
+  "checkedAt": "2026-11-26T08:04:23.809Z",
+  "base": "https://www.aquamind.life",
+  "canonicalOrigin": "https://www.aquamind.life",
+  "sitemap": {
+    "status": 200,
+    "observedCount": 588,
+    "requiredPaths": [
+      "/tools/reef-dosing",
+      "/equipment/aquarium-soil-substrate",
+      "/invertebrates/neocaridina-davidi"
+    ]
+  },
+  "checks": [
+    {
+      "name": "sitemap HTTP 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "sitemap is XML",
+      "ok": true,
+      "detail": "application/xml"
+    },
+    {
+      "name": "sitemap is non-empty",
+      "ok": true,
+      "detail": "observed 588 URLs"
+    },
+    {
+      "name": "sitemap has no duplicate URLs",
+      "ok": true,
+      "detail": "0 duplicates"
+    },
+    {
+      "name": "sitemap URLs are absolute https on the canonical host",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap excludes configured redirect sources",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap excludes known noindex routes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap contains /tools/reef-dosing",
+      "ok": true,
+      "detail": "observed 588 URLs"
+    },
+    {
+      "name": "sitemap contains /equipment/aquarium-soil-substrate",
+      "ok": true,
+      "detail": "observed 588 URLs"
+    },
+    {
+      "name": "sitemap contains /invertebrates/neocaridina-davidi",
+      "ok": true,
+      "detail": "observed 588 URLs"
+    },
+    {
+      "name": "homepage 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "homepage self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life\" expected \"https://www.aquamind.life\""
+    },
+    {
+      "name": "homepage has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "homepage indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "homepage has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "post 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "post self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/posts/low-tech-aquarium-without-co2\" expected \"https://www.aquamind.life/posts/low-tech-aquarium-without-co2\""
+    },
+    {
+      "name": "post has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "post indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "post has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "species 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "species self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/species/fantail-goldfish\" expected \"https://www.aquamind.life/species/fantail-goldfish\""
+    },
+    {
+      "name": "species has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "species indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "species has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "equipment 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "equipment self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/equipment/planted-led-light\" expected \"https://www.aquamind.life/equipment/planted-led-light\""
+    },
+    {
+      "name": "equipment has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "equipment indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "equipment has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "category/listing 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "category/listing self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/category/aquarium-equipment\" expected \"https://www.aquamind.life/category/aquarium-equipment\""
+    },
+    {
+      "name": "category/listing has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "category/listing indexable",
+      "ok": true,
+      "detail": "no robots meta"
+    },
+    {
+      "name": "category/listing has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "tool 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "tool self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/tools/reef-dosing\" expected \"https://www.aquamind.life/tools/reef-dosing\""
+    },
+    {
+      "name": "tool has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "tool indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "tool has title",
+      "ok": true,
+      "detail": "empty title"
+    },
+    {
+      "name": "search page 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "search page noindex",
+      "ok": true,
+      "detail": "noindex"
+    },
+    {
+      "name": "search page canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/search\""
+    },
+    {
+      "name": "filtered listing 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "filtered listing noindex",
+      "ok": true,
+      "detail": "noindex, follow"
+    },
+    {
+      "name": "filtered listing canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/species\""
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate status 301",
+      "ok": true,
+      "detail": "got 301"
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate destination",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/equipment/aquarium-soil-substrate\" expected \"https://www.aquamind.life/equipment/aquarium-soil-substrate\""
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate has no chain",
+      "ok": true,
+      "detail": "/equipment/aquarium-soil-substrate is also a redirect source"
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate destination 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate destination self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/equipment/aquarium-soil-substrate\""
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate destination has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "redirect /equipment/aquasoil-substrate destination indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry status 301",
+      "ok": true,
+      "detail": "got 301"
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry destination",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/invertebrates/neocaridina-davidi\" expected \"https://www.aquamind.life/invertebrates/neocaridina-davidi\""
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry has no chain",
+      "ok": true,
+      "detail": "/invertebrates/neocaridina-davidi is also a redirect source"
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry destination 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry destination self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/invertebrates/neocaridina-davidi\""
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry destination has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "redirect /invertebrates/neocaridina-davidi-cherry destination indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "redirect /tools/setup-planner status 308",
+      "ok": true,
+      "detail": "got 308"
+    },
+    {
+      "name": "redirect /tools/setup-planner destination",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/setup-planner\" expected \"https://www.aquamind.life/setup-planner\""
+    },
+    {
+      "name": "redirect /tools/setup-planner has no chain",
+      "ok": true,
+      "detail": "/setup-planner is also a redirect source"
+    },
+    {
+      "name": "redirect /tools/setup-planner destination 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "redirect /tools/setup-planner destination self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/setup-planner\""
+    },
+    {
+      "name": "redirect /tools/setup-planner destination has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "redirect /tools/setup-planner destination indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "redirect /plants/java-moss status 308",
+      "ok": true,
+      "detail": "got 308"
+    },
+    {
+      "name": "redirect /plants/java-moss destination",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/plants/taxiphyllum-barbieri\" expected \"https://www.aquamind.life/plants/taxiphyllum-barbieri\""
+    },
+    {
+      "name": "redirect /plants/java-moss has no chain",
+      "ok": true,
+      "detail": "/plants/taxiphyllum-barbieri is also a redirect source"
+    },
+    {
+      "name": "redirect /plants/java-moss destination 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "redirect /plants/java-moss destination self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/plants/taxiphyllum-barbieri\""
+    },
+    {
+      "name": "redirect /plants/java-moss destination has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "redirect /plants/java-moss destination indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "redirect /corals/acan-lords status 308",
+      "ok": true,
+      "detail": "got 308"
+    },
+    {
+      "name": "redirect /corals/acan-lords destination",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/corals/acan-lord\" expected \"https://www.aquamind.life/corals/acan-lord\""
+    },
+    {
+      "name": "redirect /corals/acan-lords has no chain",
+      "ok": true,
+      "detail": "/corals/acan-lord is also a redirect source"
+    },
+    {
+      "name": "redirect /corals/acan-lords destination 200",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "redirect /corals/acan-lords destination self-canonical",
+      "ok": true,
+      "detail": "got \"https://www.aquamind.life/corals/acan-lord\""
+    },
+    {
+      "name": "redirect /corals/acan-lords destination has exactly one canonical",
+      "ok": true,
+      "detail": "1 canonical tags"
+    },
+    {
+      "name": "redirect /corals/acan-lords destination indexable",
+      "ok": true,
+      "detail": "index, follow"
+    },
+    {
+      "name": "unknown URL returns 404",
+      "ok": true,
+      "detail": "got 404"
+    },
+    {
+      "name": "404 response is noindex",
+      "ok": true,
+      "detail": "noindex"
+    },
+    {
+      "name": "internal-link smoke has no broken links",
+      "ok": true,
+      "detail": "sources 0 failed; targets 0 failed"
+    }
+  ],
+  "linkCheck": {
+    "summary": {
+      "sourceCount": 7,
+      "sourceFailures": 0,
+      "uniqueTargets": 96,
+      "passed": 96,
+      "failed": 0,
+      "truncated": false
+    },
+    "failures": []
+  },
+  "failures": []
+}

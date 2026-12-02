@@ -1,0 +1,139 @@
+URL: https://www.aquamind.life/species/poecilia-sphenops
+Title: Short-finned Molly: Care, Tank Size & Water Parameters
+H1: Short-finned Molly
+Canonical: https://www.aquamind.life/species/poecilia-sphenops
+Robots: index, follow
+Status: 200
+In sitemap: True
+Content words: 846
+
+HEADINGS
+Care Parameters
+Difficulty qualification
+Schooling
+Overview
+Adult Size & Growth
+Behavior
+Tank Requirements
+Water Parameters
+Feeding
+Compatibility
+Common Problems
+Practical Verdict
+Suitable Plants
+Compatible Invertebrates
+Suitable Equipment
+Related Problems
+Continue learning
+Related resources
+
+TEXT
+Home Database Fish Short-finned Molly Back to Fish
+Explore the Aquarium Wiki
+Search fish, plants, corals & equipment side by side
+Short-finned Molly
+Poecilia sphenops
+A versatile livebearer that tolerates hard, even brackish water. Males reach 8 cm while females can grow to 12 cm.
+Care Parameters
+Adult size
+12 cm
+Min tank
+81 L
+Temperature
+21–28°C
+pH
+7–8.5
+GH
+15–30 dGH
+Diet
+Omnivore
+Temperament
+Peaceful
+Water zone
+All levels
+Difficulty
+Beginner
+Difficulty qualification
+Draft context — not approved
+Stored difficulty remains Beginner ; this is a qualification, not a rewritten enum.
+This Beginner rating should be read against the stored adult size of 12 cm, minimum volume of 81 L, and recorded temperament is Peaceful. Provide the full footprint and compatible tankmates; a Beginner label is not a guarantee that the fish suits every community.
+Schooling
+Best in groups with more females than males.
+Overview
+Short-finned Molly (Poecilia sphenops) is a freshwater species in the family Poeciliidae. The stored record gives a Beginner care level, an adult size of about 12 cm, and a minimum aquarium volume of 81 L. The recorded origin is Coastal rivers from Mexico to Venezuela.
+Adult Size & Growth
+The database lists an adult size of about 12 cm. This is the stored baseline; the measurement basis (standard length versus total length) is not recorded, so treat it as a practical aquarium figure rather than a verified maximum.
+Behavior
+Temperament is recorded as Peaceful. Best in groups with more females than males. Typical water zone: All levels.
+Tank Requirements
+Minimum recorded volume is 81 L. Recorded aquarium styles: Community. These are stored requirements; confirm footprint and filtration with the linked equipment records.
+Water Parameters
+Stored water baseline: temperature 21 °C–28 °C; pH 7–8.5; GH 15 dGH–30 dGH. Treat these as the current husbandry reference, not an independently verified tolerance limit.
+Feeding
+Diet is recorded as Omnivore. Offer a varied diet appropriate to that category; the record does not provide a verified feeding schedule or ration.
+Compatibility
+Temperament: Peaceful. Adult size: about 12 cm. Water type: freshwater. Water zone: All levels. Use the linked compatibility records as the primary reference; a single label is not proof of compatibility.
+Common Problems
+The record links 5 problem records. Use those linked pages for symptom and troubleshooting guidance; this overview does not assert a diagnosis.
+Practical Verdict
+Short-finned Molly (Poecilia sphenops) is recorded as a Beginner freshwater species reaching about 12 cm, with a minimum volume of 81 L. Its recorded temperament is Peaceful, and the stored water baseline is temperature 21 °C–28 °C, pH 7–8.5, GH 15 dGH–30 dGH. Use these values as the planning baseline, then confirm the linked sources before treating them as fixed requirements.
+Suitable Plants
+5
+Flame Moss
+A unique aquarium moss with upward-growing fronds that resemble flames. Creates a distinctive vertical texture different from traditional trailing mosses.
+Staurogyne repens
+Care profile for Staurogyne repens: medium light, low CO₂, beginner difficulty.
+Rotala sp. h'ra
+A stunning stem plant that develops intense orange-red coloration under high light and CO2. Narrow leaves arranged in whorls create a striking background accent in aquascapes.
+Marsilea hirsuta
+Care profile for Marsilea hirsuta: low-medium light, low CO₂, beginner difficulty.
+Dwarf Lettuce
+A floating rosette plant resembling small lettuce heads. Provides shade, absorbs excess nutrients, and offers cover for fry. Roots provide habitat for microorganisms.
+Compatible Invertebrates
+4
+Vampire Shrimp
+A large, impressive freshwater shrimp with fan-like appendages used to filter feed from the current. Can grow up to 15 cm and requires strong water flow and clean, well-oxygenated water.
+Snowball Shrimp
+A selectively bred freshwater shrimp with opaque white coloration resembling snowballs. Requires soft, acidic water and pristine conditions for breeding.
+Red Cherry Shrimp
+A tiny, vivid red dwarf shrimp that breeds easily and endlessly entertains. Fine in nano tanks from 20 L; keep GH 4-15 dGH for successful molting, avoid copper-based medications entirely, and use a sponge filter so young shrimplets never get sucked in.
+Nerite Snail
+The best algae-eating snail for aquariums. Cannot reproduce in freshwater, so populations stay stable. Comes in zebra, tiger, and olive patterns. Will lay white eggs on glass.
+Suitable Equipment
+5
+W
+Wave Maker
+Pump
+H
+Hang-On-Back Filter
+Sponge Filter
+Protein Skimmer
+Other
+CO₂ Cylinder
+CO₂ System
+Related Problems
+5
+C
+Cloudy Water
+Milky or hazy water that never fully clears.
+F
+Fish Gasping at Surface
+Fish hover at the surface, breathing rapidly. A possible oxygen emergency.
+L
+Low Filter Flow
+The filter output weakens, reducing circulation and filtration.
+equipment
+F
+Fin Rot
+Fins look frayed, ragged or are visibly shrinking with white or red edges.
+fish
+D
+Dropsy
+A swollen abdomen with scales standing out like a pinecone is a sign of fluid imbalance, not a single disease. Cause and treatment depend on the species and diagnosis; seek aquatic-veterinary advice.
+fish
+Continue learning
+Water parameters Learn what pH, GH, KH, TDS, ammonia, nitrite and nitrate mean, how to test them, and how to keep them stable.
+Related resources
+Solve Common fish problems
+Tool Stocking calculator
+Tool Compatibility checker
