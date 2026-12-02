@@ -1,7 +1,7 @@
 # Git workflow migration & tmp cleanup report
 
-Date: 2026-12-02  
-Scope: Git workflow migration, worktree/artifact cleanup, preservation, `tmp` removal.  
+Date: 2026-12-02
+Scope: Git workflow migration, worktree/artifact cleanup, preservation, `tmp` removal.
 No product feature, Sanity data, or production deployment change was made.
 
 ## 1. Git state before and after
