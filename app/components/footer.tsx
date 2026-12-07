@@ -126,7 +126,7 @@ export default function Footer() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer me"
-                  aria-label={`AquaMind on ${label}`}
+                  aria-label={`${short} — AquaMind on ${label}`}
                   title={`AquaMind on ${label}`}
                   className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg bg-slate-800 px-2 text-[11px] font-bold text-slate-300 transition-colors hover:bg-aqua-600 hover:text-white"
                 >
