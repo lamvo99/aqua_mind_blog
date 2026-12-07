@@ -3,6 +3,7 @@ import Link from "next/link"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import { client } from "@/lib/sanity"
 import { GraduationCap, ArrowRight, Compass } from "lucide-react"
+import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 
 export const metadata: Metadata = {
   title: "Learning Paths",
@@ -38,6 +39,7 @@ export default async function LearnPage() {
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <JsonLd data={breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Learning Paths" }])} />
       <div className="mb-6">
         <Breadcrumb items={[{ label: "Learn" }]} />
       </div>

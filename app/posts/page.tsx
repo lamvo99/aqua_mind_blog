@@ -3,7 +3,7 @@ import { POSTS_PER_PAGE, parsePageParam, parseRequestedPage } from "@/lib/pagina
 import PostsPageClient from "./PostsPageClient"
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
-import { JsonLd, collectionPageSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, collectionPageSchema } from "@/lib/seo/jsonld"
 
 export const revalidate = 300
 
@@ -43,7 +43,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: isPaginated ? `All Articles — Page ${page}` : "All Articles",
+    title: isPaginated ? `Aquarium & Aquascaping Articles — Page ${page}` : "Aquarium & Aquascaping Articles",
     description: postsDescription,
     alternates: { canonical: `${siteUrl}/posts` },
     ...(isPaginated || hasQueryFilter ? { robots: { index: false, follow: true } } : {}),
@@ -68,6 +68,7 @@ export default async function PostsPage({
 
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Articles" }])} />
       {initialPage === 1 && !categorySlug && !group && !search && (
         <JsonLd
           data={collectionPageSchema({

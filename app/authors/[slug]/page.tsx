@@ -71,7 +71,16 @@ export default async function AuthorPage({ params }: Props) {
             description,
             url: `${SITE_URL}/authors/${slug}`,
             image: imageUrl || undefined,
-            worksFor: { "@type": "Organization", name: "AquaMind Blog" },
+            ...(author.role ? { jobTitle: author.role } : {}),
+            ...(author.socialLinks ? { sameAs: Object.values(author.socialLinks).filter(Boolean) } : {}),
+            knowsAbout: [
+              "Aquarium keeping",
+              "Aquascaping",
+              "Planted aquariums",
+              "Freshwater fish care",
+              "Aquarium water chemistry",
+            ],
+            worksFor: { "@type": "Organization", name: "AquaMind", url: SITE_URL },
           },
         }}
       />

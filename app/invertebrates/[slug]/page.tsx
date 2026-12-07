@@ -5,7 +5,7 @@ import Link from "next/link"
 import { urlFor } from "@/lib/sanity"
 import { getDatabaseItem, getDatabaseList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
-import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, taxonArticleSchema } from "@/lib/seo/jsonld"
 import { ArrowLeft, Thermometer, Droplets, Ruler, Fish, Waves } from "lucide-react"
 import WikiPromo from "@/app/components/database/WikiPromo"
 import EntityResources from "@/app/components/EntityResources"
@@ -17,6 +17,7 @@ import ParentLink from "@/app/components/database/ParentLink"
 import CompatibilityList from "@/app/components/database/CompatibilityList"
 import PredatorPreySection from "@/app/components/database/PredatorPreySection"
 import PortableText from "@/app/components/PortableText"
+import LastUpdated from "@/app/components/database/LastUpdated"
 import { knowledgeBodySections, compatibilityEntries } from "@/lib/species-facts"
 
 interface Props {
@@ -35,23 +36,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const item = await getDatabaseItem("invertebrate", slug)
   if (!item) return { title: "Not found" }
+  const title = `${item.name}: Care Guide, Tank Size & Diet`
+  const description =
+    item.excerpt ||
+    `${item.name} care guide: tank size, water parameters, diet, behaviour and compatible tank mates.`
   return {
-    title: `${item.name} — Invertebrate Profile`,
-    description: item.excerpt || `Care guide for ${item.name}`,
+    title,
+    description,
     alternates: { canonical: `https://www.aquamind.life/invertebrates/${slug}` },
     openGraph: {
-      title: `${item.name} — Invertebrate Profile`,
-      description: item.excerpt || `Care guide for ${item.name}`,
+      title,
+      description,
       type: "website",
       url: `https://www.aquamind.life/invertebrates/${slug}`,
       images: item.mainImage
-        ? [{ url: urlFor(item.mainImage).width(1200).height(630).url(), width: 1200, height: 630, alt: `${item.name} — invertebrate profile` }]
+        ? [{ url: urlFor(item.mainImage).width(1200).height(630).url(), width: 1200, height: 630, alt: `${item.name} — invertebrate care guide` }]
         : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${item.name} — Invertebrate Profile`,
-      description: item.excerpt || `Care guide for ${item.name}`,
+      title,
+      description,
     },
   }
 }
@@ -104,6 +109,7 @@ export default async function InvertebrateDetailPage({ params }: Props) {
         { label: "Invertebrates", href: "/invertebrates" },
         { label: item.name, href: `/invertebrates/${slug}` },
       ])} />
+      <JsonLd data={taxonArticleSchema(item, { url: `https://www.aquamind.life/invertebrates/${slug}`, typeLabel: "Invertebrate" })} />
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Database", href: "/database" }, { label: "Invertebrates", href: "/invertebrates" }, { label: item.name }]} />
 
       <Link href="/invertebrates" className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-slate-400 hover:text-aqua-600 dark:hover:text-aqua-400 mt-4 transition-colors">
@@ -133,9 +139,10 @@ export default async function InvertebrateDetailPage({ params }: Props) {
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mb-1">{item.name}</h1>
           {item.scientificName && <p className="text-lg italic text-gray-500 dark:text-slate-400 mb-4">{item.scientificName}</p>}
           <ParentLink parent={item.parentSpecies} />
-          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-6">{item.excerpt}</p>}
+          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-2">{item.excerpt}</p>}
+          <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
 
-          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">Care Parameters</h2>
+          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Care Parameters</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             <Parameter icon={<Waves className="w-3.5 h-3.5" />} label="Water type" value={item.waterType ? (WATER_LABELS[item.waterType] || item.waterType) : undefined} />
             <Parameter icon={<Ruler className="w-3.5 h-3.5" />} label="Adult size" value={item.sizeCm ? `${item.sizeCm} cm` : undefined} />

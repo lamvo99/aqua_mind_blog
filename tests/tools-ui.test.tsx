@@ -5,6 +5,8 @@ import { StatusBadge } from "@/app/components/tools/utility/UtilityUi"
 import WaterTestInterpreter from "@/app/components/tools/WaterTestInterpreter"
 import SetupCostCalculator from "@/app/components/tools/SetupCostCalculator"
 import FishCompatibilityChecker from "@/app/components/tools/FishCompatibilityChecker"
+import FilterFinder from "@/app/components/tools/FilterFinder"
+import AlgaeIdentifier from "@/app/components/tools/AlgaeIdentifier"
 import AquariumSos from "@/app/components/problems/AquariumSos"
 
 vi.mock("next/link", () => ({
@@ -43,5 +45,20 @@ describe("utility UI", () => {
     const urgent = screen.getByLabelText(/Multiple fish gasping/i)
     fireEvent.click(urgent)
     expect(screen.getByText(/Safe-first guidance/i)).toBeTruthy()
+  })
+
+  it("recommends a filter and a flow target from tank volume", () => {
+    render(<FilterFinder />)
+    fireEvent.change(screen.getByLabelText(/Tank volume/i), { target: { value: "100" } })
+    fireEvent.click(screen.getByRole("button", { name: /Recommend a filter/i }))
+    expect(screen.getByText(/400–600 L\/h/i)).toBeTruthy()
+    expect(screen.getAllByText(/Hang-on-back/i).length).toBeGreaterThan(0)
+  })
+
+  it("identifies black beard algae from the visual description", () => {
+    render(<AlgaeIdentifier />)
+    fireEvent.click(screen.getByRole("button", { name: /Black or grey tufts/i }))
+    fireEvent.click(screen.getByRole("button", { name: /Identify algae/i }))
+    expect(screen.getAllByText(/Black beard algae/i).length).toBeGreaterThan(0)
   })
 })

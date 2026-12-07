@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import Breadcrumb from "@/app/components/Breadcrumb"
+import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 import {
   Compass,
   Droplets,
@@ -88,6 +89,7 @@ const steps = [
 export default function StartHerePage() {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <JsonLd data={breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Start Here" }])} />
       <div className="mb-6">
         <Breadcrumb items={[{ label: "Start Here" }]} />
       </div>

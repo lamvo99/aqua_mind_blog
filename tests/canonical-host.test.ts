@@ -116,7 +116,7 @@ describe('SPEC 08.1 canonical host alignment', () => {
   it('Test 6 — JSON-LD canonical site URLs use www host', () => {
     const org = organizationSchema()
     expect(org.url).toBe(SITE)
-    expect(org.logo).toBe(`${SITE}/logo-3d.png`)
+    expect(org.logo.url).toBe(`${SITE}/logo-3d.png`)
 
     const site = websiteSchema()
     expect(site.url).toBe(SITE)
@@ -141,7 +141,7 @@ describe('SPEC 08.1 canonical host alignment', () => {
       categories: [],
     })
     expect(article.mainEntityOfPage['@id']).toBe(`${SITE}/posts/cycling-101`)
-    expect(article.publisher.logo).toBe(`${SITE}/logo-3d.png`)
+    expect(article.publisher.logo.url).toBe(`${SITE}/logo-3d.png`)
 
     const howTo = howToSchema('Title', 'Desc', [{ name: 'a', text: 'b' }], '/tools/co2')
     expect(howTo.url).toBe(`${SITE}/tools/co2`)

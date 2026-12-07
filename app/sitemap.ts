@@ -35,6 +35,8 @@ const LIST_PATHS = [
   { path: "/tools/lighting", priority: 0.6, frequency: "monthly" },
   { path: "/tools/stocking", priority: 0.6, frequency: "monthly" },
   { path: "/tools/compatibility-checker", priority: 0.6, frequency: "monthly" },
+  { path: "/tools/filter-finder", priority: 0.7, frequency: "monthly" },
+  { path: "/tools/algae-identifier", priority: 0.7, frequency: "monthly" },
     { path: "/tools/aquarium-water-test-interpreter", priority: 0.6, frequency: "monthly" },
     { path: "/tools/aquarium-setup-cost-calculator", priority: 0.6, frequency: "monthly" },
   { path: "/tools/aquarium-calculator", priority: 0.6, frequency: "monthly" },

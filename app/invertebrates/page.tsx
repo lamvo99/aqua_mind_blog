@@ -8,12 +8,14 @@ import { parseListingQuery } from "@/lib/listing-filters"
 import { withListingSeo } from "@/lib/listing-seo"
 
 const baseMetadata: Metadata = {
-  title: "Invertebrates Database — Shrimp, Snails & Corals",
-  description: "Browse aquarium invertebrate profiles with care parameters: size, temperature, pH, diet, temperament and difficulty for shrimp, snails, crabs, urchins, starfish and anemones.",
+  title: "Aquarium Invertebrates: Shrimp, Snails & Crabs",
+  description:
+    "Browse aquarium invertebrates with care parameters: shrimp, snails, crabs, urchins, starfish and anemones — size, temperature, pH, diet and difficulty.",
   alternates: { canonical: "https://www.aquamind.life/invertebrates" },
   openGraph: {
-    title: "Invertebrates Database — Shrimp, Snails & Corals",
-    description: "Browse aquarium invertebrate profiles with care parameters: size, temperature, pH, diet, temperament and difficulty for shrimp, snails, crabs, urchins, starfish and anemones.",
+    title: "Aquarium Invertebrates: Shrimp, Snails & Crabs",
+    description:
+      "Browse aquarium invertebrates with care parameters: shrimp, snails, crabs, urchins, starfish and anemones — size, temperature, pH, diet and difficulty.",
     type: "website",
     locale: "en_US",
   },

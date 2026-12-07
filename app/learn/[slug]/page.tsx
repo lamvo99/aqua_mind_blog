@@ -5,6 +5,7 @@ import Link from "next/link"
 import { urlFor, client } from "@/lib/sanity"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import LearningPathChecklist, { type LearnStep } from "@/app/components/learn/LearningPathChecklist"
+import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 import { GraduationCap } from "lucide-react"
 
 interface Props {
@@ -69,6 +70,13 @@ export default async function LearnPathPage({ params }: Props) {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <div className="mb-6">
+        <JsonLd
+          data={breadcrumbSchema([
+            { label: "Home", href: "/" },
+            { label: "Learning Paths", href: "/learn" },
+            { label: collection.title, href: `/learn/${slug}` },
+          ])}
+        />
         <Breadcrumb items={[{ label: "Learn", href: "/learn" }, { label: collection.title }]} />
       </div>
 

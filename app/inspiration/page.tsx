@@ -3,6 +3,7 @@ import Link from "next/link"
 import { getInspirationList } from "@/lib/database"
 import InspirationGrid from "@/app/components/database/InspirationGrid"
 import Breadcrumb from "@/app/components/Breadcrumb"
+import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 
 export const metadata: Metadata = {
   title: "Aquascape Inspiration",
@@ -23,6 +24,7 @@ export default async function InspirationPage() {
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <JsonLd data={breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Inspiration" }])} />
       <div className="mb-6">
         <Breadcrumb items={[{ label: "Inspiration" }]} />
       </div>

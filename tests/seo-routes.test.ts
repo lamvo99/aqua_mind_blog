@@ -112,7 +112,7 @@ describe("posts listing route metadata", () => {
     const meta: any = await postsMetadata({ searchParams: query({}) } as any)
     expect(meta.robots).toBeUndefined()
     expect(meta.alternates.canonical).toBe("https://www.aquamind.life/posts")
-    expect(meta.title).toBe("All Articles")
+    expect(meta.title).toBe("Aquarium & Aquascaping Articles")
   })
 
   it.each([

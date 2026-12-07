@@ -9,12 +9,14 @@ import { parseListingQuery } from "@/lib/listing-filters"
 import { withListingSeo } from "@/lib/listing-seo"
 
 const baseMetadata: Metadata = {
-  title: "Aquatic Plant Database",
-  description: "Browse aquatic plants with care parameters: light, CO₂, growth rate, difficulty and placement.",
+  title: "Aquatic Plant Database: Light, CO₂ & Placement",
+  description:
+    "Browse aquatic plants by light, CO₂, growth rate, difficulty and placement — from Anubias and Java Fern to carpeting and red stem plants.",
   alternates: { canonical: "https://www.aquamind.life/plants" },
   openGraph: {
-    title: "Aquatic Plant Database",
-    description: "Browse aquatic plants with care parameters: light, CO₂, growth rate, difficulty and placement.",
+    title: "Aquatic Plant Database: Light, CO₂ & Placement",
+    description:
+      "Browse aquatic plants by light, CO₂, growth rate, difficulty and placement — from Anubias and Java Fern to carpeting and red stem plants.",
     type: "website",
     locale: "en_US",
   },

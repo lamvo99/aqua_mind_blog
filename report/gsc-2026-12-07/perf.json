@@ -1,0 +1,7454 @@
+{
+ "queries": [
+  [
+   "aquarium fish database",
+   3.0,
+   6.0,
+   0.5,
+   21.0
+  ],
+  [
+   "aquamind",
+   1.0,
+   161.0,
+   0.0062,
+   9.83
+  ],
+  [
+   "aquarium plant database",
+   1.0,
+   8.0,
+   0.125,
+   7.0
+  ],
+  [
+   "how to choose a aquarium filter",
+   0.0,
+   156.0,
+   0.0,
+   8.42
+  ],
+  [
+   "aquarium filter price comparison",
+   0.0,
+   75.0,
+   0.0,
+   6.89
+  ],
+  [
+   "black beard algae",
+   0.0,
+   56.0,
+   0.0,
+   28.95
+  ],
+  [
+   "aquarium filter vs kayak",
+   0.0,
+   49.0,
+   0.0,
+   7.96
+  ],
+  [
+   "aquarium filter vs portable ac",
+   0.0,
+   44.0,
+   0.0,
+   8.02
+  ],
+  [
+   "aquarium filter vs changing table",
+   0.0,
+   42.0,
+   0.0,
+   5.29
+  ],
+  [
+   "aquarium filter vs guitar pedal",
+   0.0,
+   40.0,
+   0.0,
+   7.7
+  ],
+  [
+   "aquarium filter vs recliner",
+   0.0,
+   39.0,
+   0.0,
+   7.77
+  ],
+  [
+   "standing desk vs aquarium filter",
+   0.0,
+   37.0,
+   0.0,
+   5.08
+  ],
+  [
+   "mouse pad vs aquarium filter",
+   0.0,
+   37.0,
+   0.0,
+   8.73
+  ],
+  [
+   "bookshelf vs aquarium filter",
+   0.0,
+   36.0,
+   0.0,
+   6.25
+  ],
+  [
+   "aquarium filter vs carabiner",
+   0.0,
+   36.0,
+   0.0,
+   7.47
+  ],
+  [
+   "aquarium filter vs pet carrier",
+   0.0,
+   36.0,
+   0.0,
+   8.78
+  ],
+  [
+   "flight stick vs aquarium filter",
+   0.0,
+   35.0,
+   0.0,
+   7.6
+  ],
+  [
+   "aquarium filter vs boxing gloves",
+   0.0,
+   34.0,
+   0.0,
+   6.24
+  ],
+  [
+   "aquarium filter vs golf clubs",
+   0.0,
+   34.0,
+   0.0,
+   6.94
+  ],
+  [
+   "chandelier vs aquarium filter",
+   0.0,
+   34.0,
+   0.0,
+   7.44
+  ],
+  [
+   "aquarium filter vs dining table",
+   0.0,
+   34.0,
+   0.0,
+   8.44
+  ],
+  [
+   "aquarium filter vs bar stool",
+   0.0,
+   34.0,
+   0.0,
+   8.94
+  ],
+  [
+   "nightstand vs aquarium filter",
+   0.0,
+   33.0,
+   0.0,
+   4.82
+  ],
+  [
+   "aquarium filter vs headboard",
+   0.0,
+   33.0,
+   0.0,
+   4.85
+  ],
+  [
+   "aquarium filter vs surfboard",
+   0.0,
+   33.0,
+   0.0,
+   8.42
+  ],
+  [
+   "aquarium filter vs mouse pad",
+   0.0,
+   32.0,
+   0.0,
+   7.28
+  ],
+  [
+   "aquarium filter vs standing desk",
+   0.0,
+   31.0,
+   0.0,
+   4.74
+  ],
+  [
+   "leaf blower vs aquarium filter",
+   0.0,
+   31.0,
+   0.0,
+   4.84
+  ],
+  [
+   "hedge trimmer vs aquarium filter",
+   0.0,
+   31.0,
+   0.0,
+   6.71
+  ],
+  [
+   "surfboard vs aquarium filter",
+   0.0,
+   30.0,
+   0.0,
+   6.77
+  ],
+  [
+   "area rug vs aquarium filter",
+   0.0,
+   30.0,
+   0.0,
+   7.2
+  ],
+  [
+   "wardrobe vs aquarium filter",
+   0.0,
+   30.0,
+   0.0,
+   8.1
+  ],
+  [
+   "aquarium filter vs helmet",
+   0.0,
+   30.0,
+   0.0,
+   8.33
+  ],
+  [
+   "non stick pan vs aquarium filter",
+   0.0,
+   30.0,
+   0.0,
+   9.17
+  ],
+  [
+   "aquarium filter vs tent",
+   0.0,
+   29.0,
+   0.0,
+   6.52
+  ],
+  [
+   "aquarium filter vs shovel",
+   0.0,
+   28.0,
+   0.0,
+   7.04
+  ],
+  [
+   "weight bench vs aquarium filter",
+   0.0,
+   28.0,
+   0.0,
+   7.46
+  ],
+  [
+   "aquarium filter vs area rug",
+   0.0,
+   27.0,
+   0.0,
+   7.37
+  ],
+  [
+   "aquarium filter vs smoke detector",
+   0.0,
+   27.0,
+   0.0,
+   7.44
+  ],
+  [
+   "ping pong table vs aquarium filter",
+   0.0,
+   27.0,
+   0.0,
+   7.56
+  ],
+  [
+   "aquarium filter vs patio furniture",
+   0.0,
+   27.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs table lamp",
+   0.0,
+   26.0,
+   0.0,
+   3.85
+  ],
+  [
+   "aquarium filter vs nightstand",
+   0.0,
+   26.0,
+   0.0,
+   5.81
+  ],
+  [
+   "clarinet vs aquarium filter",
+   0.0,
+   26.0,
+   0.0,
+   7.46
+  ],
+  [
+   "aquarium filter vs weight bench",
+   0.0,
+   26.0,
+   0.0,
+   7.62
+  ],
+  [
+   "aquarium filter vs leaf blower",
+   0.0,
+   25.0,
+   0.0,
+   4.16
+  ],
+  [
+   "fishing rod vs aquarium filter",
+   0.0,
+   25.0,
+   0.0,
+   5.52
+  ],
+  [
+   "indoor grill vs aquarium filter",
+   0.0,
+   25.0,
+   0.0,
+   5.68
+  ],
+  [
+   "headboard vs aquarium filter",
+   0.0,
+   25.0,
+   0.0,
+   6.08
+  ],
+  [
+   "aquarium filter vs foosball table",
+   0.0,
+   25.0,
+   0.0,
+   7.8
+  ],
+  [
+   "electric kettle vs aquarium filter",
+   0.0,
+   25.0,
+   0.0,
+   8.48
+  ],
+  [
+   "binoculars vs aquarium filter",
+   0.0,
+   25.0,
+   0.0,
+   8.64
+  ],
+  [
+   "blender vs aquarium filter",
+   0.0,
+   24.0,
+   0.0,
+   5.25
+  ],
+  [
+   "aquarium filter vs motion sensor",
+   0.0,
+   24.0,
+   0.0,
+   6.42
+  ],
+  [
+   "golf clubs vs aquarium filter",
+   0.0,
+   24.0,
+   0.0,
+   6.5
+  ],
+  [
+   "aquarium filter vs projector",
+   0.0,
+   24.0,
+   0.0,
+   6.75
+  ],
+  [
+   "aquarium filter vs trumpet",
+   0.0,
+   24.0,
+   0.0,
+   6.88
+  ],
+  [
+   "wok vs aquarium filter",
+   0.0,
+   24.0,
+   0.0,
+   7.54
+  ],
+  [
+   "paddle board vs aquarium filter",
+   0.0,
+   24.0,
+   0.0,
+   8.29
+  ],
+  [
+   "aquarium filter types",
+   0.0,
+   24.0,
+   0.0,
+   29.5
+  ],
+  [
+   "aquarium light calculator",
+   0.0,
+   24.0,
+   0.0,
+   36.83
+  ],
+  [
+   "office chair vs aquarium filter",
+   0.0,
+   23.0,
+   0.0,
+   6.78
+  ],
+  [
+   "stroller vs aquarium filter",
+   0.0,
+   23.0,
+   0.0,
+   7.3
+  ],
+  [
+   "aquarium filter vs indoor grill",
+   0.0,
+   23.0,
+   0.0,
+   7.61
+  ],
+  [
+   "aquarium filter vs binoculars",
+   0.0,
+   23.0,
+   0.0,
+   8.26
+  ],
+  [
+   "high chair vs aquarium filter",
+   0.0,
+   23.0,
+   0.0,
+   8.57
+  ],
+  [
+   "aquarium filter vs modem",
+   0.0,
+   23.0,
+   0.0,
+   9.78
+  ],
+  [
+   "tent vs aquarium filter",
+   0.0,
+   22.0,
+   0.0,
+   5.0
+  ],
+  [
+   "baby swing vs aquarium filter",
+   0.0,
+   22.0,
+   0.0,
+   6.68
+  ],
+  [
+   "aquarium filter vs office chair",
+   0.0,
+   22.0,
+   0.0,
+   6.73
+  ],
+  [
+   "aquarium filter vs fishing rod",
+   0.0,
+   22.0,
+   0.0,
+   7.45
+  ],
+  [
+   "aqua mind",
+   0.0,
+   22.0,
+   0.0,
+   7.95
+  ],
+  [
+   "how to get rid of black beard algae",
+   0.0,
+   22.0,
+   0.0,
+   21.91
+  ],
+  [
+   "aquarium filter vs backpack",
+   0.0,
+   21.0,
+   0.0,
+   3.95
+  ],
+  [
+   "cardinal shrimp care",
+   0.0,
+   21.0,
+   0.0,
+   5.52
+  ],
+  [
+   "aquarium filter vs baby gate",
+   0.0,
+   21.0,
+   0.0,
+   5.9
+  ],
+  [
+   "aquarium filter vs tripod",
+   0.0,
+   21.0,
+   0.0,
+   6.52
+  ],
+  [
+   "dumbbells vs aquarium filter",
+   0.0,
+   21.0,
+   0.0,
+   6.57
+  ],
+  [
+   "lantern vs aquarium filter",
+   0.0,
+   21.0,
+   0.0,
+   7.19
+  ],
+  [
+   "dining table vs aquarium filter",
+   0.0,
+   21.0,
+   0.0,
+   8.86
+  ],
+  [
+   "table lamp vs aquarium filter",
+   0.0,
+   20.0,
+   0.0,
+   5.3
+  ],
+  [
+   "aquarium filter vs bookshelf",
+   0.0,
+   20.0,
+   0.0,
+   5.8
+  ],
+  [
+   "nose trimmer vs aquarium filter",
+   0.0,
+   20.0,
+   0.0,
+   6.85
+  ],
+  [
+   "shoe rack vs aquarium filter",
+   0.0,
+   20.0,
+   0.0,
+   6.85
+  ],
+  [
+   "aquarium filter vs humidifier",
+   0.0,
+   20.0,
+   0.0,
+   7.6
+  ],
+  [
+   "celestial pearl danio",
+   0.0,
+   20.0,
+   0.0,
+   82.2
+  ],
+  [
+   "router vs aquarium filter",
+   0.0,
+   19.0,
+   0.0,
+   3.74
+  ],
+  [
+   "aquarium filter vs pacifier",
+   0.0,
+   19.0,
+   0.0,
+   4.26
+  ],
+  [
+   "foundation vs aquarium filter",
+   0.0,
+   19.0,
+   0.0,
+   4.68
+  ],
+  [
+   "aquarium filter vs canoe",
+   0.0,
+   19.0,
+   0.0,
+   4.79
+  ],
+  [
+   "aquarium filter vs harmonica",
+   0.0,
+   19.0,
+   0.0,
+   5.89
+  ],
+  [
+   "exercise bike vs aquarium filter",
+   0.0,
+   19.0,
+   0.0,
+   6.74
+  ],
+  [
+   "aquarium filter vs badminton set",
+   0.0,
+   19.0,
+   0.0,
+   6.79
+  ],
+  [
+   "aquarium filter vs blinds",
+   0.0,
+   19.0,
+   0.0,
+   7.0
+  ],
+  [
+   "aquarium filter vs keyboard",
+   0.0,
+   19.0,
+   0.0,
+   7.32
+  ],
+  [
+   "aquarium filter vs shoe rack",
+   0.0,
+   19.0,
+   0.0,
+   8.11
+  ],
+  [
+   "aquarium filter vs ping pong table",
+   0.0,
+   19.0,
+   0.0,
+   9.21
+  ],
+  [
+   "stainless steel cookware vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   5.94
+  ],
+  [
+   "hammock vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   6.06
+  ],
+  [
+   "desk lamp vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   6.28
+  ],
+  [
+   "aquarium filter vs curtains",
+   0.0,
+   18.0,
+   0.0,
+   7.22
+  ],
+  [
+   "aquarium filter vs sleeping bag",
+   0.0,
+   18.0,
+   0.0,
+   7.83
+  ],
+  [
+   "aquarium filter vs sous vide",
+   0.0,
+   18.0,
+   0.0,
+   7.89
+  ],
+  [
+   "pillow vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   8.17
+  ],
+  [
+   "aquarium filter vs bed frame",
+   0.0,
+   18.0,
+   0.0,
+   8.33
+  ],
+  [
+   "bar stool vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   8.89
+  ],
+  [
+   "aquarium filter vs non stick pan",
+   0.0,
+   18.0,
+   0.0,
+   9.22
+  ],
+  [
+   "sous vide vs aquarium filter",
+   0.0,
+   18.0,
+   0.0,
+   9.94
+  ],
+  [
+   "pruning shears vs aquarium filter",
+   0.0,
+   17.0,
+   0.0,
+   5.41
+  ],
+  [
+   "aquarium filter vs accordion",
+   0.0,
+   17.0,
+   0.0,
+   6.41
+  ],
+  [
+   "bassinet vs aquarium filter",
+   0.0,
+   17.0,
+   0.0,
+   7.18
+  ],
+  [
+   "punching bag vs aquarium filter",
+   0.0,
+   17.0,
+   0.0,
+   7.29
+  ],
+  [
+   "hair clipper vs aquarium filter",
+   0.0,
+   17.0,
+   0.0,
+   8.18
+  ],
+  [
+   "aquarium filter vs ceiling fan",
+   0.0,
+   17.0,
+   0.0,
+   8.35
+  ],
+  [
+   "aquarium filter vs foam roller",
+   0.0,
+   17.0,
+   0.0,
+   8.47
+  ],
+  [
+   "pressure cooker vs aquarium filter",
+   0.0,
+   17.0,
+   0.0,
+   9.18
+  ],
+  [
+   "aquarium filter vs bicycle",
+   0.0,
+   16.0,
+   0.0,
+   5.75
+  ],
+  [
+   "aquarium filter vs lazy susan",
+   0.0,
+   16.0,
+   0.0,
+   6.44
+  ],
+  [
+   "aquarium filter vs saxophone",
+   0.0,
+   16.0,
+   0.0,
+   7.56
+  ],
+  [
+   "aquarium filter vs paddle board",
+   0.0,
+   16.0,
+   0.0,
+   7.81
+  ],
+  [
+   "futon vs aquarium filter",
+   0.0,
+   16.0,
+   0.0,
+   7.88
+  ],
+  [
+   "aquarium filter vs hedge trimmer",
+   0.0,
+   16.0,
+   0.0,
+   7.94
+  ],
+  [
+   "aquarium filter vs food processor",
+   0.0,
+   16.0,
+   0.0,
+   8.12
+  ],
+  [
+   "aquarium filter vs elliptical",
+   0.0,
+   16.0,
+   0.0,
+   8.38
+  ],
+  [
+   "blinds vs aquarium filter",
+   0.0,
+   16.0,
+   0.0,
+   8.56
+  ],
+  [
+   "aquarium filter vs hockey stick",
+   0.0,
+   16.0,
+   0.0,
+   9.88
+  ],
+  [
+   "backpack vs aquarium filter",
+   0.0,
+   16.0,
+   0.0,
+   10.0
+  ],
+  [
+   "beard trimmer vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   3.07
+  ],
+  [
+   "aquarium filter vs router",
+   0.0,
+   15.0,
+   0.0,
+   5.73
+  ],
+  [
+   "aquarium filter vs kvm switch",
+   0.0,
+   15.0,
+   0.0,
+   6.2
+  ],
+  [
+   "aquarium filter vs fish oil",
+   0.0,
+   15.0,
+   0.0,
+   6.27
+  ],
+  [
+   "tennis racket vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   6.4
+  ],
+  [
+   "carabiner vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   6.53
+  ],
+  [
+   "aquarium filter vs stainless steel cookware",
+   0.0,
+   15.0,
+   0.0,
+   6.6
+  ],
+  [
+   "aquarium filter vs mouse",
+   0.0,
+   15.0,
+   0.0,
+   6.67
+  ],
+  [
+   "aquarium filter vs drum sticks",
+   0.0,
+   15.0,
+   0.0,
+   6.73
+  ],
+  [
+   "aquarium filter vs clarinet",
+   0.0,
+   15.0,
+   0.0,
+   6.87
+  ],
+  [
+   "aquarium filter vs pre workout",
+   0.0,
+   15.0,
+   0.0,
+   7.53
+  ],
+  [
+   "smoker vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   7.53
+  ],
+  [
+   "aquarium filter vs ssd",
+   0.0,
+   15.0,
+   0.0,
+   7.87
+  ],
+  [
+   "aquarium filter vs rice cooker",
+   0.0,
+   15.0,
+   0.0,
+   8.0
+  ],
+  [
+   "trumpet vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   8.2
+  ],
+  [
+   "aquarium filter vs beard trimmer",
+   0.0,
+   15.0,
+   0.0,
+   8.53
+  ],
+  [
+   "mouse vs aquarium filter",
+   0.0,
+   15.0,
+   0.0,
+   9.2
+  ],
+  [
+   "black brush algae",
+   0.0,
+   15.0,
+   0.0,
+   35.33
+  ],
+  [
+   "aquarium filter vs knife sharpener",
+   0.0,
+   14.0,
+   0.0,
+   5.21
+  ],
+  [
+   "knife set vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   5.93
+  ],
+  [
+   "baking sheet vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   6.07
+  ],
+  [
+   "heating pad vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   6.07
+  ],
+  [
+   "aquarium filter vs mascara",
+   0.0,
+   14.0,
+   0.0,
+   6.5
+  ],
+  [
+   "tripod vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   6.5
+  ],
+  [
+   "aquarium filter vs blender",
+   0.0,
+   14.0,
+   0.0,
+   6.79
+  ],
+  [
+   "aquarium filter vs flute",
+   0.0,
+   14.0,
+   0.0,
+   7.0
+  ],
+  [
+   "aquarium filter vs mandolin",
+   0.0,
+   14.0,
+   0.0,
+   7.0
+  ],
+  [
+   "flute vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   7.36
+  ],
+  [
+   "aquarium filter vs desk lamp",
+   0.0,
+   14.0,
+   0.0,
+   7.86
+  ],
+  [
+   "curtains vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   7.93
+  ],
+  [
+   "aquarium filter vs wok",
+   0.0,
+   14.0,
+   0.0,
+   8.5
+  ],
+  [
+   "tea kettle vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs walkie talkie",
+   0.0,
+   14.0,
+   0.0,
+   8.79
+  ],
+  [
+   "aquarium filter vs compost bin",
+   0.0,
+   14.0,
+   0.0,
+   9.0
+  ],
+  [
+   "tablet vs aquarium filter",
+   0.0,
+   14.0,
+   0.0,
+   9.21
+  ],
+  [
+   "aquarium filtration types",
+   0.0,
+   14.0,
+   0.0,
+   25.5
+  ],
+  [
+   "harmonica vs aquarium filter",
+   0.0,
+   13.0,
+   0.0,
+   3.69
+  ],
+  [
+   "aquarium filter vs dresser",
+   0.0,
+   13.0,
+   0.0,
+   4.38
+  ],
+  [
+   "shovel vs aquarium filter",
+   0.0,
+   13.0,
+   0.0,
+   4.92
+  ],
+  [
+   "aquarium filter vs spice rack",
+   0.0,
+   13.0,
+   0.0,
+   5.38
+  ],
+  [
+   "aquarium filter vs chalk bag",
+   0.0,
+   13.0,
+   0.0,
+   6.15
+  ],
+  [
+   "aquarium filter vs drone",
+   0.0,
+   13.0,
+   0.0,
+   6.15
+  ],
+  [
+   "aquarium filter vs drum set",
+   0.0,
+   13.0,
+   0.0,
+   6.46
+  ],
+  [
+   "pool table vs aquarium filter",
+   0.0,
+   13.0,
+   0.0,
+   6.77
+  ],
+  [
+   "aquarium filter vs smart display",
+   0.0,
+   13.0,
+   0.0,
+   7.62
+  ],
+  [
+   "mascara vs aquarium filter",
+   0.0,
+   13.0,
+   0.0,
+   7.69
+  ],
+  [
+   "aquarium filter vs lantern",
+   0.0,
+   13.0,
+   0.0,
+   8.46
+  ],
+  [
+   "aquarium filter vs lunch box",
+   0.0,
+   13.0,
+   0.0,
+   8.46
+  ],
+  [
+   "aquarium filter vs capture card",
+   0.0,
+   13.0,
+   0.0,
+   8.54
+  ],
+  [
+   "kayak vs aquarium filter",
+   0.0,
+   12.0,
+   0.0,
+   5.75
+  ],
+  [
+   "baby carrier vs aquarium filter",
+   0.0,
+   12.0,
+   0.0,
+   5.83
+  ],
+  [
+   "crib vs aquarium filter",
+   0.0,
+   12.0,
+   0.0,
+   6.17
+  ],
+  [
+   "aquarium filter vs crib",
+   0.0,
+   12.0,
+   0.0,
+   6.42
+  ],
+  [
+   "aquarium filter vs knee pads",
+   0.0,
+   12.0,
+   0.0,
+   6.58
+  ],
+  [
+   "aquarium filter vs bread maker",
+   0.0,
+   12.0,
+   0.0,
+   6.67
+  ],
+  [
+   "aquarium filter vs wardrobe",
+   0.0,
+   12.0,
+   0.0,
+   6.75
+  ],
+  [
+   "helmet vs aquarium filter",
+   0.0,
+   12.0,
+   0.0,
+   7.0
+  ],
+  [
+   "aquarium filter vs mirror",
+   0.0,
+   12.0,
+   0.0,
+   7.33
+  ],
+  [
+   "aquarium filter vs hair clipper",
+   0.0,
+   12.0,
+   0.0,
+   7.75
+  ],
+  [
+   "straightener vs aquarium filter",
+   0.0,
+   12.0,
+   0.0,
+   7.83
+  ],
+  [
+   "aquarium filter vs electric shaver",
+   0.0,
+   12.0,
+   0.0,
+   8.25
+  ],
+  [
+   "aquarium filter vs baby carrier",
+   0.0,
+   12.0,
+   0.0,
+   9.25
+  ],
+  [
+   "how often should fish tank water be changed",
+   0.0,
+   12.0,
+   0.0,
+   24.83
+  ],
+  [
+   "types of aquarium filters",
+   0.0,
+   12.0,
+   0.0,
+   25.58
+  ],
+  [
+   "black beard algae treatment",
+   0.0,
+   12.0,
+   0.0,
+   26.0
+  ],
+  [
+   "fu manchu shrimp",
+   0.0,
+   12.0,
+   0.0,
+   63.17
+  ],
+  [
+   "aquarium filter vs floor lamp",
+   0.0,
+   11.0,
+   0.0,
+   4.82
+  ],
+  [
+   "printer vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   5.55
+  ],
+  [
+   "aquarium filter vs turntable",
+   0.0,
+   11.0,
+   0.0,
+   5.91
+  ],
+  [
+   "aquarium filter vs stand mixer",
+   0.0,
+   11.0,
+   0.0,
+   6.36
+  ],
+  [
+   "aquarium filter vs stroller",
+   0.0,
+   11.0,
+   0.0,
+   6.45
+  ],
+  [
+   "hand mixer vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   6.55
+  ],
+  [
+   "stand mixer vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   6.82
+  ],
+  [
+   "mirror vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   6.91
+  ],
+  [
+   "dutch oven vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   7.27
+  ],
+  [
+   "spice rack vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   7.45
+  ],
+  [
+   "knee pads vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   7.55
+  ],
+  [
+   "aquarium filter vs can opener",
+   0.0,
+   11.0,
+   0.0,
+   7.64
+  ],
+  [
+   "cooler vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   7.73
+  ],
+  [
+   "lazy susan vs aquarium filter",
+   0.0,
+   11.0,
+   0.0,
+   8.18
+  ],
+  [
+   "aquarium filter vs nose trimmer",
+   0.0,
+   11.0,
+   0.0,
+   8.36
+  ],
+  [
+   "aquarium filter vs sofa",
+   0.0,
+   11.0,
+   0.0,
+   8.91
+  ],
+  [
+   "how to remove black beard algae",
+   0.0,
+   11.0,
+   0.0,
+   29.45
+  ],
+  [
+   "aquarium filter vs climbing shoes",
+   0.0,
+   10.0,
+   0.0,
+   5.1
+  ],
+  [
+   "chalk bag vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   5.2
+  ],
+  [
+   "banjo vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   5.3
+  ],
+  [
+   "aquarium filter vs tens unit",
+   0.0,
+   10.0,
+   0.0,
+   5.8
+  ],
+  [
+   "music stand vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   5.8
+  ],
+  [
+   "ukulele vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   5.8
+  ],
+  [
+   "aquarium filter vs dac",
+   0.0,
+   10.0,
+   0.0,
+   5.9
+  ],
+  [
+   "mandoline slicer vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   6.2
+  ],
+  [
+   "compost bin vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   6.3
+  ],
+  [
+   "aquarium filter vs coat rack",
+   0.0,
+   10.0,
+   0.0,
+   7.2
+  ],
+  [
+   "aquarium filter vs banjo",
+   0.0,
+   10.0,
+   0.0,
+   7.4
+  ],
+  [
+   "dresser vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   7.4
+  ],
+  [
+   "aquarium filter vs baby swing",
+   0.0,
+   10.0,
+   0.0,
+   7.5
+  ],
+  [
+   "dish rack vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   7.5
+  ],
+  [
+   "ssd vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   8.0
+  ],
+  [
+   "pacifier vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   8.1
+  ],
+  [
+   "aquarium filter vs bassinet",
+   0.0,
+   10.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs futon",
+   0.0,
+   10.0,
+   0.0,
+   8.7
+  ],
+  [
+   "mandolin vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   8.7
+  ],
+  [
+   "microphone vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   9.2
+  ],
+  [
+   "usb hub vs aquarium filter",
+   0.0,
+   10.0,
+   0.0,
+   9.5
+  ],
+  [
+   "aquarium filter vs pull up bar",
+   0.0,
+   10.0,
+   0.0,
+   11.0
+  ],
+  [
+   "bba aquarium",
+   0.0,
+   10.0,
+   0.0,
+   12.6
+  ],
+  [
+   "types of fish tank filters",
+   0.0,
+   10.0,
+   0.0,
+   24.0
+  ],
+  [
+   "anabantoids",
+   0.0,
+   10.0,
+   0.0,
+   76.1
+  ],
+  [
+   "aquarium filter vs exercise bike",
+   0.0,
+   9.0,
+   0.0,
+   3.0
+  ],
+  [
+   "aquarium filter vs monitor arm",
+   0.0,
+   9.0,
+   0.0,
+   5.44
+  ],
+  [
+   "bean bag chair vs aquarium filter",
+   0.0,
+   9.0,
+   0.0,
+   5.89
+  ],
+  [
+   "aquarium filter vs cast iron skillet",
+   0.0,
+   9.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs dumbbells",
+   0.0,
+   9.0,
+   0.0,
+   6.44
+  ],
+  [
+   "aquarium filter vs snorkel set",
+   0.0,
+   9.0,
+   0.0,
+   6.89
+  ],
+  [
+   "dac vs aquarium filter",
+   0.0,
+   9.0,
+   0.0,
+   7.22
+  ],
+  [
+   "aquarium filter vs mandoline slicer",
+   0.0,
+   9.0,
+   0.0,
+   7.44
+  ],
+  [
+   "aquarium filter vs mattress",
+   0.0,
+   9.0,
+   0.0,
+   7.44
+  ],
+  [
+   "aquarium filter vs tennis racket",
+   0.0,
+   9.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs pruning shears",
+   0.0,
+   9.0,
+   0.0,
+   8.56
+  ],
+  [
+   "kvm switch vs aquarium filter",
+   0.0,
+   9.0,
+   0.0,
+   8.67
+  ],
+  [
+   "bicycle vs aquarium filter",
+   0.0,
+   9.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs makeup mirror",
+   0.0,
+   9.0,
+   0.0,
+   9.89
+  ],
+  [
+   "aquarium flow rate calculator",
+   0.0,
+   9.0,
+   0.0,
+   18.0
+  ],
+  [
+   "beard algae",
+   0.0,
+   9.0,
+   0.0,
+   30.44
+  ],
+  [
+   "how often change water aquarium",
+   0.0,
+   9.0,
+   0.0,
+   30.67
+  ],
+  [
+   "black hair algae",
+   0.0,
+   9.0,
+   0.0,
+   32.89
+  ],
+  [
+   "black algae aquarium",
+   0.0,
+   9.0,
+   0.0,
+   38.0
+  ],
+  [
+   "aquafinder",
+   0.0,
+   9.0,
+   0.0,
+   43.67
+  ],
+  [
+   "how to change aquarium water",
+   0.0,
+   9.0,
+   0.0,
+   50.67
+  ],
+  [
+   "danio margaritatus",
+   0.0,
+   9.0,
+   0.0,
+   74.44
+  ],
+  [
+   "aquarium filter vs heating pad",
+   0.0,
+   8.0,
+   0.0,
+   4.5
+  ],
+  [
+   "drum sticks vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   4.62
+  ],
+  [
+   "aquarium filter vs wheelbarrow",
+   0.0,
+   8.0,
+   0.0,
+   5.25
+  ],
+  [
+   "aquarium filter vs drum machine",
+   0.0,
+   8.0,
+   0.0,
+   5.88
+  ],
+  [
+   "sleeping bag vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs foundation",
+   0.0,
+   8.0,
+   0.0,
+   6.5
+  ],
+  [
+   "modem vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   6.88
+  ],
+  [
+   "pendant light vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   6.88
+  ],
+  [
+   "badminton set vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   7.12
+  ],
+  [
+   "aquarium filter vs dutch oven",
+   0.0,
+   8.0,
+   0.0,
+   7.38
+  ],
+  [
+   "aquarium filter vs smoker",
+   0.0,
+   8.0,
+   0.0,
+   7.38
+  ],
+  [
+   "aquarium filter vs curling iron",
+   0.0,
+   8.0,
+   0.0,
+   7.5
+  ],
+  [
+   "baby gate vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   7.5
+  ],
+  [
+   "humidifier vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   7.62
+  ],
+  [
+   "aquarium filter vs diaper pail",
+   0.0,
+   8.0,
+   0.0,
+   8.12
+  ],
+  [
+   "aquarium filter vs camera bag",
+   0.0,
+   8.0,
+   0.0,
+   8.25
+  ],
+  [
+   "aquarium filter vs dehumidifier",
+   0.0,
+   8.0,
+   0.0,
+   8.25
+  ],
+  [
+   "food processor vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   8.25
+  ],
+  [
+   "diaper bag vs aquarium filter",
+   0.0,
+   8.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs ice pack",
+   0.0,
+   8.0,
+   0.0,
+   8.75
+  ],
+  [
+   "aquarium filter vs punching bag",
+   0.0,
+   8.0,
+   0.0,
+   8.75
+  ],
+  [
+   "aquarium filter vs ethernet cable",
+   0.0,
+   8.0,
+   0.0,
+   8.88
+  ],
+  [
+   "aquarium filter vs memory card",
+   0.0,
+   8.0,
+   0.0,
+   9.5
+  ],
+  [
+   "types of fish filters",
+   0.0,
+   8.0,
+   0.0,
+   18.88
+  ],
+  [
+   "black algae in fish tank",
+   0.0,
+   8.0,
+   0.0,
+   19.5
+  ],
+  [
+   "how often fish tank water change",
+   0.0,
+   8.0,
+   0.0,
+   29.88
+  ],
+  [
+   "aquarium calculators",
+   0.0,
+   8.0,
+   0.0,
+   30.0
+  ],
+  [
+   "aquarium black algae",
+   0.0,
+   8.0,
+   0.0,
+   31.88
+  ],
+  [
+   "fish tank filter system types",
+   0.0,
+   8.0,
+   0.0,
+   37.38
+  ],
+  [
+   "planted aquarium light calculator",
+   0.0,
+   8.0,
+   0.0,
+   41.0
+  ],
+  [
+   "arcodiam fish",
+   0.0,
+   8.0,
+   0.0,
+   63.5
+  ],
+  [
+   "wheelbarrow vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   4.43
+  ],
+  [
+   "synthesizer vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   5.0
+  ],
+  [
+   "aquarium filter vs knife set",
+   0.0,
+   7.0,
+   0.0,
+   6.14
+  ],
+  [
+   "aquarium filter vs pool table",
+   0.0,
+   7.0,
+   0.0,
+   6.14
+  ],
+  [
+   "aquarium filter vs baby walker",
+   0.0,
+   7.0,
+   0.0,
+   6.43
+  ],
+  [
+   "aquarium filter vs pillow",
+   0.0,
+   7.0,
+   0.0,
+   6.43
+  ],
+  [
+   "keyboard vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   6.57
+  ],
+  [
+   "microphone stand vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   6.57
+  ],
+  [
+   "diaper pail vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   7.0
+  ],
+  [
+   "elliptical vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   7.14
+  ],
+  [
+   "memory card vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   7.14
+  ],
+  [
+   "aquarium filter vs straightener",
+   0.0,
+   7.0,
+   0.0,
+   8.0
+  ],
+  [
+   "is black beard algae bad",
+   0.0,
+   7.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs diaper bag",
+   0.0,
+   7.0,
+   0.0,
+   8.14
+  ],
+  [
+   "aquarium filter vs ring light",
+   0.0,
+   7.0,
+   0.0,
+   9.86
+  ],
+  [
+   "recliner vs aquarium filter",
+   0.0,
+   7.0,
+   0.0,
+   9.86
+  ],
+  [
+   "which aquatic plant is recognized by its tiny, tube-shaped flowers that \nresemble the letter y?",
+   0.0,
+   7.0,
+   0.0,
+   10.14
+  ],
+  [
+   "black beard algae causes",
+   0.0,
+   7.0,
+   0.0,
+   25.0
+  ],
+  [
+   "black algae in aquarium",
+   0.0,
+   7.0,
+   0.0,
+   33.43
+  ],
+  [
+   "fish tank filter types",
+   0.0,
+   7.0,
+   0.0,
+   37.29
+  ],
+  [
+   "endlicheri bichir",
+   0.0,
+   7.0,
+   0.0,
+   38.0
+  ],
+  [
+   "blue bolt shrimp",
+   0.0,
+   7.0,
+   0.0,
+   87.86
+  ],
+  [
+   "accordion vs aquarium filter",
+   0.0,
+   6.0,
+   0.0,
+   2.33
+  ],
+  [
+   "trash can vs aquarium filter",
+   0.0,
+   6.0,
+   0.0,
+   2.67
+  ],
+  [
+   "aquarium filter vs hand mixer",
+   0.0,
+   6.0,
+   0.0,
+   3.83
+  ],
+  [
+   "aquarium filter vs ankle brace",
+   0.0,
+   6.0,
+   0.0,
+   4.67
+  ],
+  [
+   "aquarium filter vs microphone stand",
+   0.0,
+   6.0,
+   0.0,
+   5.0
+  ],
+  [
+   "aquarium filter vs cat litter",
+   0.0,
+   6.0,
+   0.0,
+   7.0
+  ],
+  [
+   "deep blue bolt shrimp",
+   0.0,
+   6.0,
+   0.0,
+   7.17
+  ],
+  [
+   "violin vs aquarium filter",
+   0.0,
+   6.0,
+   0.0,
+   7.33
+  ],
+  [
+   "aquarium filter vs knee brace",
+   0.0,
+   6.0,
+   0.0,
+   7.5
+  ],
+  [
+   "aquarium filter vs baking sheet",
+   0.0,
+   6.0,
+   0.0,
+   7.67
+  ],
+  [
+   "aquarium filter vs flight stick",
+   0.0,
+   6.0,
+   0.0,
+   7.67
+  ],
+  [
+   "aquarium filter vs hammock",
+   0.0,
+   6.0,
+   0.0,
+   7.83
+  ],
+  [
+   "aquarium filter vs bean bag chair",
+   0.0,
+   6.0,
+   0.0,
+   8.17
+  ],
+  [
+   "aquarium filter vs pressure cooker",
+   0.0,
+   6.0,
+   0.0,
+   8.33
+  ],
+  [
+   "cb radio vs aquarium filter",
+   0.0,
+   6.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs climbing harness",
+   0.0,
+   6.0,
+   0.0,
+   8.67
+  ],
+  [
+   "aquarium filter vs electric kettle",
+   0.0,
+   6.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs lacrosse stick",
+   0.0,
+   6.0,
+   0.0,
+   9.33
+  ],
+  [
+   "aquarium filter vs garden gloves",
+   0.0,
+   6.0,
+   0.0,
+   9.67
+  ],
+  [
+   "aquarium filter vs rowing machine",
+   0.0,
+   6.0,
+   0.0,
+   9.83
+  ],
+  [
+   "aquarium filter vs high chair",
+   0.0,
+   6.0,
+   0.0,
+   10.17
+  ],
+  [
+   "maxima clam",
+   0.0,
+   6.0,
+   0.0,
+   23.83
+  ],
+  [
+   "bba algae",
+   0.0,
+   6.0,
+   0.0,
+   27.67
+  ],
+  [
+   "what eats black beard algae",
+   0.0,
+   6.0,
+   0.0,
+   28.17
+  ],
+  [
+   "black beard algae removal",
+   0.0,
+   6.0,
+   0.0,
+   33.5
+  ],
+  [
+   "types of aquarium filter",
+   0.0,
+   6.0,
+   0.0,
+   35.17
+  ],
+  [
+   "aquarium lighting calculator",
+   0.0,
+   6.0,
+   0.0,
+   39.33
+  ],
+  [
+   "fish keepers guide",
+   0.0,
+   6.0,
+   0.0,
+   52.33
+  ],
+  [
+   "how to change water in fish tank",
+   0.0,
+   6.0,
+   0.0,
+   53.67
+  ],
+  [
+   "green terror",
+   0.0,
+   6.0,
+   0.0,
+   54.83
+  ],
+  [
+   "bristlenose pleco",
+   0.0,
+   6.0,
+   0.0,
+   55.83
+  ],
+  [
+   "zebra cichlid",
+   0.0,
+   6.0,
+   0.0,
+   68.0
+  ],
+  [
+   "chainsaw vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   4.4
+  ],
+  [
+   "end table vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   4.6
+  ],
+  [
+   "lawn mower vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   4.8
+  ],
+  [
+   "cast iron skillet vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   5.0
+  ],
+  [
+   "knee brace vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   5.0
+  ],
+  [
+   "aquarium filter vs chainsaw",
+   0.0,
+   5.0,
+   0.0,
+   5.2
+  ],
+  [
+   "aquarium filter vs panini press",
+   0.0,
+   5.0,
+   0.0,
+   5.4
+  ],
+  [
+   "suitcase vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   5.6
+  ],
+  [
+   "makeup mirror vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   6.4
+  ],
+  [
+   "turntable vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   6.4
+  ],
+  [
+   "aquarium filter vs paper towel holder",
+   0.0,
+   5.0,
+   0.0,
+   6.8
+  ],
+  [
+   "cutting board vs aquarium filter",
+   0.0,
+   5.0,
+   0.0,
+   7.6
+  ],
+  [
+   "aquarium filter vs cutting board",
+   0.0,
+   5.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs griddle",
+   0.0,
+   5.0,
+   0.0,
+   8.6
+  ],
+  [
+   "jantic fish",
+   0.0,
+   5.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs kettlebell",
+   0.0,
+   5.0,
+   0.0,
+   9.2
+  ],
+  [
+   "aquarium filter vs tea kettle",
+   0.0,
+   5.0,
+   0.0,
+   9.6
+  ],
+  [
+   "caridina",
+   0.0,
+   5.0,
+   0.0,
+   10.2
+  ],
+  [
+   "aquarium blog",
+   0.0,
+   5.0,
+   0.0,
+   13.6
+  ],
+  [
+   "blue bolt shrimp care",
+   0.0,
+   5.0,
+   0.0,
+   16.4
+  ],
+  [
+   "when to change fish tank water",
+   0.0,
+   5.0,
+   0.0,
+   26.8
+  ],
+  [
+   "different types of aquarium filters",
+   0.0,
+   5.0,
+   0.0,
+   27.8
+  ],
+  [
+   "fish information website",
+   0.0,
+   5.0,
+   0.0,
+   28.4
+  ],
+  [
+   "what causes black beard algae",
+   0.0,
+   5.0,
+   0.0,
+   30.6
+  ],
+  [
+   "black beard algae aquarium",
+   0.0,
+   5.0,
+   0.0,
+   32.2
+  ],
+  [
+   "spotted snakehead",
+   0.0,
+   5.0,
+   0.0,
+   33.0
+  ],
+  [
+   "filter types aquarium",
+   0.0,
+   5.0,
+   0.0,
+   42.4
+  ],
+  [
+   "climbing harness vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   3.5
+  ],
+  [
+   "aquatic plant database",
+   0.0,
+   4.0,
+   0.0,
+   5.0
+  ],
+  [
+   "aquarium filter vs suitcase",
+   0.0,
+   4.0,
+   0.0,
+   5.5
+  ],
+  [
+   "aquarium filter vs pizza oven",
+   0.0,
+   4.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs smart lock",
+   0.0,
+   4.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs pendant light",
+   0.0,
+   4.0,
+   0.0,
+   6.5
+  ],
+  [
+   "aquarium filter vs treadmill",
+   0.0,
+   4.0,
+   0.0,
+   6.5
+  ],
+  [
+   "drone vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   6.5
+  ],
+  [
+   "saxophone vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   6.5
+  ],
+  [
+   "aquarium filter vs music stand",
+   0.0,
+   4.0,
+   0.0,
+   7.25
+  ],
+  [
+   "aquarium filter vs resistance bands",
+   0.0,
+   4.0,
+   0.0,
+   7.75
+  ],
+  [
+   "garden gloves vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   7.75
+  ],
+  [
+   "aquarium filter vs docking station",
+   0.0,
+   4.0,
+   0.0,
+   8.0
+  ],
+  [
+   "changing table vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   8.25
+  ],
+  [
+   "aquarium filter vs end table",
+   0.0,
+   4.0,
+   0.0,
+   8.5
+  ],
+  [
+   "my leisure time aquatic plants list",
+   0.0,
+   4.0,
+   0.0,
+   8.75
+  ],
+  [
+   "aquarium filter vs mechanical keyboard",
+   0.0,
+   4.0,
+   0.0,
+   9.0
+  ],
+  [
+   "fish oil vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   9.25
+  ],
+  [
+   "aquarium filter vs surge protector",
+   0.0,
+   4.0,
+   0.0,
+   9.75
+  ],
+  [
+   "aquarium filter vs creatine",
+   0.0,
+   4.0,
+   0.0,
+   10.5
+  ],
+  [
+   "aquarium filter vs mma gloves",
+   0.0,
+   4.0,
+   0.0,
+   10.5
+  ],
+  [
+   "aquarium filter vs ukulele",
+   0.0,
+   4.0,
+   0.0,
+   10.5
+  ],
+  [
+   "bed frame vs aquarium filter",
+   0.0,
+   4.0,
+   0.0,
+   10.5
+  ],
+  [
+   "aquarium filter vs waffle maker",
+   0.0,
+   4.0,
+   0.0,
+   10.75
+  ],
+  [
+   "aquarium black beard algae",
+   0.0,
+   4.0,
+   0.0,
+   11.0
+  ],
+  [
+   "aquarium pump calculator",
+   0.0,
+   4.0,
+   0.0,
+   22.0
+  ],
+  [
+   "how to treat black beard algae",
+   0.0,
+   4.0,
+   0.0,
+   24.25
+  ],
+  [
+   "licorice gourami",
+   0.0,
+   4.0,
+   0.0,
+   28.5
+  ],
+  [
+   "how often to change water in fish tank",
+   0.0,
+   4.0,
+   0.0,
+   31.75
+  ],
+  [
+   "getting rid of black beard algae",
+   0.0,
+   4.0,
+   0.0,
+   32.0
+  ],
+  [
+   "bbadies",
+   0.0,
+   4.0,
+   0.0,
+   33.0
+  ],
+  [
+   "aquarium checklist",
+   0.0,
+   4.0,
+   0.0,
+   41.0
+  ],
+  [
+   "fish tank water parameters chart",
+   0.0,
+   4.0,
+   0.0,
+   47.5
+  ],
+  [
+   "bogor moss",
+   0.0,
+   4.0,
+   0.0,
+   48.0
+  ],
+  [
+   "tridacna maxima",
+   0.0,
+   4.0,
+   0.0,
+   51.75
+  ],
+  [
+   "how to change fish tank water",
+   0.0,
+   4.0,
+   0.0,
+   57.0
+  ],
+  [
+   "pogostemon helferi",
+   0.0,
+   4.0,
+   0.0,
+   58.0
+  ],
+  [
+   "heteromysis hornimani",
+   0.0,
+   4.0,
+   0.0,
+   70.5
+  ],
+  [
+   "canoe vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   2.33
+  ],
+  [
+   "how to compare hang-on-back vs canister filters for small-to-medium tanks?",
+   0.0,
+   3.0,
+   0.0,
+   2.67
+  ],
+  [
+   "patio furniture vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   2.67
+  ],
+  [
+   "foam roller vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   3.33
+  ],
+  [
+   "aquarium filter vs chandelier",
+   0.0,
+   3.0,
+   0.0,
+   4.0
+  ],
+  [
+   "aquarium filter vs skateboard",
+   0.0,
+   3.0,
+   0.0,
+   4.0
+  ],
+  [
+   "rice cooker vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   4.0
+  ],
+  [
+   "curling iron vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   4.33
+  ],
+  [
+   "food scale vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   4.33
+  ],
+  [
+   "skateboard vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   4.33
+  ],
+  [
+   "sofa vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   4.33
+  ],
+  [
+   "aquarium filter vs metronome",
+   0.0,
+   3.0,
+   0.0,
+   5.33
+  ],
+  [
+   "bba algae causes",
+   0.0,
+   3.0,
+   0.0,
+   5.33
+  ],
+  [
+   "aquarium filter vs ham radio",
+   0.0,
+   3.0,
+   0.0,
+   5.67
+  ],
+  [
+   "aquarium filter vs portable projector",
+   0.0,
+   3.0,
+   0.0,
+   5.67
+  ],
+  [
+   "bread maker vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   5.67
+  ],
+  [
+   "smart lock vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   5.67
+  ],
+  [
+   "aquarium filter vs medicine ball",
+   0.0,
+   3.0,
+   0.0,
+   6.0
+  ],
+  [
+   "cat litter vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   6.0
+  ],
+  [
+   "white noise machine vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   6.0
+  ],
+  [
+   "climbing shoes vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   6.33
+  ],
+  [
+   "aquarium filter vs nas drive",
+   0.0,
+   3.0,
+   0.0,
+   6.67
+  ],
+  [
+   "coat rack vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   6.67
+  ],
+  [
+   "aquarium filter vs immersion blender",
+   0.0,
+   3.0,
+   0.0,
+   7.0
+  ],
+  [
+   "aqua finder",
+   0.0,
+   3.0,
+   0.0,
+   7.33
+  ],
+  [
+   "aquarium filter vs dish rack",
+   0.0,
+   3.0,
+   0.0,
+   7.67
+  ],
+  [
+   "aquarium filter vs trash can",
+   0.0,
+   3.0,
+   0.0,
+   7.67
+  ],
+  [
+   "aquarium filter vs weighted blanket",
+   0.0,
+   3.0,
+   0.0,
+   7.67
+  ],
+  [
+   "aquarium filter vs racing wheel",
+   0.0,
+   3.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs storage containers",
+   0.0,
+   3.0,
+   0.0,
+   9.0
+  ],
+  [
+   "griddle vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs digital photo frame",
+   0.0,
+   3.0,
+   0.0,
+   9.67
+  ],
+  [
+   "electric shaver vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   10.0
+  ],
+  [
+   "aquarium filter vs hiking boots",
+   0.0,
+   3.0,
+   0.0,
+   10.33
+  ],
+  [
+   "aquarium filter vs microphone",
+   0.0,
+   3.0,
+   0.0,
+   10.33
+  ],
+  [
+   "pet carrier vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   10.33
+  ],
+  [
+   "what is the best treatment for black beard algae?",
+   0.0,
+   3.0,
+   0.0,
+   10.33
+  ],
+  [
+   "resistance bands vs aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   13.67
+  ],
+  [
+   "חישוב נפח אקווריום",
+   0.0,
+   3.0,
+   0.0,
+   21.0
+  ],
+  [
+   "how does black beard algae start",
+   0.0,
+   3.0,
+   0.0,
+   23.33
+  ],
+  [
+   "filter floss",
+   0.0,
+   3.0,
+   0.0,
+   25.33
+  ],
+  [
+   "black beard algea",
+   0.0,
+   3.0,
+   0.0,
+   32.0
+  ],
+  [
+   "aquarium algae",
+   0.0,
+   3.0,
+   0.0,
+   32.33
+  ],
+  [
+   "is black beard algae harmful to fish",
+   0.0,
+   3.0,
+   0.0,
+   32.33
+  ],
+  [
+   "type of aquarium filter",
+   0.0,
+   3.0,
+   0.0,
+   32.67
+  ],
+  [
+   "black beard algae in aquarium",
+   0.0,
+   3.0,
+   0.0,
+   35.0
+  ],
+  [
+   "aqua calculator",
+   0.0,
+   3.0,
+   0.0,
+   36.67
+  ],
+  [
+   "aquarium filters types",
+   0.0,
+   3.0,
+   0.0,
+   37.67
+  ],
+  [
+   "bristlenose plecostomus",
+   0.0,
+   3.0,
+   0.0,
+   37.67
+  ],
+  [
+   "types of filter for aquarium",
+   0.0,
+   3.0,
+   0.0,
+   42.67
+  ],
+  [
+   "aquarium general hardness",
+   0.0,
+   3.0,
+   0.0,
+   49.0
+  ],
+  [
+   "blackbeard algae in fish tank",
+   0.0,
+   3.0,
+   0.0,
+   51.33
+  ],
+  [
+   "how to change the water in a fish tank",
+   0.0,
+   3.0,
+   0.0,
+   52.0
+  ],
+  [
+   "aquarium care for beginners",
+   0.0,
+   3.0,
+   0.0,
+   55.67
+  ],
+  [
+   "green terror cichlid",
+   0.0,
+   3.0,
+   0.0,
+   62.67
+  ],
+  [
+   "bristlenose",
+   0.0,
+   3.0,
+   0.0,
+   64.67
+  ],
+  [
+   "tropheus duboisi",
+   0.0,
+   3.0,
+   0.0,
+   65.0
+  ],
+  [
+   "aquarium water change",
+   0.0,
+   3.0,
+   0.0,
+   66.0
+  ],
+  [
+   "pseudotropheus zebra",
+   0.0,
+   3.0,
+   0.0,
+   66.67
+  ],
+  [
+   "rotala rotundifolia",
+   0.0,
+   3.0,
+   0.0,
+   67.67
+  ],
+  [
+   "centropyge bispinosa",
+   0.0,
+   3.0,
+   0.0,
+   71.0
+  ],
+  [
+   "vampire shrimp",
+   0.0,
+   3.0,
+   0.0,
+   73.0
+  ],
+  [
+   "bolbitis heudelotii",
+   0.0,
+   3.0,
+   0.0,
+   74.33
+  ],
+  [
+   "pearl danio",
+   0.0,
+   3.0,
+   0.0,
+   77.0
+  ],
+  [
+   "pajama cardinal fish",
+   0.0,
+   3.0,
+   0.0,
+   77.67
+  ],
+  [
+   "asian watermoss",
+   0.0,
+   3.0,
+   0.0,
+   87.0
+  ],
+  [
+   "aquarium filter vs coffee table",
+   0.0,
+   2.0,
+   0.0,
+   1.0
+  ],
+  [
+   "aquarium filter vs serum",
+   0.0,
+   2.0,
+   0.0,
+   1.0
+  ],
+  [
+   "docking station vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   1.0
+  ],
+  [
+   "what is the difference between cheap and expensive fish tank filters",
+   0.0,
+   2.0,
+   0.0,
+   1.0
+  ],
+  [
+   "kettlebell vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   2.0
+  ],
+  [
+   "lunch box vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   2.5
+  ],
+  [
+   "walkie talkie vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   3.0
+  ],
+  [
+   "aquarium filter vs usb hub",
+   0.0,
+   2.0,
+   0.0,
+   4.5
+  ],
+  [
+   "aquarium filter vs eye cream",
+   0.0,
+   2.0,
+   0.0,
+   5.5
+  ],
+  [
+   "immersion blender vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   5.5
+  ],
+  [
+   "what is the best type of filter for an aquarium?",
+   0.0,
+   2.0,
+   0.0,
+   5.5
+  ],
+  [
+   "aquarium filter vs french press",
+   0.0,
+   2.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs tablet",
+   0.0,
+   2.0,
+   0.0,
+   6.0
+  ],
+  [
+   "bolbitis heudelotii care",
+   0.0,
+   2.0,
+   0.0,
+   6.0
+  ],
+  [
+   "guitar pedal vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs fish tank",
+   0.0,
+   2.0,
+   0.0,
+   6.5
+  ],
+  [
+   "aqu@mind",
+   0.0,
+   2.0,
+   0.0,
+   7.0
+  ],
+  [
+   "outdoor grill vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   7.5
+  ],
+  [
+   "starfish invertebrate",
+   0.0,
+   2.0,
+   0.0,
+   7.5
+  ],
+  [
+   "tinfoil barb",
+   0.0,
+   2.0,
+   0.0,
+   7.5
+  ],
+  [
+   "aquarium filter vs instant pot",
+   0.0,
+   2.0,
+   0.0,
+   8.0
+  ],
+  [
+   "motion sensor vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs air mattress",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs cb radio",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs garage door opener",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium filter vs lipstick",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "aquarium fish",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "baby blanket vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "planted tank",
+   0.0,
+   2.0,
+   0.0,
+   8.5
+  ],
+  [
+   "monitor arm vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   9.0
+  ],
+  [
+   "black beard algae remover",
+   0.0,
+   2.0,
+   0.0,
+   9.5
+  ],
+  [
+   "what causes bba",
+   0.0,
+   2.0,
+   0.0,
+   9.5
+  ],
+  [
+   "aquarium filter vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   10.0
+  ],
+  [
+   "is black beard algae harmful?",
+   0.0,
+   2.0,
+   0.0,
+   10.0
+  ],
+  [
+   "paper towel holder vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   10.0
+  ],
+  [
+   "safest aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   10.0
+  ],
+  [
+   "staghorn algae vs black beard algae",
+   0.0,
+   2.0,
+   0.0,
+   10.0
+  ],
+  [
+   "removing black beard algae",
+   0.0,
+   2.0,
+   0.0,
+   10.5
+  ],
+  [
+   "can opener vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   11.0
+  ],
+  [
+   "hang on back vs canister vs sponge filter free",
+   0.0,
+   2.0,
+   0.0,
+   11.0
+  ],
+  [
+   "lacrosse stick vs aquarium filter",
+   0.0,
+   2.0,
+   0.0,
+   11.0
+  ],
+  [
+   "aquarium filter comparison",
+   0.0,
+   2.0,
+   0.0,
+   12.0
+  ],
+  [
+   "aquarium filter vs cooler",
+   0.0,
+   2.0,
+   0.0,
+   15.5
+  ],
+  [
+   "bba in aquarium",
+   0.0,
+   2.0,
+   0.0,
+   15.5
+  ],
+  [
+   "how to prevent black beard algae",
+   0.0,
+   2.0,
+   0.0,
+   18.5
+  ],
+  [
+   "pajama cardinalfish diet",
+   0.0,
+   2.0,
+   0.0,
+   19.5
+  ],
+  [
+   "black beard algae is it bad",
+   0.0,
+   2.0,
+   0.0,
+   20.0
+  ],
+  [
+   "aquarium filter flow rate calculator",
+   0.0,
+   2.0,
+   0.0,
+   20.5
+  ],
+  [
+   "how to eliminate black beard algae",
+   0.0,
+   2.0,
+   0.0,
+   23.0
+  ],
+  [
+   "aquarium black algae on plants",
+   0.0,
+   2.0,
+   0.0,
+   24.5
+  ],
+  [
+   "what equipment do i need for aquarium",
+   0.0,
+   2.0,
+   0.0,
+   24.5
+  ],
+  [
+   "what causes black algae in aquarium",
+   0.0,
+   2.0,
+   0.0,
+   25.5
+  ],
+  [
+   "how often to change aquarium water",
+   0.0,
+   2.0,
+   0.0,
+   29.0
+  ],
+  [
+   "how often do you change water in fish tank",
+   0.0,
+   2.0,
+   0.0,
+   29.5
+  ],
+  [
+   "how often to change water in fish tank with filter",
+   0.0,
+   2.0,
+   0.0,
+   30.0
+  ],
+  [
+   "how often change aquarium water",
+   0.0,
+   2.0,
+   0.0,
+   30.5
+  ],
+  [
+   "red beard algae",
+   0.0,
+   2.0,
+   0.0,
+   30.5
+  ],
+  [
+   "green beard algae",
+   0.0,
+   2.0,
+   0.0,
+   31.5
+  ],
+  [
+   "blackbeard algae",
+   0.0,
+   2.0,
+   0.0,
+   32.0
+  ],
+  [
+   "aquarium water change frequency",
+   0.0,
+   2.0,
+   0.0,
+   32.5
+  ],
+  [
+   "fish tank water change how often",
+   0.0,
+   2.0,
+   0.0,
+   32.5
+  ],
+  [
+   "aquarium supplies checklist",
+   0.0,
+   2.0,
+   0.0,
+   33.0
+  ],
+  [
+   "how often should i change aquarium water",
+   0.0,
+   2.0,
+   0.0,
+   33.0
+  ],
+  [
+   "how often should you change your aquarium water",
+   0.0,
+   2.0,
+   0.0,
+   33.0
+  ],
+  [
+   "how often do you change fish tank water",
+   0.0,
+   2.0,
+   0.0,
+   34.0
+  ],
+  [
+   "aquarium ammonia cycle",
+   0.0,
+   2.0,
+   0.0,
+   34.5
+  ],
+  [
+   "aquarium supply list",
+   0.0,
+   2.0,
+   0.0,
+   34.5
+  ],
+  [
+   "how often should i change my aquarium water",
+   0.0,
+   2.0,
+   0.0,
+   34.5
+  ],
+  [
+   "aquarium minerals",
+   0.0,
+   2.0,
+   0.0,
+   35.5
+  ],
+  [
+   "does black beard algae harm fish",
+   0.0,
+   2.0,
+   0.0,
+   38.0
+  ],
+  [
+   "how to change water in fish tank without killing fish",
+   0.0,
+   2.0,
+   0.0,
+   38.5
+  ],
+  [
+   "מחשבון כמות דגים באקווריום",
+   0.0,
+   2.0,
+   0.0,
+   38.5
+  ],
+  [
+   "aquarium black beard algae treatment",
+   0.0,
+   2.0,
+   0.0,
+   39.5
+  ],
+  [
+   "fish tank filtration types",
+   0.0,
+   2.0,
+   0.0,
+   40.0
+  ],
+  [
+   "different types of fish tank filters",
+   0.0,
+   2.0,
+   0.0,
+   41.5
+  ],
+  [
+   "green terror fish",
+   0.0,
+   2.0,
+   0.0,
+   42.0
+  ],
+  [
+   "pandamonninen",
+   0.0,
+   2.0,
+   0.0,
+   44.0
+  ],
+  [
+   "fish that look like dolphins",
+   0.0,
+   2.0,
+   0.0,
+   45.0
+  ],
+  [
+   "rotala butterfly calculator",
+   0.0,
+   2.0,
+   0.0,
+   45.5
+  ],
+  [
+   "bristlenose fish",
+   0.0,
+   2.0,
+   0.0,
+   46.0
+  ],
+  [
+   "pseudotropheus zebra cichlid",
+   0.0,
+   2.0,
+   0.0,
+   47.5
+  ],
+  [
+   "fish tank problems",
+   0.0,
+   2.0,
+   0.0,
+   51.0
+  ],
+  [
+   "how to do a water change",
+   0.0,
+   2.0,
+   0.0,
+   53.0
+  ],
+  [
+   "chameleon fish",
+   0.0,
+   2.0,
+   0.0,
+   55.0
+  ],
+  [
+   "ancistrus pleco",
+   0.0,
+   2.0,
+   0.0,
+   55.5
+  ],
+  [
+   "changing fish water",
+   0.0,
+   2.0,
+   0.0,
+   57.5
+  ],
+  [
+   "how to fish tank water change",
+   0.0,
+   2.0,
+   0.0,
+   59.0
+  ],
+  [
+   "zebra mbuna",
+   0.0,
+   2.0,
+   0.0,
+   60.0
+  ],
+  [
+   "fish care for beginners",
+   0.0,
+   2.0,
+   0.0,
+   61.0
+  ],
+  [
+   "how to change the fish tank water",
+   0.0,
+   2.0,
+   0.0,
+   62.5
+  ],
+  [
+   "tropical fish diseases white spot",
+   0.0,
+   2.0,
+   0.0,
+   62.5
+  ],
+  [
+   "anabantoidei species",
+   0.0,
+   2.0,
+   0.0,
+   63.0
+  ],
+  [
+   "bee shrimp",
+   0.0,
+   2.0,
+   0.0,
+   66.0
+  ],
+  [
+   "kh in aquarium",
+   0.0,
+   2.0,
+   0.0,
+   67.0
+  ],
+  [
+   "entacmaea quadricolor",
+   0.0,
+   2.0,
+   0.0,
+   67.5
+  ],
+  [
+   "mimagoniates microlepis",
+   0.0,
+   2.0,
+   0.0,
+   68.5
+  ],
+  [
+   "zebra cichlids",
+   0.0,
+   2.0,
+   0.0,
+   71.0
+  ],
+  [
+   "aquarium guide",
+   0.0,
+   2.0,
+   0.0,
+   75.0
+  ],
+  [
+   "ammannia pedicellata",
+   0.0,
+   2.0,
+   0.0,
+   77.0
+  ],
+  [
+   "how to change tank water",
+   0.0,
+   2.0,
+   0.0,
+   77.0
+  ],
+  [
+   "cardinal pajama fish",
+   0.0,
+   2.0,
+   0.0,
+   79.0
+  ],
+  [
+   "celestial pearl danios",
+   0.0,
+   2.0,
+   0.0,
+   84.0
+  ],
+  [
+   "aquarium filter for homeowners",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "aquariumlesson.com alternatives",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "arapaima",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "best aquarium filter for writers",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "black beard algae eaters",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "fish tank information",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "lóc nóng",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "projector vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "snow blower vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "surge protector vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "what is the best filtration system for fish tanks?",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "aquarium filter vs lawn mower",
+   0.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  [
+   "congo dwarf cichlid",
+   0.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  [
+   "difference between fish tank and coffee maker",
+   0.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  [
+   "how to lower tds in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  [
+   "aquarium filter vs camping stove",
+   0.0,
+   1.0,
+   0.0,
+   3.0
+  ],
+  [
+   "beginner aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   4.0
+  ],
+  [
+   "kim yaptı",
+   0.0,
+   1.0,
+   0.0,
+   4.0
+  ],
+  [
+   "yes",
+   0.0,
+   1.0,
+   0.0,
+   4.0
+  ],
+  [
+   "difference between coffee maker and fish tank",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "nas drive vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "panini press vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "sites on google",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "treadmill vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "which filter is best for aquarium",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "60 liters",
+   0.0,
+   1.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter pros and cons",
+   0.0,
+   1.0,
+   0.0,
+   6.0
+  ],
+  [
+   "cajon vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   6.0
+  ],
+  [
+   "ja",
+   0.0,
+   1.0,
+   0.0,
+   6.0
+  ],
+  [
+   "aquarium filter vs wrist brace",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "earbuds vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "hob filter",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "instant pot vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "medicine ball vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "nitrogen cycle explained simple",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "ricordia mushroom",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "spotted snakehead fish",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "what features matter most in fish tank filters",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "y otras opciones",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "aquarium filter vs cello",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquarium filter vs peeler",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "ethernet cable vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "how to choose the right water parameters for my fish?",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "mf aquatic plants",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "pizza oven vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "tens unit vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "aquaminds",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs automatic feeder",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs cd player",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs dart board",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs white noise machine",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "aquarium filter vs wrestling shoes",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "coffee maker vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "difference between fish tank and hair dryer",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "pre workout vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "pull up bar vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "table acropora",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "thunderbolt hub vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "what is kh in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "480 gallons",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "aquarium bba",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "aquarium filter vs camera",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "aquarium filter vs fire pit",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "baby walker vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "caridina dennerli",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "charcoal grill vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "dart board vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "electric guitar vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "portable ac vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "shrimp mineral",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "storage containers vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "what aquarium plant is this",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "wrist brace vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "这是什么 说出具体的实体名称并尽量提供出处",
+   0.0,
+   1.0,
+   0.0,
+   10.0
+  ],
+  [
+   "aquarium filter vs baseball glove",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "aquarium filter vs multivitamin",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "aquarium filter vs pulse oximeter",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "aquarium filter vs smart thermostat",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "are fish tank filters worth buying",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "black hair algae treatment",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "ceiling fan vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "creatine vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "how to choose between fish tank filters",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "ice pack vs aquarium filter",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "kill black beard algae",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "niche fish species",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "what causes bba in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "black beard algae remover aquarium",
+   0.0,
+   1.0,
+   0.0,
+   12.0
+  ],
+  [
+   "aquarium black hair algae",
+   0.0,
+   1.0,
+   0.0,
+   13.0
+  ],
+  [
+   "arapaima gigas",
+   0.0,
+   1.0,
+   0.0,
+   13.0
+  ],
+  [
+   "malaysian red plant",
+   0.0,
+   1.0,
+   0.0,
+   14.0
+  ],
+  [
+   "is bba bad for fish",
+   0.0,
+   1.0,
+   0.0,
+   16.0
+  ],
+  [
+   "small fish with big fins",
+   0.0,
+   1.0,
+   0.0,
+   16.0
+  ],
+  [
+   "pajama cardinalfish migration",
+   0.0,
+   1.0,
+   0.0,
+   17.0
+  ],
+  [
+   "black brush algae aquarium",
+   0.0,
+   1.0,
+   0.0,
+   18.0
+  ],
+  [
+   "oscar fish for sale",
+   0.0,
+   1.0,
+   0.0,
+   18.0
+  ],
+  [
+   "bba with",
+   0.0,
+   1.0,
+   0.0,
+   21.0
+  ],
+  [
+   "homunculus fish",
+   0.0,
+   1.0,
+   0.0,
+   21.0
+  ],
+  [
+   "uv aquarium filter pros and cons",
+   0.0,
+   1.0,
+   0.0,
+   22.0
+  ],
+  [
+   "black beard algae eater",
+   0.0,
+   1.0,
+   0.0,
+   23.0
+  ],
+  [
+   "how often should i change my fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   23.0
+  ],
+  [
+   "nitrogen cycle in water",
+   0.0,
+   1.0,
+   0.0,
+   23.0
+  ],
+  [
+   "iwagumi aquascape",
+   0.0,
+   1.0,
+   0.0,
+   24.0
+  ],
+  [
+   "alga bba",
+   0.0,
+   1.0,
+   0.0,
+   25.0
+  ],
+  [
+   "aquarium database",
+   0.0,
+   1.0,
+   0.0,
+   25.0
+  ],
+  [
+   "fish tank water change frequency",
+   0.0,
+   1.0,
+   0.0,
+   25.0
+  ],
+  [
+   "how often do you change water in a fish tank",
+   0.0,
+   1.0,
+   0.0,
+   25.0
+  ],
+  [
+   "how often to change water in a fish tank",
+   0.0,
+   1.0,
+   0.0,
+   25.0
+  ],
+  [
+   "aquarium water change schedule",
+   0.0,
+   1.0,
+   0.0,
+   26.0
+  ],
+  [
+   "canister filter vs sponge filter",
+   0.0,
+   1.0,
+   0.0,
+   26.0
+  ],
+  [
+   "how often change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   26.0
+  ],
+  [
+   "how much water to change in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   27.0
+  ],
+  [
+   "what is kh",
+   0.0,
+   1.0,
+   0.0,
+   27.0
+  ],
+  [
+   "gh water test meaning",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how much water to change in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how often change fish water",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how often should a fish tank water be changed",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how to get rid of bba algae",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how to remove green spot algae",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "internal filter vs sponge filter",
+   0.0,
+   1.0,
+   0.0,
+   28.0
+  ],
+  [
+   "how often should you change water in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   29.0
+  ],
+  [
+   "40 gallon tank setup",
+   0.0,
+   1.0,
+   0.0,
+   30.0
+  ],
+  [
+   "how often should i change the water in my aquarium",
+   0.0,
+   1.0,
+   0.0,
+   30.0
+  ],
+  [
+   "how to get rid of bba",
+   0.0,
+   1.0,
+   0.0,
+   30.0
+  ],
+  [
+   "types of aquarium filtration",
+   0.0,
+   1.0,
+   0.0,
+   30.0
+  ],
+  [
+   "when to change water in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   30.0
+  ],
+  [
+   "algae in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "how often change water in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "how often should you change aquarium water",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "how often should you change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "how to kill black beard algae",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "how often do you change aquarium water",
+   0.0,
+   1.0,
+   0.0,
+   32.0
+  ],
+  [
+   "how often should you change your fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   32.0
+  ],
+  [
+   "how often to change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   32.0
+  ],
+  [
+   "מחשבון נפח אקווריום",
+   0.0,
+   1.0,
+   0.0,
+   32.0
+  ],
+  [
+   "how often should i change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   33.0
+  ],
+  [
+   "how often water change in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   33.0
+  ],
+  [
+   "מחשבון אקווריום",
+   0.0,
+   1.0,
+   0.0,
+   33.0
+  ],
+  [
+   "kh and ph",
+   0.0,
+   1.0,
+   0.0,
+   34.0
+  ],
+  [
+   "type of filter for aquarium",
+   0.0,
+   1.0,
+   0.0,
+   34.0
+  ],
+  [
+   "חישוב ליטר אקווריום",
+   0.0,
+   1.0,
+   0.0,
+   34.0
+  ],
+  [
+   "נפח אקווריום",
+   0.0,
+   1.0,
+   0.0,
+   34.0
+  ],
+  [
+   "bba aquarium algae",
+   0.0,
+   1.0,
+   0.0,
+   35.0
+  ],
+  [
+   "shrimp molting problems",
+   0.0,
+   1.0,
+   0.0,
+   35.0
+  ],
+  [
+   "when to change aquarium water",
+   0.0,
+   1.0,
+   0.0,
+   35.0
+  ],
+  [
+   "aquarium must haves",
+   0.0,
+   1.0,
+   0.0,
+   36.0
+  ],
+  [
+   "3 types of aquarium filtration",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "ammonia cycle in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "bba algae treatment",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "black algae",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "black algae fish tank",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "highgh",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "megamind pet fish",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "spencer jack fish list",
+   0.0,
+   1.0,
+   0.0,
+   37.0
+  ],
+  [
+   "biofilm fish tank",
+   0.0,
+   1.0,
+   0.0,
+   38.0
+  ],
+  [
+   "calculadora aquario",
+   0.0,
+   1.0,
+   0.0,
+   38.0
+  ],
+  [
+   "how many types of aquarium filters are there?",
+   0.0,
+   1.0,
+   0.0,
+   38.0
+  ],
+  [
+   "how often should i change water in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   38.0
+  ],
+  [
+   "planted aquarium lighting calculator",
+   0.0,
+   1.0,
+   0.0,
+   39.0
+  ],
+  [
+   "what is gh and kh in aquarium water",
+   0.0,
+   1.0,
+   0.0,
+   39.0
+  ],
+  [
+   "ammonia nitrite",
+   0.0,
+   1.0,
+   0.0,
+   40.0
+  ],
+  [
+   "aquarium needs",
+   0.0,
+   1.0,
+   0.0,
+   40.0
+  ],
+  [
+   "black beard algae in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   40.0
+  ],
+  [
+   "fish keeping",
+   0.0,
+   1.0,
+   0.0,
+   40.0
+  ],
+  [
+   "black fluffy algae in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   41.0
+  ],
+  [
+   "green spot algae",
+   0.0,
+   1.0,
+   0.0,
+   41.0
+  ],
+  [
+   "smallest predatory fish",
+   0.0,
+   1.0,
+   0.0,
+   42.0
+  ],
+  [
+   "amphibia fish",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "bba fish tank",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "fish tank equipment list",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "how to change fish tank water without killing fish",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "how to look after a fish",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "ph ammonia",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "rotala calculator",
+   0.0,
+   1.0,
+   0.0,
+   43.0
+  ],
+  [
+   "how to set up a shrimp tank",
+   0.0,
+   1.0,
+   0.0,
+   44.0
+  ],
+  [
+   "akvárium aljzat kalkulátor",
+   0.0,
+   1.0,
+   0.0,
+   45.0
+  ],
+  [
+   "aquarium water change calculator",
+   0.0,
+   1.0,
+   0.0,
+   45.0
+  ],
+  [
+   "calculator acvariu",
+   0.0,
+   1.0,
+   0.0,
+   45.0
+  ],
+  [
+   "plecostomus ancistrus",
+   0.0,
+   1.0,
+   0.0,
+   45.0
+  ],
+  [
+   "ammonia cycle fish tank",
+   0.0,
+   1.0,
+   0.0,
+   46.0
+  ],
+  [
+   "fish aquarium information",
+   0.0,
+   1.0,
+   0.0,
+   46.0
+  ],
+  [
+   "thorea hispida",
+   0.0,
+   1.0,
+   0.0,
+   46.0
+  ],
+  [
+   "what is gh in a fish tank",
+   0.0,
+   1.0,
+   0.0,
+   46.0
+  ],
+  [
+   "what is dkh in an aquarium",
+   0.0,
+   1.0,
+   0.0,
+   47.0
+  ],
+  [
+   "ammonia cycle aquarium",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "anabantaria species",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "aquarium how to change water",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "blackbeard algea",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "green spots on fish tank glass",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "how to change water in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   48.0
+  ],
+  [
+   "beard algae in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   49.0
+  ],
+  [
+   "gh scale",
+   0.0,
+   1.0,
+   0.0,
+   49.0
+  ],
+  [
+   "how to do a water change in a fish tank",
+   0.0,
+   1.0,
+   0.0,
+   49.0
+  ],
+  [
+   "identify aquarium plants",
+   0.0,
+   1.0,
+   0.0,
+   49.0
+  ],
+  [
+   "planted tank without co2",
+   0.0,
+   1.0,
+   0.0,
+   49.0
+  ],
+  [
+   "aquarium cycling nitrogen cycle ammonia nitrite nitrate authoritative source",
+   0.0,
+   1.0,
+   0.0,
+   50.0
+  ],
+  [
+   "how to change fish water",
+   0.0,
+   1.0,
+   0.0,
+   50.0
+  ],
+  [
+   "how to change my fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   50.0
+  ],
+  [
+   "what is general hardness in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   50.0
+  ],
+  [
+   "acanthephyra purpurea",
+   0.0,
+   1.0,
+   0.0,
+   51.0
+  ],
+  [
+   "ammonia eating bacteria",
+   0.0,
+   1.0,
+   0.0,
+   51.0
+  ],
+  [
+   "how do you change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   51.0
+  ],
+  [
+   "types of filters for aquarium",
+   0.0,
+   1.0,
+   0.0,
+   51.0
+  ],
+  [
+   "best way to change fish tank water",
+   0.0,
+   1.0,
+   0.0,
+   52.0
+  ],
+  [
+   "how to change water for fish",
+   0.0,
+   1.0,
+   0.0,
+   52.0
+  ],
+  [
+   "how to change water in a fish tank",
+   0.0,
+   1.0,
+   0.0,
+   52.0
+  ],
+  [
+   "how to do a fish tank water change",
+   0.0,
+   1.0,
+   0.0,
+   52.0
+  ],
+  [
+   "types of fish tank filter",
+   0.0,
+   1.0,
+   0.0,
+   52.0
+  ],
+  [
+   "aquarium fish keeping",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "best way to change water in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "diatoms in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "endlicheri bichir max size",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "predator fish names",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "smallest predator fish",
+   0.0,
+   1.0,
+   0.0,
+   53.0
+  ],
+  [
+   "how to change water in tropical fish tank",
+   0.0,
+   1.0,
+   0.0,
+   54.0
+  ],
+  [
+   "how to do a water change in an aquarium",
+   0.0,
+   1.0,
+   0.0,
+   54.0
+  ],
+  [
+   "how to do water change in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   54.0
+  ],
+  [
+   "predator fish",
+   0.0,
+   1.0,
+   0.0,
+   54.0
+  ],
+  [
+   "shy fish",
+   0.0,
+   1.0,
+   0.0,
+   54.0
+  ],
+  [
+   "how to change water of fish tank",
+   0.0,
+   1.0,
+   0.0,
+   55.0
+  ],
+  [
+   "morph fish",
+   0.0,
+   1.0,
+   0.0,
+   55.0
+  ],
+  [
+   "paralabidochromis sauvagei",
+   0.0,
+   1.0,
+   0.0,
+   55.0
+  ],
+  [
+   "akvaariumi taimed",
+   0.0,
+   1.0,
+   0.0,
+   56.0
+  ],
+  [
+   "fish keeping guide",
+   0.0,
+   1.0,
+   0.0,
+   56.0
+  ],
+  [
+   "how to change the water in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   56.0
+  ],
+  [
+   "how to do water change in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   56.0
+  ],
+  [
+   "polypterus endlicheri",
+   0.0,
+   1.0,
+   0.0,
+   56.0
+  ],
+  [
+   "changing aquarium water",
+   0.0,
+   1.0,
+   0.0,
+   57.0
+  ],
+  [
+   "omni aquarium calculator",
+   0.0,
+   1.0,
+   0.0,
+   57.0
+  ],
+  [
+   "how fast do water spangles grow?",
+   0.0,
+   1.0,
+   0.0,
+   58.0
+  ],
+  [
+   "monster fish name list",
+   0.0,
+   1.0,
+   0.0,
+   58.0
+  ],
+  [
+   "aquarium plant identifier",
+   0.0,
+   1.0,
+   0.0,
+   59.0
+  ],
+  [
+   "arapaima tank size",
+   0.0,
+   1.0,
+   0.0,
+   59.0
+  ],
+  [
+   "murmillo fish",
+   0.0,
+   1.0,
+   0.0,
+   59.0
+  ],
+  [
+   "what do fish need to thrive",
+   0.0,
+   1.0,
+   0.0,
+   59.0
+  ],
+  [
+   "blunthead cichlid size",
+   0.0,
+   1.0,
+   0.0,
+   60.0
+  ],
+  [
+   "white ribbon plant aquarium",
+   0.0,
+   1.0,
+   0.0,
+   60.0
+  ],
+  [
+   "ludwigia brevipes",
+   0.0,
+   1.0,
+   0.0,
+   61.0
+  ],
+  [
+   "aquarium filter type",
+   0.0,
+   1.0,
+   0.0,
+   62.0
+  ],
+  [
+   "how to do aquarium water changes",
+   0.0,
+   1.0,
+   0.0,
+   62.0
+  ],
+  [
+   "prambanan snail",
+   0.0,
+   1.0,
+   0.0,
+   62.0
+  ],
+  [
+   "arapaima fish size",
+   0.0,
+   1.0,
+   0.0,
+   63.0
+  ],
+  [
+   "plecostomus size",
+   0.0,
+   1.0,
+   0.0,
+   63.0
+  ],
+  [
+   "tabling acropora",
+   0.0,
+   1.0,
+   0.0,
+   63.0
+  ],
+  [
+   "aquarine plant",
+   0.0,
+   1.0,
+   0.0,
+   65.0
+  ],
+  [
+   "narrow leaf aquarium plant",
+   0.0,
+   1.0,
+   0.0,
+   65.0
+  ],
+  [
+   "danio pearl",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "hyphessobrycon megalopterus",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "phymanthus crucifer",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "what is filter floss",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "zebra mbuna cichlid",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "pajama cardinalfish care",
+   0.0,
+   1.0,
+   0.0,
+   68.0
+  ],
+  [
+   "endlicheri",
+   0.0,
+   1.0,
+   0.0,
+   69.0
+  ],
+  [
+   "general hardness",
+   0.0,
+   1.0,
+   0.0,
+   69.0
+  ],
+  [
+   "tusindblad",
+   0.0,
+   1.0,
+   0.0,
+   70.0
+  ],
+  [
+   "different types of algae in aquarium",
+   0.0,
+   1.0,
+   0.0,
+   71.0
+  ],
+  [
+   "freshwater aquarium water parameters",
+   0.0,
+   1.0,
+   0.0,
+   72.0
+  ],
+  [
+   "orange marble snail",
+   0.0,
+   1.0,
+   0.0,
+   72.0
+  ],
+  [
+   "shrimp water animal",
+   0.0,
+   1.0,
+   0.0,
+   72.0
+  ],
+  [
+   "algae types aquarium",
+   0.0,
+   1.0,
+   0.0,
+   73.0
+  ],
+  [
+   "licorice gouramis",
+   0.0,
+   1.0,
+   0.0,
+   73.0
+  ],
+  [
+   "rhaphidophora beccarii",
+   0.0,
+   1.0,
+   0.0,
+   73.0
+  ],
+  [
+   "trochus snails",
+   0.0,
+   1.0,
+   0.0,
+   73.0
+  ],
+  [
+   "bolbitis",
+   0.0,
+   1.0,
+   0.0,
+   75.0
+  ],
+  [
+   "pleco ancistrus",
+   0.0,
+   1.0,
+   0.0,
+   75.0
+  ],
+  [
+   "gabon shrimp",
+   0.0,
+   1.0,
+   0.0,
+   77.0
+  ],
+  [
+   "anemone crucifer",
+   0.0,
+   1.0,
+   0.0,
+   78.0
+  ],
+  [
+   "black algae in tank",
+   0.0,
+   1.0,
+   0.0,
+   78.0
+  ],
+  [
+   "chromobotia macracanthus",
+   0.0,
+   1.0,
+   0.0,
+   78.0
+  ],
+  [
+   "fish tank water parameters",
+   0.0,
+   1.0,
+   0.0,
+   79.0
+  ],
+  [
+   "pj cardinal fish",
+   0.0,
+   1.0,
+   0.0,
+   79.0
+  ],
+  [
+   "rotundifolia",
+   0.0,
+   1.0,
+   0.0,
+   79.0
+  ],
+  [
+   "caridina indistincta",
+   0.0,
+   1.0,
+   0.0,
+   80.0
+  ],
+  [
+   "corydoras sterbai",
+   0.0,
+   1.0,
+   0.0,
+   80.0
+  ],
+  [
+   "laetacara fulvipinnis",
+   0.0,
+   1.0,
+   0.0,
+   80.0
+  ],
+  [
+   "bristlenose pleco ancistrus",
+   0.0,
+   1.0,
+   0.0,
+   81.0
+  ],
+  [
+   "fromia",
+   0.0,
+   1.0,
+   0.0,
+   81.0
+  ],
+  [
+   "clown triggerfish",
+   0.0,
+   1.0,
+   0.0,
+   82.0
+  ],
+  [
+   "ammonia and nitrate",
+   0.0,
+   1.0,
+   0.0,
+   83.0
+  ],
+  [
+   "ammonia nitrogen in fish tank",
+   0.0,
+   1.0,
+   0.0,
+   83.0
+  ],
+  [
+   "tropheus",
+   0.0,
+   1.0,
+   0.0,
+   84.0
+  ],
+  [
+   "sterbai corydoras",
+   0.0,
+   1.0,
+   0.0,
+   86.0
+  ],
+  [
+   "ancistrus",
+   0.0,
+   1.0,
+   0.0,
+   87.0
+  ],
+  [
+   "aspidoras carvalhoi",
+   0.0,
+   1.0,
+   0.0,
+   87.0
+  ],
+  [
+   "surface feeder fish",
+   0.0,
+   1.0,
+   0.0,
+   87.0
+  ],
+  [
+   "trochus snail",
+   0.0,
+   1.0,
+   0.0,
+   87.0
+  ],
+  [
+   "corky sea finger",
+   0.0,
+   1.0,
+   0.0,
+   89.0
+  ],
+  [
+   "celestial pearl danio size",
+   0.0,
+   1.0,
+   0.0,
+   91.0
+  ],
+  [
+   "celestial pearl danio temperature",
+   0.0,
+   1.0,
+   0.0,
+   91.0
+  ],
+  [
+   "rotundifolia plant",
+   0.0,
+   1.0,
+   0.0,
+   91.0
+  ],
+  [
+   "pajama cardinalfish",
+   0.0,
+   1.0,
+   0.0,
+   97.0
+  ],
+  [
+   "semi aggressive aquarium fish",
+   0.0,
+   1.0,
+   0.0,
+   97.0
+  ],
+  [
+   "trochus",
+   0.0,
+   1.0,
+   0.0,
+   97.0
+  ],
+  [
+   "aquatic insectivorous plant",
+   0.0,
+   1.0,
+   0.0,
+   98.0
+  ],
+  [
+   "fish tank 101",
+   0.0,
+   1.0,
+   0.0,
+   98.0
+  ],
+  [
+   "piscivore fish",
+   0.0,
+   1.0,
+   0.0,
+   100.0
+  ]
+ ],
+ "pages": [
+  [
+   "https://www.aquamind.life/species",
+   3.0,
+   338.0,
+   0.0089,
+   26.0
+  ],
+  [
+   "https://www.aquamind.life/plants",
+   3.0,
+   207.0,
+   0.014499999999999999,
+   25.02
+  ],
+  [
+   "https://www.aquamind.life/tools/lighting",
+   3.0,
+   116.0,
+   0.0259,
+   9.33
+  ],
+  [
+   "https://www.aquamind.life/tools/compatibility-checker",
+   3.0,
+   26.0,
+   0.11539999999999999,
+   8.08
+  ],
+  [
+   "https://www.aquamind.life/equipment",
+   3.0,
+   23.0,
+   0.1304,
+   24.43
+  ],
+  [
+   "https://www.aquamind.life/posts/different-types-of-aquarium-filters-pros-and-cons",
+   2.0,
+   5462.0,
+   0.0004,
+   7.82
+  ],
+  [
+   "https://www.aquamind.life/styles/jungle",
+   2.0,
+   8.0,
+   0.25,
+   9.12
+  ],
+  [
+   "https://www.aquamind.life/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it",
+   1.0,
+   781.0,
+   0.0013,
+   17.75
+  ],
+  [
+   "https://www.aquamind.life/posts/why-does-aquarium-tds-keep-increasing",
+   1.0,
+   253.0,
+   0.004,
+   6.66
+  ],
+  [
+   "https://www.aquamind.life/posts/how-often-should-you-change-aquarium-water",
+   1.0,
+   239.0,
+   0.0042,
+   18.08
+  ],
+  [
+   "https://www.aquamind.life/posts/how-to-change-aquarium-water-without-stressing-fish",
+   1.0,
+   149.0,
+   0.0067,
+   26.15
+  ],
+  [
+   "https://www.aquamind.life/about",
+   1.0,
+   143.0,
+   0.006999999999999999,
+   8.69
+  ],
+  [
+   "https://www.aquamind.life/posts/ph-gh-kh-tds-and-ammonia-explained-simply",
+   1.0,
+   135.0,
+   0.0074,
+   9.55
+  ],
+  [
+   "https://www.aquamind.life/posts/aquarium-ph-fluctuations-day-and-night",
+   1.0,
+   108.0,
+   0.009300000000000001,
+   9.26
+  ],
+  [
+   "https://aquamind.life/posts/green-spot-algae-causes-and-how-to-get-rid-of-it",
+   1.0,
+   92.0,
+   0.0109,
+   7.12
+  ],
+  [
+   "https://www.aquamind.life/finder",
+   1.0,
+   90.0,
+   0.0111,
+   13.41
+  ],
+  [
+   "https://www.aquamind.life/posts/why-do-shrimp-fail-to-molt-successfully",
+   1.0,
+   86.0,
+   0.0116,
+   8.59
+  ],
+  [
+   "https://www.aquamind.life/posts/green-spot-algae-causes-and-how-to-get-rid-of-it",
+   1.0,
+   80.0,
+   0.0125,
+   8.25
+  ],
+  [
+   "https://www.aquamind.life/posts/keeping-aquarium-fish-where-to-start-a-complete-beginner-s-guide",
+   1.0,
+   80.0,
+   0.0125,
+   49.39
+  ],
+  [
+   "https://www.aquamind.life/posts/your-first-30-days-with-an-aquarium-a-beginner-s-journal",
+   1.0,
+   65.0,
+   0.0154,
+   12.08
+  ],
+  [
+   "https://www.aquamind.life/posts/first-aquarium-equipment-checklist",
+   1.0,
+   55.0,
+   0.0182,
+   15.29
+  ],
+  [
+   "https://www.aquamind.life/posts/20-30l-nano-aquarium-the-perfect-choice-for-beginners",
+   1.0,
+   46.0,
+   0.0217,
+   9.09
+  ],
+  [
+   "https://www.aquamind.life/posts/brown-diatoms-in-a-new-aquarium",
+   1.0,
+   44.0,
+   0.0227,
+   9.91
+  ],
+  [
+   "https://www.aquamind.life/posts/how-to-set-up-a-neocaridina-shrimp-tank",
+   1.0,
+   40.0,
+   0.025,
+   15.03
+  ],
+  [
+   "https://www.aquamind.life/",
+   1.0,
+   33.0,
+   0.030299999999999997,
+   9.27
+  ],
+  [
+   "https://www.aquamind.life/learn",
+   1.0,
+   22.0,
+   0.0455,
+   12.55
+  ],
+  [
+   "https://www.aquamind.life/inspiration",
+   1.0,
+   18.0,
+   0.0556,
+   10.39
+  ],
+  [
+   "https://www.aquamind.life/start-here",
+   1.0,
+   17.0,
+   0.0588,
+   9.65
+  ],
+  [
+   "https://www.aquamind.life/posts?category=aquarium",
+   1.0,
+   12.0,
+   0.0833,
+   19.67
+  ],
+  [
+   "https://www.aquamind.life/species/malpulutta-kretseri",
+   1.0,
+   10.0,
+   0.1,
+   5.3
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/caridina-cantonensis-taiwan-bee",
+   1.0,
+   10.0,
+   0.1,
+   20.0
+  ],
+  [
+   "https://www.aquamind.life/posts/budgeting-for-your-first-aquarium-how-much-is-enough",
+   1.0,
+   8.0,
+   0.125,
+   6.38
+  ],
+  [
+   "https://www.aquamind.life/privacy-policy",
+   1.0,
+   3.0,
+   0.3333,
+   5.67
+  ],
+  [
+   "https://aquamind.life/species/centropyge-bispinosa",
+   1.0,
+   3.0,
+   0.3333,
+   47.0
+  ],
+  [
+   "https://www.aquamind.life/tools",
+   0.0,
+   179.0,
+   0.0,
+   30.68
+  ],
+  [
+   "https://www.aquamind.life/posts/what-is-biofilm-and-why-do-shrimp-need-it",
+   0.0,
+   144.0,
+   0.0,
+   9.24
+  ],
+  [
+   "https://www.aquamind.life/posts/essential-minerals-for-aquarium-shrimp",
+   0.0,
+   117.0,
+   0.0,
+   12.64
+  ],
+  [
+   "https://www.aquamind.life/invertebrates",
+   0.0,
+   72.0,
+   0.0,
+   50.28
+  ],
+  [
+   "https://www.aquamind.life/problems/filter-crash",
+   0.0,
+   63.0,
+   0.0,
+   9.59
+  ],
+  [
+   "https://aquamind.life/invertebrates/atya-gabonensis",
+   0.0,
+   59.0,
+   0.0,
+   10.73
+  ],
+  [
+   "https://www.aquamind.life/problems/low-filter-flow",
+   0.0,
+   56.0,
+   0.0,
+   11.55
+  ],
+  [
+   "https://www.aquamind.life/posts?category=aquarium-equipment",
+   0.0,
+   49.0,
+   0.0,
+   7.53
+  ],
+  [
+   "https://www.aquamind.life/species/danio-margaritatus",
+   0.0,
+   45.0,
+   0.0,
+   78.33
+  ],
+  [
+   "https://www.aquamind.life/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+   0.0,
+   37.0,
+   0.0,
+   33.19
+  ],
+  [
+   "https://www.aquamind.life/problems",
+   0.0,
+   35.0,
+   0.0,
+   27.34
+  ],
+  [
+   "https://aquamind.life/posts/brown-diatoms-in-a-new-aquarium",
+   0.0,
+   34.0,
+   0.0,
+   8.06
+  ],
+  [
+   "https://www.aquamind.life/problems/temperature-shock",
+   0.0,
+   32.0,
+   0.0,
+   8.88
+  ],
+  [
+   "https://www.aquamind.life/posts/setting-up-a-40cm-aquarium-for-beginners-step-by-step",
+   0.0,
+   30.0,
+   0.0,
+   5.7
+  ],
+  [
+   "https://www.aquamind.life/posts/aquarium-fish-food-types-and-how-to-use-them",
+   0.0,
+   28.0,
+   0.0,
+   8.71
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/caridina-omnipos-sulawesi-cardinal-shrimp",
+   0.0,
+   27.0,
+   0.0,
+   6.37
+  ],
+  [
+   "https://www.aquamind.life/styles/paludarium",
+   0.0,
+   24.0,
+   0.0,
+   7.88
+  ],
+  [
+   "https://www.aquamind.life/species/ancistrus-cf-cirrhosus",
+   0.0,
+   23.0,
+   0.0,
+   52.52
+  ],
+  [
+   "https://www.aquamind.life/tools/dosing",
+   0.0,
+   22.0,
+   0.0,
+   12.32
+  ],
+  [
+   "https://www.aquamind.life/posts/tds-meter-aquarium-total-dissolved-solids",
+   0.0,
+   18.0,
+   0.0,
+   13.78
+  ],
+  [
+   "https://www.aquamind.life/species/pseudotropheus-zebra",
+   0.0,
+   18.0,
+   0.0,
+   58.28
+  ],
+  [
+   "https://www.aquamind.life/posts/gh-kh-aquarium-water-hardness",
+   0.0,
+   16.0,
+   0.0,
+   40.88
+  ],
+  [
+   "https://www.aquamind.life/styles/iwagumi",
+   0.0,
+   12.0,
+   0.0,
+   5.25
+  ],
+  [
+   "https://www.aquamind.life/inspiration/nano-paludarium",
+   0.0,
+   11.0,
+   0.0,
+   7.73
+  ],
+  [
+   "https://www.aquamind.life/corals/honeycomb-brain-coral",
+   0.0,
+   11.0,
+   0.0,
+   8.73
+  ],
+  [
+   "https://www.aquamind.life/posts/new-tank-syndrome",
+   0.0,
+   11.0,
+   0.0,
+   21.64
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/caridina-cantonensis-blue-bolt",
+   0.0,
+   11.0,
+   0.0,
+   23.18
+  ],
+  [
+   "https://www.aquamind.life/hubs/water-parameters",
+   0.0,
+   11.0,
+   0.0,
+   46.55
+  ],
+  [
+   "https://www.aquamind.life/species/green-terror",
+   0.0,
+   11.0,
+   0.0,
+   54.64
+  ],
+  [
+   "https://aquamind.life/posts/aquarium-algae-types-causes-identification",
+   0.0,
+   10.0,
+   0.0,
+   41.0
+  ],
+  [
+   "https://www.aquamind.life/species/polypterus-endlicheri",
+   0.0,
+   10.0,
+   0.0,
+   44.4
+  ],
+  [
+   "https://www.aquamind.life/problems/cyanobacteria",
+   0.0,
+   9.0,
+   0.0,
+   7.22
+  ],
+  [
+   "https://www.aquamind.life/posts/low-tech-aquarium-without-co2",
+   0.0,
+   9.0,
+   0.0,
+   8.44
+  ],
+  [
+   "https://www.aquamind.life/posts/iwagumi-aquascaping",
+   0.0,
+   9.0,
+   0.0,
+   18.22
+  ],
+  [
+   "https://www.aquamind.life/tools/water-change",
+   0.0,
+   8.0,
+   0.0,
+   15.88
+  ],
+  [
+   "https://aquamind.life/invertebrates/tridacna-maxima",
+   0.0,
+   8.0,
+   0.0,
+   32.38
+  ],
+  [
+   "https://www.aquamind.life/species/pajama-cardinalfish",
+   0.0,
+   8.0,
+   0.0,
+   54.5
+  ],
+  [
+   "https://aquamind.life/invertebrates/caridina-cantonensis-blue-bolt",
+   0.0,
+   8.0,
+   0.0,
+   61.5
+  ],
+  [
+   "https://www.aquamind.life/inspiration/jungle-biotope",
+   0.0,
+   7.0,
+   0.0,
+   4.57
+  ],
+  [
+   "https://www.aquamind.life/tools/pump-flow",
+   0.0,
+   7.0,
+   0.0,
+   7.43
+  ],
+  [
+   "https://www.aquamind.life/inspiration/classic-iwagumi",
+   0.0,
+   7.0,
+   0.0,
+   7.57
+  ],
+  [
+   "https://www.aquamind.life/posts/mini-cycle-after-cleaning-aquarium-filter",
+   0.0,
+   7.0,
+   0.0,
+   8.14
+  ],
+  [
+   "https://www.aquamind.life/inspiration/mountain-valley-scape",
+   0.0,
+   7.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/species/spotted-snakehead",
+   0.0,
+   7.0,
+   0.0,
+   15.43
+  ],
+  [
+   "https://www.aquamind.life/posts/the-easiest-aquarium-fish-for-beginners",
+   0.0,
+   7.0,
+   0.0,
+   15.57
+  ],
+  [
+   "https://aquamind.life/invertebrates/fromia-starfish",
+   0.0,
+   7.0,
+   0.0,
+   16.71
+  ],
+  [
+   "https://www.aquamind.life/corals/coral-table-acropora",
+   0.0,
+   7.0,
+   0.0,
+   20.29
+  ],
+  [
+   "https://www.aquamind.life/posts/aquarium-ph-buffering",
+   0.0,
+   7.0,
+   0.0,
+   21.0
+  ],
+  [
+   "https://www.aquamind.life/species/parosphromenus-linkei",
+   0.0,
+   7.0,
+   0.0,
+   27.71
+  ],
+  [
+   "https://www.aquamind.life/plants/plant-bolbitis-heudelotii",
+   0.0,
+   7.0,
+   0.0,
+   31.71
+  ],
+  [
+   "https://www.aquamind.life/species/tropheus-duboisi",
+   0.0,
+   7.0,
+   0.0,
+   42.86
+  ],
+  [
+   "https://www.aquamind.life/posts/the-nitrogen-cycle-explained-simply",
+   0.0,
+   6.0,
+   0.0,
+   7.5
+  ],
+  [
+   "https://www.aquamind.life/inspiration/low-tech-nature-aquarium",
+   0.0,
+   6.0,
+   0.0,
+   9.5
+  ],
+  [
+   "https://www.aquamind.life/posts?category=community",
+   0.0,
+   6.0,
+   0.0,
+   10.33
+  ],
+  [
+   "https://www.aquamind.life/styles/nature-aquarium",
+   0.0,
+   6.0,
+   0.0,
+   12.0
+  ],
+  [
+   "https://www.aquamind.life/species/arapaima-gigas",
+   0.0,
+   6.0,
+   0.0,
+   16.17
+  ],
+  [
+   "https://aquamind.life/species/spotted-snakehead",
+   0.0,
+   6.0,
+   0.0,
+   20.83
+  ],
+  [
+   "https://www.aquamind.life/posts",
+   0.0,
+   6.0,
+   0.0,
+   21.83
+  ],
+  [
+   "https://www.aquamind.life/equipment/filter-floss",
+   0.0,
+   6.0,
+   0.0,
+   26.33
+  ],
+  [
+   "https://aquamind.life/tools/lighting",
+   0.0,
+   5.0,
+   0.0,
+   1.2
+  ],
+  [
+   "https://www.aquamind.life/cookie-policy",
+   0.0,
+   5.0,
+   0.0,
+   6.6
+  ],
+  [
+   "https://www.aquamind.life/posts?category=equipment",
+   0.0,
+   5.0,
+   0.0,
+   7.2
+  ],
+  [
+   "https://aquamind.life/species/malpulutta-kretseri",
+   0.0,
+   5.0,
+   0.0,
+   7.4
+  ],
+  [
+   "https://www.aquamind.life/problems/plant-leaves-melting",
+   0.0,
+   5.0,
+   0.0,
+   9.8
+  ],
+  [
+   "https://www.aquamind.life/problems/staghorn-algae",
+   0.0,
+   5.0,
+   0.0,
+   10.4
+  ],
+  [
+   "https://www.aquamind.life/posts/cloudy-aquarium-water",
+   0.0,
+   5.0,
+   0.0,
+   17.2
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/neocaridina-golden-back-yellow",
+   0.0,
+   5.0,
+   0.0,
+   18.2
+  ],
+  [
+   "https://www.aquamind.life/posts/why-does-a-planted-aquarium-need-co2",
+   0.0,
+   5.0,
+   0.0,
+   19.4
+  ],
+  [
+   "https://www.aquamind.life/plants/peacock-moss",
+   0.0,
+   5.0,
+   0.0,
+   19.6
+  ],
+  [
+   "https://www.aquamind.life/problems/old-tank-syndrome",
+   0.0,
+   5.0,
+   0.0,
+   19.6
+  ],
+  [
+   "https://aquamind.life/posts/low-tech-aquarium-without-co2",
+   0.0,
+   5.0,
+   0.0,
+   20.0
+  ],
+  [
+   "https://www.aquamind.life/problems/black-beard-algae",
+   0.0,
+   5.0,
+   0.0,
+   25.0
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/tridacna-maxima",
+   0.0,
+   5.0,
+   0.0,
+   28.0
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/phymanthus-crucifer",
+   0.0,
+   5.0,
+   0.0,
+   33.8
+  ],
+  [
+   "https://www.aquamind.life/hubs/planted-tank",
+   0.0,
+   5.0,
+   0.0,
+   37.6
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/atya-gabonensis",
+   0.0,
+   5.0,
+   0.0,
+   46.6
+  ],
+  [
+   "https://www.aquamind.life/problems/white-spot-disease",
+   0.0,
+   5.0,
+   0.0,
+   60.0
+  ],
+  [
+   "https://aquamind.life/plants/rotala-rotundifolia",
+   0.0,
+   5.0,
+   0.0,
+   74.6
+  ],
+  [
+   "https://www.aquamind.life/corals/ricordea-mushroom",
+   0.0,
+   4.0,
+   0.0,
+   7.75
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/caridina-dennerli-red-cherry",
+   0.0,
+   4.0,
+   0.0,
+   9.5
+  ],
+  [
+   "https://www.aquamind.life/posts?category=social-media",
+   0.0,
+   4.0,
+   0.0,
+   17.25
+  ],
+  [
+   "https://www.aquamind.life/plants/plant-pogostemon-helferi",
+   0.0,
+   4.0,
+   0.0,
+   58.0
+  ],
+  [
+   "https://www.aquamind.life/tools/aquarium-water-test-interpreter",
+   0.0,
+   3.0,
+   0.0,
+   4.33
+  ],
+  [
+   "https://www.aquamind.life/posts?category=beginner-guides",
+   0.0,
+   3.0,
+   0.0,
+   5.33
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/caridina-blue-tiger",
+   0.0,
+   3.0,
+   0.0,
+   6.0
+  ],
+  [
+   "https://www.aquamind.life/problems/hair-algae",
+   0.0,
+   3.0,
+   0.0,
+   7.67
+  ],
+  [
+   "https://www.aquamind.life/setup-planner",
+   0.0,
+   3.0,
+   0.0,
+   8.33
+  ],
+  [
+   "https://www.aquamind.life/hubs/aquarium-equipment",
+   0.0,
+   3.0,
+   0.0,
+   8.67
+  ],
+  [
+   "https://www.aquamind.life/species/mikrogeophagus-ramirezi",
+   0.0,
+   3.0,
+   0.0,
+   9.67
+  ],
+  [
+   "https://www.aquamind.life/posts?category=advanced-aquarium",
+   0.0,
+   3.0,
+   0.0,
+   19.33
+  ],
+  [
+   "https://www.aquamind.life/terms-of-service",
+   0.0,
+   3.0,
+   0.0,
+   23.33
+  ],
+  [
+   "https://www.aquamind.life/posts?category=history-and-culture",
+   0.0,
+   3.0,
+   0.0,
+   26.67
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/planorbarius-corneus",
+   0.0,
+   3.0,
+   0.0,
+   30.33
+  ],
+  [
+   "https://aquamind.life/species/danio-margaritatus",
+   0.0,
+   3.0,
+   0.0,
+   48.33
+  ],
+  [
+   "https://aquamind.life/plants/plant-bolbitis-heudelotii",
+   0.0,
+   3.0,
+   0.0,
+   51.33
+  ],
+  [
+   "https://aquamind.life/species/corydoras-sterbai",
+   0.0,
+   3.0,
+   0.0,
+   55.67
+  ],
+  [
+   "https://www.aquamind.life/posts/ammonia-nitrite-nitrate-aquarium",
+   0.0,
+   3.0,
+   0.0,
+   57.33
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/trochus-snail",
+   0.0,
+   3.0,
+   0.0,
+   66.33
+  ],
+  [
+   "https://aquamind.life/species/pajama-cardinalfish",
+   0.0,
+   3.0,
+   0.0,
+   85.0
+  ],
+  [
+   "https://aquamind.life/",
+   0.0,
+   2.0,
+   0.0,
+   1.0
+  ],
+  [
+   "https://www.aquamind.life/learn/marine-and-reef-fundamentals",
+   0.0,
+   2.0,
+   0.0,
+   4.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=marine-fish-and-invertebrates",
+   0.0,
+   2.0,
+   0.0,
+   4.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=reviews",
+   0.0,
+   2.0,
+   0.0,
+   4.0
+  ],
+  [
+   "https://www.aquamind.life/equipment/aquarium-gravel",
+   0.0,
+   2.0,
+   0.0,
+   5.0
+  ],
+  [
+   "https://www.aquamind.life/species/gymnocorymbus-ternetzi",
+   0.0,
+   2.0,
+   0.0,
+   5.5
+  ],
+  [
+   "https://www.aquamind.life/posts?category=maintenance",
+   0.0,
+   2.0,
+   0.0,
+   6.5
+  ],
+  [
+   "https://www.aquamind.life/learn/beginner-s-first-freshwater-aquarium",
+   0.0,
+   2.0,
+   0.0,
+   7.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=freshwater-fish",
+   0.0,
+   2.0,
+   0.0,
+   7.0
+  ],
+  [
+   "https://www.aquamind.life/species/microdevario-kubotai",
+   0.0,
+   2.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/tools/co2",
+   0.0,
+   2.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/corals/acan-lords",
+   0.0,
+   2.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/posts/aquarium-ph-understanding-adjusting-safely",
+   0.0,
+   2.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/contact",
+   0.0,
+   2.0,
+   0.0,
+   23.5
+  ],
+  [
+   "https://aquamind.life/species/arapaima-gigas",
+   0.0,
+   2.0,
+   0.0,
+   30.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=aquascaping",
+   0.0,
+   2.0,
+   0.0,
+   34.5
+  ],
+  [
+   "https://www.aquamind.life/posts?category=learning-center",
+   0.0,
+   2.0,
+   0.0,
+   35.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=tips-and-tricks",
+   0.0,
+   2.0,
+   0.0,
+   63.5
+  ],
+  [
+   "https://aquamind.life/invertebrates/entacmaea-quadricolor",
+   0.0,
+   2.0,
+   0.0,
+   67.5
+  ],
+  [
+   "https://www.aquamind.life/posts?category=marketplace-and-community",
+   0.0,
+   2.0,
+   0.0,
+   68.0
+  ],
+  [
+   "https://www.aquamind.life/species/centropyge-bispinosa",
+   0.0,
+   2.0,
+   0.0,
+   78.0
+  ],
+  [
+   "https://aquamind.life/about",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "https://aquamind.life/learn",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "https://aquamind.life/posts/how-often-should-you-change-aquarium-water",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/fromia-starfish",
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  [
+   "https://www.aquamind.life/species/nanochromis-parilus",
+   0.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  [
+   "https://www.aquamind.life/corals",
+   0.0,
+   1.0,
+   0.0,
+   3.0
+  ],
+  [
+   "https://www.aquamind.life/posts/aquarium-algae-types-causes-identification",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "https://www.aquamind.life/species/boraras-brigittae",
+   0.0,
+   1.0,
+   0.0,
+   5.0
+  ],
+  [
+   "https://www.aquamind.life/plants/plant-thai-onion-plant",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "https://www.aquamind.life/problems/green-water",
+   0.0,
+   1.0,
+   0.0,
+   7.0
+  ],
+  [
+   "https://aquamind.life/styles/biotope",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "https://www.aquamind.life/equipment/equip-t5-fluorescent-light",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=diy-and-projects",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "https://www.aquamind.life/species/paracheirodon-axelrodi",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "https://www.aquamind.life/species/puntigrus-tetrazona",
+   0.0,
+   1.0,
+   0.0,
+   8.0
+  ],
+  [
+   "https://www.aquamind.life/corals/bird-s-nest-coral",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/equipment/automatic-water-change-system",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/inspiration/dutch-planted-tank",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/entacmaea-quadricolor",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/invertebrates/mespilia-globulus",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/problems/fish-hiding",
+   0.0,
+   1.0,
+   0.0,
+   9.0
+  ],
+  [
+   "https://www.aquamind.life/posts/different-types-of-aquarium-filters-pros-and-cons#canister-filters-the-powerhouse-and-the-pricey-one",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/posts/different-types-of-aquarium-filters-pros-and-cons#sponge-filters-the-beginner-champion",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=shrimp",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/species/tinfoil-barb",
+   0.0,
+   1.0,
+   0.0,
+   11.0
+  ],
+  [
+   "https://www.aquamind.life/styles/biotope",
+   0.0,
+   1.0,
+   0.0,
+   12.0
+  ],
+  [
+   "https://www.aquamind.life/tools/salt-mixing",
+   0.0,
+   1.0,
+   0.0,
+   24.0
+  ],
+  [
+   "https://www.aquamind.life/plants/rotala-rotundifolia",
+   0.0,
+   1.0,
+   0.0,
+   31.0
+  ],
+  [
+   "https://www.aquamind.life/species/hypostomus-plecostomus",
+   0.0,
+   1.0,
+   0.0,
+   44.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=freshwater",
+   0.0,
+   1.0,
+   0.0,
+   60.0
+  ],
+  [
+   "https://www.aquamind.life/problems/plant-nutrient-deficiency",
+   0.0,
+   1.0,
+   0.0,
+   60.0
+  ],
+  [
+   "https://aquamind.life/species/hypostomus-plecostomus",
+   0.0,
+   1.0,
+   0.0,
+   63.0
+  ],
+  [
+   "https://www.aquamind.life/corals/zoanthids",
+   0.0,
+   1.0,
+   0.0,
+   63.0
+  ],
+  [
+   "https://www.aquamind.life/plants/plant-java-fern-narrow-leaf",
+   0.0,
+   1.0,
+   0.0,
+   65.0
+  ],
+  [
+   "https://www.aquamind.life/species/hyphessobrycon-megalopterus",
+   0.0,
+   1.0,
+   0.0,
+   67.0
+  ],
+  [
+   "https://www.aquamind.life/posts?category=unique-creatures",
+   0.0,
+   1.0,
+   0.0,
+   70.0
+  ],
+  [
+   "https://aquamind.life/invertebrates/trochus-snail",
+   0.0,
+   1.0,
+   0.0,
+   73.0
+  ],
+  [
+   "https://aquamind.life/species/chromobotia-macracanthus",
+   0.0,
+   1.0,
+   0.0,
+   78.0
+  ],
+  [
+   "https://www.aquamind.life/species/clown-triggerfish",
+   0.0,
+   1.0,
+   0.0,
+   82.0
+  ]
+ ]
+}

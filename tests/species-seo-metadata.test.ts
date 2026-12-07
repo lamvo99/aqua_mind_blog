@@ -76,9 +76,9 @@ describe('species generateMetadata — SPEC 08 SEO integration', () => {
     mockedGetItem.mockResolvedValue(ITEM_WITHOUT_SEO as any)
     const md = await generateMetadata(props('paracheirodon-simulans'))
 
-    expect(md.title).toBe('Green Neon Tetra — Fish Profile')
+    expect(md.title).toBe('Green Neon Tetra — Care Guide: Tank, Water & Diet')
     expect(md.description).toBe('A peaceful schooling tetra.')
-    expect(md.openGraph?.title).toBe('Green Neon Tetra — Fish Profile')
+    expect(md.openGraph?.title).toBe('Green Neon Tetra — Care Guide: Tank, Water & Diet')
     expect(md.openGraph?.description).toBe('A peaceful schooling tetra.')
     expect(md.alternates?.canonical).toBe('https://www.aquamind.life/species/paracheirodon-simulans')
   })
@@ -90,7 +90,7 @@ describe('species generateMetadata — SPEC 08 SEO integration', () => {
     } as any)
     const md = await generateMetadata(props('paracheirodon-simulans'))
 
-    expect(md.title).toBe('Green Neon Tetra — Fish Profile')
+    expect(md.title).toBe('Green Neon Tetra — Care Guide: Tank, Water & Diet')
     expect(md.description).toBe('A peaceful schooling tetra.')
   })
 

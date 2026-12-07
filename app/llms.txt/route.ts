@@ -14,7 +14,7 @@ export async function GET() {
 
   const postLines = posts
     .filter((p: any) => p.slug?.current)
-    .map((p: any) => `[Article] ${esc(p.title)}: ${siteUrl}/posts/${p.slug.current} — ${esc(p.excerpt || '')}`)
+    .map((p: any) => `[Article] ${esc(p.title)}: ${siteUrl}/posts/${p.slug.current} - ${esc(p.excerpt || '')}`)
     .join('\n')
 
   const body = `# AquaMind
@@ -22,6 +22,8 @@ export async function GET() {
 Free aquarium & aquascaping guides, interactive tools and a verified database of fish, plants, corals and equipment. Everything here is free.
 
 ## Tools
+- Filter Finder: ${siteUrl}/tools/filter-finder
+- Algae Identifier: ${siteUrl}/tools/algae-identifier
 - Compatibility Checker: ${siteUrl}/tools/compatibility-checker
 - Stocking Review: ${siteUrl}/tools/stocking
 - Aquarium Volume Calculator: ${siteUrl}/tools/aquarium-volume
@@ -34,11 +36,11 @@ Free aquarium & aquascaping guides, interactive tools and a verified database of
 - Setup Planner: ${siteUrl}/setup-planner
 
 ## Learning paths
-- ${siteUrl}/learn — step-by-step learning paths
-- ${siteUrl}/start-here — beginner's journey
+- ${siteUrl}/learn - step-by-step learning paths
+- ${siteUrl}/start-here - beginner's journey
 
 ## Finder
-- ${siteUrl}/finder — find fish, plants and corals matched to your tank
+- ${siteUrl}/finder - find fish, plants and corals matched to your tank
 
 ## Style guides
 - Iwagumi: ${siteUrl}/styles/iwagumi

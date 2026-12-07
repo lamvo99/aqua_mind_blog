@@ -7,7 +7,7 @@ import { buildDetailMetadata } from "@/lib/seo/detail-metadata"
 import { interpretReefCompatibility } from "@/lib/coral-reef-compatibility"
 import { getDatabaseItem, getDatabaseList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
-import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, databaseArticleSchema } from "@/lib/seo/jsonld"
 import { ArrowLeft, Sun, Wind, Droplets } from "lucide-react"
 import WikiPromo from "@/app/components/database/WikiPromo"
 import EntityResources from "@/app/components/EntityResources"
@@ -16,6 +16,7 @@ import CareClaims from "@/app/components/care/CareClaims"
 import DifficultyContext from "@/app/components/database/DifficultyContext"
 import RelatedArticles from "@/app/components/RelatedArticles"
 import PortableText from "@/app/components/PortableText"
+import LastUpdated from "@/app/components/database/LastUpdated"
 import { coralKnowledgeBodySections, linkedProblemsHeading } from "@/lib/species-facts"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
@@ -39,9 +40,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildDetailMetadata(item, {
     pathPrefix: "corals",
     slug,
-    profileLabel: "Coral Profile",
+    profileLabel: "Care Guide: Light, Flow & Placement",
     imageAltSuffix: "coral profile",
-    fallbackDescription: (name) => `Coral care guide for ${name}`,
+    fallbackDescription: (name) => `${name} coral care guide: lighting, flow, placement, aggression and water chemistry.`,
   })
 }
 
@@ -79,6 +80,7 @@ export default async function CoralDetailPage({ params }: Props) {
         { label: "Corals", href: "/corals" },
         { label: item.name, href: `/corals/${slug}` },
       ])} />
+      <JsonLd data={databaseArticleSchema(item, { url: `https://www.aquamind.life/corals/${slug}`, section: "Coral Care", headline: `${item.name}: care, light, flow and placement`, aboutType: "Taxon" })} />
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Database", href: "/database" }, { label: "Corals", href: "/corals" }, { label: item.name }]} />
       <Link href="/corals" className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-slate-400 hover:text-aqua-600 dark:hover:text-aqua-400 mt-4 transition-colors">
         <ArrowLeft className="w-4 h-4" />
@@ -103,9 +105,10 @@ export default async function CoralDetailPage({ params }: Props) {
         <div>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mb-1">{item.name}</h1>
           {item.scientificName && <p className="text-lg italic text-gray-500 dark:text-slate-400 mb-4">{item.scientificName}</p>}
-          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-6">{item.excerpt}</p>}
+          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-2">{item.excerpt}</p>}
+          <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
 
-          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">Care Parameters</h2>
+          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Care Parameters</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             <Parameter icon={<Sun className="w-3.5 h-3.5" />} label="Light" value={item.light} />
             <Parameter icon={<Wind className="w-3.5 h-3.5" />} label="Flow" value={item.flow} />

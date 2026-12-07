@@ -65,11 +65,16 @@ export default async function EquipmentPage({
       </div>
       <div className="mb-6 rounded-2xl border border-aqua-100 bg-aqua-50 p-4 dark:border-aqua-900 dark:bg-aqua-950/30 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-gray-600 dark:text-slate-300">
-          Buying your first filter, heater or light? Start with the equipment basics.
+          Buying your first filter, heater or light? Start with the equipment basics or match a filter to your tank.
         </p>
-        <Link href="/hubs/aquarium-equipment" className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
-          Open the Aquarium Equipment hub
-        </Link>
+        <div className="flex shrink-0 flex-wrap gap-3">
+          <Link href="/hubs/aquarium-equipment" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+            Equipment hub
+          </Link>
+          <Link href="/tools/filter-finder" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+            Filter Finder
+          </Link>
+        </div>
       </div>
       <DatabaseGrid
         items={items}

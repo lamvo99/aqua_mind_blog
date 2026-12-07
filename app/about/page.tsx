@@ -75,6 +75,13 @@ export default function AboutPage() {
               you carefully researched, high-quality articles that help you understand the
               fascinating world of aquascaping.
             </p>
+            <p className="text-gray-600 dark:text-slate-300 leading-relaxed">
+              AquaMind at <strong>aquamind.life</strong> is an independent aquarium education project.
+              It is not affiliated with aquarium retailers, pet-store management software, or
+              pet-product brands that use the AquaMind name. Every guide and database entry here is
+              published by the AquaMind editorial team and reviewed against current husbandry
+              guidance.
+            </p>
           </div>
         </div>
       </section>

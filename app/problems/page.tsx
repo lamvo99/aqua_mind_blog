@@ -4,16 +4,18 @@ import { getProblemsList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import { Wrench } from "lucide-react"
 import { withListingSeo } from "@/lib/listing-seo"
-import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, collectionPageSchema } from "@/lib/seo/jsonld"
 import ProblemsGrid from "@/app/components/database/ProblemsGrid"
 
 const baseMetadata: Metadata = {
-  title: "Aquarium Problem Solver",
-  description: "Solve aquarium problems: cloudy water, algae outbreaks, sick fish, plant issues and equipment failures.",
+  title: "Aquarium Problem Solver: Causes, Symptoms & Treatment",
+  description:
+    "Diagnose common aquarium problems by symptom: algae, cloudy water, sick fish, plant issues and equipment failures — with causes, checks and treatment steps.",
   alternates: { canonical: "https://www.aquamind.life/problems" },
   openGraph: {
-    title: "Aquarium Problem Solver",
-    description: "Solve aquarium problems: cloudy water, algae outbreaks, sick fish, plant issues and equipment failures.",
+    title: "Aquarium Problem Solver: Causes, Symptoms & Treatment",
+    description:
+      "Diagnose common aquarium problems by symptom: algae, cloudy water, sick fish, plant issues and equipment failures — with causes, checks and treatment steps.",
     type: "website",
     locale: "en_US",
   },
@@ -45,6 +47,19 @@ export default async function ProblemsPage() {
           { label: "Problems" },
         ])}
       />
+      <JsonLd
+        data={collectionPageSchema({
+          name: "Aquarium Problem Solver",
+          description: "Diagnose common aquarium problems by symptom, cause and treatment.",
+          url: "https://www.aquamind.life/problems",
+          items: problems
+            .filter((problem: any) => problem?.slug?.current)
+            .map((problem: any) => ({
+              title: problem.title,
+              url: `https://www.aquamind.life/problems/${problem.slug.current}`,
+            })),
+        })}
+      />
       <div className="mb-6">
         <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Problems" }]} />
       </div>
@@ -65,12 +80,20 @@ export default async function ProblemsPage() {
             Pick the symptoms you can see and get ranked likely causes, then open the full guide.
           </p>
         </div>
-        <Link
-          href="/problems/diagnose"
-          className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-aqua-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-aqua-800"
-        >
-          Start symptom diagnosis
-        </Link>
+        <div className="flex shrink-0 flex-wrap gap-2">
+          <Link
+            href="/problems/diagnose"
+            className="inline-flex items-center gap-2 rounded-xl bg-aqua-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-aqua-800"
+          >
+            Start symptom diagnosis
+          </Link>
+          <Link
+            href="/tools/algae-identifier"
+            className="inline-flex items-center gap-2 rounded-xl border border-aqua-200 bg-white px-4 py-2.5 text-sm font-semibold text-aqua-700 hover:bg-aqua-50 dark:border-aqua-900 dark:bg-slate-800 dark:text-aqua-300"
+          >
+            Identify algae
+          </Link>
+        </div>
       </div>
       <div className="mb-8 rounded-2xl border border-gray-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-800 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-gray-600 dark:text-slate-300">

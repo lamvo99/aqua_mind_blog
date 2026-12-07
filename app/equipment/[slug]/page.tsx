@@ -5,7 +5,7 @@ import Link from "next/link"
 import { urlFor } from "@/lib/sanity"
 import { getDatabaseItem, getDatabaseList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
-import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, databaseArticleSchema } from "@/lib/seo/jsonld"
 import { ArrowLeft, Droplets, Zap, Waves, Check, X } from "lucide-react"
 import WikiPromo from "@/app/components/database/WikiPromo"
 import EntityResources from "@/app/components/EntityResources"
@@ -14,6 +14,7 @@ import RelatedArticles from "@/app/components/RelatedArticles"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
 import { formatFlowRate, formatPower, formatTankSize } from "@/lib/equipment-specs"
+import LastUpdated from "@/app/components/database/LastUpdated"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -31,23 +32,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const item = await getDatabaseItem("equipment", slug)
   if (!item) return { title: "Not found" }
+  const fullName = `${item.brand ? `${item.brand} ` : ""}${item.name}`
+  const title = `${fullName}: Specs & Buying Guide`
+  const description =
+    item.excerpt ||
+    `${fullName} specifications, flow rate, tank size range and what to check before buying.`
   return {
-    title: `${item.brand ? item.brand + " " : ""}${item.name} — Equipment`,
-    description: item.excerpt || `Equipment guide for ${item.name}`,
+    title,
+    description,
     alternates: { canonical: `https://www.aquamind.life/equipment/${slug}` },
     openGraph: {
-      title: `${item.brand ? item.brand + " " : ""}${item.name} — Equipment`,
-      description: item.excerpt || `Equipment guide for ${item.name}`,
+      title,
+      description,
       type: "website",
       url: `https://www.aquamind.life/equipment/${slug}`,
       images: item.mainImage
-        ? [{ url: urlFor(item.mainImage).width(1200).height(630).url(), width: 1200, height: 630, alt: `${item.brand ? item.brand + " " : ""}${item.name} — aquarium equipment` }]
+        ? [{ url: urlFor(item.mainImage).width(1200).height(630).url(), width: 1200, height: 630, alt: `${fullName} — aquarium equipment` }]
         : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${item.brand ? item.brand + " " : ""}${item.name} — Equipment`,
-      description: item.excerpt || `Equipment guide for ${item.name}`,
+      title,
+      description,
     },
   }
 }
@@ -79,6 +85,7 @@ export default async function EquipmentDetailPage({ params }: Props) {
         { label: "Equipment", href: "/equipment" },
         { label: item.name, href: `/equipment/${slug}` },
       ])} />
+      <JsonLd data={databaseArticleSchema(item, { url: `https://www.aquamind.life/equipment/${slug}`, section: "Aquarium Equipment", headline: `${item.brand ? `${item.brand} ` : ""}${item.name}: specs and buying guide`, name: `${item.brand ? `${item.brand} ` : ""}${item.name}`, aboutType: "Product" })} />
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Database", href: "/database" }, { label: "Equipment", href: "/equipment" }, { label: item.name }]} />
       <Link href="/equipment" className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-slate-400 hover:text-aqua-600 dark:hover:text-aqua-400 mt-4 transition-colors">
         <ArrowLeft className="w-4 h-4" />
@@ -104,9 +111,10 @@ export default async function EquipmentDetailPage({ params }: Props) {
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mb-1">
             {item.brand ? `${item.brand} ` : ""}{item.name}
           </h1>
-          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mt-2 mb-6">{item.excerpt}</p>}
+          {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mt-2 mb-2">{item.excerpt}</p>}
+          <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
 
-          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">Specifications</h2>
+          <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Specifications</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {specs.map((s) =>
               s.value !== undefined ? (

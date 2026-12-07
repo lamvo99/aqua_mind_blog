@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import SanityImage from "@/app/components/SanityImage"
 import Link from "next/link"
 import Breadcrumb from "@/app/components/Breadcrumb"
+import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
 import { client, urlFor } from "@/lib/sanity"
 import { STYLES } from "@/lib/styles"
 import { Layers, Palette, ArrowRight } from "lucide-react"
@@ -48,6 +49,13 @@ export default async function StylePage({ params }: Props) {
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <div className="mb-6">
+        <JsonLd
+          data={breadcrumbSchema([
+            { label: "Home", href: "/" },
+            { label: "Inspiration", href: "/inspiration" },
+            { label: style.name, href: `/styles/${slug}` },
+          ])}
+        />
         <Breadcrumb items={[{ label: "Inspiration", href: "/inspiration" }, { label: style.name }]} />
       </div>
 

@@ -42,6 +42,8 @@ export async function getPostBySlug(slug: string) {
       "bodyText": pt::text(body),
       publishedAt,
       updatedAt,
+      quickAnswer,
+      faqs,
       seo,
       relatedPosts[]->{
         _id,
@@ -56,6 +58,7 @@ export async function getPostBySlug(slug: string) {
         name,
         slug,
         image,
+        role,
         bio
       },
       categories[]->{
@@ -155,7 +158,7 @@ export async function getAuthorBySlug(slug: string) {
   if (!isValidSlugValue(slug)) return null
   return client.fetch(
     `*[_type == "author" && slug.current == $slug][0]{
-      _id, name, "slug": slug.current, bio, image
+      _id, name, "slug": slug.current, role, bio, image, socialLinks
     }`,
     { slug }
   )

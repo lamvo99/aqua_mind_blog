@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import path from 'node:path'
-import { articleSchema } from '@/lib/seo/jsonld'
+import { articleSchema, databaseArticleSchema, faqSchema, organizationSchema, taxonArticleSchema } from '@/lib/seo/jsonld'
 
 const root = process.cwd()
 const read = (file: string) => fs.readFileSync(path.join(root, file), 'utf8')
@@ -51,7 +51,69 @@ describe('growth UX and social discovery', () => {
       author: { name: 'Xing Zhuang', slug: { current: 'xing-zhuang' } },
     })
     expect(schema.author.url).toBe('https://www.aquamind.life/authors/xing-zhuang')
-    expect(schema.publisher.logo).toBe('https://www.aquamind.life/logo-3d.png')
+    expect(schema.publisher.logo.url).toBe('https://www.aquamind.life/logo-3d.png')
+  })
+
+  it('defines the brand entity once with real social profiles', () => {
+    const org = organizationSchema()
+    expect(org.name).toBe('AquaMind')
+    expect(org.alternateName).toBe('AquaMind Blog')
+    expect(org.sameAs).toContain('https://www.youtube.com/channel/UCk9QAmT0dzEr4HWZPuSQG3Q/')
+    expect(org.logo.url).toBe('https://www.aquamind.life/logo-3d.png')
+  })
+
+  it('renders quick answers, FAQs and the real update date on articles', () => {
+    const page = read('app/posts/[slug]/page.tsx')
+    expect(page).toContain('Quick answer')
+    expect(page).toContain('Frequently asked questions')
+    expect(page).toContain('faqSchema')
+    expect(page).toContain('Updated ${formatDate(updatedAt)}')
+  })
+
+  it('ships the filter finder and algae identifier tools', () => {
+    expect(fs.existsSync(path.join(root, 'app/tools/filter-finder/page.tsx'))).toBe(true)
+    expect(fs.existsSync(path.join(root, 'app/tools/algae-identifier/page.tsx'))).toBe(true)
+    expect(read('lib/navigation.ts')).toContain('/tools/filter-finder')
+    expect(read('lib/navigation.ts')).toContain('/tools/algae-identifier')
+    expect(read('app/sitemap.ts')).toContain('/tools/filter-finder')
+    expect(read('app/sitemap.ts')).toContain('/tools/algae-identifier')
+  })
+
+  it('adds Article and Taxon schema to database detail pages', () => {
+    expect(read('app/species/[slug]/page.tsx')).toContain('taxonArticleSchema')
+    expect(read('app/invertebrates/[slug]/page.tsx')).toContain('taxonArticleSchema')
+    expect(read('app/plants/[slug]/page.tsx')).toContain('databaseArticleSchema')
+    expect(read('app/corals/[slug]/page.tsx')).toContain('databaseArticleSchema')
+    expect(read('app/equipment/[slug]/page.tsx')).toContain('databaseArticleSchema')
+    expect(read('app/problems/[slug]/page.tsx')).toContain('databaseArticleSchema')
+  })
+
+  it('leads the homepage title with the brand', () => {
+    expect(read('app/page.tsx')).toContain('AquaMind — Aquarium Fish, Plant & Problem Database')
+  })
+
+  it('emits Taxon + Article for species and Article for the rest of the database', () => {
+    const nodes = taxonArticleSchema(
+      { name: 'Oscar', scientificName: 'Astronotus ocellatus', excerpt: 'Large cichlid', _updatedAt: '2026-12-01' },
+      { url: 'https://www.aquamind.life/species/oscar', typeLabel: 'Fish' }
+    )
+    expect(nodes.map((node) => node['@type'])).toEqual(['Taxon', 'Article'])
+    expect(nodes[1].dateModified).toBe('2026-12-01')
+
+    const plant = databaseArticleSchema(
+      { name: 'Anubias', excerpt: 'Slow grower', _updatedAt: '2026-12-01' },
+      { url: 'https://www.aquamind.life/plants/anubias', section: 'Aquatic Plant Care', aboutType: 'Taxon' }
+    )
+    expect(plant['@type']).toBe('Article')
+    expect(plant.about['@type']).toBe('Taxon')
+    expect(plant.dateModified).toBe('2026-12-01')
+  })
+
+  it('only emits FAQPage when questions and answers exist', () => {
+    expect(faqSchema([])).toBeNull()
+    const schema = faqSchema([{ question: 'Why?', answer: 'Because.' }])
+    expect(schema?.['@type']).toBe('FAQPage')
+    expect(schema?.mainEntity[0].name).toBe('Why?')
   })
 
   it('emits a clean ItemList for the first article page only', () => {
@@ -63,4 +125,4 @@ describe('growth UX and social discovery', () => {
   it('keeps the featured badge readable on article cards', () => {
     expect(read('app/components/PostCard.tsx')).toContain('bg-aqua-700 text-white')
   })
-})\n
+})

@@ -4,6 +4,14 @@ import Link from "next/link"
 import Image from "next/image"
 import { Mail } from "lucide-react"
 import strings from "@/lib/i18n/strings"
+import { SOCIAL_LINKS } from "@/lib/site"
+
+const socialProfiles = [
+  { href: SOCIAL_LINKS.facebook, label: "Facebook", short: "FB" },
+  { href: SOCIAL_LINKS.instagram, label: "Instagram", short: "IG" },
+  { href: SOCIAL_LINKS.twitter, label: "X (Twitter)", short: "X" },
+  { href: SOCIAL_LINKS.youtube, label: "YouTube", short: "YT" },
+]
 
 const surfaces = [
   { href: "/start-here", label: "Start Here" },
@@ -24,6 +32,8 @@ const explore = [
 const solveAndTools = [
   { href: "/problems", label: "Problems" },
   { href: "/tools", label: "Tools" },
+  { href: "/tools/filter-finder", label: "Filter Finder" },
+  { href: "/tools/algae-identifier", label: "Algae Identifier" },
   { href: "/inspiration", label: "Inspiration" },
   { href: "/finder", label: "Stocking Finder" },
 ]
@@ -109,6 +119,21 @@ export default function Footer() {
               <Mail className="w-4 h-4" />
               {strings.newsletter.submit}
             </Link>
+            <div className="mt-4 flex items-center gap-2">
+              {socialProfiles.map(({ href, label, short }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  aria-label={`AquaMind on ${label}`}
+                  title={`AquaMind on ${label}`}
+                  className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg bg-slate-800 px-2 text-[11px] font-bold text-slate-300 transition-colors hover:bg-aqua-600 hover:text-white"
+                >
+                  {short}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
 

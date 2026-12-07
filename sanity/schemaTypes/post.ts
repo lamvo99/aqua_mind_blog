@@ -19,6 +19,28 @@ export default defineType({
         }),
     }),
     defineField({ name: 'excerpt', title: 'Excerpt', type: 'text', rows: 3 }),
+    defineField({
+      name: 'quickAnswer',
+      title: 'Quick answer',
+      description: '2–4 short paragraphs shown above the article. Answer the search query first; details follow below.',
+      type: 'array',
+      of: [{ type: 'block' }],
+    }),
+    defineField({
+      name: 'faqs',
+      title: 'FAQs',
+      description: 'Question/answer pairs. Rendered after the article and emitted as FAQPage structured data.',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            { name: 'question', title: 'Question', type: 'string' },
+            { name: 'answer', title: 'Answer', type: 'text', rows: 3 },
+          ],
+        },
+      ],
+    }),
     defineField({ name: 'publishedAt', title: 'Published at', type: 'datetime', initialValue: () => new Date().toISOString() }),
     defineField({ name: 'updatedAt', title: 'Updated at', type: 'datetime' }),
     defineField({ name: 'status', title: 'Status', type: 'string', options: { list: [{ title: 'Draft', value: 'draft' }, { title: 'Published', value: 'published' }] }, initialValue: 'draft' }),

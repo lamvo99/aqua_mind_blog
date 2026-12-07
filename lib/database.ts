@@ -138,6 +138,8 @@ export interface DatabaseItem {
   region?: string
   aliases?: string[]
   localNames?: string[]
+  lastReviewedAt?: string
+  _updatedAt?: string
   seo?: SeoMetadata | null
 }
 
@@ -336,7 +338,7 @@ export function getDatabaseItem(type: DatabaseType, slug: string): Promise<any |
 export async function getDatabaseItem(type: DatabaseType, slug: string): Promise<any | null> {
   const result = await client.fetch(
     `*[_type == $type && slug.current == $slug][0] {
-      _id, _type, name, scientificName, slug, excerpt, mainImage,
+      _id, _type, name, scientificName, slug, excerpt, mainImage, _updatedAt,
       seo { metaTitle, metaDescription },
       family, origin, sizeCm, tankSizeMinL, tempMinC, tempMaxC, phMin, phMax, ghMin, ghMax,
       diet, temperament, waterZone, schooling, difficulty, waterType,
@@ -405,7 +407,7 @@ export async function getProblemsList(): Promise<any[]> {
 export async function getProblemDetail(slug: string): Promise<any | null> {
   const result = await client.fetch(
     `*[_type == "problem" && slug.current == $slug][0] {
-      _id, title, excerpt, category, waterType, tags, affectedTypes,
+      _id, _updatedAt, title, excerpt, category, waterType, tags, affectedTypes,
       severity, timeSensitivity, whenToSeekHelp,
       symptoms, causes, whatToCheck, whatNotToDo, howToDistinguish,
       immediateAction, treatment, recovery, prevention, monitoring, escalation,

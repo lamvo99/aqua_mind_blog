@@ -14,7 +14,7 @@ import ArticleNextSteps from "@/app/components/article/ArticleNextSteps"
 import CategoryChips from "@/app/components/category/CategoryChips"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import LikeBookmark from "@/app/components/LikeBookmark"
-import { JsonLd, articleSchema, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, articleSchema, breadcrumbSchema, faqSchema } from "@/lib/seo/jsonld"
 import { resolvePostSeo } from "@/lib/seo/post-metadata"
 import { Calendar, User, Clock, ArrowLeft } from "lucide-react"
 import SocialShare from "@/app/components/SocialShare"
@@ -112,12 +112,20 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
     { label: strings.nav.posts, href: "/posts" },
     { label: post.title },
   ]
+  const faqs = Array.isArray(post.faqs)
+    ? post.faqs.filter((faq: any) => faq?.question && faq?.answer)
+    : []
+  const updatedAt =
+    post.updatedAt && new Date(post.updatedAt).getTime() > new Date(post.publishedAt).getTime()
+      ? post.updatedAt
+      : null
 
   return (
     <>
       <ReadingProgress />
       <JsonLd data={articleSchema(post)} />
       <JsonLd data={breadcrumbSchema(breadcrumbItems)} />
+      {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
       <article>
         <header className="relative">
           {imageUrl ? (
@@ -162,7 +170,7 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
                 )}
                 <span className="flex items-center gap-1.5">
                   <Calendar className="w-4 h-4" />
-                  {formatDate(post.publishedAt)}
+                  {updatedAt ? `Updated ${formatDate(updatedAt)}` : formatDate(post.publishedAt)}
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Clock className="w-4 h-4" />
@@ -208,6 +216,15 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
             </p>
           )}
 
+          {Array.isArray(post.quickAnswer) && post.quickAnswer.length > 0 && (
+            <section className="mb-8 rounded-2xl border border-aqua-200 bg-aqua-50/70 p-5 sm:p-6 dark:border-aqua-900/60 dark:bg-aqua-950/30">
+              <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-slate-100">Quick answer</h2>
+              <div className="prose prose-base max-w-none dark:prose-invert prose-p:my-2">
+                <PortableText value={post.quickAnswer} />
+              </div>
+            </section>
+          )}
+
           <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-8 lg:items-start">
             <div className="prose prose-lg max-w-none dark:prose-invert min-w-0">
               <PortableText value={post.body} />
@@ -216,6 +233,27 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
               <TableOfContents blocks={post.body} />
             </div>
           </div>
+
+          {faqs.length > 0 && (
+            <section className="mt-12" aria-labelledby="article-faq">
+              <h2 id="article-faq" className="mb-4 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                Frequently asked questions
+              </h2>
+              <div className="space-y-3">
+                {faqs.map((faq: any, index: number) => (
+                  <details
+                    key={`${faq.question}-${index}`}
+                    className="group rounded-xl border border-gray-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-800"
+                  >
+                    <summary className="cursor-pointer list-none font-semibold text-gray-900 dark:text-slate-100">
+                      {faq.question}
+                    </summary>
+                    <p className="mt-2 text-sm leading-relaxed text-gray-600 dark:text-slate-300">{faq.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
 
           {post.author && (
             <div className="mt-12 p-6 bg-gray-50 dark:bg-slate-800/50 rounded-2xl border border-gray-100 dark:border-slate-700">
@@ -243,6 +281,11 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
                       post.author.name
                     )}
                   </h3>
+                  {post.author.role && (
+                    <p className="text-xs font-medium uppercase tracking-wide text-aqua-700 dark:text-aqua-300 mt-0.5">
+                      {post.author.role}
+                    </p>
+                  )}
                   {post.author.bio && (
                     <p className="text-sm text-gray-500 dark:text-slate-400 mt-1 leading-relaxed">
                       {post.author.bio.map((b: any) => b.children?.map((c: any) => c.text).join(" ")).join(" ")}

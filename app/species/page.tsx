@@ -9,12 +9,14 @@ import { parseListingQuery } from "@/lib/listing-filters"
 import { withListingSeo } from "@/lib/listing-seo"
 
 const baseMetadata: Metadata = {
-  title: "Fish Species Database",
-  description: "Browse fish species profiles with care parameters: size, tank size, temperature, pH, diet, temperament and compatibility.",
+  title: "Fish Species Database: Care, Tank Size & Water Parameters",
+  description:
+    "Browse freshwater and marine fish profiles with adult size, minimum tank size, temperature, pH, GH, diet, temperament and compatible tank mates.",
   alternates: { canonical: "https://www.aquamind.life/species" },
   openGraph: {
-    title: "Fish Species Database",
-    description: "Browse fish species profiles with care parameters: size, tank size, temperature, pH, diet, temperament and compatibility.",
+    title: "Fish Species Database: Care, Tank Size & Water Parameters",
+    description:
+      "Browse freshwater and marine fish profiles with adult size, minimum tank size, temperature, pH, GH, diet, temperament and compatible tank mates.",
     type: "website",
     locale: "en_US",
   },

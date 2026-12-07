@@ -3,13 +3,14 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { getProblemDetail, getProblemsList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
-import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, databaseArticleSchema, faqSchema } from "@/lib/seo/jsonld"
 import { ArrowLeft } from "lucide-react"
 import ProblemTriage from "@/app/components/problems/ProblemTriage"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { problemCategoryIcon, problemCategoryLabel } from "@/lib/problem-taxonomy"
 import { prepareArticleLinks } from "@/lib/article-links"
 import { getHubLinksForEntity } from "@/lib/hubs"
+import LastUpdated from "@/app/components/database/LastUpdated"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -27,22 +28,36 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const item = await getProblemDetail(slug)
   if (!item) return { title: "Not found" }
+  const title = `${item.title}: Causes, Symptoms & Treatment`
+  const description =
+    item.excerpt ||
+    `${item.title}: what causes it, how to recognise it, what to check first and how to treat it safely.`
   return {
-    title: `${item.title} — Aquarium Problem`,
-    description: item.excerpt,
+    title,
+    description,
     alternates: { canonical: `https://www.aquamind.life/problems/${slug}` },
     openGraph: {
-      title: `${item.title} — Aquarium Problem`,
-      description: item.excerpt,
+      title,
+      description,
       type: "website",
       url: `https://www.aquamind.life/problems/${slug}`,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${item.title} — Aquarium Problem`,
-      description: item.excerpt,
+      title,
+      description,
     },
   }
+}
+
+function plainText(blocks: unknown): string {
+  if (!Array.isArray(blocks)) return ""
+  return blocks
+    .map((block: any) => (block?.children || []).map((child: any) => child?.text || "").join(""))
+    .filter(Boolean)
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim()
 }
 
 export default async function ProblemDetailPage({ params }: Props) {
@@ -52,6 +67,12 @@ export default async function ProblemDetailPage({ params }: Props) {
 
   const relatedArticles = prepareArticleLinks(item.relatedPosts, undefined, 3)
   const hubLinks = await getHubLinksForEntity("problem")
+  const problemFaqs = [
+    { question: `What are the symptoms of ${item.title}?`, answer: plainText(item.symptoms) },
+    { question: `What causes ${item.title}?`, answer: plainText(item.causes) },
+    { question: `What should I check first?`, answer: plainText(item.whatToCheck) },
+    { question: `What should I avoid?`, answer: plainText(item.whatNotToDo) },
+  ].filter((faq) => faq.answer.length > 20)
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -60,6 +81,8 @@ export default async function ProblemDetailPage({ params }: Props) {
         { label: "Problems", href: "/problems" },
         { label: item.title, href: `/problems/${slug}` },
       ])} />
+      <JsonLd data={databaseArticleSchema(item, { url: `https://www.aquamind.life/problems/${slug}`, section: "Aquarium Problem", headline: `${item.title}: causes, symptoms and treatment` })} />
+      {problemFaqs.length > 0 && <JsonLd data={faqSchema(problemFaqs)} />}
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Problems", href: "/problems" }, { label: item.title }]} />
       <Link href="/problems" className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-slate-400 hover:text-aqua-600 dark:hover:text-aqua-400 mt-4 transition-colors">
         <ArrowLeft className="w-4 h-4" />
@@ -72,6 +95,7 @@ export default async function ProblemDetailPage({ params }: Props) {
         </span>
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mt-3">{item.title}</h1>
         {item.excerpt && <p className="text-lg text-gray-600 dark:text-slate-300 mt-2 leading-relaxed">{item.excerpt}</p>}
+        <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
         {Array.isArray(item.tags) && item.tags.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-1.5">
             {item.tags.map((tag: string) => (

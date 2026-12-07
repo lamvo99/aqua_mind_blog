@@ -52,6 +52,8 @@ export const toolsNav: NavItem[] = [
   { href: "/tools/lighting", label: "Lighting", description: "Estimate LED watts for planted tanks" },
   { href: "/tools/stocking", label: "Stocking Review", description: "Screen adult size, footprint, groups and filtration" },
   { href: "/tools/compatibility-checker", label: "Compatibility Checker", description: "Compare species care data, tank footprint and curated conflicts" },
+  { href: "/tools/filter-finder", label: "Filter Finder", description: "Match a filter type, flow rate and media plan to your tank" },
+  { href: "/tools/algae-identifier", label: "Algae Identifier", description: "Identify the algae and get the likely cause and first steps" },
   { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter", description: "Interpret readings by system, species and units" },
   { href: "/tools/aquarium-setup-cost-calculator", label: "Setup Cost Planner", description: "Estimate setup and running costs with editable US prices" },
 ]

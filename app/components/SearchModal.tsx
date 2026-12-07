@@ -29,6 +29,8 @@ const POPULAR_SEARCHES = ["Guppy", "Betta", "Java Fern", "Nitrate", "Cherry Shri
 const QUICK_LINKS = [
   { href: "/species", label: "Browse fish" },
   { href: "/problems/diagnose", label: "Diagnose a problem" },
+  { href: "/tools/filter-finder", label: "Find a filter" },
+  { href: "/tools/algae-identifier", label: "Identify algae" },
   { href: "/tools", label: "Calculators & tools" },
 ]
 

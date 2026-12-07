@@ -4,7 +4,7 @@ import PostCard from "./components/PostCard"
 import NewsletterSection from "./components/NewsletterSection"
 import CategoryGrid from "./components/category/CategoryGrid"
 import { selectCategoryLinks } from "@/lib/category-links"
-import { Droplets, Sparkles, ArrowRight, Database, Wrench, Bug, Palette, GraduationCap, BookOpen, Compass, LifeBuoy, Fish } from "lucide-react"
+import { Droplets, Sparkles, ArrowRight, Database, Wrench, Bug, Palette, GraduationCap, BookOpen, Compass, LifeBuoy, Fish, Filter, Microscope, Flag } from "lucide-react"
 import strings from "@/lib/i18n/strings"
 import type { Metadata } from "next"
 
@@ -13,8 +13,9 @@ export const revalidate = 300
 export const metadata: Metadata = {
   // The root page shares its segment with app/layout.tsx, so the global
   // title template does not apply here — include the brand once explicitly.
-  title: { absolute: "Aquascaping Blog & Beginner Aquarium Guides | AquaMind Blog" },
-  description: "Free aquascaping guides, aquarium care articles, tools and a verified database of fish, plants and corals. Start here if you are new to fishkeeping.",
+  title: { absolute: "AquaMind — Aquarium Fish, Plant & Problem Database" },
+  description:
+    "AquaMind is a free aquarium database and care library: fish, plants, corals and invertebrates, problem diagnosis, calculators and beginner aquascaping guides.",
   alternates: { canonical: "https://www.aquamind.life" },
 }
 
@@ -129,10 +130,13 @@ export default async function Home() {
               { href: "/problems", icon: Bug, label: "Problems", desc: "Diagnose symptoms and find solutions" },
               { href: "/problems/diagnose", icon: LifeBuoy, label: "Aquarium SOS", desc: "Triage urgent fish, water and equipment problems" },
               { href: "/tools", icon: Wrench, label: "Tools", desc: "Calculators, planners & compatibility checker" },
+              { href: "/tools/filter-finder", icon: Filter, label: "Filter Finder", desc: "Match a filter, flow rate and media plan to your tank" },
+              { href: "/tools/algae-identifier", icon: Microscope, label: "Algae Identifier", desc: "Name the algae and get the first steps" },
               { href: "/finder", icon: Fish, label: "Stocking Finder", desc: "Rank fish, plants and corals for your tank" },
               { href: "/inspiration", icon: Palette, label: "Inspiration", desc: "Aquascaping galleries with species links" },
               { href: "/learn", icon: GraduationCap, label: "Learning Paths", desc: "Structured step-by-step guides" },
               { href: "/wiki", icon: BookOpen, label: "Wiki", desc: "Unified search across all database entries" },
+              { href: "/start-here", icon: Flag, label: "Start Here", desc: "The beginner path from empty tank to stable ecosystem" },
             ].map((item) => (
               <Link
                 key={item.href}

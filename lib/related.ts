@@ -39,6 +39,7 @@ const CATEGORY_RULES: { keywords: string[]; resources: RelatedResource[] }[] = [
   {
     keywords: ["alga", "green", "diatom", "brown", "hair"],
     resources: [
+      { href: "/tools/algae-identifier", label: "Algae identifier", section: "tool" },
       { href: "/problems/diagnose", label: "Problem diagnostic", section: "tool" },
       { href: "/problems", label: "Problem guides", section: "learn" },
     ],
@@ -54,6 +55,7 @@ const CATEGORY_RULES: { keywords: string[]; resources: RelatedResource[] }[] = [
   {
     keywords: ["equipment", "filter", "pump", "heater", "lighting", "led"],
     resources: [
+      { href: "/tools/filter-finder", label: "Filter finder", section: "tool" },
       { href: "/equipment", label: "Equipment database", section: "database" },
       { href: "/tools/pump-flow", label: "Filter flow calculator", section: "tool" },
       { href: "/tools/lighting", label: "Lighting calculator", section: "tool" },
@@ -125,5 +127,15 @@ export const TOOL_LEARN_LINKS: Record<string, { href: string; label: string }[]>
   "/tools/compatibility-checker": [
     { href: "/species", label: "Species database" },
     { href: "/corals", label: "Coral database" },
+  ],
+  "/tools/filter-finder": [
+    { href: "/posts/different-types-of-aquarium-filters-pros-and-cons", label: "Filter types compared" },
+    { href: "/equipment", label: "Equipment database" },
+    { href: "/posts/first-aquarium-equipment-checklist", label: "First equipment checklist" },
+  ],
+  "/tools/algae-identifier": [
+    { href: "/posts/aquarium-algae-types-causes-identification", label: "Algae identification guide" },
+    { href: "/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it", label: "Black beard algae" },
+    { href: "/problems", label: "Problem guides" },
   ],
 }
