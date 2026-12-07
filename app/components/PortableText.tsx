@@ -19,7 +19,7 @@ function renderText(child: any, markDefs: any[] = []) {
     const def = markDefs.find((item) => item?._key === mark)
     if (def?.href) {
       text = (
-        <a href={def.href} className="text-aqua-600 underline decoration-aqua-300 underline-offset-2 dark:text-aqua-400">
+        <a href={def.href} className="text-aqua-700 underline decoration-aqua-300 underline-offset-2 dark:text-aqua-300">
           {text}
         </a>
       )
