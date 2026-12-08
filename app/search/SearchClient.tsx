@@ -14,6 +14,7 @@ import {
 } from "@/lib/search-core"
 import { fetchSearch } from "@/lib/search-client"
 import { trackDatabaseEvent } from "@/lib/analytics"
+import ContentRequestForm from "@/app/components/ContentRequestForm"
 
 function Highlighted({ text, query }: { text: string; query: string }) {
   return (
@@ -258,6 +259,13 @@ function SearchPageClient() {
                 {link.label}
               </Link>
             ))}
+          </div>
+          <div className="mt-5">
+            <ContentRequestForm
+              defaultTitle={query.trim()}
+              defaultType={["fish", "plant", "coral", "invertebrate", "equipment", "problem", "tool", "article"].includes(activeType) ? activeType : "other"}
+              page="/search"
+            />
           </div>
         </div>
       )}

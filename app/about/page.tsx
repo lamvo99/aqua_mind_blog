@@ -66,7 +66,7 @@ export default function AboutPage() {
           <div className="prose prose-lg max-w-none dark:prose-invert">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-slate-100">Our mission</h2>
             <p className="text-gray-600 dark:text-slate-300 leading-relaxed">
-              AquaMind Blog was created to become a leading resource for aquascaping and fishkeeping.
+              AquaMind was created to become a leading resource for aquascaping and fishkeeping.
               We believe anyone can create a beautiful aquarium — and the right knowledge is the key
               to making that happen.
             </p>
@@ -81,6 +81,10 @@ export default function AboutPage() {
               pet-product brands that use the AquaMind name. Every guide and database entry here is
               published by the AquaMind editorial team and reviewed against current husbandry
               guidance.
+            </p>
+            <p className="text-gray-600 dark:text-slate-300 leading-relaxed">
+              Read our <Link href="/methodology" className="text-aqua-700 underline dark:text-aqua-300">editorial methodology</Link>{" "}
+              for how care data is compiled, reviewed and corrected, and where the limits of the advice are.
             </p>
           </div>
         </div>

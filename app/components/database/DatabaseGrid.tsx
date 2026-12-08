@@ -3,7 +3,7 @@
 import { useState, useMemo, useCallback, useEffect, useRef } from "react"
 import SanityImage from "@/app/components/SanityImage"
 import Link from "next/link"
-import { X, Scale, Trash2, Search, RotateCcw, SlidersHorizontal, ChevronDown } from "lucide-react"
+import { X, Scale, Trash2, Search, RotateCcw, SlidersHorizontal, ChevronDown, Link2, Check } from "lucide-react"
 import type { DatabaseItem } from "@/lib/database"
 import { urlFor } from "@/lib/sanity"
 import { COMPARE_FIELDS, MAX_COMPARE } from "@/lib/compare"
@@ -74,6 +74,7 @@ export default function DatabaseGrid({ items, hrefPrefix, filterGroups = [], ran
   const [activeRanges, setActiveRanges] = useState<Record<string, { min: string; max: string }>>(initialQuery?.ranges || {})
   const [selected, setSelected] = useState<string[]>([])
   const [showModal, setShowModal] = useState(false)
+  const [linkCopied, setLinkCopied] = useState(false)
   const [filtersOpen, setFiltersOpen] = useState(false)
   const searchRef = useRef<HTMLInputElement>(null)
   const previousFilterSignature = useRef<string | null>(null)
@@ -228,6 +229,21 @@ export default function DatabaseGrid({ items, hrefPrefix, filterGroups = [], ran
   const clearCompare = () => {
     setSelected([])
     setShowModal(false)
+  }
+
+  const copyCompareLink = async () => {
+    if (!compareType) return
+    const params = new URLSearchParams({ type: compareType })
+    const slugs = compareSel.map((item) => item.slug?.current).filter(Boolean)
+    if (slugs.length === 0) return
+    params.set("a", slugs.join(","))
+    try {
+      await navigator.clipboard.writeText(`${window.location.origin}/compare?${params.toString()}`)
+      setLinkCopied(true)
+      setTimeout(() => setLinkCopied(false), 2000)
+    } catch {
+      // clipboard unavailable
+    }
   }
 
   const compareSel = selected.map((id) => byId[id]).filter(Boolean)
@@ -489,14 +505,24 @@ export default function DatabaseGrid({ items, hrefPrefix, filterGroups = [], ran
           >
             <div className="flex items-center justify-between mb-5">
               <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100">Compare</h2>
-              <button
-                type="button"
-                onClick={() => setShowModal(false)}
-                aria-label="Close comparison"
-                className="p-2 rounded-xl bg-gray-100 dark:bg-slate-700 text-gray-500 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600 transition-colors"
-              >
-                <X className="w-4 h-4" />
-              </button>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={copyCompareLink}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-aqua-50 px-3 py-2 text-xs font-semibold text-aqua-700 hover:bg-aqua-100 dark:bg-aqua-950/40 dark:text-aqua-300"
+                >
+                  {linkCopied ? <Check className="h-3.5 w-3.5" /> : <Link2 className="h-3.5 w-3.5" />}
+                  {linkCopied ? "Copied" : "Copy link"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowModal(false)}
+                  aria-label="Close comparison"
+                  className="p-2 rounded-xl bg-gray-100 dark:bg-slate-700 text-gray-500 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600 transition-colors"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
             </div>
 
             <table className="w-full text-sm">

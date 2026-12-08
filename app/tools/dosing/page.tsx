@@ -4,18 +4,18 @@ import DosingCalculator from "@/app/components/tools/DosingCalculator"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 export const metadata: Metadata = {
-  title: "Dosing Calculator",
+  title: "Aquarium Fertilizer Dosing Calculator",
   description: "Calculate the exact volume of liquid fertilizer, medication or additive for your aquarium from the label dose rate.",
   alternates: { canonical: "https://www.aquamind.life/tools/dosing" },
   openGraph: {
-    title: "Dosing Calculator",
+    title: "Aquarium Fertilizer Dosing Calculator",
     description: "Calculate the exact volume of liquid fertilizer, medication or additive for your aquarium from the label dose rate.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dosing Calculator",
+    title: "Aquarium Fertilizer Dosing Calculator",
     description: "Calculate the exact volume of liquid fertilizer, medication or additive for your aquarium from the label dose rate.",
   },
 }
@@ -23,12 +23,12 @@ export const metadata: Metadata = {
 export default function DosingPage() {
   return (
     <CalculatorLayout
-      title="Dosing Calculator"
+      title="Aquarium Fertilizer Dosing Calculator"
       description="Work out how much liquid additive to dose for your tank size. Multiply the label rate by your water volume — useful for fertilizers, medications, water conditioners and pH adjusters."
       disclaimer="Always double-check the product label and dose based on the actual water volume (after substrate and hardscape displacement). When treating illness, follow the medication instructions exactly — dosing errors can harm fish. When in doubt, dose slightly less."
       related={[
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
-        { href: "/tools/water-change", label: "Water Change Calculator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/dosing"]}
       toolSlug="dosing"

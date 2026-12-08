@@ -1,6 +1,6 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import Link from "next/link"
 import { CheckCircle2, Fish, Info, Minus, Plus, RotateCcw, Search, TriangleAlert, X } from "lucide-react"
 import { celsiusToFahrenheit, cmToIn, fahrenheitToCelsius, gallonsToLiters, inToCm, litersToGallons, round, toCm } from "@/lib/calculators/units"
@@ -13,6 +13,7 @@ import {
   type TankContext,
 } from "@/lib/tools/compatibility/engine"
 import { CopyResultButton, CoverageNotice, StatusBadge, type UtilityStatus } from "./utility/UtilityUi"
+import { useTankContext } from "@/lib/tank-context"
 
 const SYSTEMS: { value: AquariumSystem; label: string }[] = [
   { value: "freshwater", label: "Freshwater" },
@@ -42,6 +43,18 @@ export default function FishCompatibilityChecker({ species }: { species: CompatS
   const [gh, setGh] = useState("")
   const [result, setResult] = useState<ReturnType<typeof checkTank> | null>(null)
   const [error, setError] = useState("")
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (volume !== "" || !tank.volumeL) return
+    setVolume(
+      String(
+        round(tank.unitSystem === "imperial" ? litersToGallons(tank.volumeL) : tank.volumeL)
+      )
+    )
+    if (tank.unitSystem === "imperial") setUnitSystem("imperial")
+    if (tank.tankType === "saltwater" || tank.tankType === "reef") setSystem("saltwater")
+  }, [tank.volumeL, tank.unitSystem, tank.tankType, volume])
 
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase()

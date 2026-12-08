@@ -124,7 +124,7 @@ describe("phase 9 — database UX & discovery", () => {
 
     it("all databaseNav hrefs are valid routes", async () => {
       const { databaseNav } = await import("@/lib/navigation")
-      const validPrefixes = ["/wiki", "/hubs", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/collections", "/inspiration", "/finder"]
+      const validPrefixes = ["/wiki", "/hubs", "/species", "/invertebrates", "/plants", "/corals", "/equipment", "/problems", "/collections", "/inspiration", "/finder", "/compare"]
       for (const item of databaseNav) {
         const isValid = validPrefixes.some((p) => item.href.startsWith(p))
         expect(isValid).toBe(true)

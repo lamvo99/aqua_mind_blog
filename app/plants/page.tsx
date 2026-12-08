@@ -69,9 +69,14 @@ export default async function PlantsPage({
         <p className="text-sm text-gray-600 dark:text-slate-300">
           New to planted tanks? Start with light, CO₂, nutrients and algae.
         </p>
-        <Link href="/hubs/planted-tank" className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
-          Open the Planted Tank hub
-        </Link>
+        <div className="flex shrink-0 flex-wrap gap-3">
+          <Link href="/hubs/planted-tank" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+            Planted Tank hub
+          </Link>
+          <Link href="/tools/plant-finder" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+            Plant Finder
+          </Link>
+        </div>
       </div>
       <DatabaseGrid
         items={items}

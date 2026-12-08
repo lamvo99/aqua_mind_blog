@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og"
 
-export const alt = "AquaMind Blog — aquascaping and aquarium care guides"
+export const alt = "AquaMind - aquarium care guides, tools and database"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -23,7 +23,7 @@ export default function OpengraphImage() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 34, opacity: 0.9 }}>
           <span style={{ fontSize: 56 }}>🐠</span>
-          <span>AquaMind Blog</span>
+          <span>AquaMind</span>
         </div>
         <div style={{ display: "flex", marginTop: 28, fontSize: 72, fontWeight: 700, lineHeight: 1.1, maxWidth: 980 }}>
           Aquascaping guides for a healthier aquarium

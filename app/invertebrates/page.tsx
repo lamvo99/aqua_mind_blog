@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { getDatabaseList, getDatabaseCompareItems } from "@/lib/database"
 import DatabaseGrid from "@/app/components/database/DatabaseGrid"
 import Breadcrumb from "@/app/components/Breadcrumb"
@@ -64,6 +65,12 @@ export default async function InvertebratesPage({
         <p className="text-lg text-gray-600 dark:text-slate-300 leading-relaxed">
           Shrimp, snails, crabs, urchins, starfish and anemones — freshwater, brackish and marine.
         </p>
+      </div>
+      <div className="mb-6 flex flex-col gap-2 rounded-2xl border border-aqua-100 bg-aqua-50 p-4 dark:border-aqua-900 dark:bg-aqua-950/30 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-sm text-gray-600 dark:text-slate-300">Not sure which snail you have?</p>
+        <Link href="/tools/snail-identifier" className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+          Open the Snail Identifier
+        </Link>
       </div>
       <DatabaseGrid
         items={items}

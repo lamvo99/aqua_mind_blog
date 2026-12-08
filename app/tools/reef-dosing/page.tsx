@@ -4,12 +4,12 @@ import ReefDosingCalculator from "@/app/components/tools/ReefDosingCalculator"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 export const metadata: Metadata = {
-  title: "Reef Dosing Calculator",
+  title: "Reef Aquarium Fertilizer Dosing Calculator",
   description:
     "Calculate reef supplement doses for calcium, alkalinity, magnesium, all-in-one and balanced systems with verified manufacturer data, custom-product support and safety limits.",
   alternates: { canonical: "https://www.aquamind.life/tools/reef-dosing" },
   openGraph: {
-    title: "Reef Dosing Calculator",
+    title: "Reef Aquarium Fertilizer Dosing Calculator",
     description:
       "Calculate reef supplement doses for calcium, alkalinity, magnesium, all-in-one and balanced systems with verified manufacturer data, custom-product support and safety limits.",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reef Dosing Calculator",
+    title: "Reef Aquarium Fertilizer Dosing Calculator",
     description:
       "Calculate reef supplement doses for calcium, alkalinity, magnesium, all-in-one and balanced systems with verified manufacturer data, custom-product support and safety limits.",
   },
@@ -26,14 +26,14 @@ export const metadata: Metadata = {
 export default function ReefDosingPage() {
   return (
     <CalculatorLayout
-      title="Reef Dosing Calculator"
+      title="Reef Aquarium Fertilizer Dosing Calculator"
       description="Work out how much reef supplement to add from your actual water volume and measured Ca/KH/Mg. Choose a brand product with verified manufacturer data, or enter your own label values for a generic product."
       disclaimer="This tool uses manufacturer starting doses and label correction rates, not a model of your tank's consumption. Always confirm the product label, use a calibrated test kit, raise parameters slowly and never mix calcium and alkalinity supplements directly. Large corrections should be split over several days; when in doubt, dose less and re-test."
       related={[
-        { href: "/tools/dosing", label: "Generic Dosing Calculator" },
-        { href: "/tools/salt-mixing", label: "Salt Mixing Calculator" },
+        { href: "/tools/dosing", label: "Generic Aquarium Fertilizer Dosing Calculator" },
+        { href: "/tools/salt-mixing", label: "Saltwater Mixing Calculator" },
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
-        { href: "/tools/water-change", label: "Water Change Calculator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/reef-dosing"]}
       howTo={{

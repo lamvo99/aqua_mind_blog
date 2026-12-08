@@ -50,15 +50,14 @@ export default function CookiePolicyPage() {
 
             <h3 className="text-xl font-bold text-gray-900 dark:text-slate-100 mt-6">Analytics cookies</h3>
             <p>
-              These cookies allow us to count visits and traffic sources so we can measure and
-              improve the performance of our website. They help us know which pages are the most
-              popular, how users move around the site, and detect technical issues.
-              We use Google Analytics for this purpose.
+              These technologies help us count visits and understand which pages and tools are
+              useful. We use Vercel Analytics, which is designed to be cookieless and does not
+              receive raw search text or account identifiers. We do not currently run Google
+              Analytics or advertising pixels.
             </p>
-            <p>The analytics cookies we may use include:</p>
             <ul className="list-disc pl-6 space-y-1">
-              <li><strong>_ga, _gid, _gat</strong> — Google Analytics: user behavior analysis.</li>
-              <li>These cookies are only activated after you give consent.</li>
+              <li><strong>Vercel Analytics</strong> — aggregate page and tool usage; no advertising profile.</li>
+              <li>Analytics is only used to improve the site and is not sold to third parties.</li>
             </ul>
 
             <h3 className="text-xl font-bold text-gray-900 dark:text-slate-100 mt-6">Advertising cookies</h3>

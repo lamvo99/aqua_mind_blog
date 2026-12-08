@@ -240,6 +240,35 @@ export function faqSchema(faqs: { question: string; answer: string }[]) {
   }
 }
 
+export function videoObjectSchema({
+  name,
+  description,
+  thumbnailUrl,
+  embedUrl,
+  contentUrl,
+}: {
+  name: string
+  description: string
+  thumbnailUrl: string
+  embedUrl: string
+  contentUrl: string
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name,
+    description,
+    thumbnailUrl,
+    embedUrl,
+    contentUrl,
+    publisher: {
+      "@type": "Organization",
+      name: "AquaMind",
+      url: siteUrl,
+    },
+  }
+}
+
 export function webApplicationSchema({
   name,
   description,

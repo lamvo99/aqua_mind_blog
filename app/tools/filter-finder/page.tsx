@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description,
     type: "website",
     locale: "en_US",
+    images: [{ url: `https://www.aquamind.life/tools/og?title=${encodeURIComponent("Aquarium Filter Finder")}`, width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",

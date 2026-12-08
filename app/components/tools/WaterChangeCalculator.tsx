@@ -1,12 +1,14 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import {
   calculateWaterChange,
   validateWaterChangeInput,
   type WaterChangeInput,
 } from "@/lib/calculators/waterChange"
 import { RotateCcw } from "lucide-react"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 const initialInput: WaterChangeInput = {
   tankVolumeLiters: null,
@@ -19,6 +21,13 @@ export default function WaterChangeCalculator() {
   const [input, setInput] = useState<WaterChangeInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [result, setResult] = useState<ReturnType<typeof calculateWaterChange> | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (input.tankVolumeLiters === null && tank.volumeL) {
+      setInput((prev) => ({ ...prev, tankVolumeLiters: tank.volumeL }))
+    }
+  }, [tank.volumeL, input.tankVolumeLiters])
 
   const setNum = (field: keyof WaterChangeInput, value: string) => {
     const parsed = value === "" ? null : Number(value)
@@ -78,7 +87,15 @@ export default function WaterChangeCalculator() {
     <div className="grid lg:grid-cols-[1fr_320px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {field("wc-volume", "Tank volume (L)", "100", input.tankVolumeLiters, (v) => setNum("tankVolumeLiters", v), errors.tankVolumeLiters)}
+          <VolumeField
+            id="wc-volume"
+            valueL={input.tankVolumeLiters}
+            onChangeL={(value) => {
+              setInput((prev) => ({ ...prev, tankVolumeLiters: value }))
+              setResult(null)
+            }}
+            error={errors.tankVolumeLiters}
+          />
           {field("wc-percent", "Change percentage (%)", "30", input.changePercent, (v) => setNum("changePercent", v), errors.changePercent, "Between 0 and 100")}
           {field("wc-current", "Current parameter (optional)", "40", input.currentParameter, (v) => setNum("currentParameter", v), errors.currentParameter, "e.g. current nitrate in mg/L")}
           {field("wc-source", "Source water parameter (optional)", "0", input.sourceParameter, (v) => setNum("sourceParameter", v), errors.sourceParameter, "e.g. nitrate in your tap water")}

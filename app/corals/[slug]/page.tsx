@@ -17,6 +17,7 @@ import DifficultyContext from "@/app/components/database/DifficultyContext"
 import RelatedArticles from "@/app/components/RelatedArticles"
 import PortableText from "@/app/components/PortableText"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import { dualTemperatureRange } from "@/lib/units-format"
 import { coralKnowledgeBodySections, linkedProblemsHeading } from "@/lib/species-facts"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
@@ -121,7 +122,7 @@ export default async function CoralDetailPage({ params }: Props) {
               label="Reef compatibility"
               value={reefCompatibility?.label}
             />
-            <Parameter label="Temperature" value={item.tempMinC !== undefined && item.tempMaxC !== undefined && item.tempMinC !== null && item.tempMaxC !== null ? `${item.tempMinC}–${item.tempMaxC}°C` : undefined} />
+            <Parameter label="Temperature" value={dualTemperatureRange(item.tempMinC, item.tempMaxC)} />
           </div>
 
           {reefCompatibility && (

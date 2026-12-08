@@ -75,6 +75,11 @@ export default async function SpeciesPage({
             Search origin mentions of Vietnam
           </Link>
         </div>
+        <div className="mt-3">
+          <Link href="/tools/stocking-planner" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 hover:underline dark:text-aqua-300">
+            Build a multi-species stocking plan →
+          </Link>
+        </div>
       </div>
       <DatabaseGrid
         items={items}

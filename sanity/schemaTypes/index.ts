@@ -13,6 +13,7 @@ import tool from './tool'
 import inspiration from './inspiration'
 import collection from './collection'
 import subscriber from './subscriber'
+import contentRequest from './contentRequest'
 import table from './table'
 import {
   evidenceSource,
@@ -48,6 +49,7 @@ export const schemaTypes: SchemaTypeDefinition[] = [
   inspiration,
   collection,
   subscriber,
+  contentRequest,
   table,
   evidenceSource,
   careBasisEntry,

@@ -3,6 +3,7 @@ import Link from "next/link"
 import { Suspense } from "react"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import FinderQuiz from "@/app/components/finder/FinderQuiz"
+import TankContextBar from "@/app/components/tools/TankContextBar"
 import { client } from "@/lib/sanity"
 import type { FinderItem } from "@/lib/finder"
 import { JsonLd, breadcrumbSchema } from "@/lib/seo/jsonld"
@@ -87,6 +88,8 @@ export default async function FinderPage() {
           </p>
         </section>
       </div>
+
+      <TankContextBar />
 
       <Suspense
         fallback={

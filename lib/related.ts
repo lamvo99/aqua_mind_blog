@@ -133,6 +133,36 @@ export const TOOL_LEARN_LINKS: Record<string, { href: string; label: string }[]>
     { href: "/equipment", label: "Equipment database" },
     { href: "/posts/first-aquarium-equipment-checklist", label: "First equipment checklist" },
   ],
+  "/tools/stocking-planner": [
+    { href: "/species", label: "Fish database" },
+    { href: "/posts/the-nitrogen-cycle-explained-simply", label: "Nitrogen cycle" },
+    { href: "/problems/high-ammonia", label: "High ammonia" },
+  ],
+  "/tools/plant-finder": [
+    { href: "/plants", label: "Plant database" },
+    { href: "/posts/low-tech-aquarium", label: "Low-tech aquarium" },
+    { href: "/learn/planted-tank-essentials", label: "Planted tank essentials" },
+  ],
+  "/tools/heater-calculator": [
+    { href: "/equipment", label: "Equipment database" },
+    { href: "/posts/first-aquarium-equipment-checklist", label: "First equipment checklist" },
+    { href: "/problems/temperature-shock", label: "Temperature shock" },
+  ],
+  "/tools/snail-identifier": [
+    { href: "/invertebrates", label: "Invertebrate database" },
+    { href: "/problems/planaria-infestation", label: "Planaria & pests" },
+    { href: "/posts/aquarium-fish-food-types-and-how-to-use-them", label: "Feeding guide" },
+  ],
+  "/tools/maintenance-schedule": [
+    { href: "/posts/how-often-should-you-change-aquarium-water", label: "Water-change frequency" },
+    { href: "/posts/first-aquarium-equipment-checklist", label: "Equipment checklist" },
+    { href: "/problems/high-nitrate", label: "High nitrate" },
+  ],
+  "/tools/test-strip-decoder": [
+    { href: "/posts/ph-gh-kh-tds-and-ammonia-explained-simply", label: "Water parameters explained" },
+    { href: "/posts/the-nitrogen-cycle-explained-simply", label: "Nitrogen cycle" },
+    { href: "/problems/high-ammonia", label: "High ammonia" },
+  ],
   "/tools/algae-identifier": [
     { href: "/posts/aquarium-algae-types-causes-identification", label: "Algae identification guide" },
     { href: "/posts/black-beard-algae-bba-causes-and-how-to-get-rid-of-it", label: "Black beard algae" },

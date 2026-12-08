@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import Link from "next/link"
 import { AlertTriangle, ArrowRight, CheckCircle2 } from "lucide-react"
 import {
@@ -12,7 +12,9 @@ import {
   type NoiseTolerance,
   type TankType,
 } from "@/lib/calculators/filter-finder"
-import { ActionButtons, NumberField, ResultPanel, SegmentedControl } from "./ToolForm"
+import { ActionButtons, ResultPanel, SegmentedControl } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext, type TankType as ContextTankType } from "@/lib/tank-context"
 
 const initialInput: FilterFinderInput = {
   volumeL: null,
@@ -46,10 +48,26 @@ const budgetOptions: { value: BudgetTier; label: string }[] = [
   { value: "high", label: "Premium" },
 ]
 
+function tankTypeToFilterType(type: ContextTankType): FilterFinderInput["tankType"] {
+  if (type === "planted") return "planted"
+  if (type === "shrimp") return "shrimp"
+  if (type === "saltwater" || type === "reef") return "saltwater"
+  return "freshwater"
+}
+
 export default function FilterFinder() {
   const [input, setInput] = useState<FilterFinderInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [result, setResult] = useState<ReturnType<typeof calculateFilterFinder> | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    setInput((prev) => ({
+      ...prev,
+      volumeL: prev.volumeL ?? tank.volumeL,
+      tankType: tank.tankType === "unknown" ? prev.tankType : tankTypeToFilterType(tank.tankType),
+    }))
+  }, [tank.volumeL, tank.tankType])
 
   const update = <K extends keyof FilterFinderInput>(field: K, value: FilterFinderInput[K]) => {
     setInput((prev) => ({ ...prev, [field]: value }))
@@ -75,14 +93,14 @@ export default function FilterFinder() {
   return (
     <div className="grid lg:grid-cols-[1fr_380px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
-        <NumberField
+        <VolumeField
           id="filter-volume"
-          label="Tank volume (L)"
-          placeholder="100"
-          value={input.volumeL ?? ""}
-          onChange={(value) => update("volumeL", value === "" ? null : Number(value))}
+          valueL={input.volumeL}
+          onChangeL={(value) => {
+            setInput((prev) => ({ ...prev, volumeL: value }))
+            setResult(null)
+          }}
           error={errors.volumeL}
-          hint="Use the actual water volume, not the empty tank size"
         />
 
         <div className="mt-5">

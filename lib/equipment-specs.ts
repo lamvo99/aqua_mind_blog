@@ -1,3 +1,5 @@
+import { dualFlow, dualVolume, dualVolumeRange } from "./units-format"
+
 const UNKNOWN_MAX_TANK_SENTINEL = 9999
 
 function finitePositive(value: unknown): number | null {
@@ -12,7 +14,7 @@ export function formatPower(value: unknown): string | null {
 
 export function formatFlowRate(value: unknown): string | null {
   const flow = finitePositive(value)
-  return flow === null ? null : `${flow} L/h`
+  return flow === null ? null : dualFlow(flow) ?? `${flow} L/h`
 }
 
 function isInvalidBound(value: unknown): boolean {
@@ -28,9 +30,9 @@ export function formatTankSize(min: unknown, max: unknown): string | null {
 
   if (low !== null && high !== null) {
     if (low > high) return null
-    return `${low}–${high} L`
+    return dualVolumeRange(low, high) ?? `${low}–${high} L`
   }
-  if (low !== null) return `From ${low} L`
-  if (high !== null) return `Up to ${high} L`
+  if (low !== null) return `From ${dualVolume(low) ?? `${low} L`}`
+  if (high !== null) return `Up to ${dualVolume(high) ?? `${high} L`}`
   return null
 }

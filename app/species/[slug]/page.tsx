@@ -20,6 +20,7 @@ import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
 import PortableText from "@/app/components/PortableText"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import { dualLength, dualTemperatureRange, dualVolume } from "@/lib/units-format"
 import { buildHusbandryFacts, knowledgeBodySections, compatibilityEntries, linkedProblemsHeading } from "@/lib/species-facts"
 
 interface Props {
@@ -126,9 +127,9 @@ export default async function SpeciesDetailPage({ params }: Props) {
 
           <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Care Parameters</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            <Parameter icon={<Ruler className="w-3.5 h-3.5" />} label="Adult size" value={item.sizeCm ? `${item.sizeCm} cm` : undefined} />
-            <Parameter icon={<Droplets className="w-3.5 h-3.5" />} label="Min tank" value={item.tankSizeMinL ? `${item.tankSizeMinL} L` : undefined} />
-            <Parameter icon={<Thermometer className="w-3.5 h-3.5" />} label="Temperature" value={range(item.tempMinC, item.tempMaxC, "°C")} />
+            <Parameter icon={<Ruler className="w-3.5 h-3.5" />} label="Adult size" value={dualLength(item.sizeCm)} />
+            <Parameter icon={<Droplets className="w-3.5 h-3.5" />} label="Min tank" value={dualVolume(item.tankSizeMinL)} />
+            <Parameter icon={<Thermometer className="w-3.5 h-3.5" />} label="Temperature" value={dualTemperatureRange(item.tempMinC, item.tempMaxC)} />
             <Parameter icon={<Droplets className="w-3.5 h-3.5" />} label="pH" value={range(item.phMin, item.phMax)} />
             <Parameter icon={<Droplets className="w-3.5 h-3.5" />} label="GH" value={range(item.ghMin, item.ghMax, " dGH")} />
             <Parameter icon={<Fish className="w-3.5 h-3.5" />} label="Diet" value={item.diet} />

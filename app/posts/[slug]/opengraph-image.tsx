@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og"
 import { client } from "@/lib/sanity"
 import { SITE_URL } from "@/lib/site"
 
-export const alt = "AquaMind Blog article"
+export const alt = "AquaMind article"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 export const revalidate = 3600
@@ -51,7 +51,7 @@ export default async function PostOpengraphImage({ params }: { params: Promise<{
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 30, fontWeight: 700 }}>
             <span style={{ fontSize: 46 }}>🐠</span>
-            AquaMind Blog
+            AquaMind
           </div>
           <div
             style={{

@@ -74,6 +74,9 @@ export default async function EquipmentPage({
           <Link href="/tools/filter-finder" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
             Filter Finder
           </Link>
+          <Link href="/tools/heater-calculator" className="inline-flex items-center gap-1 text-sm font-medium text-aqua-700 dark:text-aqua-300 hover:underline">
+            Heater Size
+          </Link>
         </div>
       </div>
       <DatabaseGrid

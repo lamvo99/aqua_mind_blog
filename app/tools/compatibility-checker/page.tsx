@@ -8,7 +8,7 @@ import type { CompatSpecies } from "@/lib/tools/compatibility/engine"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 const CANONICAL = "https://www.aquamind.life/tools/compatibility-checker"
-const TITLE = "Fish Compatibility Checker"
+const TITLE = "Aquarium Fish Compatibility Checker"
 const DESCRIPTION =
   "Check whether fish species can share a tank using published care data: water type, temperature, pH, hardness, tank volume and footprint, temperament, social needs and curated conflicts."
 

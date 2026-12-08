@@ -1,6 +1,6 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { ExternalLink } from "lucide-react"
 import {
   calculateCorrection,
@@ -20,6 +20,8 @@ import {
   type SystemDoseResult,
 } from "@/lib/calculators/reefDosing"
 import { ActionButtons, NumberField, ResultPanel, ResultRow, SegmentedControl } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 type TankType = "sps-dominant" | "mixed-reef" | "lps-soft" | "new-tank"
 type FeedingLevel = "low" | "medium" | "high"
@@ -76,6 +78,11 @@ function demandNote(tankType: TankType, feeding: FeedingLevel): string {
 export default function ReefDosingCalculator() {
   const [productId, setProductId] = useState("tm-all-for-reef")
   const [volumeL, setVolumeL] = useState<number | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (volumeL === null && tank.volumeL) setVolumeL(tank.volumeL)
+  }, [tank.volumeL, volumeL])
   const [tankType, setTankType] = useState<TankType>("mixed-reef")
   const [feeding, setFeeding] = useState<FeedingLevel>("medium")
   const [current, setCurrent] = useState<number | null>(null)
@@ -221,13 +228,12 @@ export default function ReefDosingCalculator() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <NumberField
+            <VolumeField
               id="reef-volume"
-              label="Actual water volume (L)"
-              placeholder="200"
-              value={volumeL ?? ""}
-              onChange={(value) => {
-                setVolumeL(value === "" ? null : Number(value))
+              label="Actual water volume"
+              valueL={volumeL}
+              onChangeL={(value) => {
+                setVolumeL(value)
                 setResult(null)
               }}
               error={errors.volumeL}

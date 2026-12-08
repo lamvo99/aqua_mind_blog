@@ -27,8 +27,8 @@ export default function AquariumVolumePage() {
       description="Enter your tank dimensions to get the gross volume and estimated actual water volume, accounting for substrate and hardscape displacement."
       disclaimer="Volume is an estimate. Actual water volume depends on substrate depth, hardscape, equipment and water level. Always fill the tank gradually and verify with a bucket or water meter."
       related={[
-        { href: "/tools/water-change", label: "Water Change Calculator" },
-        { href: "/tools/co2", label: "CO₂ Estimator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
+        { href: "/tools/co2", label: "Aquarium CO2 Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/aquarium-volume"]}
       toolSlug="aquarium-volume"

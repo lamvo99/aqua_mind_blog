@@ -122,7 +122,7 @@ describe('master audit P0 — crawlable rendering', () => {
   it('separates the home H1 from the tagline', () => {
     const home = read('app/page.tsx')
     const h1 = home.slice(home.indexOf('<h1'), home.indexOf('</h1>') + 5)
-    expect(h1).toContain('heroTitle')
+    expect(h1).toContain('Diagnose, plan, and stock your aquarium')
     expect(h1).not.toContain('heroTagline')
   })
 

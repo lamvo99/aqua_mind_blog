@@ -14,6 +14,7 @@ import RelationshipSection from "@/app/components/database/RelationshipSection"
 import RelatedArticles from "@/app/components/RelatedArticles"
 import PortableText from "@/app/components/PortableText"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import { dualTemperatureRange } from "@/lib/units-format"
 import { plantKnowledgeBodySections, linkedProblemsHeading } from "@/lib/species-facts"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
@@ -107,7 +108,7 @@ export default async function PlantDetailPage({ params }: Props) {
             <Parameter icon={<Ruler className="w-3.5 h-3.5" />} label="Growth" value={item.growth} />
             <Parameter label="Difficulty" value={item.difficulty} />
             <Parameter label="Placement" value={item.placement} />
-            <Parameter label="Temperature" value={item.tempMinC !== undefined && item.tempMaxC !== undefined && item.tempMinC !== null && item.tempMaxC !== null ? `${item.tempMinC}–${item.tempMaxC}°C` : undefined} />
+            <Parameter label="Temperature" value={dualTemperatureRange(item.tempMinC, item.tempMaxC)} />
             <Parameter label="pH" value={item.phMin !== undefined && item.phMax !== undefined && item.phMin !== null && item.phMax !== null ? `${item.phMin}–${item.phMax}` : undefined} />
           </div>
 

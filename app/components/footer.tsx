@@ -17,6 +17,9 @@ const surfaces = [
   { href: "/start-here", label: "Start Here" },
   { href: "/learn", label: "Learning Paths" },
   { href: "/posts", label: "Articles" },
+  { href: "/videos", label: "Videos" },
+  { href: "/checklist", label: "Beginner Checklist" },
+  { href: "/methodology", label: "Methodology" },
 ]
 
 const explore = [

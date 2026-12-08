@@ -1,9 +1,11 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import Link from "next/link"
 import { Check, ChevronLeft, ChevronRight, RotateCcw } from "lucide-react"
-import { NumberField, SegmentedControl } from "./ToolForm"
+import { SegmentedControl } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 type TankTypeId = "community" | "planted" | "nano" | "reef" | "cichlid"
 type Commitment = "low" | "medium" | "high"
@@ -213,6 +215,17 @@ export default function SetupPlanner() {
   const [volumeL, setVolumeL] = useState<string>("")
   const [commitment, setCommitment] = useState<Commitment>("medium")
   const [checked, setChecked] = useState<Record<number, boolean>>({})
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (!tankType) {
+      if (tank.tankType === "planted") setTankType("planted")
+      else if (tank.tankType === "shrimp") setTankType("nano")
+      else if (tank.tankType === "saltwater" || tank.tankType === "reef") setTankType("reef")
+      else if (tank.tankType === "community") setTankType("community")
+    }
+    if (!volumeL && tank.volumeL) setVolumeL(String(Math.round(tank.volumeL)))
+  }, [tank.tankType, tank.volumeL, tankType, volumeL])
 
   const type = tankTypes.find((t) => t.id === tankType)
 
@@ -277,12 +290,11 @@ export default function SetupPlanner() {
           <p className="text-sm text-gray-500 dark:text-slate-400 mb-6">
             Recommended range: {type?.tankRangeL}
           </p>
-          <NumberField
+          <VolumeField
             id="planner-volume"
-            label="Planned tank volume (L)"
-            placeholder="100"
-            value={volumeL}
-            onChange={setVolumeL}
+            label="Planned tank volume"
+            valueL={volumeL.trim() === "" ? null : Number(volumeL)}
+            onChangeL={(value) => setVolumeL(value === null ? "" : String(value))}
             error={volumeL.trim() !== "" && (Number(volumeL) <= 0 || Number.isNaN(Number(volumeL))) ? "Enter a volume greater than zero" : undefined}
             hint="You can estimate this with the volume calculator later."
           />

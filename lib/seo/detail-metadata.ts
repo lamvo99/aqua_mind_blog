@@ -70,7 +70,7 @@ export function buildMetadataWithCanonical(
     openGraph: {
       title,
       description,
-      siteName: "AquaMind Blog",
+      siteName: "AquaMind",
       type: "website",
       url: canonical,
       images: image ? [image] : undefined,

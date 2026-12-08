@@ -1,12 +1,14 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import {
   calculateDose,
   validateDosingInput,
   type DosingInput,
 } from "@/lib/calculators/dosing"
 import { ActionButtons, NumberField, ResultPanel, ResultRow, SegmentedControl } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 type HeadroomOption = "none" | "ten" | "twenty"
 
@@ -26,6 +28,13 @@ export default function DosingCalculator() {
   const [input, setInput] = useState<DosingInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [result, setResult] = useState<ReturnType<typeof calculateDose> | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (input.volumeL === null && tank.volumeL) {
+      setInput((prev) => ({ ...prev, volumeL: tank.volumeL }))
+    }
+  }, [tank.volumeL, input.volumeL])
 
   const setNum = (field: "volumeL" | "dosePerL", value: string) => {
     const parsed = value === "" ? null : Number(value)
@@ -59,12 +68,13 @@ export default function DosingCalculator() {
     <div className="grid lg:grid-cols-[1fr_320px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <NumberField
+          <VolumeField
             id="dose-volume"
-            label="Tank volume (L)"
-            placeholder="100"
-            value={input.volumeL ?? ""}
-            onChange={(v) => setNum("volumeL", v)}
+            valueL={input.volumeL}
+            onChangeL={(value) => {
+              setInput((prev) => ({ ...prev, volumeL: value }))
+              setResult(null)
+            }}
             error={errors.volumeL}
           />
           <NumberField

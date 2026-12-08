@@ -26,7 +26,7 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AquaMind Blog</title>
+    <title>AquaMind</title>
     <link>${siteUrl}</link>
     <description>Aquarium & aquascaping guides, tools and a verified database of fish, plants and corals</description>
     <language>en</language>

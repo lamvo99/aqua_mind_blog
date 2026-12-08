@@ -1,11 +1,12 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { RotateCcw } from "lucide-react"
 import { calculateBudget, formatUsd } from "@/lib/tools/budget/calculator"
 import { CATEGORY_ORDER, PRICE_CATALOG, PROFILE_LABELS, recommendedItemIds } from "@/lib/tools/budget/price-catalog"
 import type { BudgetProfile, BudgetTier } from "@/lib/tools/budget/types"
 import { CopyResultButton, CoverageNotice, StatusBadge } from "./utility/UtilityUi"
+import { useTankContext } from "@/lib/tank-context"
 
 const TIERS: { value: BudgetTier; label: string }[] = [
   { value: "budget", label: "Budget" },
@@ -17,6 +18,17 @@ const TIERS: { value: BudgetTier; label: string }[] = [
 export default function SetupCostCalculator() {
   const [profile, setProfile] = useState<BudgetProfile>("freshwater-community")
   const [volume, setVolume] = useState("20")
+  const { tank } = useTankContext()
+  const appliedTankContext = useRef(false)
+
+  useEffect(() => {
+    if (appliedTankContext.current || !tank.volumeL) return
+    appliedTankContext.current = true
+    const next = String(Math.round(tank.volumeL))
+    setVolume(next)
+    resetSelection(profile, Number(next), tier)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tank.volumeL])
   const [tier, setTier] = useState<BudgetTier>("balanced")
   const [selectedIds, setSelectedIds] = useState<string[]>(() => recommendedItemIds("freshwater-community", 20))
   const [quantities, setQuantities] = useState<Record<string, number>>({})

@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Droplets, Home, Search } from "lucide-react"
+import ContentRequestForm from "@/app/components/ContentRequestForm"
 import strings from "@/lib/i18n/strings"
 
 const suggestions = [
@@ -52,6 +53,9 @@ export default function NotFound() {
               </Link>
             ))}
           </div>
+        </div>
+        <div className="mt-8 text-left">
+          <ContentRequestForm page="404" />
         </div>
       </div>
     </div>

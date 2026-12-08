@@ -4,18 +4,18 @@ import Co2Calculator from "@/app/components/tools/Co2Calculator"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 export const metadata: Metadata = {
-  title: "CO₂ Estimator",
+  title: "Aquarium CO2 Calculator",
   description: "Estimate dissolved CO₂ in your planted aquarium from KH and pH readings. Understand CO₂ levels for healthy plant growth.",
   alternates: { canonical: "https://www.aquamind.life/tools/co2" },
   openGraph: {
-    title: "CO₂ Estimator",
+    title: "Aquarium CO2 Calculator",
     description: "Estimate dissolved CO₂ in your planted aquarium from KH and pH readings. Understand CO₂ levels for healthy plant growth.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CO₂ Estimator",
+    title: "Aquarium CO2 Calculator",
     description: "Estimate dissolved CO₂ in your planted aquarium from KH and pH readings. Understand CO₂ levels for healthy plant growth.",
   },
 }
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
 export default function Co2Page() {
   return (
     <CalculatorLayout
-      title="CO₂ Estimator"
+      title="Aquarium CO2 Calculator"
       description="Estimate dissolved CO₂ concentration from your KH and pH readings using the KH/pH correlation table."
       disclaimer="This is an estimate based on the KH/pH relationship. Actual dissolved CO₂ can differ due to organic acids, buffers and measurement precision. Bubble counters are calibration tools, not absolute measurements — always confirm with a drop checker."
       related={[
-        { href: "/tools/water-change", label: "Water Change Calculator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/co2"]}

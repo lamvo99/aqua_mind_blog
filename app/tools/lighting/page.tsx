@@ -27,7 +27,7 @@ export default function LightingPage() {
       description="Estimate how much light your tank needs. Common planted-tank benchmarks are roughly 20 lumens per liter for low light, 35 lm/L for medium light, and 50 lm/L for high light. Modern LED fixtures deliver about 90 lumens per watt."
       disclaimer="Lumens and wattage are rough proxies — PAR (photosynthetically active radiation) is what plants actually use, and it varies with fixture type, spread and depth. Use this as a starting point and adjust based on plant growth and algae."
       related={[
-        { href: "/tools/co2", label: "CO₂ Estimator" },
+        { href: "/tools/co2", label: "Aquarium CO2 Calculator" },
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/lighting"]}

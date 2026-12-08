@@ -24,8 +24,14 @@ Free aquarium & aquascaping guides, interactive tools and a verified database of
 ## Tools
 - Filter Finder: ${siteUrl}/tools/filter-finder
 - Algae Identifier: ${siteUrl}/tools/algae-identifier
+- Snail Identifier: ${siteUrl}/tools/snail-identifier
+- Plant Finder: ${siteUrl}/tools/plant-finder
+- Stocking Planner: ${siteUrl}/tools/stocking-planner
 - Compatibility Checker: ${siteUrl}/tools/compatibility-checker
 - Stocking Review: ${siteUrl}/tools/stocking
+- Heater Size Calculator: ${siteUrl}/tools/heater-calculator
+- Maintenance Schedule: ${siteUrl}/tools/maintenance-schedule
+- Test Strip Decoder: ${siteUrl}/tools/test-strip-decoder
 - Aquarium Volume Calculator: ${siteUrl}/tools/aquarium-volume
 - Water Change Calculator: ${siteUrl}/tools/water-change
 - CO2 Estimator: ${siteUrl}/tools/co2
@@ -34,6 +40,9 @@ Free aquarium & aquascaping guides, interactive tools and a verified database of
 - Salt Mixing Calculator: ${siteUrl}/tools/salt-mixing
 - Lighting Calculator: ${siteUrl}/tools/lighting
 - Setup Planner: ${siteUrl}/setup-planner
+
+## Videos
+- AquaMind build videos: ${siteUrl}/videos
 
 ## Learning paths
 - ${siteUrl}/learn - step-by-step learning paths
@@ -65,6 +74,8 @@ ${postLines}
 
 ## Other
 - About: ${siteUrl}/about
+- Methodology: ${siteUrl}/methodology
+- Beginner checklist: ${siteUrl}/checklist
 - Search: ${siteUrl}/search?q=neon tetra
 `
 

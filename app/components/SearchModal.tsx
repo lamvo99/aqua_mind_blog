@@ -31,6 +31,8 @@ const QUICK_LINKS = [
   { href: "/problems/diagnose", label: "Diagnose a problem" },
   { href: "/tools/filter-finder", label: "Find a filter" },
   { href: "/tools/algae-identifier", label: "Identify algae" },
+  { href: "/tools/stocking-planner", label: "Plan stocking" },
+  { href: "/tools/plant-finder", label: "Find plants" },
   { href: "/tools", label: "Calculators & tools" },
 ]
 

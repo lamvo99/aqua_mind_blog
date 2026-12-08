@@ -16,6 +16,7 @@ import {
   type MatchStatus,
 } from "@/lib/finder"
 import { trackDatabaseEvent } from "@/lib/analytics"
+import { useTankContext } from "@/lib/tank-context"
 
 const QUESTIONS = [
   {
@@ -81,9 +82,24 @@ export default function FinderQuiz({ items }: { items: FinderItem[] }) {
   const searchParams = useSearchParams()
   const router = useRouter()
   const urlIntent = paramsToIntent(searchParams.toString())
+  const { tank } = useTankContext()
 
   const [step, setStep] = useState(0)
   const [answers, setAnswers] = useState<Partial<FinderIntent>>(urlIntent)
+
+  useEffect(() => {
+    setAnswers((prev) => {
+      const next = { ...prev }
+      if (!next.waterType && tank.tankType !== "unknown") {
+        next.waterType = tank.tankType === "reef" || tank.tankType === "saltwater" ? "saltwater" : "freshwater"
+      }
+      if (!next.tankRange && tank.volumeL) {
+        next.tankRange =
+          tank.volumeL < 30 ? "nano" : tank.volumeL <= 80 ? "small" : tank.volumeL <= 200 ? "medium" : "large"
+      }
+      return next
+    })
+  }, [tank.tankType, tank.volumeL])
   const [results, setResults] = useState<FinderResult[] | null>(null)
   const [groups, setGroups] = useState<FinderGroup[]>([])
   const [totalMatches, setTotalMatches] = useState(0)

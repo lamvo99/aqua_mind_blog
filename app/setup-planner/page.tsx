@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import SetupPlanner from "@/app/components/tools/SetupPlanner"
 import ToolRelationships from "@/app/components/tools/ToolRelationships"
+import TankContextBar from "@/app/components/tools/TankContextBar"
 import { ListChecks } from "lucide-react"
 
 export const metadata: Metadata = {
@@ -34,6 +35,8 @@ export default function SetupPlannerPage() {
           the maintenance routine that fits your schedule.
         </p>
       </div>
+
+      <TankContextBar />
 
       <SetupPlanner />
 

@@ -1,12 +1,14 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import {
   calculateSalt,
   validateSaltMixInput,
   type SaltMixInput,
 } from "@/lib/calculators/saltMixing"
 import { ActionButtons, NumberField, ResultPanel, ResultRow, SegmentedControl } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 const initialInput: SaltMixInput = {
   volumeL: null,
@@ -18,6 +20,13 @@ export default function SaltMixingCalculator() {
   const [input, setInput] = useState<SaltMixInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [result, setResult] = useState<ReturnType<typeof calculateSalt> | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (input.volumeL === null && tank.volumeL) {
+      setInput((prev) => ({ ...prev, volumeL: tank.volumeL }))
+    }
+  }, [tank.volumeL, input.volumeL])
 
   const setNum = (field: "volumeL" | "sg", value: string) => {
     const parsed = value === "" ? null : Number(value)
@@ -45,14 +54,16 @@ export default function SaltMixingCalculator() {
     <div className="grid lg:grid-cols-[1fr_320px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <NumberField
+          <VolumeField
             id="salt-volume"
-            label="Water volume (L)"
-            placeholder="100"
-            hint="RO/DI water you are mixing"
-            value={input.volumeL ?? ""}
-            onChange={(v) => setNum("volumeL", v)}
+            label="Water volume"
+            valueL={input.volumeL}
+            onChangeL={(value) => {
+              setInput((prev) => ({ ...prev, volumeL: value }))
+              setResult(null)
+            }}
             error={errors.volumeL}
+            hint="RO/DI water you are mixing"
           />
           <NumberField
             id="salt-sg"

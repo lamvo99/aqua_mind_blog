@@ -25,7 +25,7 @@ export default function SetupCostCalculatorPage() {
       disclaimer="Prices are a dated US planning snapshot, not a quote or a global average. Retail prices vary by region and change often. Edit any price, mark owned items, and add tax/shipping locally before buying."
       related={[
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
-        { href: "/tools/water-change", label: "Water Change Calculator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
         { href: "/tools/compatibility-checker", label: "Compatibility Checker" },
         { href: "/start-here", label: "Start Here" },
       ]}

@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { AlertTriangle, CheckCircle2, HelpCircle } from "lucide-react"
 import {
   screenStocking,
@@ -8,6 +8,8 @@ import {
   type StockingInput,
 } from "@/lib/calculators/stocking"
 import { ActionButtons, NumberField, ResultPanel, ResultRow } from "./ToolForm"
+import VolumeField from "./VolumeField"
+import { useTankContext } from "@/lib/tank-context"
 
 const initialInput: StockingInput = {
   volumeL: null,
@@ -35,6 +37,13 @@ export default function StockingCalculator() {
   const [input, setInput] = useState<StockingInput>(initialInput)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [result, setResult] = useState<ReturnType<typeof screenStocking> | null>(null)
+  const { tank } = useTankContext()
+
+  useEffect(() => {
+    if (input.volumeL === null && tank.volumeL) {
+      setInput((prev) => ({ ...prev, volumeL: tank.volumeL }))
+    }
+  }, [tank.volumeL, input.volumeL])
 
   const setNum = (field: "volumeL" | "fishCount" | "adultCm" | "tankLengthCm" | "groupSize" | "filtrationTurnover", value: string) => {
     const parsed = value === "" ? null : Number(value)
@@ -70,12 +79,13 @@ export default function StockingCalculator() {
   return (
     <div className="grid lg:grid-cols-[1fr_360px] gap-6">
       <div className="rounded-2xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 p-5 sm:p-6">
-        <NumberField
+        <VolumeField
           id="stock-volume"
-          label="Tank volume (L)"
-          placeholder="100"
-          value={input.volumeL ?? ""}
-          onChange={(v) => setNum("volumeL", v)}
+          valueL={input.volumeL}
+          onChangeL={(value) => {
+            setInput((prev) => ({ ...prev, volumeL: value }))
+            setResult(null)
+          }}
           error={errors.volumeL}
         />
         <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">

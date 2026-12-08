@@ -59,7 +59,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
     openGraph: {
       title: metaTitle,
       description: metaDescription,
-      siteName: "AquaMind Blog",
+      siteName: "AquaMind",
       images: ogImage,
       type: "article",
       publishedTime: post.publishedAt,

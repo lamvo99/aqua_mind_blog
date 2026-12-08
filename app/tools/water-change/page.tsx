@@ -4,18 +4,18 @@ import WaterChangeCalculator from "@/app/components/tools/WaterChangeCalculator"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 export const metadata: Metadata = {
-  title: "Water Change Calculator",
+  title: "Aquarium Water Change Calculator",
   description: "Plan aquarium water changes: calculate the volume to replace and estimate the impact on water parameters like nitrate.",
   alternates: { canonical: "https://www.aquamind.life/tools/water-change" },
   openGraph: {
-    title: "Water Change Calculator",
+    title: "Aquarium Water Change Calculator",
     description: "Plan aquarium water changes: calculate the volume to replace and estimate the impact on water parameters like nitrate.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Change Calculator",
+    title: "Aquarium Water Change Calculator",
     description: "Plan aquarium water changes: calculate the volume to replace and estimate the impact on water parameters like nitrate.",
   },
 }
@@ -23,12 +23,12 @@ export const metadata: Metadata = {
 export default function WaterChangePage() {
   return (
     <CalculatorLayout
-      title="Water Change Calculator"
+      title="Aquarium Water Change Calculator"
       description="Work out exactly how much water to replace and see the estimated effect on your water parameters."
       disclaimer="Parameter estimates are calculated from a simple dilution model. They do not replace real test kits — always verify your water with a reliable test kit after a water change."
       related={[
         { href: "/tools/aquarium-volume", label: "Aquarium Volume Calculator" },
-        { href: "/tools/co2", label: "CO₂ Estimator" },
+        { href: "/tools/co2", label: "Aquarium CO2 Calculator" },
       ]}
       learn={TOOL_LEARN_LINKS["/tools/water-change"]}
       toolSlug="water-change"

@@ -7,7 +7,7 @@ import type { SpeciesWaterRange } from "@/lib/tools/water/types"
 import { TOOL_LEARN_LINKS } from "@/lib/related"
 
 const CANONICAL = "https://www.aquamind.life/tools/aquarium-water-test-interpreter"
-const TITLE = "Aquarium Water Test Interpreter"
+const TITLE = "Aquarium Water Test Results Interpreter"
 const DESCRIPTION =
   "Interpret aquarium test readings in context: freshwater, planted, brackish, marine or reef, cycling stage, species ranges, units and ammonia toxicity caveats."
 
@@ -38,7 +38,8 @@ export default async function WaterInterpreterPage() {
       description="Turn test numbers into context. Choose your system and tank stage, enter the readings you have, and see which values are within the selected guidance, which need a next check, and what not to change blindly."
       disclaimer="This is an interpretation aid, not a fish-health diagnosis or treatment prescription. Test kits have resolution limits and units/bases differ. Do not use medication, salt or pH adjusters without identifying the cause."
       related={[
-        { href: "/tools/water-change", label: "Water Change Calculator" },
+        { href: "/tools/water-change", label: "Aquarium Water Change Calculator" },
+        { href: "/tools/test-strip-decoder", label: "Test Strip Decoder" },
         { href: "/problems/diagnose", label: "Aquarium SOS" },
         { href: "/problems", label: "Problem Guides" },
         { href: "/tools/compatibility-checker", label: "Compatibility Checker" },

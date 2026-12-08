@@ -100,7 +100,7 @@ export default function Navbar({ databaseCounts }: { databaseCounts?: DatabaseCo
                         onClick={() => setDbOpen(!dbOpen)}
                         aria-expanded={dbOpen}
                         aria-haspopup="true"
-                        className={`flex items-center gap-1 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+                        className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-all ${
                           active
                             ? "bg-aqua-50 dark:bg-aqua-950/50 text-aqua-700 dark:text-aqua-300"
                             : "text-gray-600 dark:text-slate-300 hover:text-aqua-600 dark:hover:text-aqua-400 hover:bg-gray-50 dark:hover:bg-slate-800"
@@ -153,7 +153,7 @@ export default function Navbar({ databaseCounts }: { databaseCounts?: DatabaseCo
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+                    className={`px-3 py-2 rounded-lg text-sm font-medium transition-all ${
                       active
                         ? "bg-aqua-50 dark:bg-aqua-950/50 text-aqua-700 dark:text-aqua-300"
                         : "text-gray-600 dark:text-slate-300 hover:text-aqua-600 dark:hover:text-aqua-400 hover:bg-gray-50 dark:hover:bg-slate-800"

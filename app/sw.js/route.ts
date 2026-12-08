@@ -1,13 +1,29 @@
 export const revalidate = 86400
 
 const SW_SCRIPT = `
-const CACHE_NAME = "aquamind-tools-v1";
+const CACHE_NAME = "aquamind-tools-v2";
 const TOOL_PREFIXES = ["/tools/", "/setup-planner", "/finder"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.addAll(["/", "/tools", "/tools/compatibility-checker", "/tools/stocking", "/setup-planner", "/finder"])
+      cache.addAll([
+        "/",
+        "/tools",
+        "/tools/compatibility-checker",
+        "/tools/stocking",
+        "/tools/filter-finder",
+        "/tools/algae-identifier",
+        "/tools/snail-identifier",
+        "/tools/plant-finder",
+        "/tools/stocking-planner",
+        "/tools/heater-calculator",
+        "/tools/maintenance-schedule",
+        "/tools/test-strip-decoder",
+        "/tools/aquarium-water-test-interpreter",
+        "/setup-planner",
+        "/finder",
+      ])
     )
   );
   self.skipWaiting();
