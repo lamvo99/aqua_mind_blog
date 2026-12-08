@@ -120,6 +120,13 @@ Each has description, disclaimer, HowTo steps, FAQ, related links and schema.
 | New tool pages | one H1, FAQPage/HowTo/WebApplication schema |
 | `/videos` | VideoObject schema present |
 | `/compare` | 200 with actual database entries |
+| Production smoke (`https://www.aquamind.life`) | pass, **609 sitemap URLs** |
+| Production new routes | `/videos`, `/methodology`, `/checklist`, six new tools, `/compare` all 200 with `%s \| AquaMind` titles |
+| Production Lighthouse | 1.00 accessibility / best-practices / SEO on `/`, `/videos`, `/tools/stocking-planner`, `/tools/maintenance-schedule` |
+| Production analytics | `_vercel/insights/script.js` loaded, `window.vam = "production"`, event bridge attached |
+| Content-request API | `POST /api/content-requests` with empty body returns 400 |
+
+Commit: `25bfd31` on `main`, deployed to `https://www.aquamind.life`.
 
 ---
 
