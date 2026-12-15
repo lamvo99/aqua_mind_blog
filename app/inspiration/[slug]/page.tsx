@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `*[_type == "inspiration" && slug.current == $slug][0] { title, excerpt, mainImage }`,
     { slug }
   )
-  if (!item) return { title: "Not found" }
+  if (!item) notFound()
   return {
     title: `${item.title} — Aquascape Inspiration`,
     description: item.excerpt,

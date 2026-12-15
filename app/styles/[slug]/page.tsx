@@ -22,7 +22,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const style = STYLES.find((s) => s.slug === slug)
-  if (!style) return { title: "Not found" }
+  if (!style) notFound()
   return {
     title: `${style.name} Aquascaping Style Guide`,
     description: style.summary,

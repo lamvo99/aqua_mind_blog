@@ -29,7 +29,17 @@ describe('GSC indexing policy regression guards', () => {
       // Newly published Sanity documents must become reachable without a redeploy.
       expect(source, `${file} must declare dynamicParams = true`).toContain('export const dynamicParams = true')
       expect(source, `${file} must call notFound()`).toContain('notFound()')
+      // Guard both metadata and page so unknown slugs return a real 404 status
+      // even when the route renders on demand behind the root loading boundary.
+      expect(
+        source.match(/notFound\(\)/g)?.length ?? 0,
+        `${file} must call notFound() in both metadata and page`
+      ).toBeGreaterThanOrEqual(2)
     }
+  })
+
+  it('does not wrap detail routes in a root loading boundary that soft-200s notFound()', () => {
+    expect(fs.existsSync(path.resolve('app/loading.tsx'))).toBe(false)
   })
 
   it('keeps the styles landing page in the sitemap', () => {

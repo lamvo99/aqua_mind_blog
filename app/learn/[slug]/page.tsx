@@ -46,7 +46,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const collection = await getCollection(slug)
-  if (!collection) return { title: "Not found" }
+  if (!collection) notFound()
   return {
     title: `${collection.title} — Learning Path`,
     description: collection.description || `A step-by-step learning path on AquaMind`,

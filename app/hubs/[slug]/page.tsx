@@ -22,7 +22,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const hub = await getHub(slug)
-  if (!hub) return { title: "Not found" }
+  if (!hub) notFound()
   const canonical = `https://www.aquamind.life/hubs/${hub.slug}`
   return {
     title: `${hub.title}`,

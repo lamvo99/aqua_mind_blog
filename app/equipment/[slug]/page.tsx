@@ -31,7 +31,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const item = await getDatabaseItem("equipment", slug)
-  if (!item) return { title: "Not found" }
+  if (!item) notFound()
   const fullName = `${item.brand ? `${item.brand} ` : ""}${item.name}`
   const title = `${fullName}: Specs & Buying Guide`
   const description =

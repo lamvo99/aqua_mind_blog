@@ -33,7 +33,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const collection = await getCollection(slug)
-  if (!collection) return { title: "Collection not found" }
+  if (!collection) notFound()
   const canonical = `https://www.aquamind.life/collections/${slug}`
   return {
     title: `${collection.title}`,

@@ -39,16 +39,11 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }) {
   const { slug } = await paramsPromise
   const post = await getPostBySlug(slug)
-  // Unknown / unpublished slugs must not be indexable and must render the
-  // framework 404 UI. (Metadata must resolve so robots/canonical survive.)
-  if (!post) {
-    return {
-      title: strings.post.notFound,
-      description: "The requested article could not be found.",
-      robots: { index: false, follow: true },
-      alternates: { canonical: `${siteUrl}/posts` },
-    }
-  }
+  // Unknown / unpublished slugs must return a real HTTP 404. Calling notFound()
+  // here (before the streamed page shell starts) keeps the status code a 404
+  // instead of a soft 200 while still rendering the framework not-found UI
+  // with a noindex directive.
+  if (!post) notFound()
 
   const { title: metaTitle, description: metaDescription, image: metaImage } = resolvePostSeo(post)
   const ogImage = metaImage ? [{ url: urlFor(metaImage).width(1200).height(630).url(), width: 1200, height: 630 }] : undefined

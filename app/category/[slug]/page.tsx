@@ -37,7 +37,7 @@ export async function generateMetadata({
   const { slug } = await paramsPromise
   const categories = await getAllCategories()
   const category = categories.find((c: any) => c.slug.current === slug)
-  if (!category) return { title: strings.post.notFound }
+  if (!category) notFound()
   const [posts] = await Promise.all([getPostsByCategory(slug)])
   const title = `${category.title}`
   return {

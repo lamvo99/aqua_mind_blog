@@ -38,7 +38,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const item = await getDatabaseItem("species", slug)
-  if (!item) return { title: "Not found" }
+  if (!item) notFound()
 
   return buildDetailMetadata(item, {
     pathPrefix: "species",
