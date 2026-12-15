@@ -13,7 +13,7 @@ interface Props {
 }
 
 export const revalidate = 3600
-export const dynamicParams = false
+export const dynamicParams = true
 
 const LEVEL_COLORS: Record<string, string> = {
   Beginner: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-400",

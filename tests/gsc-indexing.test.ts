@@ -23,10 +23,11 @@ function read(file: string) {
 }
 
 describe('GSC indexing policy regression guards', () => {
-  it('every generated dynamic route rejects unknown params with a real 404', () => {
+  it('every generated dynamic route allows on-demand params and rejects unknown params with a real 404', () => {
     for (const file of dynamicPages) {
       const source = read(file)
-      expect(source, `${file} must declare dynamicParams = false`).toContain('export const dynamicParams = false')
+      // Newly published Sanity documents must become reachable without a redeploy.
+      expect(source, `${file} must declare dynamicParams = true`).toContain('export const dynamicParams = true')
       expect(source, `${file} must call notFound()`).toContain('notFound()')
     }
   })
