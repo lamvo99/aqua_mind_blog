@@ -44,6 +44,7 @@ export async function getPostBySlug(slug: string) {
       updatedAt,
       quickAnswer,
       faqs,
+      "references": references[]{title, publisher, url, accessedAt},
       seo,
       relatedPosts[]->{
         _id,

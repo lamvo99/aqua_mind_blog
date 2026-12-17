@@ -1,0 +1,67 @@
+{
+ "totalDocs": 1394,
+ "nonDraftDocs": 1369,
+ "mojibake": {
+  "docs": 0,
+  "byType": {},
+  "hits": []
+ },
+ "markdown": {
+  "docs": 4,
+  "byType": {
+   "system.group": 3,
+   "post": 1
+  },
+  "hits": [
+   {
+    "id": "_.groups.sanity.viewer",
+    "type": "system.group",
+    "fields": [
+     {
+      "path": "grants[1].filter",
+      "artifact": "**\")) && (_id in path(\"drafts.**",
+      "excerpt": "(_id in path(\"**\")) && (_id in path(\"drafts.**\") || _id in path(\"versions.**\"))"
+     }
+    ]
+   },
+   {
+    "id": "29d36bc8-9a96-447b-82e3-2a348a55da54",
+    "type": "post",
+    "fields": [
+     {
+      "path": "body[143].children[0].text",
+      "artifact": "#### H",
+      "excerpt": "#### Hypothetical Calculation — For Illustration Only"
+     }
+    ]
+   },
+   {
+    "id": "_.groups.administrator",
+    "type": "system.group",
+    "fields": [
+     {
+      "path": "grants[1].filter",
+      "artifact": "**\")) && (_id in path(\"drafts.**",
+      "excerpt": "(_id in path(\"**\")) && (_id in path(\"drafts.**\") || _id in path(\"versions.**\"))"
+     }
+    ]
+   },
+   {
+    "id": "_.groups.sanity.editor",
+    "type": "system.group",
+    "fields": [
+     {
+      "path": "grants[1].filter",
+      "artifact": "**\")) && (_id in path(\"drafts.**",
+      "excerpt": "(_id in path(\"**\")) && (_id in path(\"drafts.**\") || _id in path(\"versions.**\"))"
+     }
+    ]
+   }
+  ]
+ },
+ "banned": {
+  "docs": 0,
+  "byType": {},
+  "hits": []
+ }
+}

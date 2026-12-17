@@ -40,7 +40,7 @@ export default function AlgaeIdentifierPage() {
         disclaimer="Algae identification from a description is a starting point. Two growths can look similar, and the fix depends on your light, CO₂, nutrient and stocking baseline. Confirm with water tests before using any treatment."
         related={[
           { href: "/tools/filter-finder", label: "Filter Finder" },
-          { href: "/tools/water-test-interpreter", label: "Water Test Interpreter" },
+          { href: "/tools/aquarium-water-test-interpreter", label: "Water Test Interpreter" },
           { href: "/tools/lighting", label: "Lighting Calculator" },
         ]}
         learn={[

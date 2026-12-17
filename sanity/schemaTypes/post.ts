@@ -29,7 +29,7 @@ export default defineType({
     defineField({
       name: 'faqs',
       title: 'FAQs',
-      description: 'Question/answer pairs. Rendered after the article and emitted as FAQPage structured data.',
+      description: 'Question/answer pairs rendered after the article as visible expandable Q&A (no FAQPage structured data).',
       type: 'array',
       of: [
         {
@@ -51,7 +51,39 @@ export default defineType({
     }),
     defineField({
       name: 'body', title: 'Body', type: 'array',
-      of: [{ type: 'block' }, { type: 'image', options: { hotspot: true } }, { type: 'code' }, { type: 'table' }],
+      of: [
+        { type: 'block' },
+        {
+          type: 'image',
+          options: { hotspot: true },
+          fields: [
+            { name: 'alt', title: 'Alternative text', type: 'string', description: 'Describe the image for screen readers and search engines.' },
+            { name: 'caption', title: 'Caption', type: 'string' },
+          ],
+        },
+        { type: 'code' },
+        { type: 'table' },
+      ],
+    }),
+    defineField({
+      name: 'references',
+      title: 'References',
+      description: 'Verified sources cited in this article (title, publisher, specific URL, accessed date). Only add URLs that were fetched and actually support the claim.',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            { name: 'title', title: 'Title', type: 'string', validation: (Rule: any) => Rule.required() },
+            { name: 'publisher', title: 'Publisher / author', type: 'string' },
+            { name: 'url', title: 'URL', type: 'url', validation: (Rule: any) => Rule.required() },
+            { name: 'accessedAt', title: 'Accessed at', type: 'date' },
+          ],
+          preview: {
+            select: { title: 'title', subtitle: 'publisher' },
+          },
+        },
+      ],
     }),
     defineField({ name: 'tags', title: 'Tags', type: 'array', of: [{ type: 'string' }] }),
     defineField({ name: 'isFeatured', title: 'Is Featured?', type: 'boolean', initialValue: false }),

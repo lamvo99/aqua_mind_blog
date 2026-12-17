@@ -164,7 +164,7 @@ export default function AlgaeIdentifier() {
                 </Link>
               )}
               <Link
-                href="/tools/water-test-interpreter"
+                href="/tools/aquarium-water-test-interpreter"
                 className="flex items-center justify-between rounded-lg bg-white px-3 py-2 text-xs font-medium text-aqua-700 hover:bg-aqua-50 dark:bg-slate-900/60 dark:text-aqua-300 dark:hover:bg-slate-900"
               >
                 Interpret your water test results

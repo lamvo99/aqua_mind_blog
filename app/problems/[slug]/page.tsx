@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { getProblemDetail, getProblemsList } from "@/lib/database"
 import Breadcrumb from "@/app/components/Breadcrumb"
-import { JsonLd, breadcrumbSchema, databaseArticleSchema, faqSchema } from "@/lib/seo/jsonld"
+import { JsonLd, breadcrumbSchema, databaseArticleSchema } from "@/lib/seo/jsonld"
 import { ArrowLeft } from "lucide-react"
 import ProblemTriage from "@/app/components/problems/ProblemTriage"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
@@ -82,7 +82,6 @@ export default async function ProblemDetailPage({ params }: Props) {
         { label: item.title, href: `/problems/${slug}` },
       ])} />
       <JsonLd data={databaseArticleSchema(item, { url: `https://www.aquamind.life/problems/${slug}`, section: "Aquarium Problem", headline: `${item.title}: causes, symptoms and treatment` })} />
-      {problemFaqs.length > 0 && <JsonLd data={faqSchema(problemFaqs)} />}
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Problems", href: "/problems" }, { label: item.title }]} />
       <Link href="/problems" className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-slate-400 hover:text-aqua-600 dark:hover:text-aqua-400 mt-4 transition-colors">
         <ArrowLeft className="w-4 h-4" />

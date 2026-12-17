@@ -78,19 +78,16 @@ describe("post detail route metadata", () => {
     expect(meta.twitter.title).toBe("Authored title")
   })
 
-  it("unknown post: noindex, canonical /posts, no self-canonical", async () => {
+  it("unknown post: metadata triggers the framework 404 flow", async () => {
     vi.mocked(getPostBySlug).mockResolvedValue(null as any)
-    const meta: any = await postMetadata({ params: params("zz-missing") } as any)
-    expect(meta.robots).toEqual({ index: false, follow: true })
-    expect(meta.alternates.canonical).toBe("https://www.aquamind.life/posts")
-    expect(meta.title).toBe("Article not found")
+    await expect(postMetadata({ params: params("zz-missing") } as any)).rejects.toThrow(/NEXT_HTTP_ERROR_FALLBACK;404/)
+    expect(notFound).toHaveBeenCalled()
   })
 
   it("draft-only post behaves like a missing post (published perspective)", async () => {
     vi.mocked(getPostBySlug).mockResolvedValue(null as any)
-    const meta: any = await postMetadata({ params: params("nano-iwagumi-aquascape") } as any)
-    expect(meta.robots).toEqual({ index: false, follow: true })
-    expect(meta.alternates.canonical).toBe("https://www.aquamind.life/posts")
+    await expect(postMetadata({ params: params("nano-iwagumi-aquascape") } as any)).rejects.toThrow(/NEXT_HTTP_ERROR_FALLBACK;404/)
+    expect(notFound).toHaveBeenCalled()
   })
 
   it("unknown post page triggers the framework not-found flow", async () => {

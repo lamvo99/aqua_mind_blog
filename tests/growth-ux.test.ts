@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import path from 'node:path'
-import { articleSchema, databaseArticleSchema, faqSchema, organizationSchema, taxonArticleSchema } from '@/lib/seo/jsonld'
+import { articleSchema, databaseArticleSchema, organizationSchema, taxonArticleSchema } from '@/lib/seo/jsonld'
 
 const root = process.cwd()
 const read = (file: string) => fs.readFileSync(path.join(root, file), 'utf8')
@@ -66,7 +66,8 @@ describe('growth UX and social discovery', () => {
     const page = read('app/posts/[slug]/page.tsx')
     expect(page).toContain('Quick answer')
     expect(page).toContain('Frequently asked questions')
-    expect(page).toContain('faqSchema')
+    expect(page).not.toContain('faqSchema')
+    expect(page).not.toContain('FAQPage')
     expect(page).toContain('Updated ${formatDate(updatedAt)}')
   })
 
@@ -109,11 +110,23 @@ describe('growth UX and social discovery', () => {
     expect(plant.dateModified).toBe('2026-12-01')
   })
 
-  it('only emits FAQPage when questions and answers exist', () => {
-    expect(faqSchema([])).toBeNull()
-    const schema = faqSchema([{ question: 'Why?', answer: 'Because.' }])
-    expect(schema?.['@type']).toBe('FAQPage')
-    expect(schema?.mainEntity[0].name).toBe('Why?')
+  it('does not emit restricted FAQPage structured data from article, problem or tool templates', () => {
+    const source = read('lib/seo/jsonld.tsx')
+    expect(source).not.toContain('FAQPage')
+    expect(read('app/posts/[slug]/page.tsx')).not.toContain('FAQPage')
+    expect(read('app/problems/[slug]/page.tsx')).not.toContain('FAQPage')
+    expect(read('app/components/tools/CalculatorLayout.tsx')).not.toContain('FAQPage')
+  })
+
+  it('supports verified references on articles and renders the block only when references exist', () => {
+    const schema = read('sanity/schemaTypes/post.ts')
+    expect(schema).toContain("name: 'references'")
+    expect(schema).toContain("name: 'accessedAt'")
+    const posts = read('lib/posts.ts')
+    expect(posts).toContain('"references": references[]{title, publisher, url, accessedAt}')
+    const page = read('app/posts/[slug]/page.tsx')
+    expect(page).toContain('Array.isArray(post.references) && post.references.length > 0')
+    expect(page).toContain('id="article-references"')
   })
 
   it('emits a clean ItemList for the first article page only', () => {

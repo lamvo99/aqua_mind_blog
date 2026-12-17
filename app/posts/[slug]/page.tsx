@@ -14,7 +14,7 @@ import ArticleNextSteps from "@/app/components/article/ArticleNextSteps"
 import CategoryChips from "@/app/components/category/CategoryChips"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import LikeBookmark from "@/app/components/LikeBookmark"
-import { JsonLd, articleSchema, breadcrumbSchema, faqSchema } from "@/lib/seo/jsonld"
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/lib/seo/jsonld"
 import { resolvePostSeo } from "@/lib/seo/post-metadata"
 import { Calendar, User, Clock, ArrowLeft } from "lucide-react"
 import SocialShare from "@/app/components/SocialShare"
@@ -120,7 +120,6 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
       <ReadingProgress />
       <JsonLd data={articleSchema(post)} />
       <JsonLd data={breadcrumbSchema(breadcrumbItems)} />
-      {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
       <article>
         <header className="relative">
           {imageUrl ? (
@@ -247,6 +246,32 @@ export default async function PostDetailPage({ params: paramsPromise }: { params
                   </details>
                 ))}
               </div>
+            </section>
+          )}
+
+          {Array.isArray(post.references) && post.references.length > 0 && (
+            <section className="mt-12 rounded-2xl border border-gray-200 bg-white p-5 sm:p-6 dark:border-slate-700 dark:bg-slate-800/60" aria-labelledby="article-references">
+              <h2 id="article-references" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                References
+              </h2>
+              <ol className="list-decimal space-y-2 pl-5 text-sm leading-relaxed text-gray-600 dark:text-slate-300">
+                {post.references.map((reference: any, index: number) =>
+                  reference?.url ? (
+                    <li key={`${reference.url}-${index}`}>
+                      <a
+                        href={reference.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-aqua-700 underline decoration-aqua-300 underline-offset-2 hover:text-aqua-900 dark:text-aqua-300"
+                      >
+                        {reference.title || reference.url}
+                      </a>
+                      {reference.publisher ? <span> — {reference.publisher}</span> : null}
+                      {reference.accessedAt ? <span className="text-xs text-gray-500 dark:text-slate-400"> (accessed {reference.accessedAt})</span> : null}
+                    </li>
+                  ) : null
+                )}
+              </ol>
             </section>
           )}
 

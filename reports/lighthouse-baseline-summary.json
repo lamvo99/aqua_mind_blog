@@ -1,0 +1,62 @@
+[
+ {
+  "page": "home",
+  "url": "https://www.aquamind.life/",
+  "perf": 85,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.2 s",
+  "cls": "0",
+  "tbt": "540 ms",
+  "clsScore": 1
+ },
+ {
+  "page": "magnesium",
+  "url": "https://www.aquamind.life/posts/magnesium-in-reef-tank",
+  "perf": 73,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "3.3 s",
+  "cls": "0",
+  "tbt": "610 ms",
+  "clsScore": 1
+ },
+ {
+  "page": "species",
+  "url": "https://www.aquamind.life/species/iridescent-shark",
+  "perf": 86,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.8 s",
+  "cls": "0",
+  "tbt": "390 ms",
+  "clsScore": 1
+ },
+ {
+  "page": "filter-finder",
+  "url": "https://www.aquamind.life/tools/filter-finder",
+  "perf": 86,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.2 s",
+  "cls": "0",
+  "tbt": "500 ms",
+  "clsScore": 1
+ },
+ {
+  "page": "problems-diagnose",
+  "url": "https://www.aquamind.life/problems/diagnose",
+  "perf": 93,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.1 s",
+  "cls": "0",
+  "tbt": "270 ms",
+  "clsScore": 1
+ }
+]

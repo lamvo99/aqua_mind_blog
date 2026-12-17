@@ -1,0 +1,527 @@
+{
+ "generatedAt": "2026-12-17T04:55:13.869Z",
+ "templates": {
+  "species": {
+   "pages": 216,
+   "sampleSize": 40,
+   "medianWords": 480,
+   "medianUniqueWords": 194,
+   "minUniqueWords": 144,
+   "maxUniqueWords": 600,
+   "pctUnder250UniqueWords": 92.1,
+   "medianSiblingJaccard5": 0.203,
+   "maxSiblingJaccard5": 0.496,
+   "avgBoilerplatePct": 23.1,
+   "fieldCompletenessPct": 94.4,
+   "pctWithSources": 0,
+   "mainImagePct": 100,
+   "missingFieldTop": [
+    [
+     "ghMin",
+     84
+    ],
+    [
+     "ghMax",
+     84
+    ],
+    [
+     "phMin",
+     1
+    ],
+    [
+     "phMax",
+     1
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "bicolor-blenny",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    },
+    {
+     "slug": "weeks-bichir",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    },
+    {
+     "slug": "red-bellied-pacu",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    },
+    {
+     "slug": "australian-redclaw-crayfish",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    },
+    {
+     "slug": "flamehawkfish",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    },
+    {
+     "slug": "green-terror",
+     "missing": [
+      "ghMin",
+      "ghMax"
+     ]
+    }
+   ]
+  },
+  "plant": {
+   "pages": 61,
+   "sampleSize": 40,
+   "medianWords": 166,
+   "medianUniqueWords": 102,
+   "minUniqueWords": 79,
+   "maxUniqueWords": 132,
+   "pctUnder250UniqueWords": 100,
+   "medianSiblingJaccard5": 0,
+   "maxSiblingJaccard5": 0.087,
+   "avgBoilerplatePct": 0,
+   "fieldCompletenessPct": 96.2,
+   "pctWithSources": 0,
+   "mainImagePct": 100,
+   "missingFieldTop": [
+    [
+     "propagation",
+     10
+    ],
+    [
+     "placement",
+     3
+    ],
+    [
+     "phMin",
+     3
+    ],
+    [
+     "phMax",
+     3
+    ],
+    [
+     "tempMinC",
+     3
+    ],
+    [
+     "tempMaxC",
+     3
+    ],
+    [
+     "growth",
+     3
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "scarlet-temple",
+     "missing": [
+      "placement",
+      "propagation",
+      "phMin",
+      "phMax",
+      "tempMinC",
+      "tempMaxC",
+      "growth"
+     ]
+    },
+    {
+     "slug": "alternanthera-reineckii-mini",
+     "missing": [
+      "placement",
+      "propagation",
+      "phMin",
+      "phMax",
+      "tempMinC",
+      "tempMaxC",
+      "growth"
+     ]
+    },
+    {
+     "slug": "bolbitis-heudelotii",
+     "missing": [
+      "propagation"
+     ]
+    },
+    {
+     "slug": "cryptocoryne-parva",
+     "missing": [
+      "propagation"
+     ]
+    },
+    {
+     "slug": "java-fern-narrow-leaf",
+     "missing": [
+      "propagation"
+     ]
+    },
+    {
+     "slug": "pogostemon-helferi",
+     "missing": [
+      "propagation"
+     ]
+    }
+   ]
+  },
+  "coral": {
+   "pages": 44,
+   "sampleSize": 40,
+   "medianWords": 283,
+   "medianUniqueWords": 121,
+   "minUniqueWords": 63,
+   "maxUniqueWords": 138,
+   "pctUnder250UniqueWords": 100,
+   "medianSiblingJaccard5": 0.191,
+   "maxSiblingJaccard5": 0.411,
+   "avgBoilerplatePct": 36.4,
+   "fieldCompletenessPct": 94.1,
+   "pctWithSources": 0,
+   "mainImagePct": 100,
+   "missingFieldTop": [
+    [
+     "aggression",
+     6
+    ],
+    [
+     "tempMinC",
+     6
+    ],
+    [
+     "tempMaxC",
+     6
+    ],
+    [
+     "flow",
+     4
+    ],
+    [
+     "placement",
+     4
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "pocillopora",
+     "missing": [
+      "flow",
+      "placement",
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    },
+    {
+     "slug": "alveopora-coral",
+     "missing": [
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    },
+    {
+     "slug": "fungia-coral",
+     "missing": [
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    },
+    {
+     "slug": "scolymia",
+     "missing": [
+      "flow",
+      "placement",
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    },
+    {
+     "slug": "acan-lord",
+     "missing": [
+      "flow",
+      "placement",
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    },
+    {
+     "slug": "sinularia-leather",
+     "missing": [
+      "flow",
+      "placement",
+      "aggression",
+      "tempMinC",
+      "tempMaxC"
+     ]
+    }
+   ]
+  },
+  "invertebrate": {
+   "pages": 53,
+   "sampleSize": 40,
+   "medianWords": 232,
+   "medianUniqueWords": 134,
+   "minUniqueWords": 72,
+   "maxUniqueWords": 212,
+   "pctUnder250UniqueWords": 100,
+   "medianSiblingJaccard5": 0.006,
+   "maxSiblingJaccard5": 0.249,
+   "avgBoilerplatePct": 0.2,
+   "fieldCompletenessPct": 93.5,
+   "pctWithSources": 0,
+   "mainImagePct": 94.3,
+   "missingFieldTop": [
+    [
+     "diet",
+     5
+    ],
+    [
+     "temperament",
+     5
+    ],
+    [
+     "tempMinC",
+     5
+    ],
+    [
+     "tempMaxC",
+     5
+    ],
+    [
+     "phMin",
+     5
+    ],
+    [
+     "phMax",
+     5
+    ],
+    [
+     "sizeCm",
+     5
+    ],
+    [
+     "mainImage",
+     3
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "caridina-babaulti",
+     "missing": [
+      "mainImage"
+     ]
+    },
+    {
+     "slug": "tylomelania-spp",
+     "missing": [
+      "mainImage"
+     ]
+    },
+    {
+     "slug": "sexy-anemone-shrimp",
+     "missing": [
+      "diet",
+      "temperament",
+      "tempMinC",
+      "tempMaxC",
+      "phMin",
+      "phMax",
+      "sizeCm"
+     ]
+    },
+    {
+     "slug": "caridina-omnipos-sulawesi-cardinal-shrimp",
+     "missing": [
+      "diet",
+      "temperament",
+      "tempMinC",
+      "tempMaxC",
+      "phMin",
+      "phMax",
+      "sizeCm"
+     ]
+    },
+    {
+     "slug": "cerith-snail",
+     "missing": [
+      "diet",
+      "temperament",
+      "tempMinC",
+      "tempMaxC",
+      "phMin",
+      "phMax",
+      "sizeCm"
+     ]
+    },
+    {
+     "slug": "brittle-star",
+     "missing": [
+      "diet",
+      "temperament",
+      "tempMinC",
+      "tempMaxC",
+      "phMin",
+      "phMax",
+      "sizeCm"
+     ]
+    }
+   ]
+  },
+  "equipment": {
+   "pages": 46,
+   "sampleSize": 40,
+   "medianWords": 45,
+   "medianUniqueWords": 41,
+   "minUniqueWords": 9,
+   "maxUniqueWords": 55,
+   "pctUnder250UniqueWords": 100,
+   "medianSiblingJaccard5": 0,
+   "maxSiblingJaccard5": 0.027,
+   "avgBoilerplatePct": 0,
+   "fieldCompletenessPct": 83.5,
+   "pctWithSources": 0,
+   "mainImagePct": 37,
+   "missingFieldTop": [
+    [
+     "tankSizeMinL",
+     20
+    ],
+    [
+     "pros",
+     9
+    ],
+    [
+     "cons",
+     9
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "co2-diffuser",
+     "missing": [
+      "pros",
+      "cons"
+     ]
+    },
+    {
+     "slug": "co2-drop-checker",
+     "missing": [
+      "pros",
+      "cons"
+     ]
+    },
+    {
+     "slug": "activated-carbon",
+     "missing": [
+      "tankSizeMinL"
+     ]
+    },
+    {
+     "slug": "gravel-vacuum",
+     "missing": [
+      "tankSizeMinL"
+     ]
+    },
+    {
+     "slug": "tds-meter",
+     "missing": [
+      "tankSizeMinL"
+     ]
+    },
+    {
+     "slug": "aquarium-thermometer",
+     "missing": [
+      "tankSizeMinL"
+     ]
+    }
+   ]
+  },
+  "problem": {
+   "pages": 42,
+   "sampleSize": 40,
+   "medianWords": 213,
+   "medianUniqueWords": 93,
+   "minUniqueWords": 61,
+   "maxUniqueWords": 146,
+   "pctUnder250UniqueWords": 100,
+   "medianSiblingJaccard5": 0.002,
+   "maxSiblingJaccard5": 0.067,
+   "avgBoilerplatePct": 0.6,
+   "fieldCompletenessPct": 80.2,
+   "pctWithSources": 0,
+   "mainImagePct": 0,
+   "missingFieldTop": [
+    [
+     "relatedTools",
+     27
+    ],
+    [
+     "relatedPosts",
+     23
+    ]
+   ],
+   "verdict": "ENRICH",
+   "examplesMissing": [
+    {
+     "slug": "hydra-infestation",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    },
+    {
+     "slug": "planaria-infestation",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    },
+    {
+     "slug": "ich-white-spot-disease",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    },
+    {
+     "slug": "brown-jelly-disease",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    },
+    {
+     "slug": "aiptasia-infestation",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    },
+    {
+     "slug": "coral-bleaching",
+     "missing": [
+      "relatedPosts",
+      "relatedTools"
+     ]
+    }
+   ]
+  }
+ }
+}

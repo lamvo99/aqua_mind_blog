@@ -94,9 +94,8 @@ describe('species generateMetadata — SPEC 08 SEO integration', () => {
     expect(md.description).toBe('A peaceful schooling tetra.')
   })
 
-  it('unknown slug returns a not-found title', async () => {
+  it('unknown slug triggers the framework 404 flow', async () => {
     mockedGetItem.mockResolvedValue(null as any)
-    const md = await generateMetadata(props('does-not-exist'))
-    expect(md.title).toBe('Not found')
+    await expect(generateMetadata(props('does-not-exist'))).rejects.toThrow(/NEXT_HTTP_ERROR_FALLBACK;404|NEXT_NOT_FOUND/)
   })
 })

@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ArrowRight, AlertTriangle } from "lucide-react"
-import { JsonLd, howToSchema, breadcrumbSchema, faqSchema, webApplicationSchema } from "@/lib/seo/jsonld"
+import { JsonLd, howToSchema, breadcrumbSchema, webApplicationSchema } from "@/lib/seo/jsonld"
 import Breadcrumb from "@/app/components/Breadcrumb"
 import ToolRelationships from "./ToolRelationships"
 import TankContextBar from "./TankContextBar"
@@ -71,7 +71,6 @@ export default async function CalculatorLayout({
           url: schemaUrl || howTo?.url || "/tools",
         })}
       />
-      {resolvedFaqs.length > 0 && <JsonLd data={faqSchema(resolvedFaqs)} />}
       <div className="mb-8">
         <div className="mb-2">
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: title }]} />

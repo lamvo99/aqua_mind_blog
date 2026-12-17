@@ -66,4 +66,33 @@ describe("filter finder", () => {
     expect(result.recommendations[0].score).toBeGreaterThanOrEqual(result.recommendations[1].score)
     expect(result.mediaPlan.length).toBeGreaterThan(20)
   })
+
+  it("uses the tighter 4–5x turnover band for planted tanks", () => {
+    const result = calculateFilterFinder({ ...base, tankType: "planted" })
+    expect(result.turnoverMin).toBe(4)
+    expect(result.turnoverMax).toBe(5)
+    expect(result.flowMinLh).toBe(400)
+    expect(result.flowMaxLh).toBe(500)
+  })
+
+  it("applies the light-bioload multiplier on a 60 L shrimp tank", () => {
+    const result = calculateFilterFinder({ ...base, volumeL: 60, tankType: "shrimp", bioload: "light" })
+    expect(result.flowMinLh).toBe(162)
+    expect(result.flowMaxLh).toBe(270)
+  })
+
+  it("warns against undersizing marine flow on a low budget", () => {
+    const result = calculateFilterFinder({ ...base, tankType: "saltwater", budget: "low" })
+    expect(result.warning).toContain("Marine systems need reliable flow")
+  })
+
+  it("warns that a small tank with heavy bioload is unstable", () => {
+    const result = calculateFilterFinder({ ...base, volumeL: 40, bioload: "heavy" })
+    expect(result.warning).toContain("small tank with a heavy bioload is unstable")
+  })
+
+  it("accepts 5,000 L and rejects volumes above the supported limit", () => {
+    expect(validateFilterFinderInput({ ...base, volumeL: 5000 }).volumeL).toBeUndefined()
+    expect(validateFilterFinderInput({ ...base, volumeL: 5001 }).volumeL).toBeTruthy()
+  })
 })

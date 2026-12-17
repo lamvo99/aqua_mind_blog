@@ -98,8 +98,8 @@ const HUB_DEFINITIONS: HubDefinition[] = [
     match: (post) => hasAnyTag(post, WATER_TAGS),
     databaseLinks: [
       { href: '/problems/high-ammonia', label: 'High ammonia', description: 'Symptoms, checks and what not to do.' },
-      { href: '/problems/problem-high-nitrite', label: 'High nitrite', description: 'Why nitrite spikes and what to verify.' },
-      { href: '/problems/problem-high-nitrate', label: 'High nitrate', description: 'Sources, test caveats and routine checks.' },
+      { href: '/problems/high-nitrite', label: 'High nitrite', description: 'Why nitrite spikes and what to verify.' },
+      { href: '/problems/high-nitrate', label: 'High nitrate', description: 'Sources, test caveats and routine checks.' },
       { href: '/problems/cloudy-water', label: 'Cloudy water', description: 'Bacterial bloom vs particles vs green water.' },
       { href: '/equipment/master-test-kit', label: 'Master test kit', description: 'The test-kit entry in the equipment database.' },
       { href: '/tools/water-change', label: 'Water-change calculator', description: 'Plan a change instead of guessing.' },
