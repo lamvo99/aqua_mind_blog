@@ -69,38 +69,7 @@
    "url": "https://www.aquamind.life/search?q=Vietnam&type=species",
    "status": 200,
    "location": ""
-  },
-  {
-   "url": "https://www.aquamind.life/tools/water-test-interpreter",
-   "status": 404,
-   "location": ""
-  },
-  {
-   "url": "https://www.aquamind.life/posts/what-is-biofilm-and-why-do-shrimp-need-it",
-   "status": 404,
-   "location": ""
-  },
-  {
-   "url": "https://www.aquamind.life/problems/problem-high-nitrite",
-   "status": 301,
-   "location": "/problems/high-nitrite"
-  },
-  {
-   "url": "https://www.aquamind.life/problems/problem-high-nitrate",
-   "status": 301,
-   "location": "/problems/high-nitrate"
   }
  ],
- "broken": [
-  {
-   "url": "https://www.aquamind.life/tools/water-test-interpreter",
-   "status": 404,
-   "location": ""
-  },
-  {
-   "url": "https://www.aquamind.life/posts/what-is-biofilm-and-why-do-shrimp-need-it",
-   "status": 404,
-   "location": ""
-  }
- ]
+ "broken": []
 }

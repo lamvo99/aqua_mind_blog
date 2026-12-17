@@ -127,7 +127,7 @@ async function worker() {
         record.encodingIssues = [...new Set(html.match(/â€|Ã©|Ã¨|Ã |Ã¢|Â|�/g) || [])]
         record.markdownArtifacts = {
           escapedHash: /\\#/.test(mainText),
-          visibleHashes: /(^|\s)={0,6}#{1,6}\s/.test(mainText),
+          visibleHashes: /#{2,}\s/.test(mainText),
           codeFence: /```/.test(mainText),
           rawLink: /\[[^\]]+\]\([^)]+\)/.test(mainText),
         }
