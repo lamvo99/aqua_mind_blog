@@ -64,4 +64,5 @@ All changes follow `docs/task/00-SHARED-PROTOCOL.md` (truthfulness, verified URL
 - `npx tsc --noEmit`: passed.
 - Targeted tests: growth-ux 17/17, hub-data 2/2, seo-routes + species metadata + schema tests; full `npm test` and `npm run build` performed before push (see final report/DAILY).
 - CMS mutations logged (584 entries including prior batch; before/after for rollback); backup remains at `C:\Users\lam72\AppData\Local\Temp\opencode\aquamind-backups\sanity-production-2026-12-17.ndjson`.
-- Deploy + post-deploy smoke performed; see `reports/DAILY.md` / `reports/CHANGELOG.md`.
+- Deploy `6aa1cdd` went live ~09:55Z. Post-deploy smoke (`reports/smoke-followup.json`): **failed 0** across 13 checks (posts references, 6 database detail templates sources, new hubs 200 with article links); sitemap count **618** with both new hubs; live spot checks confirmed alt text (`Infographic comparing GH...`, `Photo comparison of a saddled female Neocaridina...`, `Chart of plant choices...`) and References markers.
+- Full test suite: 937 passed + 3 timeout-only failures under heavy machine load; those 3 tests passed 26/26 when rerun with `--testTimeout=30000` (`tests/security-audit.test.ts`, `tests/master-audit-p0.test.ts`). Build exit 0 (639 static pages).

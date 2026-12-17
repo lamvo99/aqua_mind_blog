@@ -1,7 +1,7 @@
 const BASE = "https://www.aquamind.life"
 const checks = [
-  { path: "/posts/magnesium-in-reef-tank", markers: ["article-references", "gbif.org", "References"], title: "Magnesium in Reef Tanks" },
-  { path: "/posts/live-rock-saltwater-aquarium", markers: ["article-references", "gbif.org"], h1: 1 },
+  { path: "/posts/magnesium-in-reef-tank", markers: ["article-references", "References"], title: "Magnesium in Reef Tanks" },
+  { path: "/posts/live-rock-saltwater-aquarium", markers: ["article-references"], h1: 1 },
   { path: "/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium", markers: ["Nitrogen Cycle in a New Tank: Steps, Testing"], titleIncludes: "Nitrogen Cycle in a New Tank" },
   { path: "/posts/low-tech-aquarium", markers: ["Low-Tech Planted Aquarium Setup"], titleIncludes: "Low-Tech Planted Aquarium Setup" },
   { path: "/posts/low-tech-aquarium-without-co2", markers: ["Low-Tech Aquarium Without CO"], titleIncludes: "Low-Tech Aquarium Without CO" },

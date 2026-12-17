@@ -1,0 +1,89 @@
+{
+ "checkedAt": "2026-12-17T09:56:30.599Z",
+ "failed": 0,
+ "sitemapChecks": {
+  "count": 618,
+  "saltwaterHub": true,
+  "shrimpHub": true
+ },
+ "out": [
+  {
+   "path": "/posts/magnesium-in-reef-tank",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/posts/live-rock-saltwater-aquarium",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/posts/the-nitrogen-cycle-the-foundation-of-every-aquarium",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/posts/low-tech-aquarium",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/posts/low-tech-aquarium-without-co2",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/species/iridescent-shark",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/plants/anubias-nana-petite",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/corals/pocillopora",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/invertebrates/neocaridina-davidi",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/equipment/co2-diffuser",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/problems/hydra-infestation",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/hubs/saltwater-reef",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  },
+  {
+   "path": "/hubs/shrimp",
+   "status": 200,
+   "h1": 1,
+   "issues": []
+  }
+ ]
+}
