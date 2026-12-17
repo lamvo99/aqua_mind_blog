@@ -96,10 +96,12 @@ export default function MethodologyPage() {
 
         <h2>AI policy</h2>
         <p>
-          AI tools may help with research summaries, drafting or consistency checks, but AI output is not
-          auto-published. AquaMind does not present AI-generated text as first-hand experience, and it does not
-          invent citations, product tests or aquarium results. Any future content pipeline is draft-only and
-          requires human editorial approval before a Sanity Draft is created and a manual publish decision.
+          AI-assisted drafting and editing tools may be used to help prepare content, summaries or consistency
+          checks. AI output is never treated as a source or as first-hand experience: factual claims on technical
+          pages are checked against the references listed on the page, or softened or removed when they cannot be
+          supported. Drafts are prepared for editorial review under the AquaMind editorial team, and this
+          editorial checking is not external peer review. AquaMind does not invent studies, citations, product
+          tests or aquarium measurements.
         </p>
 
         <h2>Health and safety</h2>

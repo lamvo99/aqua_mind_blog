@@ -122,6 +122,10 @@ export default defineType({
       of: [{ type: 'reference', to: [{ type: 'evidenceSource' }] }],
       description: 'Real evidence source records used by this problem. No placeholder sources.',
     }),
+    defineField({
+      name: 'sources', title: 'Sources', type: 'array', of: [{ type: 'sourceEntry' }],
+      description: 'Verified background sources for this problem category. State the supported scope in each entry.',
+    }),
     ...reviewFields,
   ],
   preview: {

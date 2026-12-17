@@ -129,6 +129,25 @@ describe('growth UX and social discovery', () => {
     expect(page).toContain('id="article-references"')
   })
 
+  it('supports source lists on all database detail templates', () => {
+    for (const type of ['species', 'plant', 'coral', 'invertebrate', 'equipment', 'problem']) {
+      expect(read(`sanity/schemaTypes/${type}.ts`)).toContain("name: 'sources'")
+    }
+    expect(read('lib/database.ts')).toContain('sources[]{ title, publisher, url, accessedAt, supports }')
+    expect(fs.existsSync(path.join(root, 'app/components/database/SourcesBlock.tsx'))).toBe(true)
+  })
+
+  it('adds author sameAs to BlogPosting schema from author social links', () => {
+    const schema = articleSchema({
+      title: 'Test',
+      slug: { current: 'test' },
+      excerpt: 'Test excerpt',
+      publishedAt: '2026-01-01',
+      author: { name: 'Xing Zhuang', slug: { current: 'xing-zhuang' }, socialLinks: { youtube: 'https://www.youtube.com/channel/test' } },
+    })
+    expect(schema.author.sameAs).toEqual(['https://www.youtube.com/channel/test'])
+  })
+
   it('emits a clean ItemList for the first article page only', () => {
     const page = read('app/posts/page.tsx')
     expect(page).toContain('collectionPageSchema')

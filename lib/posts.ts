@@ -60,7 +60,8 @@ export async function getPostBySlug(slug: string) {
         slug,
         image,
         role,
-        bio
+        bio,
+        socialLinks
       },
       categories[]->{
         title,

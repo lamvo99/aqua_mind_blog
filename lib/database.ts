@@ -141,6 +141,7 @@ export interface DatabaseItem {
   lastReviewedAt?: string
   _updatedAt?: string
   seo?: SeoMetadata | null
+  sources?: { title?: string; publisher?: string; url?: string; accessedAt?: string; supports?: string }[] | null
 }
 
 export interface SpeciesDetail extends DatabaseItem {
@@ -359,6 +360,7 @@ export async function getDatabaseItem(type: DatabaseType, slug: string): Promise
       reefSafetyMeaning, growthRisk, growthRiskNote, parBasis, suitabilityConditions,
       careBasis, careConfidence, lastReviewedAt, reviewStatus,
       "evidenceSources": evidenceSources[]->{ sourceId, title, author, publisher, url, sourceType, publishedAt, updatedAt, accessedAt, supportedClaimKeys, limitations, reviewer },
+      sources[]{ title, publisher, url, accessedAt, supports },
       knowledgeBody,
       "compatibleSpecies": compatibleSpecies[]{ ref->{ _id, name, slug, mainImage, excerpt }, conditions, confidence },
       compatiblePlants[]->{ _id, name, slug, mainImage, excerpt },
@@ -413,6 +415,7 @@ export async function getProblemDetail(slug: string): Promise<any | null> {
       immediateAction, treatment, recovery, prevention, monitoring, escalation,
       claimConfidence, lastReviewedAt, reviewStatus,
       "evidenceSources": evidenceSources[]->{ sourceId, title, author, publisher, url, sourceType, publishedAt, updatedAt, accessedAt, supportedClaimKeys, limitations, reviewer },
+      sources[]{ title, publisher, url, accessedAt, supports },
       relatedPosts[]->{ _id, title, slug },
       relatedTools[]->{ _id, name, slug }
     }`,

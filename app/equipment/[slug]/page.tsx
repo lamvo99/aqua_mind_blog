@@ -15,6 +15,7 @@ import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
 import { getHubLinksForEntity } from "@/lib/hubs"
 import { formatFlowRate, formatPower, formatTankSize } from "@/lib/equipment-specs"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import SourcesBlock from "@/app/components/database/SourcesBlock"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -113,6 +114,7 @@ export default async function EquipmentDetailPage({ params }: Props) {
           </h1>
           {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mt-2 mb-2">{item.excerpt}</p>}
           <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
+          <SourcesBlock sources={item.sources} className="max-w-2xl" />
 
           <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Specifications</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">

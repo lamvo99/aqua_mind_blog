@@ -11,6 +11,7 @@ import { problemCategoryIcon, problemCategoryLabel } from "@/lib/problem-taxonom
 import { prepareArticleLinks } from "@/lib/article-links"
 import { getHubLinksForEntity } from "@/lib/hubs"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import SourcesBlock from "@/app/components/database/SourcesBlock"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -95,6 +96,7 @@ export default async function ProblemDetailPage({ params }: Props) {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100 mt-3">{item.title}</h1>
         {item.excerpt && <p className="text-lg text-gray-600 dark:text-slate-300 mt-2 leading-relaxed">{item.excerpt}</p>}
         <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
+        <SourcesBlock sources={item.sources} className="max-w-2xl" />
         {Array.isArray(item.tags) && item.tags.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-1.5">
             {item.tags.map((tag: string) => (

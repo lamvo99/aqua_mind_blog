@@ -62,6 +62,9 @@ export function articleSchema(post: any) {
           name: post.author.name,
           url: post.author.slug?.current ? `${siteUrl}/authors/${post.author.slug.current}` : undefined,
           ...(post.author.role ? { jobTitle: post.author.role } : {}),
+          ...(post.author.socialLinks
+            ? { sameAs: Object.values(post.author.socialLinks).filter((value): value is string => typeof value === "string" && /^https?:\/\//.test(value)) }
+            : {}),
         }
       : {
           "@type": "Organization",

@@ -14,6 +14,7 @@ import RelationshipSection from "@/app/components/database/RelationshipSection"
 import RelatedArticles from "@/app/components/RelatedArticles"
 import PortableText from "@/app/components/PortableText"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import SourcesBlock from "@/app/components/database/SourcesBlock"
 import { dualTemperatureRange } from "@/lib/units-format"
 import { plantKnowledgeBodySections, linkedProblemsHeading } from "@/lib/species-facts"
 import KnowledgeHubLinks from "@/app/components/KnowledgeHubLinks"
@@ -100,6 +101,7 @@ export default async function PlantDetailPage({ params }: Props) {
           {item.scientificName && <p className="text-lg italic text-gray-500 dark:text-slate-400 mb-4">{item.scientificName}</p>}
           {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-2">{item.excerpt}</p>}
           <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
+          <SourcesBlock sources={item.sources} className="max-w-2xl" />
 
           <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Care Parameters</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">

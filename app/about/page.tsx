@@ -79,8 +79,9 @@ export default function AboutPage() {
               AquaMind at <strong>aquamind.life</strong> is an independent aquarium education project.
               It is not affiliated with aquarium retailers, pet-store management software, or
               pet-product brands that use the AquaMind name. Every guide and database entry here is
-              published by the AquaMind editorial team and reviewed against current husbandry
-              guidance.
+              published under the AquaMind editorial team. Pages list the sources and last-updated
+              dates available for that record; treat the information as educational guidance and
+              verify tank-specific decisions with a test kit, the manufacturer or a veterinarian.
             </p>
             <p className="text-gray-600 dark:text-slate-300 leading-relaxed">
               Read our <Link href="/methodology" className="text-aqua-700 underline dark:text-aqua-300">editorial methodology</Link>{" "}

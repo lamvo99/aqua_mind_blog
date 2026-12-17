@@ -73,6 +73,43 @@ const PLANTED_TAGS = new Set([
   'algae control',
 ])
 
+const SALTWATER_TAGS = new Set([
+  'saltwater aquarium',
+  'saltwater aquarium setup',
+  'marine aquarium',
+  'reef tank',
+  'reef aquarium',
+  'reef keeping',
+  'fowlr',
+  'live rock',
+  'saltwater aquarium cycling',
+  'refractometer',
+  'hydrometer',
+  'salinity',
+  'protein skimmer',
+  'magnesium',
+  'soft corals',
+  'zoanthids',
+  'hammer coral',
+  'lps corals',
+  'reef chemistry',
+  'coral reef',
+])
+
+const SHRIMP_TAGS = new Set([
+  'shrimp',
+  'shrimp tank',
+  'shrimp aquarium',
+  'shrimp keeping',
+  'shrimp care',
+  'freshwater shrimp',
+  'neocaridina',
+  'neocaridina shrimp',
+  'caridina',
+  'shrimp breeding',
+  'shrimp molting',
+])
+
 function tagSet(post: HubArticle): Set<string> {
   return new Set((post.tags || []).map((tag) => tag.toLowerCase()))
 }
@@ -138,6 +175,61 @@ const HUB_DEFINITIONS: HubDefinition[] = [
       description: 'Check the stored light and CO₂ requirements before buying.',
     },
     entityTypes: ['plant'],
+    articleLimit: 6,
+  },
+  {
+    slug: 'saltwater-reef',
+    title: 'Saltwater & reef',
+    description:
+      'Start a marine tank with the right sequence: setup, cycling, live rock, saltwater mixing, salinity measurement, filtration and beginner reef corals.',
+    intro:
+      'Saltwater tanks reward planning: salinity, biological filtration, water chemistry and coral compatibility all fit together. This hub groups the saltwater setup path and the tools and database entries used at each step.',
+    reader: 'For aquarists moving from freshwater to their first marine or reef tank, or consolidating the basics before adding corals.',
+    match: (post) =>
+      categorySet(post).has('saltwater-and-reef') ||
+      categorySet(post).has('corals-and-reef') ||
+      hasAnyTag(post, SALTWATER_TAGS),
+    databaseLinks: [
+      { href: '/corals', label: 'Coral database', description: 'Browse soft, LPS and SPS coral records.' },
+      { href: '/invertebrates', label: 'Invertebrate database', description: 'Marine and freshwater invertebrates.' },
+      { href: '/tools/salt-mixing', label: 'Salt mixing calculator', description: 'Estimate salt needed for a target salinity.' },
+      { href: '/tools/reef-dosing', label: 'Reef dosing calculator', description: 'Estimate doses from a measured change.' },
+      { href: '/problems/high-nitrate', label: 'High nitrate', description: 'Sources, test caveats and routine checks.' },
+    ],
+    collections: [],
+    nextStep: {
+      href: '/tools/salt-mixing',
+      label: 'Calculate a salt mix',
+      description: 'Mix to a measured salinity target instead of guessing scoops.',
+    },
+    entityTypes: ['coral', 'invertebrate', 'equipment', 'species'],
+    articleLimit: 10,
+  },
+  {
+    slug: 'shrimp',
+    title: 'Freshwater shrimp',
+    description:
+      'A practical path to Neocaridina and Caridina shrimp: tank setup, cycling, biofilm, minerals, molting and breeding basics.',
+    intro:
+      'Shrimp react to small changes in water chemistry and biofilm supply. This hub groups the shrimp articles in reading order and links to the tools and database entries that support them.',
+    reader: 'For aquarists setting up a dedicated shrimp tank or troubleshooting molting, minerals and breeding.',
+    match: (post) => categorySet(post).has('shrimp') || hasAnyTag(post, SHRIMP_TAGS),
+    databaseLinks: [
+      { href: '/invertebrates', label: 'Invertebrate database', description: 'Shrimp, snails and other invertebrates.' },
+      { href: '/plants', label: 'Plant database', description: 'Plants for biofilm, shelter and cover.' },
+      { href: '/problems/high-ammonia', label: 'High ammonia', description: 'Why shrimp are sensitive and what to check.' },
+      { href: '/problems/high-nitrite', label: 'High nitrite', description: 'Why nitrite spikes and what to verify.' },
+      { href: '/tools/water-change', label: 'Water-change calculator', description: 'Plan small, stable water changes.' },
+    ],
+    collections: [
+      { href: '/collections/beginner-freshwater', label: 'Beginner freshwater aquarium', description: 'Beginner-level fish, plants and invertebrates.' },
+    ],
+    nextStep: {
+      href: '/tools/aquarium-volume',
+      label: 'Check actual water volume',
+      description: 'Dose or remineralise against real water volume, not the tank label.',
+    },
+    entityTypes: ['invertebrate', 'plant', 'equipment'],
     articleLimit: 6,
   },
   {

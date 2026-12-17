@@ -11,7 +11,7 @@ export default function LastUpdated({ date }: { date?: string | null }) {
 
   return (
     <p className="mt-2 text-xs text-gray-500 dark:text-slate-400">
-      Last updated {formatDate(date)} · Reviewed against current aquarium guidance
+      Last updated {formatDate(date)}
     </p>
   )
 }

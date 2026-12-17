@@ -1,4 +1,5 @@
 import { type SchemaTypeDefinition } from 'sanity'
+import { sourceEntry } from './sourceEntry'
 import author from './author'
 import category from './category'
 import comment from './comment'
@@ -35,6 +36,7 @@ import {
 } from './knowledgeStructures'
 
 export const schemaTypes: SchemaTypeDefinition[] = [
+  sourceEntry,
   author,
   category,
   comment,

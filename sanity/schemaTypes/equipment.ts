@@ -94,6 +94,10 @@ export default defineType({
     defineField({
       name: 'knowledgeBody', title: 'Knowledge Body', type: 'equipmentKnowledgeBody',
     }),
+    defineField({
+      name: 'sources', title: 'Sources', type: 'array', of: [{ type: 'sourceEntry' }],
+      description: 'Verified background sources for this equipment category. State the supported scope in each entry.',
+    }),
   ],
   preview: {
     select: { title: 'name', subtitle: 'brand', media: 'mainImage' },

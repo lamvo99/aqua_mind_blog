@@ -18,6 +18,7 @@ import CompatibilityList from "@/app/components/database/CompatibilityList"
 import PredatorPreySection from "@/app/components/database/PredatorPreySection"
 import PortableText from "@/app/components/PortableText"
 import LastUpdated from "@/app/components/database/LastUpdated"
+import SourcesBlock from "@/app/components/database/SourcesBlock"
 import { dualLength, dualTemperatureRange, dualVolume } from "@/lib/units-format"
 import { knowledgeBodySections, compatibilityEntries } from "@/lib/species-facts"
 
@@ -142,6 +143,7 @@ export default async function InvertebrateDetailPage({ params }: Props) {
           <ParentLink parent={item.parentSpecies} />
           {item.excerpt && <p className="text-gray-600 dark:text-slate-300 leading-relaxed mb-2">{item.excerpt}</p>}
           <LastUpdated date={item.lastReviewedAt || item._updatedAt} />
+          <SourcesBlock sources={item.sources} className="max-w-2xl" />
 
           <h2 className="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3 mt-6">Care Parameters</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">

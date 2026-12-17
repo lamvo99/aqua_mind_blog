@@ -210,6 +210,10 @@ export default defineType({
     defineField({
       name: 'knowledgeBody', title: 'Knowledge Body', type: 'invertebrateKnowledgeBody',
     }),
+    defineField({
+      name: 'sources', title: 'Sources', type: 'array', of: [{ type: 'sourceEntry' }],
+      description: 'Verified sources supporting fields on this record. State the supported scope in each entry.',
+    }),
   ],
   preview: {
     select: { title: 'name', subtitle: 'scientificName', media: 'mainImage' },
